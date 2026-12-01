@@ -1,0 +1,628 @@
+{
+  "id": "cju",
+  "name": "청주대학교",
+  "short": "청주대",
+  "campus": "청주캠퍼스(단일)",
+  "region": "충북",
+  "city": "충북 청주시 청원구",
+  "address": "충청북도 청주시 청원구 대성로 298",
+  "lat": 36.6373,
+  "lng": 127.4568,
+  "type": "사립",
+  "admission_url": "https://www.cju.ac.kr/ipsi/index.do",
+  "talent": {
+    "summary": "공식 인재상 문구는 확인하지 못함. 면접 평가영역으로 \"대학교육 이념(건학정신)과의 적합성\", \"모집단위와의 적합성(전공 적성 및 비전)\", \"학생의 특성 및 학업성(이해력·분석력·사고력·창의력·표현력, 리더십·책임감·사회봉사성·도덕성)\"을 제시함.",
+    "keywords": [
+      "건학정신 및 교육이념 부합",
+      "전공 적성 및 비전",
+      "리더십",
+      "책임감",
+      "사회봉사성",
+      "도덕성"
+    ],
+    "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=134782&bbsNo=84&nttNo=149398"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "2027학년도까지 학생부종합전형이 없었고(교과 중심), 2028학년도에 학생부종합전형(서류 100%, 면접 없음, 110명)이 신설될 예정. 서류평가 요소는 2028 시행계획에 상세 기재되지 않음.",
+    "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132966&bbsNo=84&nttNo=148629",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "교과면접전형(2027까지 창의면접전형 → 교과면접전형으로 운영)",
+      "kind": "교과",
+      "units": "전체 모집단위(항공서비스학과는 별도 평가영역)",
+      "stage": "단계 없음. 2028: 교과 70% + 면접 30%(보건의료과학대학·항공서비스학과는 교과 60% + 면접 40%)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "대학교육 이념과의 적합성",
+          "weight": "면접 30%를 영역별 균등 배점",
+          "desc": "건학정신 및 교육이념의 부합성 등"
+        },
+        {
+          "name": "모집단위와의 적합성(전공 적성 및 비전)",
+          "weight": "",
+          "desc": "모집단위의 특성에 부합하는 학생인지 여부 등"
+        },
+        {
+          "name": "학생의 특성 및 학업성",
+          "weight": "",
+          "desc": "이해력, 분석력, 사고력, 창의력, 표현력(토론/설득력), 인성(리더십, 책임감, 사회봉사성, 도덕성), 가치관, 학습동기 등"
+        }
+      ],
+      "notes": "학생부 기반 질문이 아닌 인성 기반 블라인드 면접. 입학처 FAQ: 예상질문은 공개하지 않고 선행학습 영향평가 보고서의 예시 문항만 참고하도록 안내. 평가위원 3인 : 수험생 1인 다대일(2021 보고서), 질문 3~4문항(평가영역별 1문항). 문제풀이형 출제 없음, 면접관에 따라 간단한 이론 질문 병행 가능. 학생부 기반 비교과 활동을 연관 지어 답하는 것은 가능. 면접 미응시 시 불합격.",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=134782&bbsNo=84&nttNo=149398",
+      "basis_year": 2027
+    },
+    {
+      "track": "항공서비스학과 면접(교과면접전형 내)",
+      "kind": "교과",
+      "units": "항공서비스학과",
+      "stage": "교과 60% + 면접 40%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "대학교육 이념 및 인재상과의 적합성",
+          "weight": "영역별 비율 별도 미표기",
+          "desc": "발전가능성, 목표의식 등"
+        },
+        {
+          "name": "모집단위와의 적합성",
+          "weight": "",
+          "desc": "전공특성(승무원 양성)에 적합한 학생인지(강점, 역량, 태도 등)"
+        },
+        {
+          "name": "학업성 및 사고력(문제해결능력)",
+          "weight": "",
+          "desc": "이해력, 사고력, 분석력, 창의력, 표현력(전달력), 학업동기와 열정, 대학생활 계획 등"
+        },
+        {
+          "name": "인성과 가치관",
+          "weight": "",
+          "desc": "개인품성, 책임감, 의사소통능력, 도덕성, 리더십, 봉사정신, 인생관 등"
+        }
+      ],
+      "notes": "4개 영역별 질문. 2027 모집요강 기준.",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=134782&bbsNo=84&nttNo=149398",
+      "basis_year": 2027
+    },
+    {
+      "track": "사범대학 인적성 면접(국어교육과·수학교육과)",
+      "kind": "기타",
+      "units": "국어교육과, 수학교육과",
+      "stage": "과거(2018~2021 보고서): 교과(수능) 80% + 면접 20%. 2026 보고서도 국어·수학교육과 면접 실시로 표시. 2028 시행계획에는 이 면접의 반영비율이 별도 표기되지 않음",
+      "format": "교직적성",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "교직 인성",
+          "weight": "10%",
+          "desc": "정서·인성, 긍정적 사고, 봉사성"
+        },
+        {
+          "name": "교직 적성",
+          "weight": "10%",
+          "desc": "교직·교육관, 발전가능성, 전공소양, 책임감"
+        }
+      ],
+      "notes": "2021학년도 보고서 기준 평가항목. 최신 반영비율은 확인 못 함.",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=85474&bbsNo=84&nttNo=108733",
+      "basis_year": 2021
+    },
+    {
+      "track": "군사학과전형",
+      "kind": "기타",
+      "units": "군사학과",
+      "stage": "1단계 교과 100%(5배수) → 2단계 교과 70% + 면접 20% + 체력 10%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "면접평가",
+          "weight": "200점(2027)",
+          "desc": "인성검사(MMPI-RF)·신체검사·신원조사·체력검정과 함께 2단계 실시"
+        }
+      ],
+      "notes": "2027 기준 면접 2026.10.14~15. 상세 문항 비공개.",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=134782&bbsNo=84&nttNo=149398",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "경상대학",
+      "type": "인성",
+      "q": "대학생활에 있어서 가장 중요한 활동은 무엇이라고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "경상대학",
+      "type": "인성",
+      "q": "입학하게 되면 무엇을 배우고 싶고, 졸업 후에는 무엇을 할 예정인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "경상대학",
+      "type": "인성",
+      "q": "본인 성격의 장단점을 말해보세요",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "인문사회대학",
+      "type": "인성",
+      "q": "고교과정중 남을 위해 본인이 베푼 선행 및 재능기부에 대하여 이야기 해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "인문사회대학",
+      "type": "인성",
+      "q": "롤모델이 있다면 누구인지와 어떤점을 닮고 싶은지 이야기 해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "사범",
+      "type": "교직",
+      "q": "사회적 약자에 대한 혐오 표현을 하는 학생을 본다면 어떻게 지도할 것인가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "공과·AI·SW융합대학",
+      "type": "전공",
+      "q": "청주대에 진학하고자 하는 목적은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "공과·AI·SW융합대학",
+      "type": "전공",
+      "q": "본인이 현재 학과에 관심을 가지게 된 이유와 향후 목표를 설명하시오",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "보건의료과학대학",
+      "type": "인성",
+      "q": "고등학교 학창시절 가장 즐거웠던 추억과 가장 힘들었던 기억에 대하여 이야기 해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "보건의료과학대학",
+      "type": "전공",
+      "q": "00학과를 선택하는데 영향을 준 경험은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "항공·국방대학",
+      "type": "인성",
+      "q": "본인의 단점과 그 단점을 보완하기 위해 어떠한 노력을 했는지 말해보세요",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "항공·국방대학",
+      "type": "전공",
+      "q": "00학과 지원을 위해 노력한 점이 무엇인지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "src_title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "비즈니스대학",
+      "type": "인성",
+      "q": "고등학교 비교과목 활동 중 가장 의미 있는 활동은 무엇이었는지 이야기해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=122739&bbsNo=84&nttNo=139766",
+      "src_title": "2025학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "인문사회대학",
+      "type": "인성",
+      "q": "고등학교 생활 중 가장 의미 있게 적극적으로 참여한 활동에 대해 소개하고, 그 활동을 통해 배운점을 이야기해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=122739&bbsNo=84&nttNo=139766",
+      "src_title": "2025학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "공과대학",
+      "type": "인성",
+      "q": "10년뒤 본인은 어떤 모습을 하고 있을까요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=122739&bbsNo=84&nttNo=139766",
+      "src_title": "2025학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "사범",
+      "type": "교직",
+      "q": "교사가 되고 싶은 이유를 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=122739&bbsNo=84&nttNo=139766",
+      "src_title": "2025학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "보건의료과학대학",
+      "type": "인성",
+      "q": "가장 존경하는 인물은 누구이며, 그 이유는 무엇입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=122739&bbsNo=84&nttNo=139766",
+      "src_title": "2025학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "직할학부",
+      "type": "인성",
+      "q": "지금까지 학교생활에서 본인이 노력해서 성취한 것 중 한가지를 소개하시오",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=122739&bbsNo=84&nttNo=139766",
+      "src_title": "2025학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2024,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "공과대학",
+      "type": "인성",
+      "q": "대학 입학 후 가장 하고 싶은 일 3가지를 얘기해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=113055&bbsNo=84&nttNo=131847",
+      "src_title": "2024학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2024,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "사범",
+      "type": "교직",
+      "q": "학생들의 인성교육 방법으로 어떠한 것이 있을지 한 가지만 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=113055&bbsNo=84&nttNo=131847",
+      "src_title": "2024학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2024,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "보건의료과학대학",
+      "type": "인성",
+      "q": "진로를 결정하는 데 중요하다고 생각하는 요소는 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=113055&bbsNo=84&nttNo=131847",
+      "src_title": "2024학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2023,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "인문사회대학",
+      "type": "전공",
+      "q": "학과에 대해 처음으로 관심을 갖게 된 배경을 말해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=103221&bbsNo=84&nttNo=124096",
+      "src_title": "2023학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2023,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "직할학부",
+      "type": "인성",
+      "q": "인생에서 가장 소중한 것은 무엇이라고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=103221&bbsNo=84&nttNo=124096",
+      "src_title": "2023학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2022,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "인문사회대학",
+      "type": "인성",
+      "q": "지금까지 읽은 책 중 가장 감명 깊은 책은 무엇이며 그 책에서 감명 깊은 부분에 대해 설명하시오",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=93994&bbsNo=84&nttNo=116152",
+      "src_title": "2022학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2022,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "비즈니스대학",
+      "type": "인성",
+      "q": "학창시절 실패의 경험이 있다면 무엇이고 그것을 극복하기 위해 본인이 노력한 것에 관해 설명하세요",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=93994&bbsNo=84&nttNo=116152",
+      "src_title": "2022학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2022,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "사범",
+      "type": "교직",
+      "q": "훌륭한 선생님이랑 어떤 선생님이라고 생각하는지 설명하고, 본인이 훌륭한 선생님이 될 수 있는 이유를 설명하시오",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=93994&bbsNo=84&nttNo=116152",
+      "src_title": "2022학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2021,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "비즈니스대학",
+      "type": "인성",
+      "q": "본인의 봉사활동 경험 하나를 설명하고 그 경험을 통해 무엇을 느끼고 배웠는지 이야기해 보세요",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=85474&bbsNo=84&nttNo=108733",
+      "src_title": "2021학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2021,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "인문사회대학",
+      "type": "인성",
+      "q": "공부나 일이 잘 풀리지 않을 때, 어려움을 극복하기 위한 자신만의 방법이 있습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=85474&bbsNo=84&nttNo=108733",
+      "src_title": "2021학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2021,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "사범",
+      "type": "교직",
+      "q": "교사가 갖추어야 할 인성에 대해 말하시오",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=85474&bbsNo=84&nttNo=108733",
+      "src_title": "2021학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2020,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "공과대학",
+      "type": "전공",
+      "q": "본인이 지원한 ○○학부와 적성이 잘 맞는다고 생각하는지요? 그렇다면 그 이유는 무엇인지 간단히 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=77913&bbsNo=84&nttNo=101193",
+      "src_title": "2020학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2019,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "인문사회대학",
+      "type": "인성",
+      "q": "청주대학교의 자랑과 장점은 무엇이라고 생각하나요",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=71170&bbsNo=84&nttNo=93766",
+      "src_title": "2019학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2019,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "비즈니스대학",
+      "type": "인성",
+      "q": "목표를 설정하고 달성하기 위해 지속적으로 도전했던 경험이 있다면 구체적으로 설명하세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=71170&bbsNo=84&nttNo=93766",
+      "src_title": "2019학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2018,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "보건의료과학대학",
+      "type": "인성",
+      "q": "대학생활에서 가장 중요하다고 생각하는 것은 무엇이며 가장 중점을 두고 생활할 목표는 어떤 것이 있는지 이야기해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=62928&bbsNo=84&nttNo=83314",
+      "src_title": "2018학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    },
+    {
+      "year": 2018,
+      "track": "창의면접전형(현 교과면접전형)",
+      "unit": "직할학부",
+      "type": "인성",
+      "q": "자기소개와 ◌◌전공을 지원한 동기를 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=62928&bbsNo=84&nttNo=83314",
+      "src_title": "2018학년도 청주대학교 선행학습 영향평가 자체평가 보고서(면접 문항 예시)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "창의면접은 생활기록부 기반이 아니라 전공 적합성, 대학 교육이념·인재상 적합성을 보는 인성 기반(블라인드) 면접이다. 답변에서 생활기록부에 기재된 비교과 활동을 연관 지어 말하는 것은 괜찮다.",
+      "source": "https://www.cju.ac.kr/ipsi/selectBbsNttView.do?&bbsNo=86&nttNo=112566&pageIndex=1&pageUnit=10"
+    },
+    {
+      "text": "면접은 문제풀이를 출제하지 않으며, 면접관에 따라 간단한 이론 질문을 병행할 수 있다. 예상질문은 비공개이고 영향평가 보고서의 \"예시\"만 공개된다.",
+      "source": "https://www.cju.ac.kr/ipsi/selectBbsNttView.do?bbsNo=86&nttNo=120241&pageUnit=10&key=833&pageIndex=7"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획(2026.04.30. 공고): 학생부종합전형(서류 100%, 면접 없음, 110명 안팎) 신설, 교과면접전형은 전체 모집단위 교과 70% + 면접 30%(보건의료과학대학·항공서비스학과 교과 60% + 면접 40%). 2027학년도의 \"창의면접전형\"은 \"교과면접전형\"으로 운영됨. 한국대학교육협의회 심의에 따라 변경 가능(계획안).",
+  "sources": [
+    {
+      "title": "2028학년도 청주대학교 대학입학전형 시행계획",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132966&bbsNo=84&nttNo=148629",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 신입학전형 수시모집 모집요강",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=134782&bbsNo=84&nttNo=149398",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=132143&bbsNo=84&nttNo=148017",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=122739&bbsNo=84&nttNo=139766",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=113055&bbsNo=84&nttNo=131847",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=103221&bbsNo=84&nttNo=124096",
+      "year": 2023
+    },
+    {
+      "title": "2022학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=93994&bbsNo=84&nttNo=116152",
+      "year": 2022
+    },
+    {
+      "title": "2021학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=85474&bbsNo=84&nttNo=108733",
+      "year": 2021
+    },
+    {
+      "title": "2020학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=77913&bbsNo=84&nttNo=101193",
+      "year": 2020
+    },
+    {
+      "title": "2019학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=71170&bbsNo=84&nttNo=93766",
+      "year": 2019
+    },
+    {
+      "title": "2018학년도 청주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.cju.ac.kr/ipsi/downloadBbsFile.do?atchmnflNo=62928&bbsNo=84&nttNo=83314",
+      "year": 2018
+    },
+    {
+      "title": "청주대 입학처 자주하는 질문(면접 예상 질문)",
+      "url": "https://cju.ac.kr/ipsi/selectBbsNttList.do?bbsNo=1049&key=5150",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문장과 학생부종합전형 서류평가 요소는 확인하지 못함(2028 학종은 신설 계획). 면접 1인 시간·대기시간 미공개. 보고서의 예시 문항은 대학 단위 일반 문항이며 학생부 기반 질문·꼬리질문·출제 의도는 공개되지 않음. 2017학년도 보고서는 열람하지 못함. 보고서에 실린 예시 중 일부만 수록."
+}

@@ -1,0 +1,234 @@
+{
+  "id": "dts",
+  "name": "대전신학대학교",
+  "short": "대전신대",
+  "campus": "대전캠퍼스(대덕구 오정동)",
+  "region": "대전",
+  "city": "대전 대덕구",
+  "address": "대전광역시 대덕구 한남로 41",
+  "lat": 36.3505,
+  "lng": 127.4235,
+  "type": "사립",
+  "admission_url": "https://ipsi.daejeon.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학종 서류평가 없음(학생부교과 60% + 면접 40%). 학생부와 담임목사추천서, 교회(사회)봉사 확인서를 면접 자료로 활용.",
+    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876933&q_fileId=369cf132-365f-43b9-b95b-989b94fa8067",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "대학독자적전형(목회자추천자)",
+      "kind": "교과",
+      "units": "신학과(수시 10명, 정시 다군 3명)",
+      "stage": "학생부교과 60% + 면접 40% (수시), 수능 60% + 면접 40% (정시 다군)",
+      "format": "기타",
+      "time_min": 20,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "기독교지도자로서의 사명감",
+          "weight": "",
+          "desc": "장래 비전, 전공에 대한 생각, 지향하는 지도자상"
+        },
+        {
+          "name": "인성과 정신건강",
+          "weight": "",
+          "desc": "성격 장단점, 대인관계, 정서적 안정감, 면접 태도"
+        },
+        {
+          "name": "책임성과 성실성",
+          "weight": "",
+          "desc": "생활태도·습관, 진학을 위한 노력, 출결, 학습계획"
+        },
+        {
+          "name": "교회(사회)봉사활동",
+          "weight": "",
+          "desc": "교회·사회 봉사 참여 영역과 기간"
+        }
+      ],
+      "notes": "구술면접. 면접자료는 학생부, 담임목사추천서, 교회(사회)봉사 확인서(2028 기본계획). 시간·면접관 수는 2026 영향평가 보고서 기준 통상 20분 이내, 교수 3~4명(2차 자료 인용 부분 포함). 개신교 세례(입교)를 받고 담임목사 추천을 받은 자만 지원 가능.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876933&q_fileId=369cf132-365f-43b9-b95b-989b94fa8067",
+      "basis_year": 2028
+    },
+    {
+      "track": "고른기회 특별전형(만학도)·외국인 전형",
+      "kind": "기타",
+      "units": "신학과(만학도 정원외 20명 등)",
+      "stage": "학생부교과 60% + 면접 40% (만학도)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "소명의식 등",
+          "weight": "",
+          "desc": "기독교지도자로서의 사명감, 소명의식, 인성과 정신건강, 책임성과 성실성, 교회(사회)봉사활동"
+        }
+      ],
+      "notes": "외국인(순수외국인)은 신앙고백서 기반 구술면접.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876933&q_fileId=369cf132-365f-43b9-b95b-989b94fa8067",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "장래의 비전과 목표는 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 기독교지도자로서의 사명감 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "지원한 전공에 대한 본인의 생각은 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 기독교지도자로서의 사명감 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "본인이 지향하는 기독교지도자의 모습은 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 기독교지도자로서의 사명감 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "자신의 성격과 장·단점은 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 인성과 정신건강 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "자신이 가장 잘 할 수 있는 것은 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 인성과 정신건강 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "본교에 지원하게 된 동기는 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 성실성과 책임성 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "생기부기반",
+      "q": "학교생활 중 가장 기억에 남는 것은 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 성실성과 책임성 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "전공 외 다른 분야에 관심이 있는가? 있다면 어떤 분야에 관심이 있는가?",
+      "context": "면접문항 예시 — 평가항목: 성실성과 책임성 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "생기부기반",
+      "q": "고교생활 중 봉사한 활동이 있다면 무엇이며 느낀 점은 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 교회(사회)봉사활동 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    },
+    {
+      "year": 2026,
+      "track": "대학독자적전형(목회자추천자)·고른기회(만학도)",
+      "unit": "신학과",
+      "type": "생기부기반",
+      "q": "섬기는 교회에서 활동하고 있는 분야는 무엇인가?",
+      "context": "면접문항 예시 — 평가항목: 교회(사회)봉사활동 (2025학년도 보고서에도 동일 문항 수록)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 소명감·인성·성실성·봉사 확인",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "src_title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(대전신학대학교)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 교과 지식이 아닌 소명감, 책임의식, 인성, 교회·사회봉사를 묻는 구술면접으로, 영향평가 보고서에 평가항목별 예시 질문 10개가 공개됨.",
+      "source": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997"
+    }
+  ],
+  "changes_2028": "2028학년도 기본계획에서도 목회자추천자 대학독자적전형(학생부교과 60% + 면접 40%) 구조 유지. 면접 방식 변경은 확인하지 못함. 2028학년도부터 학교폭력 조치사항 의무 반영.",
+  "sources": [
+    {
+      "title": "2028학년도 대전신학대학교 대학입학전형 기본계획(use.go.kr 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876933&q_fileId=369cf132-365f-43b9-b95b-989b94fa8067",
+      "year": 2028
+    },
+    {
+      "title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=18&no=0&nonce=3c616e6389191dffe31a|1796107224|92fdb7485fb7594f0496a1bd499b1998ab843997",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 선행학습 영향평가 결과보고서",
+      "url": "https://www.daejeon.ac.kr/bbs/download.php?bo_table=A01_04&wr_id=11&no=0&nonce=6d57a16652bcf71530e0|1796107224|96c62174d456be691af6f1976692d1bbfa87bb6c",
+      "year": 2025
+    },
+    {
+      "title": "대전신학대학교 수시모집(목회자추천) 안내",
+      "url": "https://www.daejeon.ac.kr/contents_new/contents_201.php",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문구 미확인. 면접 시간·면접관 수는 2026 영향평가 보고서 본문을 직접 확인하지 못하고 2차 정리 자료(Sofora)의 인용에 의존했으므로 참고용으로만 볼 것. 기출은 평가항목별 예시 10문항(2025·2026학년도 동일)뿐이며 학년도별 실제 기출은 비공개."
+}

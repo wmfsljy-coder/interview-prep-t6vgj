@@ -1,0 +1,504 @@
+{
+  "id": "pcu",
+  "name": "배재대학교",
+  "short": "배재대",
+  "campus": "대전캠퍼스(서구 배재로)",
+  "region": "대전",
+  "city": "대전 서구",
+  "address": "대전광역시 서구 배재로 155-40",
+  "lat": 36.3225,
+  "lng": 127.3665,
+  "type": "사립",
+  "admission_url": "https://www.pcu.ac.kr/enter",
+  "talent": {
+    "summary": "건학이념은 “크고자 하거든 남을 섬기라”이며, 인재상은 “도전하는 청년 아펜젤러”. 교육목표로 실천적 지성인, 전인적 감성인, 창의적 개척자를 양성하고 배재핵심역량(P-CASO+: 인성·감성·지성·소통·수행·디지털 역량)을 함양한다고 밝힘.",
+    "keywords": [
+      "도전하는 청년 아펜젤러",
+      "실천적 지성인",
+      "전인적 감성인",
+      "창의적 개척자",
+      "P-CASO+"
+    ],
+    "source": "http://pcu.ac.kr/images/site/kor/pdf/summary_2025.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "진로역량",
+        "weight": "50%",
+        "items": [
+          "관련 계열 교과 이수 노력",
+          "관련 계열 교과 성취도",
+          "진로탐색역량"
+        ]
+      },
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": [
+          "학업성취도",
+          "학업태도와 학업의지",
+          "학업 탐구능력"
+        ]
+      },
+      {
+        "name": "사회적역량",
+        "weight": "20%",
+        "items": [
+          "협업과 소통능력",
+          "성실성과 규칙준수",
+          "나눔과 배려"
+        ]
+      }
+    ],
+    "note": "2028학년도 시행계획의 학생부종합(서류100전형) 서류평가 요소. 자기소개서 없음, 면접 없음.",
+    "source": "https://www.pcu.ac.kr/download/viewer/20261008/1791421808224/index.html",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 항공인재전형",
+      "kind": "교과",
+      "units": "항공서비스학과",
+      "stage": "학생부교과 60% + 면접 40% (일괄)",
+      "format": "기타",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "이미지 메이킹",
+          "weight": "40%",
+          "desc": "단정한 복장·머리모양, 밝은 미소, 크고 명확한 목소리, 자기소개 준비"
+        },
+        {
+          "name": "전공학습능력",
+          "weight": "30%",
+          "desc": "학과 이해, 지원동기, 학업계획"
+        },
+        {
+          "name": "인성",
+          "weight": "30%",
+          "desc": "가치관, 대학생활 태도"
+        }
+      ],
+      "notes": "개별 면접 또는 다대다 면접, 10~15분 내외 질의응답. 공통 필수 질문(자기소개)은 면접 전 입학 홈페이지에 공개되며 전년도·당해년도 기출문항도 공개. 수능최저 없음.",
+      "source": "https://www.pcu.ac.kr/download/viewer/20261008/1791421808224/index.html",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "항공서비스학과를 선택한 이유는 무엇인가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "객실승무원은 어떤 직업이라고 생각하는가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "어떤 대학생활을 하고 싶은가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "입학 후 4년 동안의 학업계획을 말해 보세요.",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "대학생이 갖추어야 할 자질은 무엇이라고 생각하는가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "좋은 서비스란 무엇이라고 생각하는가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "본인의 장점은 무엇인가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "본인만의 스트레스 해소법은 무엇인가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "대학교 선택에 가장 중점을 둔 부분은 무엇인가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "배재대학교 지원동기를 말해 보세요.",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "자신의 장점을 살려서 지원동기를 말해 보세요.",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "서비스는 표정관리가 중요하다. 본인의 표정관리를 살린 구체적 사례가 있는가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "승무원에게 성실성이 요구되는 이유는 무엇인가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "대인관계 갈등 시 본인만의 대처법은 무엇인가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "성격의 장점과 단점은 무엇인가? (단점의 경우 어떻게 극복했는지)",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "고등학교 생활 중 가장 기억에 남는 것은 무엇인가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 항공인재전형",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "근래에 읽은 책 중 소개하고 싶은 책은 무엇인가?",
+      "context": "공통 필수 질문은 자기소개, 아래는 자유 선택 질문(사전 공개)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "전공",
+      "q": "희망학과를 지원하게 된 동기가 있다면 말해 주세요.",
+      "context": "공통면접(전공탐색역량)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "생기부기반",
+      "q": "재학기간 중 전공을 선택하는 데 영향을 미쳤던 경험이나 활동 사례가 있다면 말해 주세요.",
+      "context": "공통면접(전공탐색역량)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "전공",
+      "q": "자신이 지원한 학과에서 수학하기 위해 요구되는 학업역량은 무엇이라고 생각하는지 말해 주세요.",
+      "context": "공통면접(전공탐색역량)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "인성",
+      "q": "학교생활 중 배려, 나눔, 협력, 갈등관리를 실천한 경험이 있으면 말해 주세요.",
+      "context": "공통면접(공동체역량)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "인성",
+      "q": "봉사활동 중 자신에게 가장 의미 있었던 봉사활동이 있다면 말해 주세요.",
+      "context": "공통면접(공동체역량)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "생기부기반",
+      "q": "학습과정에서 어려움에 부딪혔던 경험을 제시하고, 극복하기 위해 어떤 노력을 했는지 설명해 주세요.",
+      "context": "공통면접(의사소통역량)",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "생기부기반",
+      "q": "유아교육에 관심을 갖게 된 이유를 자세히 이야기해 주세요.",
+      "context": "학생부 확인 면접",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "생기부기반",
+      "q": "가장 기억에 남는 동아리 활동은 무엇이며, 해당 동아리를 자세히 이야기해 주세요.",
+      "context": "학생부 확인 면접",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "유아기 미디어 활용에 대한 지원자의 생각을 이야기해 주세요.",
+      "context": "학생부 확인 면접",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "아동학대를 예방할 수 있는 방안에 대해 설명해 주세요.",
+      "context": "학생부 확인 면접",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합 배양영재전형(2026학년도부터 서류100으로 변경, 면접 폐지)",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "유보통합을 하려는 이유가 무엇일까요?",
+      "context": "학생부 확인 면접",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "src_title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "체육특기자전형(정시, 면접 35%)",
+      "unit": "레저스포츠학부(볼링)",
+      "type": "인성",
+      "q": "대학 입학 후, 학교생활 및 학업 계획에 대해 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "체육특기자전형(정시, 면접 35%)",
+      "unit": "레저스포츠학부(볼링)",
+      "type": "인성",
+      "q": "볼링을 좋아하게 된 동기에 대해서 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "체육특기자전형(정시, 면접 35%)",
+      "unit": "레저스포츠학부(볼링)",
+      "type": "인성",
+      "q": "볼링 입문자에게 볼링의 매력을 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 지원동기·인성·전공 관심 확인",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "src_title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "항공인재전형 면접은 복장(단색 셔츠·블라우스, 단정한 머리, 기초화장)과 이미지 메이킹을 배점 40%로 평가하며, 공통 질문은 사전 공개되고 학과 지원동기·대학생활·서비스 마인드를 묻는 비교과 질문 중심.",
+      "source": "https://www.pcu.ac.kr/download/viewer/20261008/1791421808224/index.html"
+    },
+    {
+      "text": "입학처 기출문제 게시판에 항공인재전형 면접 기출문항을 매년 공개.",
+      "source": "https://www2.pcu.ac.kr/enter/article/ATCL0e568b44e"
+    }
+  ],
+  "changes_2028": "2026학년도부터 학생부종합(배양영재) 면접고사가 폐지되어 서류100전형(면접 없음)으로 전환. 2028학년도 면접 실시 전형은 학생부교과 항공인재전형(항공서비스학과, 학생부 60%+면접 40%)뿐이며 2027학년도와 동일 기조.",
+  "sources": [
+    {
+      "title": "2026학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=5840c762-e471-44aa-a1b3-0a7adc472ed2",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 배재대학교 선행학습 영향평가 자체평가보고서(use.go.kr 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=19a45db6-3bd8-42ba-a4d1-8d604d10b0b7",
+      "year": 2025
+    },
+    {
+      "title": "2028학년도 배재대학교 대학입학전형시행계획(2026.04.30.)",
+      "url": "https://www.pcu.ac.kr/download/viewer/20261008/1791421808224/index.html",
+      "year": 2028
+    },
+    {
+      "title": "배재대 입학처 기출문제 게시판",
+      "url": "https://www2.pcu.ac.kr/enter/article/ATCL0e568b44e",
+      "year": 2027
+    },
+    {
+      "title": "2025학년도 배재대학교 요람(인재상)",
+      "url": "http://pcu.ac.kr/images/site/kor/pdf/summary_2025.pdf",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028학년도 면접은 항공서비스학과 항공인재전형 1개뿐이라 학종 면접 기출은 폐지 전(2025학년도 유아교육과 배양영재) 자료만 수록. 입학처 게시 2027·2026·2024·2023학년도 항공인재 기출 이미지/PDF(별도 게시판)는 이번에 열람하지 못함. 시행계획 viewer 링크는 만료되어 직접 열람은 못 하고 검색 발췌로 확인. 면접관 수 미확인."
+}

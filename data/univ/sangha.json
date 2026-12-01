@@ -1,0 +1,63 @@
+{
+  "id": "sangha",
+  "name": "중앙승가대학교",
+  "short": "승가대",
+  "campus": "본교(경기 김포시 풍무동)",
+  "region": "경기",
+  "city": "경기 김포시",
+  "address": "경기도 김포시 승가로 123",
+  "lat": 37.616,
+  "lng": 126.717,
+  "type": "사립",
+  "admission_url": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음. 학생부 교과(우수 4과목) 60% + 면접(인성) 40%.",
+    "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "수시 일반전형·특별전형(고른기회·만학도), 승가학부",
+      "kind": "교과",
+      "units": "승가학부(인문·사회, 정원 60명: 일반 46·특별 14)",
+      "stage": "고교내신성적(학생부) 60%(600점) + 면접(인성)고사 40%(400점), 일괄합산",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "면접(인성) 및 인성검사",
+          "weight": "40%",
+          "desc": "면접 점수 만점의 50% 이하이면 합격권이어도 불합격 가능"
+        }
+      ],
+      "notes": "지원자격은 조계종 승려·행자 등 불교 승려 대상(만학도 전형은 만 30세 이상). 면접 및 인성검사는 교학처장실에서 오후 2시(2027학년도 수시 면접일 2026.10.15). 준비물: 승려증, 가사, 장삼. 면접 미응시 시 불합격. 동점 시 면접점수 우선. 건강·대중생활 부적합자는 불합격 가능.",
+      "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [],
+  "tips": [
+    {
+      "text": "면접고사 준비물은 승려증, 가사, 장삼이며, 면접(인성) 점수가 만점의 50% 이하이면 합격권 내에 들어도 불합격 처리될 수 있다고 안내.",
+      "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR"
+    }
+  ],
+  "changes_2028": "",
+  "sources": [
+    {
+      "title": "중앙승가대학교 2027학년도 수시모집요강(신입학 안내 페이지)",
+      "url": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028학년도 시행계획·모집요강은 확인하지 못해 2027학년도 수시모집요강 기준으로 작성(승려·행자 대상 종립대학, 모집 60명). 공개된 면접 기출 문항과 선행학습 영향평가 보고서는 찾지 못함(questions 비어 있음). 공식 인재상·면접 시간·면접위원 수 미확인."
+}

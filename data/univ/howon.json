@@ -1,0 +1,465 @@
+{
+  "id": "howon",
+  "name": "호원대학교",
+  "short": "호원대",
+  "campus": "본교(전북특별자치도 군산시 임피면)",
+  "region": "전북",
+  "city": "전북 군산시",
+  "address": "전북특별자치도 군산시 임피면 호원대3길 64",
+  "lat": 35.964,
+  "lng": 126.886,
+  "type": "사립",
+  "admission_url": "https://www.howon.ac.kr/web/_admission/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음. 수시는 학생부(교과) 중심이며 면접은 간호학과·공연미디어학부(기획·연출)에서만 실시.",
+    "source": "https://www.howon.ac.kr/web/_admission/download_board.php?param=SDAzM6HcNDKh3DE3ODAyOTg0NDguaHdwodwxNzgwMjk4OTk1LnBkZqHc&gubun=pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "수시·정시 일반전형·지역인재·지역인재(기초생활수급자) 면접(간호학과, 공연미디어학부 기획·연출전공)",
+      "kind": "교과",
+      "units": "간호학과, 공연미디어학부 기획·연출전공 (스포츠학과(주) 등은 실기, 그 외 학과는 학생부 100%)",
+      "stage": "단계별 아님. 수시 학생부 70% + 면접 30% 일괄합산(정시 간호학과는 수능 65.2% + 학생부 17.4% + 면접 17.4%)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "지원동기",
+          "weight": "25%",
+          "desc": "지원학과에 대한 지원동기"
+        },
+        {
+          "name": "논리력",
+          "weight": "25%",
+          "desc": "질의응답 논리성"
+        },
+        {
+          "name": "창의력",
+          "weight": "25%",
+          "desc": "창의적 사고"
+        },
+        {
+          "name": "가치관",
+          "weight": "25%",
+          "desc": "가치관·인성"
+        }
+      ],
+      "notes": "비교과 중심의 질의응답 면접으로 교과 지식은 묻지 않음. 4개 평가항목 각 60점(수시 및 정시 기획·연출, 총 240점; 정시 간호는 각 40점, 총 160점)(2026학년도 보고서). 2인 이상 심사위원이 1인을 평가. 면접 시간은 홈페이지에서 선착순 예약(2027학년도: 9.15 10~14시), 응시 30분 전 입실, 사진 신분증 필수, 불참 불합격, 통신기기 소지 시 결격. 2027학년도 간호학과 면접은 2026.9.19~20 군산 본교, 기획·연출은 2026.10.1~11 서울 성내동 호원취업지원센터. 면접 질문 항목은 기 실시 질문을 홈페이지에 사전 공개(면접 질문지 게시).",
+      "source": "https://www.howon.ac.kr/web/_admission/download_board.php?param=SDAzM6HcNDKh3DE3ODAyOTg0NDguaHdwodwxNzgwMjk4OTk1LnBkZqHc&gubun=pdf",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "호원대학교 간호학과에 지원하게 된 동기를 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "생기부기반",
+      "q": "중·고등학교 시절 학업이나 활동 중 가장 의미 있었던 경험은 무엇인지 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "지원자에게 가장 가치 있는 삶이란 무엇이며, 최근 3년 동안 경험한 일 중 도전적인 목표를 정하고 노력해서 성취해낸 일이 있다면 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "지원자는 어려움에 처한 경우 주로 누구와 상의하며 그 분과 상의하는 이유에 대해 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호사에 대한 사회적 이미지 중에서 긍정적인 면과 부정적인 면에 대해 설명해 주시고, 부정적인 측면 해소를 위해 노력해야 할 방안에 대해 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호학과에 입학한다면 어떤 학업계획을 가지고 있는지 구체적으로 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "학업 외에 본인을 발전시키기 위해 하는 활동이나 취미가 있다면 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "(상황면접) 스트레스로 힘들어 하는 친구에게 어떻게 도움을 줄 것인지 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "(상황면접) 지원자는 수업 중 조별활동에서 조장을 맡게 되었습니다. 그런데, 5명의 조원들은 모두가 조별활동에 소극적이며 조장에게 과제를 미루고 있습니다. 조원들이 조별활동에 적극적으로 임할 수 있는 방안에 대해 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "지원자가 생각하는 간호의 뜻과 건강한 사람이란 어떤 사람을 의미하는지 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접 학과(공연미디어학부 기획·연출)",
+      "unit": "공연미디어학부 기획·연출전공",
+      "type": "전공",
+      "q": "기획·연출 전공에 대한 지원 동기와 앞으로의 학습 계획에 대해 말하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접 학과(공연미디어학부 기획·연출)",
+      "unit": "공연미디어학부 기획·연출전공",
+      "type": "전공",
+      "q": "공연 예술의 사회적 기능을 말하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접 학과(공연미디어학부 기획·연출)",
+      "unit": "공연미디어학부 기획·연출전공",
+      "type": "전공",
+      "q": "기획 또는 연출 분야에서 가장 인상에 남았던 이슈와 그 공연에 대한 개인적 견해를 말하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접 학과(공연미디어학부 기획·연출)",
+      "unit": "공연미디어학부 기획·연출전공",
+      "type": "전공",
+      "q": "제한된 예산과 시간을 가지고 공연을 준비해야 한다면 어떤 점을 우선순위에 두고 작품을 만들 것인가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2026학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호학과를 선택한 이유 및 간호사가 되고 싶은 이유는 무엇인가요? 또는 우리대학 간호학과에 지원하게 된 동기는 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "만약 환자가 자신의 의료 처치나 간호를 거부한다면, 어떻게 대처하시겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "팀 내에서 갈등이 생길 때 어떻게 해결하려고 하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "자신의 강점과 약점을 무엇이라고 생각하나요? 이를 어떻게 간호사로서 발전시킬 계획인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "생기부기반",
+      "q": "고등학교에서 참여한 동아리는 무엇이 있었나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 학생부교과(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호법 국회통과로 인해 어떠한 변화가 생길까요? 또는 최근 간호 또는 간호사와 관련된 기사내용을 이야기해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시 면접 학과(스포츠무도학과)",
+      "unit": "스포츠무도학과",
+      "type": "전공",
+      "q": "국가 자격인 스포츠지도사에 대해 설명하시오. 스포츠지도사 자격이 있는 경우와 없는 경우 사회생활에 어떠한 영향을 줄 것으로 판단되는가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시 면접 학과(스포츠무도학과)",
+      "unit": "스포츠무도학과",
+      "type": "상황",
+      "q": "길을 가던 중 갑자기 의식을 잃고 쓰러진 행인을 목격한다면 어떻게 대처하겠는가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시 면접 학과(스포츠무도학과)",
+      "unit": "스포츠무도학과",
+      "type": "인성",
+      "q": "지금까지 해온 봉사활동 중 가장 기억에 남는 것과 그 이유는?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 면접 학과(공연미디어학부 기획·연출)",
+      "unit": "공연미디어학부 기획·연출전공",
+      "type": "전공",
+      "q": "본인만의 인생작이나 문화경험에 대해 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 면접 학과(공연미디어학부 기획·연출)",
+      "unit": "공연미디어학부 기획·연출전공",
+      "type": "전공",
+      "q": "동시대성의 개념에서 예술의 사회적 책임은 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 면접 학과(공연미디어학부 기획·연출)",
+      "unit": "공연미디어학부 기획·연출전공",
+      "type": "전공",
+      "q": "기획·연출의 역할은 무엇이고, 이 분야에 전문인이 되기 위해 자신에게 필요한 것은 무엇인지 말하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "src_title": "2025학년도 호원대학교 입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2022,
+      "track": "수시 온라인 면접(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "[공통질문] 호원대학교 간호학과에 지원하게 된 동기를 말씀해 주십시오.",
+      "context": "공통 질문은 필수 답변, 선택 질문 중 1개를 골라 답변",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/index.html?sm=ques_susi",
+      "src_title": "2022학년도 호원대학교 수시모집 온라인 면접 질문지(입학처 게시)"
+    },
+    {
+      "year": 2022,
+      "track": "수시 온라인 면접(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "지원자가 생각하는 '훌륭한 간호사'란 무엇이며, 이를 위해 이미 지원자가 가지고 있는 장점이나 특기가 있다면 말씀해 주세요.",
+      "context": "선택 질문(20개 중 택1)",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/index.html?sm=ques_susi",
+      "src_title": "2022학년도 호원대학교 수시모집 온라인 면접 질문지(입학처 게시)"
+    },
+    {
+      "year": 2022,
+      "track": "수시 온라인 면접(간호학과)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "간호사 인력부족 문제가 심각한 상황입니다. 이를 위한 해결책들이 끊임없이 논의되어 왔으나 상황은 나아지지 않고 있습니다. 간호사 인력부족을 야기하는 주요문제와 이를 해결하기 위한 방안을 제시해 주십시오.",
+      "context": "선택 질문(20개 중 택1)",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/index.html?sm=ques_susi",
+      "src_title": "2022학년도 호원대학교 수시모집 온라인 면접 질문지(입학처 게시)"
+    },
+    {
+      "year": 2022,
+      "track": "수시 온라인 면접(간호학과)",
+      "unit": "간호학과",
+      "type": "생기부기반",
+      "q": "그동안 지원자의 자기 주도적 학습의 경험과 간호학과 입학 후 많은 학습량을 극복할 수 있는 본인의 학업계획에 대해 말씀해 주세요.",
+      "context": "선택 질문(20개 중 택1)",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/index.html?sm=ques_susi",
+      "src_title": "2022학년도 호원대학교 수시모집 온라인 면접 질문지(입학처 게시)"
+    },
+    {
+      "year": 2022,
+      "track": "수시 온라인 면접(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "4차 산업혁명시대에 간호사라는 직업은 어떻게 변화할지에 대한 지원자의 생각을 말씀해 주세요.",
+      "context": "선택 질문(20개 중 택1)",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.howon.ac.kr/web/_admission/index.html?sm=ques_susi",
+      "src_title": "2022학년도 호원대학교 수시모집 온라인 면접 질문지(입학처 게시)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 지원동기·논리력·창의력·가치관 4항목을 질의응답으로 평가하는 비교과 중심 면접이며, 대학은 기 실시 질문 항목을 홈페이지에 사전 공개한다. 공개된 질문지(간호학과는 공통 1문항 필수 + 선택 질문 1개)를 활용해 지원동기와 학업계획을 구체적으로 정리한다.",
+      "source": "https://www.howon.ac.kr/web/_admission/index.html?sm=ques_susi"
+    },
+    {
+      "text": "면접 시간은 선착순 온라인 예약이므로 예약일시(2027학년도 9.15 10~14시)를 놓치지 않도록 하고, 응시 30분 전까지 입실한다.",
+      "source": "https://www.howon.ac.kr/web/_admission/download_board.php?param=SDAzM6HcNDKh3DE3ODAyOTg0NDguaHdwodwxNzgwMjk4OTk1LnBkZqHc&gubun=pdf"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획·모집요강은 확인하지 못함. 2026학년도 보고서에 따르면 면접학부(과)를 지속적으로 축소할 계획(2025학년도 수시 3개 학부(과) → 2026학년도 2개 → 2027학년도 간호학과·공연미디어학부 기획·연출 2개, 스포츠무도학과(주)는 실기로 전환), 면접고사 모집인원도 182명(2025) → 177명(2026) → 163명(2027 계획).",
+  "sources": [
+    {
+      "title": "2027학년도 호원대학교 수시모집 일정안내 및 모집요강",
+      "url": "https://www.howon.ac.kr/web/_admission/download_board.php?param=SDAzM6HcNDKh3DE3ODAyOTg0NDguaHdwodwxNzgwMjk4OTk1LnBkZqHc&gubun=pdf",
+      "year": 2027
+    },
+    {
+      "title": "호원대학교 선행학습평가 보고서 게시판(2024~2026학년도)",
+      "url": "https://www.howon.ac.kr/web/_admission/?sm=result",
+      "year": 2026
+    },
+    {
+      "title": "2022학년도 호원대학교 수시모집 온라인 면접 질문지(입학처 게시)",
+      "url": "https://www.howon.ac.kr/web/_admission/index.html?sm=ques_susi",
+      "year": 2022
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학생부종합전형이 없어 서류평가 요소 없음. 공식 인재상 문구 미확인(talent 비움). 2028학년도 시행계획(안) 본문 미확인. 면접 소요 시간(분)과 면접위원 수는 요강에 명시 없음(2인 이상으로만 표기, interviewers는 최소값). 2027학년도 면접 기출문항은 아직 공개되지 않았고 2026·2025학년도 보고서 예시와 2022학년도 질문지 중 일부만 수록(총 31개). 2024학년도 보고서는 열람했으나 별도 수록하지 않음."
+}

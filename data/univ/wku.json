@@ -1,0 +1,90 @@
+{
+  "id": "wku",
+  "name": "원광대학교",
+  "short": "원광대",
+  "campus": "익산 본교(전북특별자치도 익산시)",
+  "region": "전북",
+  "city": "전북 익산시",
+  "address": "전북특별자치도 익산시 익산대로 460",
+  "lat": 35.9689,
+  "lng": 126.9570,
+  "type": "사립",
+  "admission_url": "https://ipsi.wku.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학교생활충실도", "weight": "38%", "items": ["성실성", "학업성취 수준 및 주도성", "활동의 적극성 및 다양성"]},
+      {"name": "진로연계성", "weight": "32%", "items": ["전공에 대한 관심과 이해", "진로 관련 교과목 이수 및 성취 수준", "진로 관련 기타 활동"]},
+      {"name": "인성 및 사회성", "weight": "30%", "items": ["공동체의식(도덕성)", "나눔과 배려", "사회성(소통노력)"]}
+    ],
+    "note": "전임 및 위촉 사정관 2인(의·치·한의예과는 3인)이 학교생활기록부를 블라인드로 정성평가, 7등급(A+~E). 자율전공학부는 진로연계성 대신 자기주도성(32%) 평가.",
+    "source": "https://ipsi.wku.ac.kr/file/pdfDown.pdf?ofn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf&sfn=20260824051831348_2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(학생부종합·지역인재종합·지역인재기회균형·지역의사선발·기회균형·농어촌학생) 면접",
+      "kind": "학종",
+      "units": "원불교학과, 의예과, 치의예과, 한의예과, 약학과, 한약학과 (그 외 학과는 서류 100%, 면접 없음)",
+      "stage": "1단계 서류 100%(5배수, 지역인재종합·지역의사선발은 4배수) → 2단계 1단계 성적 700점(70%) + 면접 300점(30%) (2028 시행계획안 기준; 2027 요강은 실질반영 77:23, 지역의사선발 63:37)",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "발전가능성", "weight": "40%", "desc": "전공에 대한 이해도와 관심·열정, 전공에 대한 성취도. 지원학과에 대한 관심도, 의욕 및 열정, 성취도, 진로계획의 실현가능성 등을 종합 평가"},
+        {"name": "인성 및 가치관", "weight": "33.3%", "desc": "학교생활의 성실성, 가치관, 도덕성. 성실성, 도덕성, 인간관계, 봉사정신 등을 종합 평가"},
+        {"name": "의사소통능력", "weight": "26.7%", "desc": "질문에 대한 이해도와 답변의 논리성, 면접 태도 등. 문제이해력, 답변의 논리성, 면접태도 등을 종합 평가"}
+      ],
+      "notes": "2인 1조 면접위원(의·치·한의예과는 3인 1조)이 평가 자료(학교생활기록부)에 기재된 내용에 기초해 질문하고 수험생이 답변. '제출된 서류를 확인하는 면접이므로 별도의 제시형 문제와 기출문제 없음'. 지원자 성명·수험번호·출신고교·거주지·성별을 제공하지 않는 블라인드 평가. 면접 결시자는 불합격. 평가척도 7등급(A+~E). 면접 시간·장소는 1단계 합격자 발표 때 고지. 동점자 처리: 면접 우수자 → 발전가능성 → 인성 및 가치관 → 의사소통능력 순.",
+      "source": "https://ipsi.wku.ac.kr/file/pdfDown.pdf?ofn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf&sfn=20260824051831348_2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf",
+      "basis_year": 2027
+    },
+    {
+      "track": "수시 특기자전형(체육) 면접",
+      "kind": "기타",
+      "units": "예체능(체육 특기자)",
+      "stage": "1단계 교과+출결+특기실적 → 2단계 1단계 성적 + 면접 200점",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "교과 관련 문항 없이 인성 위주(태도 및 품성, 발전 가능성 확인) 면접. 선행학습 영향평가 보고서 기준.",
+      "source": "https://ipsi.wku.ac.kr/detail.do?board_seq=20810&categoryid=5&menuurl=RnNfVbLHUGrJz9kJgEyRDQ%3D%3D&ord=1&pageNo=1",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "생기부기반", "q": "중증외상 분야에 관심이 있는데, 이 분야는 기피분야인데 본인이 생각하는 해결책은 무엇인가요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/detail.do?board_seq=20810&categoryid=5&menuurl=RnNfVbLHUGrJz9kJgEyRDQ%3D%3D&ord=1&pageNo=1", "src_title": "2026학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "생기부기반", "q": "미국 의료보험기사와 우리나라 의료 시스템을 조사했는데, 두 나라의 의료보험 시스템을 비교해서 설명해보세요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/detail.do?board_seq=20810&categoryid=5&menuurl=RnNfVbLHUGrJz9kJgEyRDQ%3D%3D&ord=1&pageNo=1", "src_title": "2026학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "전공", "q": "한의학과 의학의 통합의학을 위한 노력으로 무엇이 필요하다고 생각하나요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/detail.do?board_seq=20810&categoryid=5&menuurl=RnNfVbLHUGrJz9kJgEyRDQ%3D%3D&ord=1&pageNo=1", "src_title": "2026학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "특기자(체육)", "unit": "예체능", "type": "인성", "q": "운동선수로서 이루고자 하는 목표에 대해 말해보시고, 그 목표를 달성하기 위한 구체적인 계획을 말해보시오", "context": "", "follow": [], "intent": "태도 및 품성, 발전 가능성 확인", "source": "https://ipsi.wku.ac.kr/detail.do?board_seq=20810&categoryid=5&menuurl=RnNfVbLHUGrJz9kJgEyRDQ%3D%3D&ord=1&pageNo=1", "src_title": "2026학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "특기자(체육)", "unit": "예체능", "type": "인성", "q": "본인의 장점과 단점은 무엇이고, 그것을 위해 평소 어떤 노력을 하고 있는지 구체적으로 말해보시오", "context": "", "follow": [], "intent": "태도 및 품성, 발전 가능성 확인", "source": "https://ipsi.wku.ac.kr/detail.do?board_seq=20810&categoryid=5&menuurl=RnNfVbLHUGrJz9kJgEyRDQ%3D%3D&ord=1&pageNo=1", "src_title": "2026학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "특기자(체육)", "unit": "예체능", "type": "인성", "q": "학창시절 힘들었던 일을 어떻게 극복할 수 있었으며, 그러한 경험을 통해 느끼거나 배운 점이 있다면 무엇인지 말해 보시오", "context": "", "follow": [], "intent": "태도 및 품성, 발전 가능성 확인", "source": "https://ipsi.wku.ac.kr/detail.do?board_seq=20810&categoryid=5&menuurl=RnNfVbLHUGrJz9kJgEyRDQ%3D%3D&ord=1&pageNo=1", "src_title": "2026학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2025, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "전공", "q": "향정신성의약품 남용 방지를 위한 약사의 역할은 무엇일까요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/file/download.do?ofn=2025%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20250328110726358_2025%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "src_title": "2025학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2025, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "전공", "q": "한의학적 치료가 왜 완화의료일까요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/file/download.do?ofn=2025%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20250328110726358_2025%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "src_title": "2025학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2025, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "전공", "q": "유전자 편집기술의 발전과 더불어 유전자치료기술에 대한 관심이 높습니다. 유전자 치료기술이 가져올 희망적인 기대와 우려는 무엇인가요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/file/download.do?ofn=2025%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20250328110726358_2025%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "src_title": "2025학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "인성", "q": "의사에게 필요한 역량에 대해서 두가지 정도를 말해본다면 무엇이 있을까요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/file/download.do?ofn=2024%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20240329110647628_2024%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "src_title": "2024학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "생기부기반", "q": "줄기세포에 관해 급우들에게 설명한 내용과 느낀점은 무엇인가요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/file/download.do?ofn=2024%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20240329110647628_2024%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "src_title": "2024학년도 원광대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합 계열 (의약학계열)", "unit": "의약", "type": "상황", "q": "의료불평등을 해결할 수 있는 방안이 있다면 어떠한 것들이 있을까요?", "context": "학교생활기록부 기반 확인면접 예시(의약학계열)", "follow": [], "intent": "", "source": "https://ipsi.wku.ac.kr/file/download.do?ofn=2024%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20240329110647628_2024%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "src_title": "2024학년도 원광대학교 선행학습 영향평가 자체평가 보고서"}
+  ],
+  "tips": [
+    {"text": "면접은 제출된 학교생활기록부(서류) 내용을 확인하는 방식이며 별도의 제시형 문제와 기출문제가 없다. 학생부에 기재된 활동의 동기·과정·배운 점을 스스로 설명할 수 있도록 준비한다.", "source": "https://ipsi.wku.ac.kr/file/pdfDown.pdf?ofn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf&sfn=20260824051831348_2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf"},
+    {"text": "평가는 발전가능성(40%), 인성 및 가치관(33.3%), 의사소통능력(26.7%) 순으로 반영되므로 전공에 대한 관심·열정과 진로계획의 실현가능성을 구체적으로 말할 수 있어야 한다.", "source": "https://ipsi.wku.ac.kr/file/pdfDown.pdf?ofn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf&sfn=20260824051831348_2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf"}
+  ],
+  "changes_2028": "2028학년도 시행계획(안)상 학생부종합 면접은 원불교학과·의예과·치의예과·한의예과·약학과·한약학과에서 유지(1단계 5배수, 2단계 1단계 700점 70% + 면접 300점 30%). 의·치·한의예과 수능최저는 2028 시행계획안에서 '3개 영역 등급 합 6 이내(국·수·영·통합사회/통합과학 탐구 2과목 평균, 수학 포함)'로 변경. 면접 방식 자체의 변경은 확인하지 못함.",
+  "sources": [
+    {"title": "2028학년도 원광대학교 입학전형 시행계획(안)", "url": "https://ipsi.wku.ac.kr/file/download.do?sfn=20260910032421442_2028%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D%28%EC%95%88%29_%EA%B2%8C%EC%8B%9C%EC%9A%A9_V2.1.pdf&ofn=2028%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D%28%EC%95%88%29_%EA%B2%8C%EC%8B%9C%EC%9A%A9_V2.1.pdf", "year": 2028},
+    {"title": "2027학년도 원광대학교 수시모집요강", "url": "https://ipsi.wku.ac.kr/file/pdfDown.pdf?ofn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf&sfn=20260824051831348_2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_low_V7.pdf", "year": 2027},
+    {"title": "2026학년도 원광대학교 선행학습 영향평가 자체평가 보고서(입학처 공지)", "url": "https://ipsi.wku.ac.kr/detail.do?board_seq=20810&categoryid=5&menuurl=RnNfVbLHUGrJz9kJgEyRDQ%3D%3D&ord=1&pageNo=1", "year": 2026},
+    {"title": "2025학년도 원광대학교 선행학습 영향평가 자체평가 보고서", "url": "https://ipsi.wku.ac.kr/file/download.do?ofn=2025%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20250328110726358_2025%ED%95%99%EB%85%84%EB%8F%84+%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "year": 2025},
+    {"title": "2024학년도 원광대학교 선행학습 영향평가 자체평가 보고서", "url": "https://ipsi.wku.ac.kr/file/download.do?ofn=2024%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20240329110647628_2024%ED%95%99%EB%85%84%EB%8F%84%20%EC%9B%90%EA%B4%91%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf", "year": 2024}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문구를 입학처에서 확인하지 못해 talent는 비워 둠. 2026학년도 보고서 PDF는 직접 열람하지 못해 문항 3+3개는 보고서 원문을 인용한 2차 정리본으로 확인(보고서 자체는 입학처 공지에 있음); 2025·2024 문항은 입학처 보고서 원문 확인. 2023학년도 이전 보고서 미확인. 면접 시간(분)은 공식 문서에 없음. 서류확인 면접이라 공개 문항이 해마다 3개 내외로 적음(총 12개). 면접 대상은 의약계열·원불교학과뿐이며 그 외 학과는 서류 100%."
+}

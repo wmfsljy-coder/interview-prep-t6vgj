@@ -1,0 +1,106 @@
+{
+  "id": "kbtus",
+  "name": "한국침례신학대학교",
+  "short": "침신대",
+  "campus": "대전캠퍼스(유성구 하기동)",
+  "region": "대전",
+  "city": "대전 유성구",
+  "address": "대전광역시 유성구 북유성대로 190",
+  "lat": 36.3851,
+  "lng": 127.3268,
+  "type": "사립",
+  "admission_url": "https://ipsi.kbtus.ac.kr/ipsi/Main.do",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부교과 80% + 면접 20%(또는 실기 80% + 면접 20%)로 선발하며 별도 학종 서류평가 요소는 없음.",
+    "source": "https://ipsi.kbtus.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNTY1ODMsWQ==",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "기독교인전형(학생부교과위주) 및 기독교인전형(실기위주, 음악학부)",
+      "kind": "교과",
+      "units": "신학부(신학과·기독교교육학과), 인문사회과학부(사회복지학과·상담심리학과), 사범학부(유아교육과), 음악학부(교회음악과·음악치료·성악·응용작곡·관현악·피아노)",
+      "stage": "학생부교과 80% + 면접 20% (음악학부 실기 80% + 면접 20%), 단계 없음. 면접 200점 만점",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "영성",
+          "weight": "",
+          "desc": "구원의 확신, 교회활동·경건생활 또는 봉사, 사역·지도자로서의 소명감"
+        },
+        {
+          "name": "지성",
+          "weight": "",
+          "desc": "학과 지원동기, 학업능력 전망, 전공·사회 이해, 논리적 사고와 표현"
+        },
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "성품, 생활습관, 대인관계, 성장과정·성격, 교직관(유아교육) 등"
+        },
+        {
+          "name": "종합평가",
+          "weight": "",
+          "desc": "면접에 임하는 자세와 태도"
+        }
+      ],
+      "notes": "구술면접, 교수 2명이 학생 1명 평가(2027학년도 안내). 학과별 세부 평가항목이 공개되며 면접 예상 질문지는 제공하지 않음. 학교폭력 조치사항 4~9호는 인성점수 3점 감점. 기독교인(침례교단 및 복음적 개신교 교회 출석자, 신학부는 침(세)례자)만 지원 가능.",
+      "source": "https://ipsi.kbtus.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNTY1ODMsWQ==",
+      "basis_year": 2028
+    },
+    {
+      "track": "기회균형·농어촌학생·장애인등대상자·재외국민 전형",
+      "kind": "교과",
+      "units": "위 모집단위 동일(음악학부는 실기 포함)",
+      "stage": "학생부교과 80% + 면접 20%(음악학부 실기 80% + 면접 20%), 재외국민은 신학·인문사회·사범·교회음악 면접 100%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "면접고사는 기독교인전형과 동일하게 운영.",
+      "source": "https://ipsi.kbtus.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNTY1ODMsWQ==",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [],
+  "tips": [
+    {
+      "text": "면접 예상 질문지는 제공되지 않으며, 영성·지성·인성·종합평가 항목(학과별 세부항목 공개)에 따라 구술로 평가.",
+      "source": "https://ipsi.kbtus.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNTc5MTEsWQ=="
+    },
+    {
+      "text": "2027학년도 면접은 학과 대기실에서 진행요원 안내에 따라 진행, 복장은 편안하고 단정하게 학생이 선택.",
+      "source": "https://ipsi.kbtus.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNTc5MTEsWQ=="
+    }
+  ],
+  "changes_2028": "2026학년도 영향평가 결과 개선 필요 사항이 없어 2027·2028학년도에도 전형 구조 동일 유지(기독교인전형 학생부교과 80%+면접 20%). 2028학년도 시행계획에서 면접 방식 변경은 확인하지 못함.",
+  "sources": [
+    {
+      "title": "2028학년도 한국침례신학대학교 대학 입학 시행계획 주요사항",
+      "url": "https://ipsi.kbtus.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNTY1ODMsWQ==",
+      "year": 2028
+    },
+    {
+      "title": "2026학년도 대학별고사 선행학습 영향평가 자체평가 보고서",
+      "url": "https://ipsi.kbtus.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNTYwNTAsWQ==",
+      "year": 2026
+    },
+    {
+      "title": "2027학년도 수시 면접 전형 안내",
+      "url": "https://ipsi.kbtus.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNTc5MTEsWQ==",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접 기출·예시 문항은 공개되지 않아 questions를 비움(면접 예상 질문지 제공 없음). 공식 인재상 문구 미확인(학과별 면접 평가항목만 확인). 면접 시간(분) 미확인. 지원자격이 기독교인으로 제한되는 점에 유의."
+}

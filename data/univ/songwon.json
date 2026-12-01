@@ -1,0 +1,395 @@
+{
+  "name": "송원대학교",
+  "short": "송원대",
+  "campus": "본교(광주 남구)",
+  "region": "광주",
+  "city": "광주 남구",
+  "address": "광주광역시 남구 송암로 73",
+  "lat": 35.1,
+  "lng": 126.883,
+  "type": "사립",
+  "admission_url": "https://iphak.songwon.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학종·서류평가 전형 없음(수시는 학생부교과·실기·실적 중심).",
+    "source": "https://iphak.songwon.ac.kr/",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 면접우수자(면접전형)",
+      "kind": "교과",
+      "units": "간호학과, 스포츠데이터분석학과, 스포츠AI자율전공학과(2027학년도 161명)",
+      "stage": "일괄합산: 학생부교과 70% + 면접 30%, 수능최저 없음",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성/가치관",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "학업능력/동기",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "의사소통력/사고력",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "전공분야이해도/지식",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "2027학년도에는 비대면 녹화면접(송원대학교 입시면접 앱 또는 입신 사이트, 면접일 09:00~20:00 중 자유 응시, 마스크 벗고 응시, 신분증 확인). 예상질문지 평가항목별 1~2문항 무작위 출제(본인확인 제외). 면접일 2026.10.23. 면접 결시자 불합격.",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "basis_year": 2027
+    },
+    {
+      "track": "실기/실적 실적우수자(특기자전형)",
+      "kind": "기타",
+      "units": "스포츠지도학과(세팍타크로·야구), 스포츠데이터분석학과(배드민턴) 22명",
+      "stage": "학생부교과 30% + 실적 40% + 면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성/가치관",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "학업능력/동기",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "의사소통력/사고력",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "전공분야이해도/지식",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "대면 면접(대학본부 9층). 2027학년도 신설 전형. 체육 특기자 대상이라 일반 고교 지도 시 해당 낮음.",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "basis_year": 2027
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접 예상 질문 외에도 실제 면접에서는 답변과 상황에 따라 추가 질문이 이루어질 수 있음. 개인 식별정보나 본인·부모(친인척 포함)의 사회적·경제적 지위를 언급·암시하면 불이익.",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS"
+    }
+  ],
+  "changes_2028": "",
+  "sources": [
+    {
+      "title": "2027학년도 수시 면접,실기 안내 및 면접예상질문지(입학처 공지)",
+      "url": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 송원대학교 수시모집요강(입학처 공지, 2026.05.30)",
+      "url": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=250&pgKey=33&boardID=NEWS",
+      "year": 2027
+    }
+  ],
+  "gaps": "2028학년도 송원대 면접 계획 미확인(2027 기준). 인재상 미확인. 선행학습 영향평가 보고서와 과거 학년도 기출 미수집(2026학년도 면접예상질문지 공지 SEQ=234는 열람 못 함). 면접 시간·면접위원 수 미확인(외부 요약상 위원 2~3명·10분 이내라 하나 요강 원문 미확인). 질문은 '예상질문지'이며 실제 기출이 아님. 스포츠AI자율전공학과·특기자 질문지는 미수록.",
+  "id": "songwon",
+  "questions": [
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "봉사란 무엇이라고 생각하며, 다른 사람을 도울 때 중요하게 생각하는 태도는 무엇입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "간호란 무엇이라고 생각하며, 간호에서 가장 중요하게 생각하는 가치는 무엇입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "가장 존경하는 인물은 누구이며, 그 인물의 어떤 점을 본인의 생활에 실천하고 싶습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "다른 사람을 배려하거나 공동의 일을 위해 책임을 다한 경험은 무엇입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호학과에 지원한 동기와 진로를 결정하기 위해 해본 노력을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호사가 되기 위해 본인이 갖추었다고 생각하는 역량 한 가지와 그 근거를 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "입학 후 이해하기 어려운 전공과목을 만나면 어떻게 공부하겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "의사소통에서 가장 중요하다고 생각하는 것은 무엇이며, 그 이유는 무엇입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "모둠활동에서 의견이 다른 친구와 어떻게 합의점을 찾겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "환경호르몬에 대해 알고 있는 점과 이 주제에 대한 자신의 생각을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "인터넷에서 찾은 건강정보가 서로 다를 때 무엇을 기준으로 판단하고 확인하겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "건강하다는 것은 어떤 상태라고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "질병을 치료하는 것과 건강을 유지하도록 돕는 것은 어떤 차이가 있다고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "환자의 말을 주의 깊게 듣고 상태를 관찰하는 것이 왜 중요하다고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "인성",
+      "q": "스포츠에 관심을 갖게 된 계기나 가장 기억에 남는 경기가 있다면 이야기해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "전공",
+      "q": "고등학교 시절 가장 열심히 공부한 과목은 무엇이며, 그것이 지원 학과와 어떤 관련이 있다고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "전공",
+      "q": "데이터 분석에는 수학∙통계와 컴퓨터 활용 능력이 필요합니다. 이를 위해 지금까지 준비한 것과 앞으로 보완할 점은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "상황",
+      "q": "어떤 선수의 개인 기록은 뛰어난데 팀 성적에는 큰 도움이 되지 않는 경우가 있습니다. 이런 현상을 어떻게 설명할 수 있을까요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "상황",
+      "q": "숫자(데이터)만으로 선수나 경기를 평가할 때 생길 수 있는 한계는 무엇이며, 그 이유는 무엇이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "전공",
+      "q": "스포츠와 체육의 차이를 본인의 관점에서 설명해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "전공",
+      "q": "스포츠전력분석관의 역할과 필요성에 대해 본인이 생각하는 바를 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "전공",
+      "q": "AI∙빅데이터 시대에 스포츠가 나아가야 할 방향은 무엇이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "면접우수자(면접전형)",
+      "unit": "스포츠데이터분석학과",
+      "type": "전공",
+      "q": "자동 볼판정 시스템(ABS)이나 VAR처럼 경기에 기술이 도입되는 것에 대해 어떻게 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://iphak.songwon.ac.kr/sb/SE_Board.asp?action=read&SEQ=253&pgKey=33&boardID=NEWS",
+      "src_title": "2027학년도 면접예상질문지(송원대 입학처 공지 첨부)"
+    }
+  ],
+  "checked": "2026-12-01"
+}

@@ -1,0 +1,526 @@
+{
+  "id": "stu",
+  "name": "서울신학대학교",
+  "short": "서울신대",
+  "campus": "본교(경기 부천시 소사구)",
+  "region": "경기",
+  "city": "경기 부천시",
+  "address": "경기도 부천시 소사구 호현로489번길 52",
+  "lat": 37.4826,
+  "lng": 126.798,
+  "type": "사립",
+  "admission_url": "https://ipsi.stu.ac.kr/",
+  "talent": {
+    "summary": "입학처는 '세상을 밝히는 인성인재 양성'을 내세우며, H+인재전형 지원자격에 '서울신학대학교의 인재상에 부합한 자'를 명시. 학종 면접에서도 대학 교육이념 실천 가능성을 묻는다.",
+    "keywords": [
+      "세상을 밝히는 인성인재",
+      "H+인재",
+      "기독교 교육이념"
+    ],
+    "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "인성",
+        "weight": "",
+        "items": []
+      },
+      {
+        "name": "전공적합성",
+        "weight": "",
+        "items": []
+      },
+      {
+        "name": "성장가능성",
+        "weight": "",
+        "items": []
+      },
+      {
+        "name": "기초학업능력",
+        "weight": "",
+        "items": []
+      }
+    ],
+    "note": "학생부종합(H+인재·사회기여및배려자) 1단계 서류 100%(4배수). 서류평가 요소는 2027 모집요강 동점자 처리기준에 나온 항목(비율 미확인).",
+    "source": "https://ipsi.stu.ac.kr/CmsHome/doumi_01.eznic?T=C&sn=97011&page=1",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 H+인재전형·사회기여및배려자전형",
+      "kind": "학종",
+      "units": "신학과·사회복지·아동보육·기독교교육·유아교육·IT융합·글로벌경영·관광경영·중국어·일본어 등(2028 H+인재 90명)",
+      "stage": "1단계 서류 100%(4배수) → 2단계 서류 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 8,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "전공적합성",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "인성 및 공동체역량",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "성장가능성",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "3인 이내 평가자: 지원자 1인 개별면접, 1인당 8분 내외, 출제문항 없이 학교생활기록부에 대한 면접. 블라인드(교복 불가, 이름 대신 수험번호, 부모의 사회적 배경·교외 수상·사교육 언급 금지). 신학과·기독교교육과는 세례교인.",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/doumi_01.eznic?T=C&sn=97011&page=1",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 일반전형·기독교전형·특수교육대상자전형",
+      "kind": "교과",
+      "units": "일반 112명(전 학과), 기독교 45명(신학과·기독교교육과), 특수교육대상자 3명",
+      "stage": "일괄: 학생부 60% + 면접 40%",
+      "format": "기타",
+      "time_min": 5,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "전공적합성",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "인성 및 공동체역량",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "성장가능성",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "2인 이상 평가자 개별 일반면접, 1인당 5분 내외. 공통(인성·공동체) 문항 + 학과별 문항. 2027 요강: 면접 성적이 배점의 40% 미만이면 불합격. 2028 시행계획의 면접기준은 전공적합성·인성 및 공동체역량·성장가능성.",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/doumi_01.eznic?T=C&sn=97011&page=1",
+      "basis_year": 2028
+    },
+    {
+      "track": "실적위주 어학특기자전형",
+      "kind": "기타",
+      "units": "중국언어문화콘텐츠학과·일본어문화콘텐츠학과 9명",
+      "stage": "일괄: 어학 60% + 면접 40%",
+      "format": "기타",
+      "time_min": 5,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "학생부교과 면접과 같은 날, 같은 방식.",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/doumi_01.eznic?T=C&sn=97011&page=1",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "공통",
+      "type": "인성",
+      "q": "하얀 거짓말은 필요하다고 생각합니까? 만약 필요하다면, 구체적으로 어떤 상황에서 그렇다고 생각하나요? 하얀 거짓말이 필요하지 않다고 생각한다면, 그 이유는 무엇이며, 진실을 말해야 하는 상황을 어떻게 해결하겠습니까?",
+      "context": "전체학부 공통 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "공통",
+      "type": "인성",
+      "q": "당신의 궁극적인 삶의 목적은 무엇입니까?",
+      "context": "전체학부 공통 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "공통",
+      "type": "상황",
+      "q": "나에게 과제가 버거울 정도로 많아 아무리 열심히 하여도 주어진 시간 내에 완료할 수 없게 느껴진다면, 당신은 어떤 대응을 하겠습니까?",
+      "context": "전체학부 공통 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "공통",
+      "type": "인성",
+      "q": "나의 이익과 공동체의 이익 중 먼저 고려되어야 하는 것이 무엇이라고 생각하나요? 그 이유는 무엇입니까?",
+      "context": "전체학부 공통 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "공통",
+      "type": "상황",
+      "q": "조별 과제를 위한 모임에서 일방적으로 약속을 어긴 친구가 있습니다. 어떻게 하면 긍정적이면서 효과적으로 의사소통을 하여 이 문제를 해결할 수 있을까요?",
+      "context": "전체학부 공통 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "소명이란 말이 무엇을 뜻하는지 설명해 보세요.",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "내가 사는 지역사회에서 교통 또는 이동이 어려운 사람들이 이용하기 불편해 보이는 요소들을 발견한 적이 있는지요? 구체적으로 어떤 점들이 발견되었는지요?",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "아동보육학과",
+      "type": "전공",
+      "q": "'4세 고시', '7세 고시'라는 말이 있다. 영유아에게 인지교육을 조기에 하는 것이 바람직하다고 생각하는가? 그렇다면 또는 그렇지 않다면 그 이유는 무엇인가?",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "기독교교육과",
+      "type": "교직",
+      "q": "AI 시대 교사의 역할에 대해서 키워드 3가지를 선정해서 말해보세요.",
+      "context": "학과별 문항(사범학부: 교직 인성 및 적성 포함)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "저출산 시대에 유아교육과를 선택한 이유는 무엇인가요?",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "컴퓨터공학과",
+      "type": "전공",
+      "q": "인공지능(AI)이 점점 더 많이 쓰이고 있는데, 윤리적인 문제도 생기고 있습니다. AI와 관련해서 어떤 문제점이 있다고 생각하는지, 구체적인 예시를 들어 이야기해 보세요.",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "데이터사이언스학과",
+      "type": "전공",
+      "q": "데이터를 시각화하는 것이 중요한데 그 이유에 대해 설명해 주시고, 우리 주변에서 데이터 시각화 관련 사례를 들어 설명해 보세요.",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "글로벌경영학과",
+      "type": "전공",
+      "q": "기후 변화가 심각해지면서 기업들도 친환경적인 경영을 강조하고 있습니다. 학생이 생각하기에 기업이 환경 문제를 고려해야 하는 가장 중요한 이유는 무엇일까요?",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "관광경영학과",
+      "type": "전공",
+      "q": "관광공해(Over Tourism)문제로 여러 관광지들이 몸살을 앓고 있습니다. 이에 대한 해결방안은 무엇이라고 생각합니까?",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반·기독교·특수교육대상자)·어학특기자",
+      "unit": "자율전공학부",
+      "type": "전공",
+      "q": "오늘날 사회는 급변하고 있습니다. 이를테면 인공지능(AI) 발달로 현재 전도유망한 직업도 AI로 대체될 것이라는 전망도 있습니다. 본인의 이러한 급격한 변화에 대응하기 위해 대학 입학 이후, 어떤 목표를 세우고 어떻게 자기 계발에 힘쓰겠습니까?",
+      "context": "학과별 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "서울신학대학교의 교육이념과 본인이 이를 실천할 수 있는지에 대해 말하세요.",
+      "context": "학종 공통 예시 문항(학생부를 바탕으로 개별 결정되며 예시임)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "생활기록부에 진로가 변경되었던데 중간에 진로를 바꾸게 된 계기가 있을까요?",
+      "context": "학종 공통 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "학교생활 중 가장 힘들었던 갈등 상황과 이를 극복하기 위해 노력한 점을 말하세요.",
+      "context": "학종 공통 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "본인이 읽은 책 중 가장 감명 깊게 읽은 도서를 소개하고 그 책을 통해 깨닫고 느낀 점을 말하세요.",
+      "context": "학종 공통 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "신학과",
+      "type": "생기부기반",
+      "q": "생기부에는 기독교 관련 동아리나 독서 등의 활동이 보이지 않네요. 신학과에 진학을 결심하게 된 계기가 있나요?",
+      "context": "학종 학과별 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "사회복지학과",
+      "type": "생기부기반",
+      "q": "교과활동 중 장애인 및 사회적 약자의 소외문제를 위해 사회복지사 인터뷰, 관련 기관 통계를 활용해서 분석했다고 하는데 인터뷰와 분석 과정과 내용을 기억나는대로 설명해줄 수 있나요?",
+      "context": "학종 학과별 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "유아교육과",
+      "type": "생기부기반",
+      "q": "내성적이고 조용한 학생이라고 쓰여있는데, 유아교사로서 본인 성격의 장단점을 분석 말해주세요",
+      "context": "학종 학과별 예시(행동특성 및 종합의견 기반)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "기독교교육과",
+      "type": "생기부기반",
+      "q": "자율이나 진로활동에서 드러나 보이지 않는데, 왜 기독교교육과를 지원했는가?",
+      "context": "학종 학과별 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "컴퓨터공학과/AI융합학과",
+      "type": "생기부기반",
+      "q": "○○시간에 조사하여 발표한 '파이썬, C언어, 자바언어'의 특징과 장단점과 활용사례를 소개해주세요.",
+      "context": "학종 학과별 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "글로벌경영학과",
+      "type": "생기부기반",
+      "q": "○○논술 시간에 ESG를 분석하고 이것을 중소기업에 적용 가능한 방안을 탐색했다고 적혀 있네요. ESG는 무엇이고 이것을 어떻게 중소기업에 적용 할수 있을까요?",
+      "context": "학종 학과별 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "관광경영학과",
+      "type": "생기부기반",
+      "q": "호텔 서비스에 따른 손님의 재방문 확률에 대한 보고서를 작성한 것으로 나오는데, 자료조사 방법과 조사를 통해 어떤 점을 깨달았는지 설명해 주세요",
+      "context": "학종 학과별 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(H+인재·사회기여및배려자)",
+      "unit": "일본어문화콘텐츠학과",
+      "type": "생기부기반",
+      "q": "'젊은층에서 일본어 사용이 증가하는 현상'에 대해 발표했다고 하는데 구체적인 예시와 원인에 대해 이야기해 줄래요?",
+      "context": "학종 학과별 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "src_title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 면접(H+인재·일반전형 등) 공통",
+      "unit": "공통",
+      "type": "인성",
+      "q": "정직함을 실천하다가 손해를 보는 경우가 있다면 어떻게 할 것입니까?",
+      "context": "보고서의 수시 면접고사 문항 예시(공통 문항: 인성)",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=8b9759b6-fac1-4fa7-a919-e3c771e81716",
+      "src_title": "2026학년도 서울신학대학교 대학별고사 선행학습 영향평가 자체평가보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 면접(H+인재·일반전형 등) 공통",
+      "unit": "공통",
+      "type": "인성",
+      "q": "공동의 과제를 수행하기 위한 조별 활동을 할 때 팀원들 간의 협력이 원활하게 이루어지도록 내가 할 수 있는 일은 무엇이 있을까요?",
+      "context": "보고서의 공통 문항(공동체 역량)",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=8b9759b6-fac1-4fa7-a919-e3c771e81716",
+      "src_title": "2026학년도 서울신학대학교 대학별고사 선행학습 영향평가 자체평가보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 면접(H+인재·일반전형 등) 공통",
+      "unit": "공통",
+      "type": "교직",
+      "q": "좋은 교사에게 가장 필요하다고 생각되는 자질 3가지를 말해보세요.",
+      "context": "보고서의 학과별 문항(전공적합성)",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=8b9759b6-fac1-4fa7-a919-e3c771e81716",
+      "src_title": "2026학년도 서울신학대학교 대학별고사 선행학습 영향평가 자체평가보고서(경기도교육청 진학정보 서버 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "입학처 기출문제 자료실에 매년 \"면접 가이드(전년도 기출문제)\"를 올려 교과전형 학과별 출제 문항과 학종 예시 문항을 공개한다. 학종 문항은 학생부를 바탕으로 개별 결정되므로 예시라고 안내.",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551"
+    },
+    {
+      "text": "학종 면접에서 이름 대신 목례 후 수험번호를 말하고 착석하며, 부모님의 사회적 배경(목회자·사회복지사 등)이나 교외 수상·학원 학습은 말할 수 없다.",
+      "source": "https://ipsi.stu.ac.kr/CmsHome/susi_01.eznic?T=C&sn=99375&page=1"
+    },
+    {
+      "text": "면접위원은 제시된 문항에 따라 진행하고 고교 교육과정 외 질문은 하지 않도록 사전 교육을 받으며, 대학은 \"서울신대 면접 꿀팁\" 영상을 유튜브에 공개.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=8b9759b6-fac1-4fa7-a919-e3c771e81716"
+    }
+  ],
+  "changes_2028": "면접 전형 구조는 2027과 같음(교과 학생부 60%+면접 40%, 학종 1단계 4배수→서류 60%+면접 40%). 학생부 교과 등급 9등급→5등급 반영으로 변경, 기독교교육과 지원자격이 기독교인→세례교인으로 강화.",
+  "sources": [
+    {
+      "title": "2028학년도 서울신학대학교 대학입학전형 시행계획(입학처 통합공지)",
+      "url": "https://ipsi.stu.ac.kr/CmsHome/doumi_01.eznic?T=C&sn=97011&page=1",
+      "year": 2028
+    },
+    {
+      "title": "서울신학대학교 2027학년도 면접 가이드(2026학년도 기출문제)",
+      "url": "https://ipsi.stu.ac.kr/CmsHome/susi_05.eznic?T=C&c1=1&c=&w=&page=&sn=98551",
+      "year": 2027
+    },
+    {
+      "title": "[2026.10.31] 면접고사 세부일정 및 안내사항(학종)",
+      "url": "https://ipsi.stu.ac.kr/CmsHome/susi_01.eznic?T=C&sn=99375&page=1",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 서울신학대학교 대학별고사 선행학습 영향평가 자체평가보고서(경기도교육청 진학정보 서버 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=8b9759b6-fac1-4fa7-a919-e3c771e81716",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 원문 미확인(입학처 슬로건으로 대체). 서류평가 요소별 비율·면접 평가항목별 배점 미확인. 기출은 2026학년도 위주(2025학년도 기출 가이드와 그 이전 보고서는 미수록). 2028 시행계획 PDF는 게시판 첨부라 직접 주소 대신 게시글 주소를 기재."
+}

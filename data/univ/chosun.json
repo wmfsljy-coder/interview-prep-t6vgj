@@ -1,0 +1,112 @@
+{
+  "id": "chosun",
+  "name": "조선대학교",
+  "short": "조선대",
+  "campus": "광주 동구 서석동 본교(단일 캠퍼스)",
+  "region": "광주",
+  "city": "광주 동구",
+  "address": "광주광역시 동구 조선대5길 31",
+  "lat": 35.1406,
+  "lng": 126.9336,
+  "type": "사립",
+  "admission_url": "https://i.chosun.ac.kr/",
+  "talent": {
+    "summary": "학칙에 밝힌 인재상은 '함께형 인재'이며, 대학 역량(3C)으로 자기주도역량(Confidence)·창의융합역량(Convergence)·배려봉사역량(Consideration)을 제시한다. 건학이념은 개성교육·생산교육·영재교육이고, 교육목표는 개성을 중시하는 창조적 인재, 국제적 식견을 겸비한 전문 인재, 봉사정신이 투철한 사회지도자, 정보화 시대를 선도하는 기술인재 양성이다.",
+    "keywords": ["함께형 인재", "자기주도역량(Confidence)", "창의융합역량(Convergence)", "배려봉사역량(Consideration)", "개성교육·생산교육·영재교육"],
+    "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "진로역량", "weight": "40%", "items": ["전공교과 성취도", "전공교과 발전정도", "전공(계열) 관련 활동경험", "전공(계열) 의지", "전공(계열) 관심도", "학과(부) 인재상"]},
+      {"name": "학업역량", "weight": "40%", "items": ["학업성취도", "학업발전정도", "학업태도", "학업의지", "탐구역량", "학업적 호기심"]},
+      {"name": "공동체역량", "weight": "20%", "items": ["성실성", "리더십", "자기관리", "창의적 문제해결능력", "경험의 다양성", "의사소통능력", "시민의식", "나눔과 배려", "협업능력"]}
+    ],
+    "note": "입학사정관 2인 1조 블라인드 서류평가, 9등급 척도(A+~F), 전 학년 전 과목 정성평가. 두 평가자 등급 차가 4등급 이상이면 조정평가. 2028 기본계획도 서류평가 요소를 진로역량·학업역량·공동체역량으로 명시(비율은 2027 요강 기준). 학교폭력 조치사항은 서류·면접에서 정성평가, 8·9호는 부적격.",
+    "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000258244&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(면접전형)",
+      "kind": "학종",
+      "units": "전 모집단위(의예·치의예·약학 포함, 2028 모집인원 257명)",
+      "stage": "1단계 서류평가 100%(5배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "인성", "weight": "", "desc": "인성 및 가치관, 답변의 진실성(조리 있는 답변, 진실한 답변, 배려하는 마음, 사범대학은 교직 적성 및 인성)"},
+        {"name": "적성", "weight": "", "desc": "지원동기(모집단위 인재상·전공역량 적합성, 지원동기의 명확성), 전공(계열)에 대한 학업열의"}
+      ],
+      "notes": "입학사정관 2인 1조가 학생부 기재 내용을 바탕으로 질문하는 대면 블라인드 면접(교복·개인정보 노출 복장 금지, 이름·부모 직업 등 언급 금지). 9등급 척도 평가. 당해 연도 문제는 사전 공개하지 않고 전년도 기출은 홈페이지·모집요강에 공개. 의예·치의예·약학은 수능최저 적용. 2027 면접 시간·방식은 2027 수시요강 기준이며 2028 기본계획의 전형방법은 동일.",
+      "source": "https://i.chosun.ac.kr/main/menu?gc=1042YGJI&do=download&file_id=VU1kbaO8Y0aR",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(군사학과전형)",
+      "kind": "교과",
+      "units": "군사학과 30명",
+      "stage": "1단계 학생부 100%(5배수) → 2단계 1단계 성적 18.9 + 체력 27 + 면접 54.1",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "외적자세/품성", "weight": "", "desc": "신체 균형·자세, 발성·발음, 표현력·논리성, 지원동기·품성, 성장환경"},
+        {"name": "내적 역량", "weight": "", "desc": "국가관, 리더십 등"},
+        {"name": "인성평가", "weight": "", "desc": ""}
+      ],
+      "notes": "면접·신체검사·체력검정 전 과정을 육군본부가 주관하며 대학은 출제·평가에 관여하지 않음(면접 문항 비공개).",
+      "source": "https://i.chosun.ac.kr/main/menu?gc=1042YGJI&do=download&file_id=VU1kbaO8Y0aR",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "국어국문학부", "type": "생기부기반", "q": "학교생활기록부에 나타난 활동 가운데 성실성, 경험의 다양성, 협업 역량이 잘 드러난 사례를 하나 선택하여, 본인의 역할과 그 경험을 통해 배운 점을 말씀해 주세요.", "context": "", "follow": [], "intent": "학생부 기반으로 인성 및 가치관, 지원동기, 전공(계열)·적성 영역 학업열의 평가", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "문예창작학과", "type": "생기부기반", "q": "이 활동을 바탕으로, 본인이 생각하는 문학의 가치를 말씀해 주세요.", "context": "학생부에 현대문학 감상을 통해 문학의 의의와 필요성을 고민했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "식품영양학과", "type": "생기부기반", "q": "이 활동을 바탕으로, 취향을 반영하면서도 영양 불균형을 줄일 수 있는 방법을 말씀해 주세요.", "context": "학생부에 음식물쓰레기를 줄이기 위해 학생들의 취향을 반영한 식단 구성 방안을 제시했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "경찰행정학과", "type": "생기부기반", "q": "이와 관련해 가장 중요하다고 본 가치와 그 이유를 말씀해 주세요.", "context": "학생부에 경찰의 역할을 인권 보장과 사회 질서 유지의 조화로 이해한 활동이 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "상담심리학과", "type": "생기부기반", "q": "갈등 해결 과정에서 상담자가 가장 중요하게 갖추어야 할 태도는 무엇이라고 생각하는지 말씀해 주세요.", "context": "학생부에 갈등을 해결하는 것에 보람을 느껴 심리상담사가 되기를 희망한다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "법학과", "type": "생기부기반", "q": "발표에서 다룬 핵심 내용과, 그 활동을 통해 새롭게 생각하게 된 점을 말씀해 주세요.", "context": "학생부에 '국가는 누구를 위해 존재해야 하는가?'라는 논점으로 모둠 토론에서 사회계약설과 복지국가 이론을 연결해 발표했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "미디어커뮤니케이션학과", "type": "생기부기반", "q": "그렇게 판단한 이유와 근거를 실제 사례와 함께 말씀해보세요.", "context": "학생부 교과 활동에 소셜미디어를 통한 정보 확산의 위험성을 탐구했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "경제학과", "type": "생기부기반", "q": "토론에서 어떤 입장을 취했는지, 그 근거는 무엇이었는지 말씀해 주세요.", "context": "학생부에 한국의 금리정책을 주제로 찬반 토론에 참여했다고 기록된 경우", "follow": ["지원자가 생각하기에 현재 금리인하가 필요한지 아니면 인상이 필요한지도 함께 설명해 주세요."], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "토목공학과", "type": "생기부기반", "q": "지속 가능한 사회를 위해 토목공학이 어떤 역할을 할 수 있다고 보았는지 말씀해 주세요.", "context": "학생부 자율활동에 친환경 자재를 활용한 도시 설계를 탐구했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "기계공학과", "type": "생기부기반", "q": "어떤 아이디어를 제시했고, 그 활동을 통해 무엇을 배웠는지 말씀해 주세요.", "context": "학생부 자율활동에 3D프린터를 활용한 물체 제작 과정에서 디자인을 담당했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "AI·SW학부(인공지능공학전공)", "type": "생기부기반", "q": "그 활동을 바탕으로, 인공지능이 사회에 미칠 긍정적 영향과 우려되는 점을 어떻게 이해했는지 말씀해 주세요.", "context": "학생부에 인공지능 관련 주제를 탐구한 활동이 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "영어교육과", "type": "교직", "q": "활동 내용을 간단히 설명하고, 교사의 역할 변화에 대한 생각을 말씀해 주세요.", "context": "학생부에 AI 기반 디지털 교과서 도입에 대한 영자신문 기사 분석 활동을 했다고 기록된 경우", "follow": [], "intent": "사범대학은 교직 적성 및 인성도 평가", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "수학교육과", "type": "교직", "q": "본인이 생각하는 수학교사의 역할을 말씀해 주세요.", "context": "학생부에 「AI 시대 속 수학교사의 역할 변화와 미래교육 방향」을 탐구했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "물리교육과", "type": "생기부기반", "q": "과학 탐구 동아리 활동 가운데 가장 인상 깊었던 탐구를 소개하고, 그 활동을 통해 무엇을 배웠는지 말씀해 주세요.", "context": "", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "의예과", "type": "생기부기반", "q": "이 활동에서 특히 주목한 내용과, 이후 추가로 탐구해 보고 싶었던 부분을 말씀해 주세요.", "context": "학생부 동아리 활동에 DNA 연구가 질병 치료와 재활에 어떻게 기여할 수 있는지 탐구했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "간호학과", "type": "생기부기반", "q": "본인이 이해한 역할의 차이와, 앞으로 인간 간호사에게 더욱 중요해질 역량은 무엇이라고 생각하는지 말씀해 주세요.", "context": "학생부에 간호 분야 AI 기술 도입을 중심으로 인간 간호사와 간호로봇의 역할 차이를 탐구했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "약학과", "type": "생기부기반", "q": "이 활동을 바탕으로, 해당 기술의 장단점과 활용 가능성이 높다고 본 질환 분야를 말씀해 주세요.", "context": "학생부에 바이오 기술과 백신 개발 플랫폼을 활용한 치매 신약 개발 과정을 다룬 독서 활동이 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2026, "track": "학생부종합(면접전형)", "unit": "자유전공학부", "type": "인성", "q": "고교 생활 중 모둠활동에서 맡았던 역할 가운데 가장 기억에 남는 경험을 중심으로, 협업 과정에서의 역할을 말씀해 주세요.", "context": "", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "src_title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "문예창작학과", "type": "생기부기반", "q": "영화 감상 후 비평문을 작성했을 때와 감상만을 했을 때는 어떤 차이점이 있는지, 비평문 쓰기를 통해 배운 점은 무엇인지 말씀해 주세요.", "context": "여러 교과목 활동 및 창의적체험활동에 '비평문 쓰기' 활동이 기록된 경우", "follow": [], "intent": "학생부 기반으로 인성 및 가치관, 지원동기, 전공(계열)·적성 영역 학업열의 평가", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "상담심리학과", "type": "인성", "q": "이 외에 좋은 상담가가 되기 위해 지원자가 보완해야 할 점은 무엇이라고 생각하는지 말씀해 주세요.", "context": "학생부에 외향적이고 대인관계가 좋고 봉사정신이 강한 것으로 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "소방재난관리학과", "type": "생기부기반", "q": "지원자가 생각하는 소방과 인공지능은 어떠한 연결고리가 있다고 생각하는지 말씀해 주세요.", "context": "학생부 동아리 활동에 인공지능에 대해 조사한 내용이 기록된 경우", "follow": ["향후 소방과 인공지능은 어떤 연관성을 가지고 발전해야 한다고 생각하는지 말씀해 주세요."], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "정치외교학과", "type": "생기부기반", "q": "복지 수혜자를 민간이 신청하거나 정부가 선정했을 때의 차이점과 장단점에 대해서, 또한 각 방법에 대한 지원자의 의견을 말씀해 주세요.", "context": "학생부에 복지 수혜와 관련된 활동 내용이 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "경영학부", "type": "생기부기반", "q": "지원자가 대학에 입학하여 경제활동을 통해 획득한 소득으로 금융상품에 투자를 하고자 한다면 어떤 금융자산에 투자해 보고 싶은지, 또한 그 이유는 무엇인지 말씀해 주세요.", "context": "학생부에 생활금융지식 강의를 수강하며 금융시장에 대한 관심이 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "건축학과(5년제)", "type": "생기부기반", "q": "이와 같은 상황에서 건축가가 어떤 역할을 할 수 있다고 생각하는지 말씀해 주세요.", "context": "학생부 교과 활동에 수도권 집중에 따른 지역 간 격차를 줄이기 위해 건축가로서 할 수 있는 역할에 대한 보고서를 작성했다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "전기공학과", "type": "생기부기반", "q": "진로주제 탐구활동에서의 경험을 바탕으로 탄소중립의 개념에 대해 설명하고, 전기공학자로서 탄소중립을 위해 어떤 역할을 할 수 있는지 설명해 주세요.", "context": "", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "AI소프트웨어학부(컴퓨터공학전공)", "type": "생기부기반", "q": "지원자의 경험을 바탕으로 초보자가 가장 사용하기 쉬운 프로그래밍 언어에는 어떤 것이 있는지, 그 이유는 무엇인지 말씀해 주세요.", "context": "학생부에 컴퓨터에 관심을 가지고 프로그래밍 언어들을 정리하여 설명한 활동이 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "국어교육과", "type": "생기부기반", "q": "허생전의 작품 주제를 당시의 시대적 맥락과 관련지어 말씀해 주세요.", "context": "학생부 교과 활동에 박지원의 「허생전」을 읽고 주제를 탐구하며 문학적 감상력을 높였다고 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "교육학과", "type": "교직", "q": "현 교권의 실태와 문제점, 그리고 이에 관한 지원자의 관점과 해결책에 대해서 말씀해 주세요.", "context": "학생부 자율활동에 '교권보호에 적극적으로 나서야 한다'는 주제로 토론한 내용이 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "의예과", "type": "생기부기반", "q": "어떤 기술들이 있는지, 의료계에 적용할 수 있는 방법이 무엇이라고 생각하는지 설명하고 지원자 본인의 의견을 말씀해 주세요.", "context": "학생부 교과 활동에 수도권과 지방의 의료인력 격차를 해결할 수 있는 적정기술에 대해 탐구한 기록이 있는 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(면접전형)", "unit": "자유전공학부", "type": "인성", "q": "동아리활동을 하면서 친구들과 협업을 한 경험이 있으면 설명해 보세요. 지원자는 그 동아리에서 어떤 역할을 했습니까?", "context": "학생부에 일에 책임감을 가지고 자기 주도적으로 행하는 학생으로 기록된 경우", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부종합(창업인재전형)", "unit": "경영학부", "type": "인성", "q": "그 이유가 무엇인지, 경영자에게 필요하다고 생각되는 덕목이 무엇이라고 생각하는지 말씀해 주세요.", "context": "학생부에 경영자를 희망하는 내용이 다수 기록된 경우(창업인재전형은 2027학년도 폐지)", "follow": ["실제 학교생활 중 해당 덕목을 보여준 사례를 말씀해 주세요."], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "src_title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)"}
+  ],
+  "tips": [
+    {"text": "면접은 학생부 기재 내용만을 바탕으로 인성 및 가치관, 지원동기, 전공(계열)·적성 영역 학업열의를 묻는다. 교과 지식을 평가하거나 영어 질문·영어 답변을 유도하는 문항은 출제하지 않는다.", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027"},
+    {"text": "블라인드 면접이므로 교복 및 개인정보를 확인할 수 있는 복장을 입지 않고, 본인 이름·부모 성명·직업·직장명 등 개인정보와 공인어학성적·교외 수상실적 등 기재금지사항을 말하지 않는다. 어기면 평가에 불이익이 있을 수 있다.", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000258244&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027"},
+    {"text": "전년도 기출 문제는 입학처 홈페이지와 모집요강(부록 '학생부종합전형 면접평가 문제')에 공개되며, 당해 연도 문제는 사전에 공개하지 않는다. 대면 면접에 불참하면 불합격 처리된다.", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000258244&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027"}
+  ],
+  "changes_2028": "학생부종합(면접전형) 전형방법(1단계 서류 100% 5배수 → 2단계 서류 70+면접 30)은 2027과 같고 모집인원 255→257명. 장애인등대상자전형이 학생부교과에서 학생부종합(서류 100%, 면접 없음)으로 바뀜. 학생부종합(창업인재전형)은 2027학년도에 이미 폐지. 조선간호대 통합에 따른 간호대학 통합 모집, 학교폭력 조치사항 8·9호 전 전형 부적격.",
+  "sources": [
+    {"title": "2028학년도 조선대학교 대학입학전형 기본계획(안)(2026.08.31. 수정 공고)", "url": "https://i.chosun.ac.kr/main/menu?gc=1042YGJI&do=download&file_id=VU1kbaO8Y0aR", "year": 2028},
+    {"title": "2027학년도 조선대학교 수시모집요강(어디가 게시 사본)", "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000258244&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "year": 2027},
+    {"title": "2026학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)", "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249334&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2027", "year": 2026},
+    {"title": "2025학년도 조선대학교 선행학습 영향평가 자체평가보고서(어디가 게시 사본)", "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233853&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000172&searchSyr=2026", "year": 2025}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2024학년도 이전 선행학습 보고서 문항은 수집하지 못함(2025·2026 보고서에 모집단위별 1문항씩 공개되어 그중 일부만 수록). 2028 서류평가 영역별 비율과 면접 시간은 2028 모집요강 미발표로 2027 요강 기준. 군사학과전형 면접은 육군본부 주관으로 문항 비공개. 2027학년도 '학생부종합전형 모집단위별 평가주안점 안내'(입학처 공지)는 확인하지 못함. 소재지가 어디가에 전남광주통합특별시로 표기되나 스키마에 맞춰 광주로 기록."
+}

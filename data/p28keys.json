@@ -4,5 +4,18 @@
  "kaist": null,
  "gist": null,
  "dgist": null,
- "unist": null
+ "unist": null,
+ "dongguk-wise": "동국대학교(WISE)_분교",
+ "korea-sejong": "고려대학교(세종)_분교",
+ "yonsei-mirae": "연세대학교(미래)_분교",
+ "konkuk-glocal": "건국대학교(글로컬)_분교",
+ "hongik-sejong": "홍익대학교_본교",
+ "dankook-cheonan": "단국대학교_본교",
+ "smu-cheonan": "상명대학교_제2캠퍼스",
+ "kentech": null,
+ "knou": null,
+ "kn": null,
+ "acts": null,
+ "gyeongju": "신경주대학교_본교",
+ "kbtus": "한국침례신학대학교_본교"
 }

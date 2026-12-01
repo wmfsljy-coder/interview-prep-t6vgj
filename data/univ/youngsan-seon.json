@@ -1,0 +1,92 @@
+{
+ "id": "youngsan-seon",
+ "name": "영산선학대학교",
+ "short": "영산선학대",
+ "campus": "본교(원불교학부 단일)",
+ "region": "전남",
+ "city": "전남 영광군",
+ "address": "전라남도 영광군 백수읍 성지로 1357",
+ "lat": 35.3131,
+ "lng": 126.4276,
+ "type": "사립",
+ "admission_url": "http://www.youngsan.ac.kr",
+ "talent": {
+  "summary": "원불교 창립정신을 기본이념으로 설립된 4년제 대학으로, 원불교 성직자(교무)를 목표로 하는 학생만을 대상으로 지원을 받는다. 입학 전형에서 성직자의 길을 가고자 하는 지원자의 종교적 생활태도와 정신적 측면을 중요 항목으로 평가한다.",
+  "keywords": [
+   "원불교 창립정신",
+   "원불교 예비 성직자",
+   "정신·학습·생활"
+  ],
+  "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=882feda1-aef3-41c0-8f90-037cbc453b23&q_fileSn=821829"
+ },
+ "doc_eval": {
+  "elements": [
+   {
+    "name": "학생부(교과 80%·출결 10%·봉사 10%)",
+    "weight": "전형 총점의 60%",
+    "items": [
+     "국어·영어·한국사·사회 교과 석차등급",
+     "출결(사고·무단결석)",
+     "봉사활동"
+    ]
+   }
+  ],
+  "note": "서류평가(정성평가)는 없고 학생부를 정량 반영(2028 시행계획(안) 기준: 학생부 60% + 면접 40%).",
+  "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=4d247128-8a93-49b3-9a27-cd75dd4fa3c0&q_fileSn=876925",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "영산선학대학교 인재전형(수시·정시 동일), 농어촌학생전형",
+   "kind": "교과",
+   "units": "원불교학부(단일, 인재전형 22명·농어촌학생 3명, 수시·정시 각각)",
+   "stage": "일괄합산: 학생부 60%(600점) + 면접 40%(400점), 수능 미반영·최저 없음",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": 3,
+   "eval": [
+    {
+     "name": "정신면",
+     "weight": "",
+     "desc": "별도 질문지 없이 원불교 교무의 질문에 답하는 형식(2025 영향평가 보고서)"
+    },
+    {
+     "name": "학습면",
+     "weight": "",
+     "desc": "원불교 예비 성직자로서 갖추어야 할 학습 측면 평가"
+    },
+    {
+     "name": "생활면",
+     "weight": "",
+     "desc": "원불교 예비 성직자로서 갖추어야 할 생활 측면 평가"
+    }
+   ],
+   "notes": "원불교 예비교역자 지망자로서 원불교 중앙총부의 승인을 받은 자만 지원 가능. 면접은 자체 개발 문항으로 면접위원 2~3인 1팀이 정신·학습·생활면을 종합 평가(2028 시행계획(안)). 정신면 F 판정은 불합격 처리(2027 정시 요강 보도 기준, 공식 PDF 직접 확인 못 함). 재외국민·외국인 전형은 서류 50%+면접 50%이나 모집인원 0명으로 표기.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=4d247128-8a93-49b3-9a27-cd75dd4fa3c0&q_fileSn=876925",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [],
+ "tips": [
+  {
+   "text": "면접은 선행학습과 무관하며, 성직자의 길을 가고자 하는 지원자의 종교적 생활태도·정신적 측면을 중요 항목으로 평가한다. 정신면 면접은 별도 질문지 없이 원불교 교무의 질문에 대답하는 형식이다.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=882feda1-aef3-41c0-8f90-037cbc453b23&q_fileSn=821829"
+  }
+ ],
+ "changes_2028": "",
+ "sources": [
+  {
+   "title": "영산선학대학교 2028학년도 대학입학 시행계획(안)(울산진로진학지원센터 게시 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=4d247128-8a93-49b3-9a27-cd75dd4fa3c0&q_fileSn=876925",
+   "year": 2028
+  },
+  {
+   "title": "영산선학대학교 2025학년도 선행학습 영향평가 결과보고서(울산진로진학지원센터 게시 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=882feda1-aef3-41c0-8f90-037cbc453b23&q_fileSn=821829",
+   "year": 2025
+  }
+ ],
+ "checked": "2026-12-01",
+ "gaps": "4년제 원불교학부(입학정원 50명) 신입생 모집은 확인됨(원불교 성직자 지망 대상 특수목적). 면접 문항은 자체 개발 문항이고 기출·예시 문항이 공개되지 않아 questions는 비어 있음. 면접 시간, 정신·학습·생활면 배점, 대학 입학처의 모집요강 원문은 직접 확인하지 못함. 위도·경도는 대략값."
+}

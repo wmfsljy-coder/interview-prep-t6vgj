@@ -1,0 +1,530 @@
+{
+  "id": "wsu",
+  "name": "우송대학교",
+  "short": "우송대",
+  "campus": "대전캠퍼스(동구 자양동)",
+  "region": "대전",
+  "city": "대전 동구",
+  "address": "대전광역시 동구 동대전로 171",
+  "lat": 36.3379,
+  "lng": 127.4455,
+  "type": "사립",
+  "admission_url": "https://ent.wsu.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "계열적합성",
+        "weight": "73%",
+        "items": [
+          "학업성취도(교과 성취 수준·글로컬 역량)",
+          "지적 호기심과 탐구능력",
+          "전공관련 활동경험",
+          "적성과 소질"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "27%",
+        "items": [
+          "품성 및 사회성(도덕적 품성, 나눔과 배려, 리더십/팔로워십)"
+        ]
+      }
+    ],
+    "note": "2028학년도 종합서류형·종합면접형·지역인재Ⅱ 서류평가 기준.",
+    "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyOO2VmeuFhOuPhCDrjIDtlZnsnoXtlZnsoITtmJUg7Iuc7ZaJ6rOE7ZqNdjIucGRm&ek=71a22da24a7d729007cba465105853f4&id=296140",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 종합면접형",
+      "kind": "학종",
+      "units": "해당 모집단위(종합면접형 모집학과)",
+      "stage": "1단계 학생부종합평가 100%(500) → 2단계 1단계 60% + 면접 40% (2027학년도는 70:30)",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "계열적합성",
+          "weight": "60%",
+          "desc": "지적호기심과 탐구역량, 전공 이해 및 활동, 학업 및 진로계획"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": "인성 및 품성(책임감·성실성), 사회성(협력·배려)"
+        }
+      ],
+      "notes": "확인면접, 복수의 평가위원 진행. 면접 반영비율이 2028학년도에 30%→40%로 상향.",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyOO2VmeuFhOuPhCDrjIDtlZnsnoXtlZnsoITtmJUg7Iuc7ZaJ6rOE7ZqNdjIucGRm&ek=71a22da24a7d729007cba465105853f4&id=296140",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 지역인재Ⅱ(면접형)",
+      "kind": "학종",
+      "units": "자연과학계열 등 해당 모집단위",
+      "stage": "1단계 학생부종합평가 100%(500) → 2단계 1단계 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "계열적합성",
+          "weight": "60%",
+          "desc": "종합면접형과 동일"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": "종합면접형과 동일"
+        }
+      ],
+      "notes": "충청권 고교 재학생 지원. 종합면접형과 같은 면접 평가기준.",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyOO2VmeuFhOuPhCDrjIDtlZnsnoXtlZnsoITtmJUg7Iuc7ZaJ6rOE7ZqNdjIucGRm&ek=71a22da24a7d729007cba465105853f4&id=296140",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 교과면접전형",
+      "kind": "교과",
+      "units": "교과면접 모집학과(자유전공·솔브릿지경영·철도·보건·유아교육·간호 등)",
+      "stage": "학생부교과 80% + 면접 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "공동체역량(인성 및 품행, 사회성)",
+          "weight": "20%",
+          "desc": "예의, 올바른 인성과 진취적 의욕, 솔선수범하는 리더십, 협력·공동체 정신"
+        },
+        {
+          "name": "계열적합성(지원학과 이해도, 문제해결능력)",
+          "weight": "80%",
+          "desc": "지원동기 구체성, 학업·졸업 후 계획, 문제 이해와 해결 의지"
+        }
+      ],
+      "notes": "복수 평가위원 진행. 면접 예상문제를 학과별로 사전 게시(평가항목별 등급화 1~10등급).",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyOO2VmeuFhOuPhCDrjIDtlZnsnoXtlZnsoITtmJUg7Iuc7ZaJ6rOE7ZqNdjIucGRm&ek=71a22da24a7d729007cba465105853f4&id=296140",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적위주 체육특기자·뷰티특기자",
+      "kind": "기타",
+      "units": "체육·뷰티 모집단위",
+      "stage": "교과 20% + 실적 60% + 면접 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "2028학년도 미술우수자 전형은 폐지.",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyOO2VmeuFhOuPhCDrjIDtlZnsnoXtlZnsoITtmJUg7Iuc7ZaJ6rOE7ZqNdjIucGRm&ek=71a22da24a7d729007cba465105853f4&id=296140",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "자유전공학부",
+      "type": "전공",
+      "q": "자유전공학부에 지원한 이유는 무엇입니까?",
+      "context": "[공통문항] 지원학과에 대한 이해도",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "자유전공학부",
+      "type": "인성",
+      "q": "자신의 삶에 긍정적인 태도를 가지기 위해서 어떠한 태도가 중요하다고 생각하는지?",
+      "context": "인성 및 품행",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "자유전공학부",
+      "type": "상황",
+      "q": "만약 외국인 학생과 조별 과제를 해야 하는데 의사소통이 되지 않는 상황이면 어떻게 해결할 것인가?",
+      "context": "문제해결능력",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "자유전공학부",
+      "type": "상황",
+      "q": "수업을 같이 듣는 동기가 과제를 보여달라고 한다면 어떻게 할 것인가?",
+      "context": "문제해결능력",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "생기부기반",
+      "q": "학교생활을 하면서 본인의 태도나 행동을 돌아보고 개선하려고 노력했던 경험이 있다면 말씀해 주세요.",
+      "context": "인성 및 품행",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "전공",
+      "q": "우리 학과에 지원한 이유와, 본인이 생각하는 학과의 특징에 대해서 말씀해 주세요.",
+      "context": "[공통문항] 지원학과에 대한 이해도",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "상황",
+      "q": "여러 가지 일을 동시에 해야 하는 상황에서, 무엇을 먼저 해결해야 할지 판단했던 경험이 있다면 말씀해 주세요. (예: 수행평가, 시험기간, 동아리 등)",
+      "context": "문제해결능력",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "전공",
+      "q": "‘문화적 차이’란 무엇이며, 이러한 차이를 이해하고 존중하는 것이 국제 경영에서 왜 중요하다고 생각하나요?",
+      "context": "전공적합성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "인성",
+      "q": "단체의 리더가 갖추어야 할 자질과 인성에 관하여 자신의 견해는 무엇이며, 공동체 안에서 이를 실천하기 위해 노력했던 경험이 있었다면 말씀해 주세요.",
+      "context": "사회성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "유아교육과",
+      "type": "전공",
+      "q": "우송대학교 유아교육과에 지원한 이유는 무엇입니까? / 유치원 교사가 되고 싶은 이유는 무엇입니까?",
+      "context": "[공통문항]",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "유치원 교사에게 가장 필요한 자질은 무엇이라고 생각합니까?",
+      "context": "전공적합성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "유아들의 스마트폰 사용에 대한 의견을 이야기해 보세요.",
+      "context": "전공적합성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "행복한 유아란 어떤 유아일까요?",
+      "context": "전공적합성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "유아교육과",
+      "type": "인성",
+      "q": "인간관계에서 갈등을 겪은 경험이 있다면, 어떻게 극복하였는지 소개해 주세요.",
+      "context": "사회성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "동물관리학부 동물의료관리학과",
+      "type": "전공",
+      "q": "동물의료와 사람 의료의 공통점과 차이점은 어떤 것이 있을까요?",
+      "context": "[공통문항]",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "동물관리학부 동물의료관리학과",
+      "type": "상황",
+      "q": "유기 동물의 발생률을 낮추기 위한 방법은 어떤 게 있을까요?",
+      "context": "전공적합성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "동물관리학부 동물의료관리학과",
+      "type": "상황",
+      "q": "TNR(길고양이 중성화 수술 후 돌려보내기) 사업에 대해 설명해 보세요. 잘 진행되고 있다고 생각하나요?",
+      "context": "전공적합성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "철도자율전공학부",
+      "type": "전공",
+      "q": "철도와 다른 교통수단(버스, 비행기) 중 철도의 장점은 무엇이라고 생각하나요?",
+      "context": "전공적합성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "철도자율전공학부",
+      "type": "상황",
+      "q": "열차 안에서 갑자기 아픈 승객이 발생했다면 학생으로서 어떤 도움을 줄 수 있나요?",
+      "context": "문제해결능력",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "철도자율전공학부",
+      "type": "인성",
+      "q": "팀 활동 또는 동아리 활동 중 갈등이 생겼을 때 어떻게 대처하면 좋을까요?",
+      "context": "사회성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "src_title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "인성",
+      "q": "가장 존경하는 인물이나 가장 감명 깊게 읽었던 책에 대해서 말하고, 그 인물의 삶 또는 읽은 책을 통해 무엇을 느끼고 배웠는지 말해보세요.",
+      "context": "인성 및 품행",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "인성",
+      "q": "어떤 일을 추진할 때 ‘정직’과 ‘효율’이 충돌한다면, 어떤 가치를 우선시하는지 이유를 들어 설명해 보세요.",
+      "context": "인성 및 품행",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "인성",
+      "q": "단체활동에서 의견이 다른 사람들과 효과적으로 협업했던 사례가 있다면, 자신의 역할과 그 과정을 설명해 보세요.",
+      "context": "사회성",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "전공",
+      "q": "우리 학과의 교육과정 중 가장 관심을 가진 과목과 그 이유는 무엇인가요?",
+      "context": "[공통문항] 지원학과에 대한 이해도",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "전공",
+      "q": "자유무역과 보호무역에 대해 본인의 생각을 말해보세요.",
+      "context": "전공적합성 A유형",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "전공",
+      "q": "ESG 경영이란 무엇이고, 왜 주목받고 있나요?",
+      "context": "전공적합성 B유형",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "상황",
+      "q": "전 세계에 하나의 법을 만들 수 있다면 어떤 법을 만들겠습니까?",
+      "context": "[공통문항] 문제해결능력",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "솔브릿지경영학부",
+      "type": "상황",
+      "q": "‘소비자가 왕이다’라는 말이 있는데 기업은 소비자들의 욕구라면 무엇이든지 다 들어주어야 하는지 본인의 생각을 말해 보세요.",
+      "context": "문제해결능력 D유형",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "철도건설시스템학부 글로벌철도학과",
+      "type": "전공",
+      "q": "한국 철도가 해외로 진출하기 위해 필요한 요소들은 어떤 것이 있는지 설명하시오.",
+      "context": "전공적합성 A유형",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형(교과 80%+면접 20%)",
+      "unit": "철도건설시스템학부 철도건설시스템전공",
+      "type": "전공",
+      "q": "BIM(Building Information Modeling)이란 무엇이며 철도건설에 적용하면 어떤 점에서 좋아질까요?",
+      "context": "전공적합성 A유형",
+      "follow": [],
+      "intent": "지원학과 이해도, 인성·사회성, 문제해결능력 평가(교과 지식 미출제)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "src_title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "교과면접·종합면접형 모두 교과 지식이 아니라 지원동기, 학업·진로계획, 인성·사회성, 문제해결 의지를 확인하며, 교과면접은 학과별 예상 면접질문을 입학자료실에 사전 공개.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a"
+    },
+    {
+      "text": "종합면접형은 학교생활기록부에 기록된 교과·비교과 활동을 바탕으로 한 확인면접.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a"
+    }
+  ],
+  "changes_2028": "종합면접형·지역인재Ⅱ의 2단계 면접 반영비율이 1단계 70%+면접 30%에서 1단계 60%+면접 40%로 상향. 미술우수자전형 폐지, 재직자(3월) 정원외 전형 신설(교과 80%+면접 20%).",
+  "sources": [
+    {
+      "title": "2028학년도 우송대학교 대학입학전형 시행계획 주요사항",
+      "url": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyOO2VmeuFhOuPhCDrjIDtlZnsnoXtlZnsoITtmJUg7Iuc7ZaJ6rOE7ZqNdjIucGRm&ek=71a22da24a7d729007cba465105853f4&id=296140",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 우송대학교 수시모집 교과면접 예상 문제(입학자료실)",
+      "url": "https://ent.wsu.ac.kr/board/download.jsp?file=MjAyNjA2MDhf7Jqw7Iah64yA7ZWZ6rWQXzIwMjcg7JiI7IOBIOuptOygkSDsp4jrrLjsp4AzLnBkZgEQUALEQUAL&ek=a5cfe4f9897eb2fb7e5eeea1bd35611b&id=290142",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871541&q_fileId=acd10c7b-b126-4af6-a135-1b54a8093d6a",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 우송대학교 선행학습 영향평가 결과 보고서(use.go.kr 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821807&q_fileId=cb3e9597-ae34-46f4-b6ce-40f0eef5b7d2",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문구를 찾지 못해 talent 공란. 학종(종합면접형) 학생부 기반 실제 기출·예시 문항은 영향평가 보고서에 별도 수록되지 않아 확인 못 함(교과면접 예상문제만 수록). 면접 시간·면접관 수 미확인. 2025학년도 보고서의 문항은 이번에 정리하지 않음. 일부 학과(간호·보건 등) 예상문제는 대표 학과만 발췌."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "gyeongju",
+  "name": "경주대학교",
+  "short": "경주대",
+  "campus": "경주시 충효동 캠퍼스(2024년 서라벌대와 통합되어 신경주대학교로 출범)",
+  "region": "경북",
+  "city": "경북 경주시",
+  "address": "경상북도 경주시 대학로 188",
+  "lat": 35.812,
+  "lng": 129.22,
+  "type": "사립",
+  "admission_url": "https://entrance-sgu.tistory.com/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "",
+    "source": "",
+    "basis_year": 2028
+  },
+  "interviews": [],
+  "questions": [],
+  "tips": [],
+  "changes_2028": "경주대학교는 2024년 서라벌대학교와 통합해 신경주대학교로 출범하여 독립 대학으로는 더 이상 모집하지 않음. 법인(원석학원)은 2026.7.3 대구회생법원에서 파산 선고를 받았고, 신경주대의 폐교·신입생 모집 불가 가능성이 보도됨(2028학년도 모집 여부는 공식 확인 못 함).",
+  "sources": [
+    {
+      "title": "대학알리미 통·폐합, 신설 및 폐교 대학 현황(경주대 → 신경주대 통합 '24~)",
+      "url": "https://m.academyinfo.go.kr/empty/intro/intro0351/intro.do",
+      "year": 2026
+    },
+    {
+      "title": "경북일보: 원석학원 파산 선고…신경주대 존폐 위기(2026.7.5)",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4077395",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "경주대학교는 2024년 신경주대학교로 통합되어 별도 대학으로는 존재하지 않고, 운영 법인이 2026.7 파산 선고를 받아 2028학년도 신입생 모집이 불투명함. 면접 자료는 수집하지 않음(필요하면 신경주대학교로 별도 확인)."
+}

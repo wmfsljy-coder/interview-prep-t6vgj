@@ -1,0 +1,240 @@
+{
+  "name": "세한대학교",
+  "short": "세한대",
+  "campus": "영암캠퍼스(전남 영암, 본교)·당진캠퍼스(충남 당진). 면접 모집단위는 두 캠퍼스에 걸쳐 있음",
+  "region": "전남",
+  "city": "전남 영암군",
+  "address": "전라남도 영암군 삼호읍 녹색로 1113",
+  "lat": 34.748,
+  "lng": 126.438,
+  "type": "사립",
+  "admission_url": "https://apply.sehan.ac.kr/apply/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학종·서류평가 전형 없음(수시는 학생부교과·실기/실적 위주, 모든 전형 수능최저 없음).",
+    "source": "https://www.sehan.ac.kr/sites/sehan/images/apply_image/admis_2027_baseplan_3.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "kind": "교과",
+      "units": "항공서비스학과(36), 항공운항학과(30) [당진캠퍼스]; 기술교육과(18), 특수교육과(20), 유아교육과(20) [영암캠퍼스] (2027학년도 5개 학과 124명)",
+      "stage": "일괄합산: 학생부교과 60%(600점) + 면접 40%(400점, 최저 336점), 수능최저 없음",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성 및 가치관",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "지원동기 및 적성",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "학업능력",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "전공분야의 이해도",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "면접위원 2인 1조, 개별 또는 단체면접, 면접자료는 대학 자체자료. 면접기준: 지원동기 및 가치관, 학업능력 등. 학과별 예상 문항 사전 공개. 면접 결시자 불합격. 2027학년도 면접일 2026.10.1. 교복 또는 자유복 등 단정한 복장. 항공운항학과는 항공신체검사 서류(white card) 별도 필요. 출처 2027 시행계획(안)은 면접 대상 학과·방법 확인, 면접 비율 40%는 모집요강 해설 기준.",
+      "source": "https://www.sehan.ac.kr/sites/sehan/images/apply_image/admis_2027_baseplan_3.pdf",
+      "basis_year": 2027
+    }
+  ],
+  "tips": [
+    {
+      "text": "학과별 면접 예상 문항을 입학안내 홈페이지 공지사항에 사전 공개하며, 평가항목은 인성 및 가치관 / 지원동기 및 적성 / 학업능력 / 전공분야의 이해도.",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml"
+    }
+  ],
+  "changes_2028": "",
+  "sources": [
+    {
+      "title": "2027학년도 세한대학교 대학입학전형시행계획(안)(공식 PDF)",
+      "url": "https://www.sehan.ac.kr/sites/sehan/images/apply_image/admis_2027_baseplan_3.pdf",
+      "year": 2027
+    },
+    {
+      "title": "세한대학교 입학안내시스템 공지(2027학년도 수시모집 면접 예상 문항)",
+      "url": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "year": 2027
+    }
+  ],
+  "gaps": "2028학년도 세한대 면접 계획 미확인(2027 기준). 인재상 미확인. 질문은 '예상 문항'(실기출 아님)이며 항공서비스학과 문항만 수록: 입학처 공지 첨부 원문(3쪽)을 직접 열람하지 못하고 외부 요약본을 통해 확인했으므로 입학처 원문 재확인 필요. 항공운항학과·기술교육과·특수교육과·유아교육과(교직관 관련 질문) 문항 미수록. 2026학년도 대학별고사(면접) 선행학습영향평가 결과 공고는 존재하나 열람하지 못함. 면접 비율(40%)·위원 2인은 모집요강(65쪽 그림 PDF)을 직접 읽지 못해 외부 요약 기반.",
+  "id": "sehan",
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "간단한 자기소개 해주십시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "본인 성격의 장, 단점을 말씀해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "친구들이 본인을 어떤 사람이라고 말합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "가장 존경하는 인물은 누구며, 그 이유를 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "세한대학교 항공서비스학과에 지원하게 된 동기는?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "세한대학교를 알게 된 경위는 어떻게 되나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "항공사 승무원의 자질과 본인의 어떠한 부분이 적합하다고 생각하는가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "대학교에 입학해서 꼭 해보고 싶은 것 하나만 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "승무원이 갖추어야 할 덕목은 무엇입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "10년 후 나는 어떤 사람이 되어 있을까요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "앞으로 외국어 공부 계획은 어떻게 되나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "최근 항공업계와 관련된 뉴스나 이슈를 하나 소개해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생전형) 면접반영 학과",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "본인이 생각하는 객실 승무원의 가장 중요한 자질은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://apply.sehan.ac.kr/apply/websquare/websquare.jsp?gnb=9&pgId=SADASATM06&w2xPath=%2Fapply%2F2019%2FCM%2FIN%2Fmain.xml",
+      "src_title": "2027학년도 학생부교과(일반학생전형) 면접고사 학과별 면접 문항(입학안내 공지 2026.09.08, 첨부)"
+    }
+  ],
+  "checked": "2026-12-01"
+}

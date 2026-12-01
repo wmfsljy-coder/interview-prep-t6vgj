@@ -19,6 +19,13 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json")).sort()) {
   if (typeof u.lat === "string") u.lat = parseFloat(u.lat);
   if (typeof u.lng === "string") u.lng = parseFloat(u.lng);
   u.p28 = P28_OVERRIDE[u.id] !== undefined ? P28_OVERRIDE[u.id] : `${u.name}_본교`;
+  // 수만휘 면접 후기에서 뽑은 질문 (data/hoogi/<id>.json, 비공식)
+  const hp = path.join(root, "data", "hoogi", u.id + ".json");
+  if (fs.existsSync(hp)) {
+    const h = JSON.parse(fs.readFileSync(hp, "utf8").replace(/^\uFEFF/, ""));
+    const seen = new Set();
+    u.reviews = (h.items || []).filter((r) => r && r.q && !seen.has(r.q) && seen.add(r.q)).sort((a, b) => (b.year || 0) - (a.year || 0)).slice(0, 150);
+  }
   list.push(u);
 }
 const date = new Date().toISOString().slice(0, 10);

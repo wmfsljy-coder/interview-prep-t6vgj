@@ -1,0 +1,501 @@
+{
+  "id": "shinhan",
+  "name": "신한대학교",
+  "short": "신한대",
+  "campus": "제1캠퍼스(의정부)·제2캠퍼스(동두천)",
+  "region": "경기",
+  "city": "경기 의정부시",
+  "address": "경기도 의정부시 호암로 95",
+  "lat": 37.7006,
+  "lng": 127.0464,
+  "type": "사립",
+  "admission_url": "https://ipsi.shinhan.ac.kr/",
+  "talent": {
+    "summary": "'기독교 정신을 바탕으로 인격을 완성하고 인류 공영에 기여하는 인재 양성'을 창학이념으로, 국가와 인류 발전에 공헌하는 '신한국인(信韓國人)'(사명인·세계인·실용인·학습인)을 인재상으로 제시. 교육목표는 영성교육·시민교육·실용교육·전문교육.",
+    "keywords": [
+      "신한국인",
+      "사명인",
+      "세계인",
+      "실용인",
+      "학습인",
+      "봉사·소통·창의·도전 역량"
+    ],
+    "source": "https://www.shinhan.ac.kr/sites/kr/files/2021_01.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "기초학습능력",
+        "weight": "",
+        "items": []
+      },
+      {
+        "name": "인성",
+        "weight": "",
+        "items": []
+      },
+      {
+        "name": "전공적합성",
+        "weight": "",
+        "items": []
+      }
+    ],
+    "note": "학생부종합(신한국인·사회기여자·기회균형전형)은 서류 100%(학교생활기록부 교과·비교과 종합평가)로 면접 없음. 2028 시행계획에 평가지표만 있고 비율·세부항목은 없음(최저점 600점→0점 변경).",
+    "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017630&fileSn=0",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 일반전형",
+      "kind": "교과",
+      "units": "전 모집단위(375명, 패션디자인·산업디자인학과는 2028부터 일반전형 미선발)",
+      "stage": "일괄: 학생부교과 55% + 면접 45%(면접 최고 450점·최저 305점)",
+      "format": "기타",
+      "time_min": 3,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "지원동기",
+          "weight": "",
+          "desc": "지원동기(학과에 대한 기본지식과 열정), 포부(구체성)"
+        },
+        {
+          "name": "논리적 사고력 및 인성(기본소양)",
+          "weight": "",
+          "desc": "논리적 사고력, 가치관, 성품, 협동성"
+        }
+      ],
+      "notes": "개별 구술면접 3분 내외. 지원동기 공통 1문항 + 계열별 사전 공개 4문항 중 1문항(논리적 사고력 및 인성). 매년 8월 말~9월 초 입학 홈페이지에 문항 공개. 5단계(매우잘함~매우미흡) 평가. 면접은 의정부캠퍼스에서 실시, 교복 착용 불가(착용 시 가운 착용).",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017630&fileSn=0",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리학과에 지원한 동기와 포부를 말해보세요",
+      "context": "지원동기 문항(모든 지원자 공통, 인문사회·예체능·광역계열은 \"우리학과(모집단위)\"). 2025~2027 동일",
+      "follow": [],
+      "intent": "지원 학과에 대한 기본지식과 열정, 지원동기와 포부의 구체성(2026 보고서 채점기준)",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "최근 데이터센터에 대한 관심이 고조되고 있습니다. 데이터센터의 확장이 필요한 이유와 자신의 동네에 건립되는 것에 대한 의견을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "여름철 도심에서 발생하는 '도심 열섬' 현상의 원인과 이를 완화하기 위한 개인적 실천 방안에 대해 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "공장에서 제작한 구조물을 현장에서 조립해 만드는 '모듈러 주택' 확대에 대한 관심이 고조되고 있습니다. '모듈러 주택'의 장단점을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "전공",
+      "q": "자율형 인공지능 시스템인 AI 에이전트가 확산되고 있습니다. 현재 지원한 학과에서 AI를 어떻게 활용할 수 있는지 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "최근 우주 산업은 미래 성장 동력으로 주목받고 있습니다. 우주 탐사와 우주 개발의 가치를 설명하고, 우리나라의 우주 탐사와 우주 개발에 대한 자신의 생각을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제). 간호·치위생·치기공·임상병리·안경광학·방사선·식품영양 등",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "정보통신기술의 발전으로 원격의료가 확대되고 있습니다. 원격의료의 장단점을 설명하고, 원격의료의 확대에 대한 자신의 생각을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "휴머노이드가 인간과 거의 구별되지 않을 정도로 발전할 수 있습니다. 이때 발생할 수 있는 사회문제와 해결 방안을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "질병 예방 및 치료를 위한 유전자 편집 기술의 시대가 다가오고 있습니다. 유전자 편집 기술이 인류에 미치는 긍정적, 부정적 영향에 대해 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능·광역계열",
+      "type": "인성",
+      "q": "숏폼 콘텐츠가 우리의 사고와 소통 방식에 미치는 영향에 대해 개인의 경험을 바탕으로 자신의 생각을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능·광역계열",
+      "type": "제시문",
+      "q": "한국 문화가 세계적으로 사랑받는 이유와 그 인기가 지속되기 위해 가장 중요한 조건을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능·광역계열",
+      "type": "인성",
+      "q": "사회적 약자를 배려하는 정책이 역차별이라는 주장에 대해 직간접적인 경험을 바탕으로 자신의 생각을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능·광역계열",
+      "type": "인성",
+      "q": "다문화 사회에서 필요한 시민의식을 설명하고, 자신의 경험을 바탕으로 가장 중요한 시민의식을 말해 보세요.",
+      "context": "논리적사고력 및 인성(계열별 사전 공개 4문항 중 1문항 출제)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "src_title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "기후 변화의 대응으로 탄소 포집과 신재생에너지 확대에 대한 본인의 생각을 말해 보세요.",
+      "context": "계열별 4문항 중 1문항(1인 약 3분)",
+      "follow": [],
+      "intent": "예시답안 방향: 재생에너지 기술의 비교와 기후변화에 효율적인 방안 설명",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "보안 및 인증에 활용되고 있는 안면인식 기술의 장점과 단점을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "예시답안 방향: 공공 이용 시 범죄 예방효과가 있지만 일부 시민의 사생활 침해 우려",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "도시 생태를 개선하기 위한 드론 활용의 구체적 사례를 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "예시답안 방향: 드론 공중 촬영으로 도시 열섬 현상, 녹지 분석 등 자료 수집",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "인공지능(AI) 기술과 인간과의 협업이 중요한 이유를 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "예시답안 방향: AI 기술의 한계와 인간 고유가치를 통한 판단력의 필요성",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "개인 유전체 정보 분석이 인간의 건강관리에 미치는 영향을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "예시답안 방향: 질병 예측·예방, 개인 맞춤형 건강관리, 건강수명 연장, IT 융합 등",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "대규모로 발생되는 감염병 예방을 위한 개인과 사회의 역할을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "예시답안 방향: 개인은 기본 방역 수칙 준수, 사회는 방역 체계 강화·신속한 정보 공유·백신 공공성, 협력하는 자세",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "인공지능(AI) 기술이 의료 및 보건 분야에 미치는 영향을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "예시답안 방향: 진단 정확도 향상과 의료 인력 보조, 개인정보 보호 등 윤리적 고려 병행",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능계열",
+      "type": "제시문",
+      "q": "디지털 기기를 활용한 수업 확대에 대한 본인의 생각을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "예시답안 방향: 접근성 향상과 기기·환경 차이에 따른 학습격차, 기기 지원·오프라인 보충 병행",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능계열",
+      "type": "제시문",
+      "q": "생성형 인공지능(AI) 기반 창작물의 저작권에 대하여 본인의 생각을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "기술의 윤리적 수용능력, 창작물 정의에 대한 논리적 사고, 권리와 책임의 균형감각",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능계열",
+      "type": "인성",
+      "q": "윤리적 소비를 실천하기 위한 방안에 대해 본인의 생각을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "예시답안 방향: 환경 보호·공정무역 촉진 vs 가격·정보 부족 장애, 인증마크·소비자 교육 등",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "초고령화 시대를 대비한 인공지능 적용에 대한 본인의 생각을 말해보세요.",
+      "context": "계열별 4문항 중 1문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "제시문",
+      "q": "차세대 자동차에 적용되는 자율주행 기능의 장점과 단점을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 일반전형",
+      "unit": "공학계열",
+      "type": "인성",
+      "q": "ChatGPT를 활용한 과제물 제출에 대한 본인의 생각을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "기후변화가 인간의 생활 및 생태계에 어떤 영향을 줄 수 있는지 본인의 생각을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 일반전형",
+      "unit": "자연과학계열",
+      "type": "제시문",
+      "q": "빅데이터를 활용한 과학기술 분야의 발전 방향에 대하여 본인의 생각을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능계열",
+      "type": "제시문",
+      "q": "디지털격차 심화에 따른 디지털 약자 보호 방안에 대해 본인의 생각을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능계열",
+      "type": "제시문",
+      "q": "SNS 인플루언서의 마케팅 활동에 대한 장점과 단점에 대해 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 일반전형",
+      "unit": "인문사회·예체능계열",
+      "type": "인성",
+      "q": "우리나라에서 발생하고 있는 다문화 갈등의 해소 방안에 대한 본인의 생각을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접 문항(지원동기 + 계열별 4문항)은 원서접수 무렵 입학 홈페이지에 미리 공개되며, 당일 계열별 4문항 중 1문항이 출제된다.",
+      "source": "http://ipsi.shinhan.ac.kr/ihp/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000000&cateId=1&nttId=1080&relateImagePath=svis_5"
+    },
+    {
+      "text": "대학은 단편적인 지식 질문을 지양하고 고교 수준 배경지식으로 답하기 어려운 시사 내용은 배제하며, 면접위원에게 모범답안을 전달해 통일된 방식으로 평가한다고 밝힘.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "문항은 교과 성취나 지식수준이 아니라 학습태도, 지원동기, 가치관, 논리적 사고력 및 인성을 확인하는 문제라고 설명(평가: 지원동기·포부·논리적 사고력·가치관·성품·협동성).",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "면접 당일 교복 착용 불가(착용 시 가운 착용), 대기실 입실 후 휴대전화·스마트워치·AI안경 등 전자기기 사용 불가, 입실시간 마감 후 응시 불가.",
+      "source": "https://ipsi.shinhan.ac.kr/cmm/fms/FileRead.do?atchFileId=FILE_000000000018224&fileSn=0"
+    }
+  ],
+  "changes_2028": "일반전형 면접 반영비율 40%→45%(학생부교과 60%→55%), 교과 반영 과목 우수 12개(석차등급 과목만). 패션디자인·산업디자인학과는 일반전형에서 빠지고 실기우수자전형으로만 선발.",
+  "sources": [
+    {
+      "title": "2028학년도 신한대학교 입학전형 시행계획",
+      "url": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017630&fileSn=0",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 수시모집 면접고사 문항 안내(신한대 입학처 공지 첨부, 2026.08.31)",
+      "url": "https://ipsi.shinhan.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000017791&fileSn=1",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 수시모집 면접고사 수험생 안내문",
+      "url": "https://ipsi.shinhan.ac.kr/cmm/fms/FileRead.do?atchFileId=FILE_000000000018224&fileSn=0",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 신한대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 서버 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90/%EC%8B%A0%ED%95%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "2020 신한대학교 대학요람(인재상)",
+      "url": "https://www.shinhan.ac.kr/sites/kr/files/2021_01.pdf",
+      "year": 2020
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학생부종합전형은 면접 없음(서류 100%). 면접위원 수는 2028 시행계획·보고서에서 확인 못 함(2027 요강 미열람). 면접 평가항목별 배점 비율 미공개. 학종 평가지표별 비율·세부항목 미확인. 2024학년도 이전 보고서 미확인. 공개 문항이 많아(2025~2027 계열별 12개씩) 일부만 수록."
+}

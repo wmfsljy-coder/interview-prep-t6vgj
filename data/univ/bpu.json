@@ -1,0 +1,259 @@
+{
+ "id": "bpu",
+ "name": "부산장신대학교",
+ "short": "부산장신대",
+ "campus": "본교(김해)",
+ "region": "경남",
+ "city": "경남 김해시",
+ "address": "경상남도 김해시 김해대로 1894-68",
+ "lat": 35.2316,
+ "lng": 128.827,
+ "type": "사립",
+ "admission_url": "https://ipsi.bpu.ac.kr/",
+ "talent": {
+  "summary": "교육이념은 \"이웃과 세계를 섬기는 그리스도인\"이며, 교회 지도자 양성·지역사회 지도자 양성, 경건의 훈련·학문의 연마·사회에 봉사를 내세운다.",
+  "keywords": [
+   "이웃과 세계를 섬기는 그리스도인",
+   "교회 지도자 양성",
+   "지역사회 지도자 양성",
+   "경건의 훈련",
+   "학문의 연마",
+   "사회에 봉사"
+  ],
+  "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc"
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "학종이 아닌 학생부교과 전형(교과 55% + 면접 45%)이라 학종식 서류평가 요소 없음. 신학과는 세례 받은 자 대상 교역자추천제 전형.",
+  "source": "https://ipsi.bpu.ac.kr/Board/BoardView.aspx?BoardMstNo=1&BoardNo=4902",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "학생부교과 일반전형(특수교육과)·교역자추천제전형(신학과) 및 정원외 특별전형",
+   "kind": "교과",
+   "units": "신학과(추천제 12명), 특수교육과(일반 20명) 및 정원외(기회균형·장애인 등 대상자·만학도)",
+   "stage": "일괄 전형: 학생부 교과 55%(550점) + 면접 45%(450점), 총 1000점, 수능최저 없음",
+   "format": "기타",
+   "time_min": 20,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
+    {
+     "name": "인성·성품",
+     "weight": "",
+     "desc": "자신의 장·단점, 가치관 등"
+    },
+    {
+     "name": "지성(지원동기·진로)",
+     "weight": "",
+     "desc": "지원학과 선택 동기, 대학생활 설계 및 장래희망"
+    },
+    {
+     "name": "영성(신학과)",
+     "weight": "",
+     "desc": "신앙심, 소명감 및 책임의식, 교회 공동체 관련 의견"
+    }
+   ],
+   "notes": "2025학년도 영향평가 보고서 기준 면접위원(교수)과 수험생 면접, 통상 20분 이내, 면접위원 평균점수 반영. 교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인. 2028 시행계획 기준 수시·정시 모두 교과 55% + 면접 45%(2027 대비 변경 없음). 신학과 지원 자격에 세례 받은 자 포함.",
+   "source": "https://ipsi.bpu.ac.kr/Board/BoardView.aspx?BoardMstNo=1&BoardNo=4902",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2025,
+   "track": "특별전형(추천제)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "자신의 장·단점",
+   "context": "보고서에 실린 면접 문항 예시 항목(문장형 문항은 공개되지 않음)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "특별전형(추천제)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "자신의 가치관",
+   "context": "면접 문항 예시 항목",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "특별전형(추천제)",
+   "unit": "신학과",
+   "type": "전공",
+   "q": "지원학과 선택 동기",
+   "context": "면접 문항 예시 항목(지성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "특별전형(추천제)",
+   "unit": "신학과",
+   "type": "전공",
+   "q": "대학생활 설계 및 장래희망",
+   "context": "면접 문항 예시 항목(지성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "장애인 등 대상자 특별전형",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "신앙심",
+   "context": "면접 문항 예시 항목(영성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "장애인 등 대상자 특별전형",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "소명감 및 책임의식",
+   "context": "면접 문항 예시 항목(영성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "장애인 등 대상자 특별전형",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "기타 교회 공동체 관련 의견",
+   "context": "면접 문항 예시 항목(영성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부교과 일반전형",
+   "unit": "특수교육과",
+   "type": "생기부기반",
+   "q": "고등학교 생활 중 가장 의미있었던 활동",
+   "context": "면접 문항 예시 항목(인성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부교과 일반전형",
+   "unit": "특수교육과",
+   "type": "인성",
+   "q": "자신의 가치관 형성에 대한 경험",
+   "context": "면접 문항 예시 항목(인성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부교과 일반전형",
+   "unit": "특수교육과",
+   "type": "교직",
+   "q": "장애인 차별 예방 및 방지를 위한 의견",
+   "context": "면접 문항 예시 항목(인성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부교과 일반전형",
+   "unit": "특수교육과",
+   "type": "교직",
+   "q": "교사로서의 비전",
+   "context": "면접 문항 예시 항목(지성 영역)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "저소득층(기회균형선발)전형",
+   "unit": "특수교육과",
+   "type": "교직",
+   "q": "교직에 대한 자신의 관점",
+   "context": "면접 문항 예시 항목",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "저소득층(기회균형선발)전형",
+   "unit": "특수교육과",
+   "type": "인성",
+   "q": "구성원과의 관계의식",
+   "context": "면접 문항 예시 항목(공동체성)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "공통",
+   "unit": "신학과·특수교육과",
+   "type": "전공",
+   "q": "부산장신대학교를 알게 된 배경 및 지원 동기",
+   "context": "면접 문항 예시 항목(학과일반)",
+   "follow": [],
+   "intent": "교과지식과 무관한 인성·성품, 지원동기 및 사명감, 교양·상식 확인",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "src_title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "면접은 교과지식이 아니라 인성과 성품, 지원동기 및 사명감, 교양 및 상식을 확인하는 면접이며 선행학습을 유발하는 문항은 없다고 대학이 밝혔다.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc"
+  }
+ ],
+ "changes_2028": "2028 시행계획: 2027학년도 대비 전형 유형·전형요소 반영비율(학생부교과 55% + 면접 45%) 변경 없음. 정시 북한이탈주민·외국인 전형은 서류 90%+면접(자기소개서) 10%.",
+ "sources": [
+  {
+   "title": "2025학년도 부산장신대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821838&q_fileId=54db6ac0-4eed-40d8-9f5b-4d39ea23dafc",
+   "year": 2025
+  },
+  {
+   "title": "부산장신대학교 2026학년도 선행학습 영향평가 결과(공지, 본문 PDF는 글꼴 깨짐으로 판독 불가)",
+   "url": "https://ipsi.bpu.ac.kr/Board/BoardView.aspx?BoardMstNo=1&BoardNo=4901",
+   "year": 2026
+  },
+  {
+   "title": "부산장신대학교 2028학년도 대학입학전형시행계획",
+   "url": "https://ipsi.bpu.ac.kr/Board/BoardView.aspx?BoardMstNo=1&BoardNo=4902",
+   "year": 2028
+  }
+ ],
+ "checked": "2026-12-01",
+ "gaps": "문장형 기출 문항은 공개되지 않고 보고서에 항목 수준의 예시만 있어 questions는 항목 예시(14개, 2025학년도)임. 2026학년도 보고서는 PDF 글꼴 문제로 텍스트 판독 불가(문항 예시 목록이 있는 것으로 보임). 면접위원 수 미확인. 2027·2028 면접 시간·방식 변경 여부 미확인."
+}

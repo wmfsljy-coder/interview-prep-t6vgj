@@ -1,0 +1,47 @@
+{
+ "id": "kaya",
+ "name": "가야대학교",
+ "short": "가야대",
+ "campus": "김해캠퍼스(본교 소재지로 기재, 고령캠퍼스 별도)",
+ "region": "경남",
+ "city": "경남 김해시",
+ "address": "경상남도 김해시 삼계로 208",
+ "lat": 35.2735,
+ "lng": 128.8975,
+ "type": "사립",
+ "admission_url": "https://ipsi.kaya.ac.kr/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "수시 전형이 모두 학생부교과 100%로 서류평가(학종) 없음.",
+  "source": "https://ipsi.kaya.ac.kr/Home/BBSView.mbz?action=MAPP_0000000192&schIdx=40546",
+  "basis_year": 2028
+ },
+ "interviews": [],
+ "questions": [],
+ "tips": [],
+ "changes_2028": "",
+ "sources": [
+  {
+   "title": "가야대학교 2028학년도 대학입학전형 시행계획(전형요소 및 반영비율표)",
+   "url": "https://ipsi.kaya.ac.kr/Home/BBSView.mbz?action=MAPP_0000000192&schIdx=40546",
+   "year": 2028
+  },
+  {
+   "title": "가야대학교 2027학년도 수시모집 요강",
+   "url": "https://ipsi.kaya.ac.kr/Home/BBSView.mbz?action=MAPP_0000000192&schIdx=40603",
+   "year": 2027
+  },
+  {
+   "title": "가야대학교 2027학년도 정시모집 요강(안)",
+   "url": "https://ipsi.kaya.ac.kr/Home/BBSView.mbz?action=MAPP_0000000192&schIdx=40791",
+   "year": 2027
+  }
+ ],
+ "checked": "2026-12-01",
+ "gaps": "2028 면접 전형 없음. 2028 시행계획(수시 모집 400명: 일반·가야인재·지역인재 등 모두 학생부 교과 100%, 정시 다군 일반은 학생부 30%+수능 70%, 재외국민과 외국인은 서류 100%)과 2027 수시·정시 요강 모두 면접 전형요소가 없음. 편입학 면접은 신입생 대상이 아니라 제외. 가야대는 김해(삼계로 208)와 고령(경북 고령군) 두 캠퍼스가 있고 시행계획은 대학 전체 기준이며 김해 기준으로 기재함."
+}

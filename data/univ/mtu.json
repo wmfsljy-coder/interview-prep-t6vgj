@@ -1,0 +1,230 @@
+{
+  "id": "mtu",
+  "name": "감리교신학대학교",
+  "short": "감신대",
+  "campus": "본교(서울 서대문구 냉천동)",
+  "region": "서울",
+  "city": "서울 서대문구",
+  "address": "서울특별시 서대문구 독립문로 56",
+  "lat": 37.5683,
+  "lng": 126.962,
+  "type": "사립",
+  "admission_url": "https://www.mtu.ac.kr/mtu/board/list.do?mId=402",
+  "talent": {
+    "summary": "'웨슬리안의 확고한 정체성 형성, 참된 목회자 양성, 교회와 사회의 존경을 받는 명문신학대학'을 지향하며, 복음적 지성과 영성으로 준비된 인재, 하나님 말씀에 근거한 믿음의 지도자를 육성한다고 밝힘(대학 홈페이지). 세부 인재상 문구는 확인하지 못함.",
+    "keywords": [
+      "웨슬리안 정체성",
+      "참된 목회자 양성",
+      "복음적 지성과 영성",
+      "믿음의 지도자"
+    ],
+    "source": "https://www.mtu.ac.kr/"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음(수시 전 전형이 학생부교과). 학생부는 교과 90% + 비교과(출결 5%, 봉사 5%)로 정량 반영. 재외국민·외국인 전형만 서류평가(학업·진로·공동체 역량 종합평가).",
+    "source": "https://www.mtu.ac.kr/mtu/file/2028_basic_plan.pdf",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 일반전형 / 추천자전형(담임교역자·교목·교사) / 사회적배려대상자및자녀",
+      "kind": "교과",
+      "units": "신학부(신학·기독교교육학·종교철학·기독교심리상담학, 2학년 진급 시 전공 배정) 일반 80·추천자 25·사배자 10명",
+      "stage": "일괄합산: 학생부 80%(교과 72 + 비교과 8) + 면접 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "정해진 문항 없이 면접위원(교수 2인)이 평가항목 범위(교과 외) 안에서 임의 질문. 입실 후 지원동기·교회생활 등을 포함한 자기소개 1~2분 → 학교생활·교회생활·기타 질문. 수능최저 없음.",
+      "source": "https://www.mtu.ac.kr/mtu/file/2028_basic_plan.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 검정고시출신자전형",
+      "kind": "교과",
+      "units": "신학부(22명)",
+      "stage": "일괄합산: 학생부(검정고시) 20% + 면접 80%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "면접 비중이 80%로 가장 큼.",
+      "source": "https://www.mtu.ac.kr/mtu/file/2028_basic_plan.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "정원외(농어촌·기초생활수급권자및차상위·특수교육대상자) / 정시 나군 일반전형",
+      "kind": "기타",
+      "units": "신학부",
+      "stage": "정원외 수시: 학생부 80% + 면접 20% / 정시 나군: 수능 80% + 면접 20% / 재외국민·외국인: 면접 30% + 서류 70% / 북한이탈주민: 면접 100%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "재외국민·외국인 전형은 면접 F 시 서류 점수와 관계없이 불합격, 대면·비대면 병행 가능.",
+      "source": "https://www.mtu.ac.kr/mtu/file/2028_basic_plan.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "감리교신학대학교를 입학하기 위해 어떤 준비과정이 있었는지?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://www.mtu.ac.kr/mtu/board/download.do?brdIdx=19719&fidx=1&itId=file&mId=402",
+      "src_title": "2026학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "대학졸업 후 어떤 목회자 또는 진로 계획을 꿈꾸고 있는가?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://www.mtu.ac.kr/mtu/board/download.do?brdIdx=19719&fidx=1&itId=file&mId=402",
+      "src_title": "2026학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "기독교 신앙인이 갖추어야 할 기본적인 자질은 무엇인지?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://www.mtu.ac.kr/mtu/board/download.do?brdIdx=19719&fidx=1&itId=file&mId=402",
+      "src_title": "2026학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교에 입학한다면 가장 하고 싶은 것이 무엇인가?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://www.mtu.ac.kr/mtu/board/download.do?brdIdx=19719&fidx=1&itId=file&mId=402",
+      "src_title": "2026학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "교회생활에서 특별히 활동한 내용이 있는가?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://www.mtu.ac.kr/mtu/board/download.do?brdIdx=19719&fidx=1&itId=file&mId=402",
+      "src_title": "2026학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "감리교신학대학교를 입학하기 위해 어떤 준비과정이 있었는지?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=9a9bd3df-e606-484b-b115-15249f3ccefd&q_fileSn=821857",
+      "src_title": "2025학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서(울산시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "대학졸업 후 어떤 목회자 또는 진로 계획을 꿈꾸고 있는가?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=9a9bd3df-e606-484b-b115-15249f3ccefd&q_fileSn=821857",
+      "src_title": "2025학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서(울산시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "기독교 신앙인이 갖추어야 할 기본적인 자질은 무엇인지?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=9a9bd3df-e606-484b-b115-15249f3ccefd&q_fileSn=821857",
+      "src_title": "2025학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서(울산시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교에 입학한다면 가장 하고 싶은 것이 무엇인가?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=9a9bd3df-e606-484b-b115-15249f3ccefd&q_fileSn=821857",
+      "src_title": "2025학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서(울산시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "수시·정시 면접고사(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "교회생활에서 특별히 활동한 내용이 있는가?",
+      "context": "질문의 예시(입실 후 자기소개 1~2분 뒤 교수 2인이 평가항목 관련 질문)",
+      "follow": [],
+      "intent": "학생의 인성과 태도 및 전공에 대한 적합성 평가(학교생활·교회생활·기타 영역)",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=9a9bd3df-e606-484b-b115-15249f3ccefd&q_fileSn=821857",
+      "src_title": "2025학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서(울산시교육청 진학정보 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 정해진 질문 없이 학교생활·교회생활 등 평가항목 범위에서 진행되므로, 지원동기와 교회생활을 담은 1~2분 자기소개를 준비할 필요가 있음(보고서의 진행 방식 설명).",
+      "source": "https://www.mtu.ac.kr/mtu/board/download.do?brdIdx=19719&fidx=1&itId=file&mId=402"
+    },
+    {
+      "text": "면접은 학생의 인성과 태도, 전공 적합성을 평가하며 교과지식과 관련된 내용은 포함되지 않는다고 밝힘.",
+      "source": "https://www.mtu.ac.kr/mtu/board/download.do?brdIdx=19719&fidx=1&itId=file&mId=402"
+    }
+  ],
+  "changes_2028": "2028 입시 기본계획: 수시 정원 내 137명(일반 80, 추천자 25, 사회적배려 10, 검정고시 22), 정시 나군 22명. 반영비율(학생부 80+면접 20, 검정고시 20+80)은 2027과 같다고 명시된 변경 사항 없음.",
+  "sources": [
+    {
+      "title": "2028학년도 감리교신학대학교 입시 기본계획(수시, 정시 '나')",
+      "url": "https://www.mtu.ac.kr/mtu/file/2028_basic_plan.pdf",
+      "year": 2028
+    },
+    {
+      "title": "2026학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서",
+      "url": "https://www.mtu.ac.kr/mtu/board/download.do?brdIdx=19719&fidx=1&itId=file&mId=402",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 감리교신학대학교 대학입학전형 선행학습 자체영향평가 결과보고서(울산시교육청 진학정보 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=9a9bd3df-e606-484b-b115-15249f3ccefd&q_fileSn=821857",
+      "year": 2025
+    },
+    {
+      "title": "감리교신학대학교 홈페이지 메인(대학 소개 문구)",
+      "url": "https://www.mtu.ac.kr/",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 공개 문항은 매년 같은 예시 5개뿐(2025·2026 동일)이라 실질 문항 5개, 목표 15개에 크게 못 미침. 면접 시간·평가항목별 배점·등급 기준은 공식 자료에서 확인하지 못함. 공식 인재상 문구(교육이념 페이지)는 내용을 읽지 못해 홈페이지 소개 문구로 대신함. 2024 이전 보고서 미확인."
+}

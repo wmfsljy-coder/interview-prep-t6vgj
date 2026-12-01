@@ -1,0 +1,397 @@
+{
+  "id": "dongguk-wise",
+  "name": "동국대학교 WISE캠퍼스",
+  "short": "동국대 WISE",
+  "campus": "WISE캠퍼스(경주) - 분교, 서울캠퍼스와 별도 모집",
+  "region": "경북",
+  "city": "경북 경주시",
+  "address": "경상북도 경주시 동대로 123",
+  "lat": 35.8662,
+  "lng": 129.2689,
+  "type": "사립",
+  "admission_url": "https://ipsi.dongguk.ac.kr/",
+  "talent": {
+    "summary": "동국대 WISE캠퍼스는 불교를 비롯한 한국문화의 세계화에 노력하며 민족과 인류 사회의 이상 실현에 기여할 지도적 인재 양성을 목적으로, 도덕적 지도자(Ethical Leader), 창조적 지식인(Creative Thinker), 진취적 도전자(Young Challenger)를 인재상으로 설정했다. 충실한 학교생활과 다양한 활동 경험이 있는 학생, 다양한 역량을 증명할 수 있는 학생, 사회성이 출중한 학생을 선발하고자 한다.",
+    "keywords": [
+      "도덕적 지도자",
+      "창조적 지식인",
+      "진취적 도전자",
+      "사회성",
+      "충실한 학교생활"
+    ],
+    "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "30점(기초학업 10 + 전공학업 20)",
+        "items": [
+          "기초학업역량",
+          "전공학업역량"
+        ]
+      },
+      {
+        "name": "성장가능성",
+        "weight": "20점",
+        "items": [
+          "학업태도 및 학업의지",
+          "지적호기심 및 탐구능력"
+        ]
+      },
+      {
+        "name": "전공적합성",
+        "weight": "30점",
+        "items": [
+          "전공 관련 이해도",
+          "전공 관련 활동 경험"
+        ]
+      },
+      {
+        "name": "인성 및 사회성",
+        "weight": "20점",
+        "items": [
+          "협력소통 능력",
+          "성실성 및 봉사"
+        ]
+      }
+    ],
+    "note": "학생부종합(참사람·지역인재 등) 서류평가 배점은 2025학년도 모집요강 기준이며, 2027 가이드북도 같은 4개 평가요소(학업역량·성장가능성·전공적합성·인성 및 사회성)를 안내. 학생부종합 면접은 한의예과·의예과·간호학과만 시행. 5인 이상 평가자가 1명의 지원자를 평가, 블라인드. 학교생활우수자전형 서류평가는 진로역량 65 + 공동체역량 35(별도 기준).",
+    "source": "https://ipsi.dongguk.ac.kr/resources/files/susi_2025(240809).pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "kind": "교과",
+      "units": "일반 모집단위(한의예·의예·간호 제외) 면접전형 모집단위",
+      "stage": "일괄합산: 학생부 교과 70% + 면접 30% (2027학년도 기준 면접 300점 중 기본점수 180점, 수능최저 없음)",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성 및 사회성",
+          "weight": "150점(50%)",
+          "desc": "사전 공지된 문항 답변으로 평가(S 150~D 90)"
+        },
+        {
+          "name": "성장가능성(전공적합성 및 성장가능성)",
+          "weight": "150점(50%)",
+          "desc": "사전 공지된 문항 답변으로 평가(S 150~D 90)"
+        }
+      ],
+      "basis_year": 2028,
+      "track": "학생부위주(교과) 면접전형",
+      "notes": "사전 공지 문항형 인성면접. 면접문항 2개(인성 및 사회성 / 전공적합성 및 성장가능성)를 고사 약 1주일 전 입학처에 공지하며 수험생은 미리 답변 준비 가능. 문항당 답변 1~2분, 전체 3~4분 이내, 10분 내외, 면접위원 2인:수험생 1~2인, 블라인드(교복·생활복 금지, 고교명·부모 직업 언급 금지). 답변에 따른 보충·추가 질문 가능. 수능최저 없음. 2028학년도 모집인원은 80명(2027학년도 96명). 2028 교과 반영: 국·수·영·사·과 중 상위 10과목.",
+      "source": "https://ipsi.dongguk.ac.kr/cmmn/fileDown.do?fileSeq=2501"
+    },
+    {
+      "kind": "학종",
+      "track": "학생부위주(종합) 참사람·지역인재(종합)·지역인재(경북-종합)·지역의사제",
+      "units": "한의예과·의예과·간호학과(면접 대상 모집단위. 일반 모집단위는 서류 100%)",
+      "stage": "1단계 서류 100%(5배수) → 2단계 1단계 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "학업역량·성장가능성·전공적합성·인성 및 사회성",
+          "weight": "",
+          "desc": "학교생활기록부 서류평가 기반 개별 확인 질문. 서류평가에 참여한 입학사정관이 1명 이상 면접에 참여. 교과 범위를 넘는 지식은 묻지 않음"
+        }
+      ],
+      "notes": "학교생활기록부 기반 확인면접, 가번호·블라인드, 교복·생활복 착용 금지. 예시문항은 가이드북에 OO 서식으로 공개. 수능최저는 전체 모집단위에 적용(2028 시행계획 표기). 불교추천인재전형 불교학부는 교리문답(P/F) 면접고사 별도 시행.",
+      "basis_year": 2028,
+      "source": "https://ipsi.dongguk.ac.kr/cmmn/fileDown.do?fileSeq=2501"
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "상황",
+      "q": "여러 사람이 함께 사용하는 공간에서 다른 사람의 행동으로 불편을 느낀다면 어떻게 해결하겠습니까? 중요하다고 생각하는 태도와 구체적인 행동을 설명해주세요.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_interview_guide.pdf",
+      "src_title": "2027학년도 수시모집 면접전형 면접고사 수험생 유의사항(인성 및 사회성 문항)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "전공",
+      "q": "자신이 관심을 갖고 배우거나 잘하기 위해 노력한 경험을 말해주세요. 관심을 갖게 된 이유와 노력한 과정에서 배운 점, 대학생활에서 이를 더 발전시킬 계획을 설명해주세요.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_interview_guide.pdf",
+      "src_title": "2027학년도 수시모집 면접전형 면접고사 수험생 유의사항(전공적합성 및 성장가능성 문항)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "인성",
+      "q": "타인과 협력하여 공동의 목표를 완성했던 경험을 이야기하며, 그 과정에서 본인이 중요하다고 생각한 가치나 태도를 구체적으로 말해주세요.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/109441",
+      "src_title": "면접전형 2023~2026학년도 면접고사 문항 안내(인성 및 사회성)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "전공",
+      "q": "최근 자신이 도전하거나 새로운 일을 시도한 경험에 대해 말씀해 주시고, 그 과정에서 얻은 깨달음과 이를 어떻게 미래에 활용하고 싶은지 설명하세요.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/109441",
+      "src_title": "면접전형 2023~2026학년도 면접고사 문항 안내(성장가능성)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "제시문",
+      "q": "최근 생성형 AI가 다양한 분야에 활용되면서 저작권 및 윤리적 이슈에 대한 논의가 진행되고 있다. 이와 관련하여, 생성형 AI 기술의 발전에 따른 저작권 쟁점과 대응 방안에 대한 본인의 견해를 설명하시오.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/109441",
+      "src_title": "면접전형 2023~2026학년도 면접고사 문항 안내(인성 및 사회성)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인이 우리대학/학과에 지원한 동기와 입학 후 자신의 미래를 위해 어떤 계획을 세우고 준비를 할 것인지 말해주세요.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/109441",
+      "src_title": "면접전형 2023~2026학년도 면접고사 문항 안내(성장가능성)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "제시문",
+      "q": "최근 高카페인 에너지음료(예: 몬스터 에너지, 핫식스 등)의 섭취에 대한 논란이 일고 있다. 특히 청소년들의 高카페인 에너지음료 섭취 비율이 증가하고 있는 추세인데, 이에 대한 본인의 견해를 말해 주기를 바랍니다.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/105303",
+      "src_title": "2024학년도 수시모집 면접전형 면접고사 예시문항(인성 및 사회성)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인이 동국대학교 WISE캠퍼스, 지원학과에 지원한 동기와 입학 후 대학공부와 대학생활을 어떻게 해 나갈지에 대해 말해 주세요.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/105303",
+      "src_title": "2024학년도 수시모집 면접전형 면접고사 예시문항(성장가능성)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "제시문",
+      "q": "그룹 방탄소년단(BTS) 같은 ‘대중문화예술인’의 국내‧외 인기와 함께 병역특례에 대한 논의가 일고 있다. 연예인, 스포츠선수 등에 적용되는 병역특례제도에 대한 견해를 설명하시오.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/100843",
+      "src_title": "2023학년도 면접전형 면접고사 면접문항(인성 및 사회성)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과 면접전형",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인이 우리대학/학과에 지원하게 된 계기와 대학 입학 후 어떤 공부와 활동을 하고 싶은지 서술하시오.",
+      "context": "면접문항 사전 공지(고사 약 1주일 전). 답변시간 문항당 1~2분, 전체 3~4분 이내. 보충·추가 질문 가능.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/100843",
+      "src_title": "2023학년도 면접전형 면접고사 면접문항(성장가능성)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(한의예·의예·간호 2단계 면접)",
+      "unit": "한의예·의예·간호",
+      "type": "생기부기반",
+      "q": "OO과목의 성취도가 가장 낮은데, 이를 극복하기 위해 어떤 노력을 기울였나요?",
+      "context": "학생부 교과 성취도 기록(OO은 학생부 기재 과목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "src_title": "2027학년도 동국대학교 WISE캠퍼스 학생부위주전형 가이드북(면접 예시문항)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(한의예·의예·간호 2단계 면접)",
+      "unit": "한의예·의예·간호",
+      "type": "전공",
+      "q": "OO과목에서 공부한 내용이 해당 전공과 어떤 관련이 있을까요?",
+      "context": "교과 세부능력 및 특기사항 기록",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "src_title": "2027학년도 동국대학교 WISE캠퍼스 학생부위주전형 가이드북(면접 예시문항)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(한의예·의예·간호 2단계 면접)",
+      "unit": "한의예·의예·간호",
+      "type": "생기부기반",
+      "q": "OO활동의 탐구과정과 OO활동이 본인의 진로설정에 어떤 영향을 주었는지 얘기해주세요.",
+      "context": "탐구·진로 활동 기록",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "src_title": "2027학년도 동국대학교 WISE캠퍼스 학생부위주전형 가이드북(면접 예시문항)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(한의예·의예·간호 2단계 면접)",
+      "unit": "한의예·의예·간호",
+      "type": "생기부기반",
+      "q": "OO동아리 활동을 한 이유는 무엇이며 그 속에서 어떤 역할을 했나요?",
+      "context": "동아리활동 기록",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "src_title": "2027학년도 동국대학교 WISE캠퍼스 학생부위주전형 가이드북(면접 예시문항)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(한의예·의예·간호 2단계 면접)",
+      "unit": "한의예·의예·간호",
+      "type": "전공",
+      "q": "OO학과에 지원한 동기가 무엇이며 향후 진로 계획은 어떠한가요?",
+      "context": "지원 동기·진로 계획",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "src_title": "2027학년도 동국대학교 WISE캠퍼스 학생부위주전형 가이드북(면접 예시문항)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(한의예·의예·간호 2단계 면접)",
+      "unit": "한의예·의예·간호",
+      "type": "전공",
+      "q": "OO학과와 관련된 경험은 어떤 것을 했으며 본인에게 어떤 도움이 되었나요?",
+      "context": "전공 관련 활동 기록",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "src_title": "2027학년도 동국대학교 WISE캠퍼스 학생부위주전형 가이드북(면접 예시문항)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(한의예·의예·간호 2단계 면접)",
+      "unit": "한의예·의예·간호",
+      "type": "인성",
+      "q": "공동의 과업이나 문제를 해결하기 위해 어떤 과정을 거쳤고, 어떤 결과를 가져왔나요?",
+      "context": "공동 과제·협업 경험 기록",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "src_title": "2027학년도 동국대학교 WISE캠퍼스 학생부위주전형 가이드북(면접 예시문항)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(한의예·의예·간호 2단계 면접)",
+      "unit": "한의예·의예·간호",
+      "type": "인성",
+      "q": "OO활동을 지속적으로 했는데 본인의 맡은 역할과 활동에 기여한 내용은 무엇이었나요?",
+      "context": "지속 활동 기록",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "src_title": "2027학년도 동국대학교 WISE캠퍼스 학생부위주전형 가이드북(면접 예시문항)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접전형: 면접문항을 면접고사 1주일 전에 사전 공지하므로 해당 문항에 대한 본인의 답변을 준비하면 되고, 답변 내용에 대한 보충 또는 추가 질문을 할 수 있음(입시 자료실 안내).",
+      "source": "https://ipsi.dongguk.ac.kr/article/document/detail/109441"
+    },
+    {
+      "text": "학생부종합 면접 Tip: 학교생활기록부를 100% 숙지하고(활동의 동기·과정·결과 정리), 핵심을 파악해 간결하게 말하는 연습을 하며, 주변 사람들과 모의면접(촬영 포함)을 해 볼 것. 지원자의 유창한 언변이 아니라 생각을 얼마나 논리적으로 설명하는지를 확인함.",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf"
+    },
+    {
+      "text": "블라인드 면접: 지원자 성명·수험번호·출신고교·부모(친인척) 직업과 사회·경제적 지위를 암시하는 내용 언급 금지, 교외 수상·인증시험·논문·특허·해외 활동 등 학생부 기재 불가 항목 언급 금지(위반 시 불이익), 교복·생활복 착용 불가.",
+      "source": "https://ipsi.dongguk.ac.kr/resources/files/2027_interview_guide.pdf"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획(2026.3.31 공지, 6.16 수정): 지역인재(경북-교과)전형 폐지, 지역의사제 6명 선발, 교과성적 반영방법 변경(면접전형·학교생활우수자는 국·수·영·사·과 중 상위 10과목, 졸업연도에 따른 석차등급·성취도 반영기준), 한의예·의예 진로선택 가산점 폐지, 의예·간호 수능최저 변경. 면접전형은 학생부 교과 70% + 면접 30% 유지(수능최저 없음). 2027학년도부터 재외국민과 외국인 전형 면접고사 폐지.",
+  "sources": [
+    {
+      "title": "2028학년도 대학입학전형시행계획 안내(수정)",
+      "url": "https://ipsi.dongguk.ac.kr/article/notice/detail/111129",
+      "year": 2028
+    },
+    {
+      "title": "2028학년도 대학입학전형 시행계획(PDF)",
+      "url": "https://ipsi.dongguk.ac.kr/cmmn/fileDown.do?fileSeq=2501",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 신입학 수시 모집요강(WISE)",
+      "url": "https://ipsi.dongguk.ac.kr/resources/files/2027_Dongguk_WISE_Admissions_Early.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 학생부위주전형 가이드북(WISE)",
+      "url": "https://ipsi.dongguk.ac.kr/resources/files/2027_Guidebook.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 수시모집 면접전형 면접고사 수험생 유의사항",
+      "url": "https://ipsi.dongguk.ac.kr/resources/files/2027_interview_guide.pdf",
+      "year": 2027
+    },
+    {
+      "title": "면접전형 2023~2026학년도 면접고사 문항 안내",
+      "url": "https://ipsi.dongguk.ac.kr/article/document/detail/109441",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 수시모집 면접전형 면접문항 및 수험생 유의사항",
+      "url": "https://ipsi.dongguk.ac.kr/article/notice/detail/105629",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 수시모집 면접전형 면접고사 예시문항",
+      "url": "https://ipsi.dongguk.ac.kr/article/document/detail/105303",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 면접전형 면접고사 면접문항",
+      "url": "https://ipsi.dongguk.ac.kr/article/document/detail/100843",
+      "year": 2023
+    },
+    {
+      "title": "2026학년도 동국대학교 WISE캠퍼스 선행학습 영향평가 자체평가보고서",
+      "url": "https://ipsi.dongguk.ac.kr/cmmn/fileDown.do?fileSeq=2381",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028학년도 면접 문항/평가요소 세부는 미공개(2027 기준으로 정리). 2022학년도 이전 면접전형 문항 및 선행학습 영향평가 보고서의 학종 개별 질문 사례는 확인하지 못함(학종 면접은 공통 문항 없이 학생부 개별 질문). 가이드북 예시문항은 OO 서식의 일반 예시. 2028 모집요강 수능최저(학종) 및 모집인원 세부는 시행계획 PDF 요약만 확인. 위경도는 대략값(캠퍼스 정확 좌표 미확인)."
+}

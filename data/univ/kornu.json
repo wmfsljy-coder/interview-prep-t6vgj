@@ -1,0 +1,213 @@
+{
+  "id": "kornu",
+  "name": "나사렛대학교",
+  "short": "나사렛대",
+  "campus": "천안캠퍼스(쌍용동)",
+  "region": "충남",
+  "city": "충남 천안시 서북구",
+  "address": "충청남도 천안시 서북구 월봉로 48",
+  "lat": 36.799,
+  "lng": 127.128,
+  "type": "사립",
+  "admission_url": "https://ipsi.kornu.ac.kr/",
+  "talent": {
+    "summary": "기독교 정신에 기반한 나눔품성 교육을 강조하며 학생의 나눔과 사회참여 활동을 품(POOM) 인증제로 관리한다. 면접 평가항목에서도 인성 및 교육이념 수용성, 전공 인재상에 따른 적합성, 미래발전가능성을 본다. (공식 인재상 문구 원문은 입학처에서 별도 확인 필요)",
+    "keywords": [
+      "나눔품성",
+      "교육이념 수용성",
+      "자기계발의지"
+    ],
+    "source": "https://www.kyosu.net/news/articleView.html?idxno=209465"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "공동체역량(2026까지 인성)",
+        "weight": "30%",
+        "items": [
+          "태도 및 용모",
+          "인성 및 교육이념 수용성"
+        ]
+      },
+      {
+        "name": "전공적합성",
+        "weight": "30%",
+        "items": [
+          "전공 인재상에 따른 적합성 및 이해도"
+        ]
+      },
+      {
+        "name": "자기계발의지",
+        "weight": "40%",
+        "items": [
+          "의사표현능력",
+          "미래발전가능성"
+        ]
+      }
+    ],
+    "note": "서류 및 면접 평가요소가 동일(공동체역량 30·전공적합성 30·자기계발의지 40). 2027학년도부터 학종 서류형(면접 없음, 서류 100%)이 신설되고 면접형은 간호학과·장애학생 전형 등에서 운영.",
+    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=99f409c1-4058-4dae-9e80-7111f59c3cdf&q_fileSn=876932",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 2유형(면접형)",
+      "kind": "학종",
+      "units": "간호학과(2028학년도 시행계획 기준)",
+      "stage": "1단계 서류 4배수 → 2단계 학생부 60% + 면접 40% (2027학년도 기준)",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "공동체역량",
+          "weight": "30%",
+          "desc": "태도 및 용모, 인성 및 교육이념 수용성"
+        },
+        {
+          "name": "전공적합성",
+          "weight": "30%",
+          "desc": "전공 인재상에 따른 적합성 및 이해도"
+        },
+        {
+          "name": "자기계발의지",
+          "weight": "40%",
+          "desc": "의사표현능력, 미래발전가능성"
+        }
+      ],
+      "notes": "면접관 2~3인이 질의응답식으로 진행. 사전공개한 모집단위별 예상문제 중심 블라인드 면접(재활자립학부 제외). 모든 면접위원 점수가 70점 이하이면 부적격(예비번호 없이 불합격).",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=99f409c1-4058-4dae-9e80-7111f59c3cdf&q_fileSn=876932",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 장애학생·창의융합인재(재활자립학부), 계약학과(충남재활고용학과)",
+      "kind": "학종",
+      "units": "재활자립학부, 충남재활고용학과",
+      "stage": "1단계 서류 4배수 → 2단계 서류 60% + 면접 40% (2027학년도 충남재활고용학과 기준)",
+      "format": "기타",
+      "time_min": 50,
+      "prep_min": null,
+      "interviewers": 4,
+      "eval": [
+        {
+          "name": "발달장애 관련 전문 교수의 심층면접",
+          "weight": "",
+          "desc": "모의수업을 통한 학습태도 등. 계약학과는 기업체 위원이 직무역량도 평가"
+        }
+      ],
+      "notes": "수험생 10명 내외, 면접위원 4명 내외, 약 50분 심층면접(2027학년도 입학처 안내).",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=99f409c1-4058-4dae-9e80-7111f59c3cdf&q_fileSn=876932",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형·창의융합 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "00학과에 지원하게 된 동기를 말해보기 바랍니다.",
+      "context": "보고서가 밝힌 면접 문항 예시(00은 지원학과)",
+      "follow": [],
+      "intent": "교과지식이 아닌 자신의 가치관과 경험으로 답하는 질문. 평가항목: 인성(공동체역량)·전공적합성·자기계발의지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 나사렛대학교 선행학습영향평가 자체평가 보고서(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형·창의융합 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 본인에게 가장 기억에 남는 경험을 말해보기 바랍니다.",
+      "context": "보고서가 밝힌 면접 문항 예시",
+      "follow": [],
+      "intent": "교과지식이 아닌 자신의 가치관과 경험으로 답하는 질문. 평가항목: 인성(공동체역량)·전공적합성·자기계발의지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 나사렛대학교 선행학습영향평가 자체평가 보고서(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형·창의융합 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "대학 진학 후 진로 계획에 대해 말해보기 바랍니다.",
+      "context": "보고서가 밝힌 면접 문항 예시",
+      "follow": [],
+      "intent": "교과지식이 아닌 자신의 가치관과 경험으로 답하는 질문. 평가항목: 인성(공동체역량)·전공적합성·자기계발의지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 나사렛대학교 선행학습영향평가 자체평가 보고서(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(면접형·창의융합 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "00학과에 지원하게 된 동기를 말해보기 바랍니다.",
+      "context": "보고서가 밝힌 면접 문항 예시(00은 지원학과)",
+      "follow": [],
+      "intent": "교과지식이 아닌 자신의 가치관과 경험으로 답하는 질문. 평가항목: 인성(공동체역량)·전공적합성·자기계발의지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 나사렛대학교 선행학습영향평가 자체평가 보고서(사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(면접형·창의융합 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 본인에게 가장 기억에 남는 경험을 말해보기 바랍니다.",
+      "context": "보고서가 밝힌 면접 문항 예시",
+      "follow": [],
+      "intent": "교과지식이 아닌 자신의 가치관과 경험으로 답하는 질문. 평가항목: 인성(공동체역량)·전공적합성·자기계발의지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 나사렛대학교 선행학습영향평가 자체평가 보고서(사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(면접형·창의융합 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "대학 진학 후 진로 계획에 대해 말해보기 바랍니다.",
+      "context": "보고서가 밝힌 면접 문항 예시",
+      "follow": [],
+      "intent": "교과지식이 아닌 자신의 가치관과 경험으로 답하는 질문. 평가항목: 인성(공동체역량)·전공적합성·자기계발의지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 나사렛대학교 선행학습영향평가 자체평가 보고서(사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 교과지식이 아닌 자신의 가치관과 경험으로 답하는 구술면접이며, 면접 문항을 고사 전 입학 홈페이지에 공개한다(대학 안내).",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "면접 평가는 태도·용모, 인성 및 교육이념 수용성, 전공 인재상에 따른 적합성·이해도, 의사표현능력, 미래발전가능성을 기준으로 한다.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=99f409c1-4058-4dae-9e80-7111f59c3cdf&q_fileSn=876932"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획(2026.3.31): 학종 1유형(서류형, 서류 100%)과 2유형(면접형, 간호학과)은 2027학년도와 동일(좌동). 정시 일반전형 면접 삭제. 면접 평가영역 명칭은 2027학년도부터 인성이 공동체역량으로 변경.",
+  "sources": [
+    {
+      "title": "2028학년도 나사렛대학교 대학입학전형 시행계획(use.go.kr 대교협 게시본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=99f409c1-4058-4dae-9e80-7111f59c3cdf&q_fileSn=876932",
+      "year": 2028
+    },
+    {
+      "title": "2026학년도 나사렛대학교 선행학습영향평가 자체평가 보고서(어디가·시도교육청 서버 게시 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 나사렛대학교 선행학습영향평가 자체평가 보고서(사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90/%EB%82%98%EC%82%AC%EB%A0%9B%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "교수신문 [나사렛대] 우리대학 이렇게 뽑아요(2027학년도)",
+      "url": "https://www.kyosu.net/news/articleView.html?idxno=209465",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "대학이 입학처 홈페이지에 공개한다는 모집단위별 사전공개 면접 문항(간호학과 등)과 2024학년도 이전 보고서의 면접 문항은 찾지 못함(보고서에는 공통 예시 3문항만 수록, 2025·2026 동일). 면접 1인 시간·1단계 배수의 2028학년도 확정치는 시행계획에서 확인 못함(2027 기준 표기). 공식 인재상 원문 미확인. 좌표는 대략값."
+}

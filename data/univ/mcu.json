@@ -1,0 +1,45 @@
+{
+  "name": "목포가톨릭대학교",
+  "short": "목포가톨릭대",
+  "campus": "본교(전남 목포)",
+  "region": "전남",
+  "city": "전남 목포시",
+  "address": "전남광주통합특별시 목포시 영산로 697 (석현동)",
+  "lat": 34.806,
+  "lng": 126.417,
+  "type": "사립",
+  "admission_url": "https://www.mcu.ac.kr/ipsi/",
+  "talent": {
+    "summary": "대학 슬로건: 생명존중과 인간사랑을 실천하는 인재양성의 요람.",
+    "keywords": [
+      "생명존중",
+      "인간사랑"
+    ],
+    "source": "https://www.mcu.ac.kr/ipsi/co/contentsView.php?pageID=ipsi0104000000"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학종·서류평가 전형 없음(수시는 학생부교과 일반학생 위주).",
+    "source": "https://www.mcu.ac.kr/ipsi/co/contentsView.php?pageID=ipsi0104000000",
+    "basis_year": 2027
+  },
+  "interviews": [],
+  "tips": [],
+  "changes_2028": "",
+  "sources": [
+    {
+      "title": "목포가톨릭대학교 2027수시모집안내(PDF, 이미지 형식)",
+      "url": "https://www.mcu.ac.kr/home/ipsi/down/ipsi2027_su_final.pdf",
+      "year": 2027
+    },
+    {
+      "title": "목포가톨릭대학교 2027 수시 전형일정",
+      "url": "https://www.mcu.ac.kr/ipsi/co/contentsView.php?pageID=ipsi0105000000",
+      "year": 2027
+    }
+  ],
+  "gaps": "2027 수시는 외부 요약 기준 학생부교과 일반학생(교과 90 + 비교과 10: 출석·봉사)이고 정시도 수능위주(면접·자소서 없음)라 면접 전형이 없는 것으로 보여 interviews를 빈 배열로 둠. 다만 공식 수시모집안내 PDF가 이미지 형식이라 직접 읽지 못해 원문으로 확인하지 못함(입학처 재확인 필요). 2028학년도 계획, 인재상 상세, 선행학습 영향평가 보고서 미확인. 면접 기출 없음.",
+  "id": "mcu",
+  "questions": [],
+  "checked": "2026-12-01"
+}

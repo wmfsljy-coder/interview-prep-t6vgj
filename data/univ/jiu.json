@@ -1,0 +1,47 @@
+{
+  "id": "jiu",
+  "name": "제주국제대학교",
+  "short": "제주국제대",
+  "campus": "본교(제주특별자치도 제주시 영평동)",
+  "region": "제주",
+  "city": "제주 제주시",
+  "address": "제주특별자치도 제주시 516로 2870",
+  "lat": 33.426,
+  "lng": 126.524,
+  "type": "사립",
+  "admission_url": "https://apply.jeju.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음. 수시는 학생부 교과 90% + 출석 10%, 정시(가군)는 수능 위주로 선발하여 서류평가 요소 없음.",
+    "source": "https://apply.jeju.ac.kr/files/guideline/75f32c2c-f766-4f6d-991c-514067dc7117.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [],
+  "questions": [],
+  "tips": [],
+  "changes_2028": "2028학년도 시행계획 PDF상 내국인 대상 수시(학생부교과: 교과 90%+출석 10%)·정시(가군, 수능 국·수·영 각 30%+탐구 10%) 전형에는 면접이 없음. 면접은 순수외국인(부모 모두 외국인) 특별전형(서류 50 + 면접 50)에만 있음.",
+  "sources": [
+    {
+      "title": "2028학년도 제주국제대학교 대학입학전형시행계획",
+      "url": "https://apply.jeju.ac.kr/admission/helper/resource.htm?act=view&seq=29720",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 제주국제대학교 신입생 수시 모집요강",
+      "url": "https://apply.jeju.ac.kr/files/guideline/75f32c2c-f766-4f6d-991c-514067dc7117.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2021학년도 제주국제대학교 대학별고사 선행학습 영향평가 결과 보고서",
+      "url": "https://www.jeju.ac.kr/admission/helper/notice.htm?act=download&no=1&seq=22274",
+      "year": 2021
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028학년도 내국인 대상 면접 전형 없음(수시 학생부교과 일괄 1,000점=교과 900+출석 100, 정시 수능 위주). 면접은 순수외국인 특별전형에만 있어 interviews는 빈 배열로 둠(해당 전형 문항 비공개). 2021학년도 보고서 기준 과거에는 수시·정시 17개 모집단위에서 인성면접(항목별 25점 × 4 = 100점: 인성과 태도, 지원동기, 학업계획, 학과 적합도)을 실시했으나 이후 폐지된 것으로 보이며 폐지 시점과 과거 면접 문항은 확인하지 못함. 공식 인재상 문구 미확인."
+}

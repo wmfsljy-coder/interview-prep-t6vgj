@@ -1,0 +1,535 @@
+{
+  "id": "semyung",
+  "name": "세명대학교",
+  "short": "세명대",
+  "campus": "제천 단일 캠퍼스",
+  "region": "충북",
+  "city": "충북 제천시",
+  "address": "충청북도 제천시 세명로 65",
+  "lat": 37.1593,
+  "lng": 128.1946,
+  "type": "사립",
+  "admission_url": "https://ipsi.semyung.ac.kr/",
+  "talent": {
+    "summary": "공식 인재상 문구는 확인하지 못함. 면접은 \"인성 및 태도\", \"지원동기\", \"전공적성\" 3개 영역을 평가.",
+    "keywords": [
+      "인성 및 태도",
+      "지원동기",
+      "전공적성"
+    ],
+    "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합(SMU의료인재전형)은 2022학년도부터 학교생활기록부 서류평가 100%, 면접 없음(2019학년도부터 자기소개서 폐지). 평가요소 세부는 공개 자료에서 확인하지 못함.",
+    "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+    "basis_year": 2026
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 면접우수자전형",
+      "kind": "교과",
+      "units": "일부 모집단위(미디어콘텐츠창작·경찰·법학·소방방재·경영·호텔경영·항공서비스·전기전자공학·간호·작업치료·임상병리·동물보건 등, 2026 기준)",
+      "stage": "일괄합산: 학생부 교과 53%(실질 50.5%) + 면접 47%(실질 49.5%)",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성 및 태도",
+          "weight": "120점",
+          "desc": "질문에 대한 수험생의 발표 태도, 올바른 가치관, 예절의식 등"
+        },
+        {
+          "name": "지원동기",
+          "weight": "120점",
+          "desc": "지원동기, 목표의식, 학업계획 등"
+        },
+        {
+          "name": "전공적성",
+          "weight": "230점",
+          "desc": "전공 관련 기초지식 습득정도 및 이해도 등"
+        }
+      ],
+      "notes": "학생부 기재 사항 확인이 아니라 지원동기·인성·전공 기초 질문 중심. 입학홈페이지에서 매년 면접문항 예시와 전년도 면접 기출문제를 사전 공개(예상문제 사전공개). 임상병리학과 등 일부는 교과(생명과학Ⅰ·Ⅱ) 연계 질문 출제(문항카드, 예상 소요 10분). 항공서비스학과는 2026 기준 별도 일정(2025.09.29~10.01).",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "basis_year": 2026
+    },
+    {
+      "track": "정시 일반(항공서비스학과 등)·특수교육대상자·성인학습자 면접",
+      "kind": "기타",
+      "units": "정시 나·다군 일부, 특수교육대상자(수능 80%+면접 20%), 성인학습자(면접 100%)",
+      "stage": "전형별 상이",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "특수교육대상자 및 성인학습자 전형은 \"인성 및 태도\", \"지원동기\", \"의사소통능력\", \"전공적성\" 위주의 간단한 인터뷰(2026 보고서).",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "basis_year": 2026
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "승무원에게 필요한 자질 하나와 본인이 그에 어떻게 부합하는지 말해주세요",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "경찰학과",
+      "type": "인성",
+      "q": "경찰학과에 지원하게 된 동기를 포함해서 자기소개 해주세요.",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "경영학과",
+      "type": "전공",
+      "q": "경영학의 다양한 분야(마케팅, 재무, 인사, 운영관리, 창업, 회계 등) 중에서 특히 관심 있는 분야는 무엇이며 그 이유를 자세히 설명해 주세요.",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "간호학과 진학을 준비하면서 가장 크게 영향을 준 사람이나 사건은 무엇인가요? 그 경험이 간호사라는 진로 선택에 어떻게 연결되었나요?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "미디어콘텐츠창작학과",
+      "type": "전공",
+      "q": "본인이 창작자가 되기 위해서는 어떤 노력이 필요하다고 생각하십니까?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "경찰학과",
+      "type": "상황",
+      "q": "범죄 예방과 범인 검거 중 더 중요한 것은 무엇이라고 생각하며 그 이유는 무엇인가요?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "저출산 추세의 지속과 평균수명의 연장으로 인한 인구고령화가 급속히 진행되고 있는데, 이러한 현상 속에서 간호사의 역할의 범위는 어디까지일까요? 그 이유는 무엇인가요?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "임상병리학과",
+      "type": "전공",
+      "q": "DNA 구조에 대하여 설명하세요.",
+      "context": "교과 연계 문항카드(생명과학Ⅱ, 예상 소요 10분). 추가로 DNA의 역할을 설명하면 가점.",
+      "follow": [],
+      "intent": "핵산의 기본 구조와 기능에 대한 이해도를 평가",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2026,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "임상병리학과",
+      "type": "전공",
+      "q": "감염성 질환을 일으키는 주요 병원체를 설명하세요.",
+      "context": "교과 연계 문항카드(생명과학Ⅰ). 감염성 질환의 정의를 추가로 설명하면 가점.",
+      "follow": [],
+      "intent": "병원체와 감염성 질병에 대한 이해도를 평가",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "src_title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2025,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "세명대학교 항공서비스학과에 입학한다면 꼭 해보고 싶은 일이 있다면 어떤것입니까?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000222256&fileSn=0",
+      "src_title": "2025학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2025,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "소방방재학과",
+      "type": "전공",
+      "q": "최근 소방관련 이슈사항이 많은데 한 가지만 말해보세요.",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000222256&fileSn=0",
+      "src_title": "2025학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2025,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호사로서 가져야 할 덕목 중에, 자신이 가지고 있다고 자부하는 덕목이 있다면 무엇일까요?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000222256&fileSn=0",
+      "src_title": "2025학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2025,
+      "track": "면접우수자전형(학생부교과)",
+      "unit": "동물보건학과",
+      "type": "인성",
+      "q": "동물보건학과를 지원하는데 영향을 준 사람이나 동물이 있습니까? 있다면 어떠한 영향이나 일이였나요?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000222256&fileSn=0",
+      "src_title": "2025학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2024,
+      "track": "면접전형(학생부교과)",
+      "unit": "경찰학과",
+      "type": "인성",
+      "q": "경찰이 되고 싶어서 경찰학과를 지원하게 되었다면, 경찰에 대해 관심을 갖게 된 이유와 경찰학과에서 키우고 싶은 역량은 무엇인가요?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000203874&fileSn=0",
+      "src_title": "2024학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2024,
+      "track": "면접전형(학생부교과)",
+      "unit": "호텔경영학과",
+      "type": "인성",
+      "q": "세명대학교 호텔경영학과에 입학하기 위해 남들은 안하는데 본인이 특별히 준비한게 있다면 어떤 것이 있나요?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000203874&fileSn=0",
+      "src_title": "2024학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2024,
+      "track": "면접전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신만의 스트레스 관리방법이 있나요?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000203874&fileSn=0",
+      "src_title": "2024학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2024,
+      "track": "면접전형(학생부교과)",
+      "unit": "전기전자공학과",
+      "type": "전공",
+      "q": "신재생에너지 중 가장 효과적인 발전원을 선택하고 그 이유를 설명하세요.",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000203874&fileSn=0",
+      "src_title": "2024학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2024,
+      "track": "면접전형(학생부교과)",
+      "unit": "임상병리학과",
+      "type": "전공",
+      "q": "백신은 외부의 침입자로부터 어떻게 우리 신체를 방어할까요?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000203874&fileSn=0",
+      "src_title": "2024학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2023,
+      "track": "면접전형(학생부교과)",
+      "unit": "법학과·사회복지",
+      "type": "전공",
+      "q": "고령화 속도가 빠른 우리 나라에서 발생할 수 있는 문제들은 어떤 것이 있을까요?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000127214&fileSn=0",
+      "src_title": "2023학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2023,
+      "track": "면접전형(학생부교과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "간호학도로서 자신의 장단점과 임하는 각오는?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000127214&fileSn=0",
+      "src_title": "2023학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2022,
+      "track": "면접/실기전형(학생부교과)",
+      "unit": "경찰학과",
+      "type": "인성",
+      "q": "경찰학과에 지원하게 된 계기가 된 경험이 있나요?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000112028&fileSn=0",
+      "src_title": "2022학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2022,
+      "track": "면접/실기전형(학생부교과)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "여러 사람들과 팀을 이루어 활동을 한 경험과 본인은 그 활동에서 어떠한 역할 했는지를 말해보세요.",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000112028&fileSn=0",
+      "src_title": "2022학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2022,
+      "track": "면접/실기전형(학생부교과)",
+      "unit": "임상병리학과",
+      "type": "전공",
+      "q": "코로나바이러스와 독감바이러스의 공통점은 무엇입니까?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000112028&fileSn=0",
+      "src_title": "2022학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2021,
+      "track": "면접/실기전형(학생부교과)",
+      "unit": "작업치료학과",
+      "type": "인성",
+      "q": "보건계열에는 다른 학과들도 많은데 작업치료학과를 지원한 이유는?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000099390&fileSn=0",
+      "src_title": "2021학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2021,
+      "track": "지역인재(학생부종합)전형",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "인공지능 시대에 환자를 돌보는 ‘로봇간호사’의 활약이 눈길을 끌고 있는데 이에 대한 본인의 생각을 말해보세요.",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000099390&fileSn=0",
+      "src_title": "2021학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합전형",
+      "unit": "공통",
+      "type": "인성",
+      "q": "싫어하는 사람은 어떤 사람입니까? 그 사람과 같이 기숙사에 살게 된다면 어떻게 대처할 것입니까?",
+      "context": "평가영역: 인성 및 태도",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000090783&fileSn=0",
+      "src_title": "2020학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합전형",
+      "unit": "사회복지학과",
+      "type": "상황",
+      "q": "자격이 안 되는 이용자가 막무가내로 사회복지서비스를 받겠다고 우길 경우 어떻게 대처하시겠습니까?",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000090783&fileSn=0",
+      "src_title": "2020학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2020,
+      "track": "지역인재전형",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "간호사는 동료간 관계가 매우 중요합니다. 인간관계 갈등을 해결해본 경험 한가지를 이야기해 보세요.",
+      "context": "평가영역: 전공적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000090783&fileSn=0",
+      "src_title": "2020학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합전형",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학생 때 가장 기억에 남는 봉사활동을 설명해 주세요.",
+      "context": "평가영역: 인성 및 태도",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000080960&fileSn=0",
+      "src_title": "2019학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합전형",
+      "unit": "한의예과",
+      "type": "인성",
+      "q": "의학 전공을 결심하게 된 계기와 그 중 한의학 전공을 선택하게 된 이유를 설명해 보세요.",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000080960&fileSn=0",
+      "src_title": "2019학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2018,
+      "track": "학생부종합전형",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "대학교 생활 중 팀 프로젝트를 하는데, 팀원 1명이 참여를 잘 안한다면, 본인은 어떻게 할 것인가요?",
+      "context": "평가영역: 인성 및 태도",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000072908&fileSn=0",
+      "src_title": "2018학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    },
+    {
+      "year": 2017,
+      "track": "세명미드필더십전형",
+      "unit": "작업치료학과",
+      "type": "상황",
+      "q": "만약 4인실, 또는 6인실 기숙사에서 거주할 때, 룸메이트와 잠자는 시간, 생활방식 등이 다르다면, 본인은 어떻게 할 것인가요?",
+      "context": "평가영역: 성실성",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000060116&fileSn=0",
+      "src_title": "2017학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접우수자전형은 입시 준비 부담을 줄이기 위해 예상 면접문항을 사전 공개하며(입학홈페이지), 출제 문항은 지원동기·인성 위주의 상식 수준으로 구성된다.",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0"
+    },
+    {
+      "text": "면접 평가는 인성 및 태도(120점), 지원동기(120점), 전공적성(230점)으로 구성되어 전공 관련 기초지식 이해도의 비중이 가장 크다.",
+      "source": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획(안, 2026.04.30 공고): 면접우수자전형 93명, 학생부 교과 53% + 면접 47% 유지, SMU의료인재전형 서류평가 100%(면접 없음), 수시 원서접수 2027.09.20~09.23. 어학특기자전형은 2027학년도부터 미운영. 학과 개편 등으로 변경 가능.",
+  "sources": [
+    {
+      "title": "세명대학교 2028학년도 대학입학전형 시행계획(안)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000238374&fileSn=0",
+      "year": 2028
+    },
+    {
+      "title": "2026학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000237152&fileSn=0",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000222256&fileSn=0",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000203874&fileSn=0",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000127214&fileSn=0",
+      "year": 2023
+    },
+    {
+      "title": "2022학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000112028&fileSn=0",
+      "year": 2022
+    },
+    {
+      "title": "2021학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000099390&fileSn=0",
+      "year": 2021
+    },
+    {
+      "title": "2020학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000090783&fileSn=0",
+      "year": 2020
+    },
+    {
+      "title": "2019학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000080960&fileSn=0",
+      "year": 2019
+    },
+    {
+      "title": "2018학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000072908&fileSn=0",
+      "year": 2018
+    },
+    {
+      "title": "2017학년도 세명대학교 선행학습 영향평가 결과보고서(면접문항 출제 예시 자료)",
+      "url": "https://www.semyung.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000060116&fileSn=0",
+      "year": 2017
+    },
+    {
+      "title": "세명대 입학홈페이지 공지사항",
+      "url": "https://ipsi.semyung.ac.kr/cop/bbs/BBSMSTR_000000000350/selectBoardList.do",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문장과 SMU의료인재(학종) 서류평가 요소는 확인하지 못함. 면접 시간은 문항카드의 \"예상 소요 시간 10분\"만 확인, 면접관 수·대기 시간 미확인. 2027학년도 면접 기출문제는 입학홈페이지 별도 게시판에 있을 수 있으나 열람하지 못함. 2017~2020 보고서의 학생부종합·세명미드필더십 등 과거 전형은 현재 폐지/개편됨. 어학특기자·실기우수자(면접 일부) 문항은 일반 학생에게 해당이 적어 제외."
+}

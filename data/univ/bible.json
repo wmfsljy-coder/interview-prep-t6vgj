@@ -1,0 +1,505 @@
+{
+  "id": "bible",
+  "name": "한국성서대학교",
+  "short": "한국성서대",
+  "campus": "본교(서울 노원구 상계동)",
+  "region": "서울",
+  "city": "서울 노원구",
+  "address": "서울특별시 노원구 동일로214길 32",
+  "lat": 37.6497,
+  "lng": 127.064,
+  "type": "사립",
+  "admission_url": "https://ipsi.bible.ac.kr/",
+  "talent": {
+    "summary": "교육목적 '밀알정신을 갖춘 복음전도자 양성'(비전 한반도 복음화). 3대 교육목표에 따라 '말씀에 거하는 성서인(성서적 세계관·변혁적 리더십)', '복음을 위한 전문인(통섭적 사고·실천적 전문성)', '화합과 관용의 사회인(공동체 통합·희생적 봉사)'을 인재상으로 제시.",
+    "keywords": [
+      "밀알정신",
+      "복음전도자",
+      "성서인",
+      "전문인",
+      "사회인",
+      "성서적 세계관",
+      "희생적 봉사"
+    ],
+    "source": "https://www.bible.ac.kr/ko/intro/ideology1"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음(수시 전 전형이 학생부교과 + 면접). 학생부는 교과성적을 정량 반영하므로 정성 서류평가 요소 해당 없음.",
+    "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 일반학생전형",
+      "kind": "교과",
+      "units": "성서·사회복지·영유아보육·AI융합학부(119명), 간호학과(27명, 수능최저 2개 영역 합 7등급 이내)",
+      "stage": "일괄합산: 학생부 70% + 면접 30%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "기본소양",
+          "weight": "",
+          "desc": "면접 태도 자세와 지원학과 관심 정도"
+        },
+        {
+          "name": "전공적합성",
+          "weight": "",
+          "desc": "지원학과 분야의 이해력과 표현력"
+        },
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "자아관·세계관·사회성·도덕성 등"
+        },
+        {
+          "name": "수학여건",
+          "weight": "",
+          "desc": "학업계획+발전가능성, 본교 인재상의 부합 정도"
+        }
+      ],
+      "notes": "일반 인성면접 + 블라인드면접(인적사항 언급 금지, 가번호 부착, 교복 착용 불가). 면접위원 2:지원자 1 또는 2:3(간호학과). 평가시간 10~15분 이내, 1인당 약 5~10분. A~F 6등급 평가, 교과 지식과 무관한 문항 2~3개 질의응답. 평가기준: 건학이념·인재상 부합 정도, 창의력·종합적 학습능력과 문제해결 능력, 지원 학과 관련 사회현상에 대한 논리적 비판 및 대안제시 능력(2027 요강).",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 목회자추천전형",
+      "kind": "교과",
+      "units": "전 모집단위(68명)",
+      "stage": "일괄합산: 학생부 60% + 면접 40%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "담임교역자추천서 제출. 면접 방식은 일반학생전형과 동일.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 고른기회·농어촌고교출신자·기초생활수급자및차상위·특수교육대상자전형",
+      "kind": "교과",
+      "units": "전 모집단위(특수교육대상자는 간호학과 제외)",
+      "stage": "일괄합산: 학생부 70% + 면접 30%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "면접 방식 동일.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "정시(다군) 일반학생",
+      "kind": "기타",
+      "units": "간호학과 수능위주, 성서학과 학생부위주 등",
+      "stage": "간호학과: 수능 70% + 면접 30% / 성서학과(학생부위주): 학생부 70% + 면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "정시도 인성면접 실시(정시 문항도 보고서에 수록).",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "지원자가 지금껏 살아오면서 삶에 가장 큰 영향을 준 책, 영화, 또는 예술 작품(미술, 음악)이 있다면 무엇이며, 어떤 교훈이나 생각을 얻었나요?",
+      "context": "인성 1(예상 소요 1~2분)",
+      "follow": [],
+      "intent": "가치관과 관심 분야, 작품에서 얻은 통찰을 삶의 태도와 어떻게 연결 짓는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "지원자가 속한 공동체의 목표 달성 과정에서 가장 중요하다고 생각하는 것은 무엇인가요?",
+      "context": "인성 2",
+      "follow": [],
+      "intent": "협업 능력, 공동체 의식, 조직 내 역할 인식",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신이 세운 원칙이나 신념을 지키기 위해 노력했던 경험이 있다면 이야기해 주세요.",
+      "context": "인성 3",
+      "follow": [],
+      "intent": "주체적 삶의 태도·도덕성·책임감, 말과 행동의 일관성",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신이 가진 능력이나 재능을 다른 사람을 위해 사용했던 경험이 있다면, 어떤 상황이었고 무엇을 느꼈나요?",
+      "context": "인성 4",
+      "follow": [],
+      "intent": "이타심, 공감 능력, 공동체 기여 의지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "예상치 못한 변화나 새로운 환경에 놓였을 때, 어떻게 적응하고 대처하는 편인가요?",
+      "context": "인성 5",
+      "follow": [],
+      "intent": "환경 적응력, 유연성, 문제 해결 능력",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "타인을 설득하거나 의견을 조율해야 했던 가장 어려웠던 순간은 언제였으며, 어떻게 해결했나요?",
+      "context": "인성 6",
+      "follow": [],
+      "intent": "의사소통 능력, 논리적 사고력, 갈등 관리 능력",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "스스로 부족하다고 느끼는 점을 개선하기 위해 꾸준히 노력하고 있는 것이 있다면 무엇인가요?",
+      "context": "인성 7",
+      "follow": [],
+      "intent": "자기 성찰 능력과 성장 가능성",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "10년 후, 스스로 어떤 모습으로 성장해 있기를 기대하며, 그 목표를 위해 무엇을 준비하고 있나요?",
+      "context": "인성 8",
+      "follow": [],
+      "intent": "목표 의식, 장기적 비전, 지원 분야에 대한 진정성",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "성서학과",
+      "type": "인성",
+      "q": "본인이 인생에서 가장 중요한 기독교적 가치나 신념이 있다면 무엇인지 그렇게 생각하는 이유와 함께 설명해주세요.",
+      "context": "기본소양 1",
+      "follow": [],
+      "intent": "지원자의 기독교적 가치관",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "성서학과",
+      "type": "전공",
+      "q": "성서학과를 지원한 동기와 이를 위해 이제까지 준비한 것들은 무엇이 있나요?",
+      "context": "전공적성 1",
+      "follow": [],
+      "intent": "성서학과 전공을 위한 준비 정도",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "성서학과",
+      "type": "전공",
+      "q": "성서학과를 지원했는데 성서(성경)는 본인에게 어떤 책인가요?",
+      "context": "전공적성 3",
+      "follow": [],
+      "intent": "성경관과 기독교적 가치관",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "사회복지학과",
+      "type": "인성",
+      "q": "사회복지 실천 현장에서 자신의 가치관과 다른 사람의 가치관이 충돌한다면 어떻게 대응하겠습니까?",
+      "context": "기본소양 3",
+      "follow": [],
+      "intent": "다른 가치관을 존중하고 갈등을 조정하는 태도",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "사회복지학과",
+      "type": "인성",
+      "q": "사회복지사는 타인의 고통에 공감해야 하지만 감정적으로 휘둘려서는 안 됩니다. 이 균형을 어떻게 유지할 수 있을까요?",
+      "context": "기본소양 4",
+      "follow": [],
+      "intent": "공감 능력과 감정조절 능력의 균형",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "사회복지 현장에서 컴퓨터나 인공지능 같은 기술을 쓰는 일이 많아지고 있습니다. 사람을 직접 돌보는 일과 기술을 활용하는 일의 균형을 어떻게 잡으면 좋을지 말해보세요.",
+      "context": "전공적합성 2",
+      "follow": [],
+      "intent": "기술 활용과 인간적 돌봄의 가치를 균형 있게 보는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "요즘 새롭게 관심을 받고 있는 사회적 약자는 어떤 사람들이라고 생각하나요? 그들을 위해 어떤 사회복지 지원이 필요하다고 생각하나요?",
+      "context": "전공적합성 3",
+      "follow": [],
+      "intent": "새로운 사회적 약자에 대한 이해와 사회복지적 관점",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "영유아보육학과",
+      "type": "인성",
+      "q": "지원자가 교사가 되면 영유아들에게 꼭 들려주고 싶은 동화가 있나요? 그 동화의 어떤 점 때문인가요?",
+      "context": "기본소양 2",
+      "follow": [],
+      "intent": "중요하게 여기는 가치와 교육적 의미 설명력",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "영유아보육학과",
+      "type": "전공",
+      "q": "유아기에 영어를 교육하는 것에 대해 찬성이나 반대 둘 중에 어떤 입장이에요? 그 이유는 무엇인가요?",
+      "context": "전공적합성 1",
+      "follow": [],
+      "intent": "사교육 과열 이슈를 유아 발달·교육 불평등 등 구조적 맥락과 연결해 설명하는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "영유아보육학과",
+      "type": "전공",
+      "q": "어떤 사람은 ‘매와 벌을 아끼면 아이를 망친다’고 말합니다. 지원자는 이 말에 동의하나요 반하나요? 이유는 무엇인가요?",
+      "context": "전공적합성 3",
+      "follow": [],
+      "intent": "인권 감수성, 아동관과 교육 철학",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "자신의 봉사나 돌봄 경험을 예시로 들고, 그 경험에서 무엇을 배웠는지 설명해 주세요.",
+      "context": "기본소양 1",
+      "follow": [],
+      "intent": "공감성·책임성·성찰 역량, 경험이 행동 변화로 이어졌는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "민감한 환자정보가 주변에 노출되는 상황을 목격했다면 어떻게 해야할까요?",
+      "context": "기본소양 4",
+      "follow": [],
+      "intent": "비밀보장 원칙을 실제 행동으로 옮길 수 있는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호사의 역할은 무엇이며, 의사나 간호조무사와는 어떤 차이가 있다고 생각하나요?",
+      "context": "전공적합성 1",
+      "follow": [],
+      "intent": "의료팀 내 간호사의 역할과 전문성 차이 이해",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "응급실에서 치료 중인 환자가 치료를 거부한다면 간호사로서 어떻게 대응해야 할까요?",
+      "context": "전공적합성 3",
+      "follow": [],
+      "intent": "윤리적 판단력, 자기결정권 존중과 생명 존중의 균형",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "AI융합학부",
+      "type": "전공",
+      "q": "학업이나 과제에서 AI를 활용해본 적이 있습니까? 있다면 어떤 문제를 해결하기 위해 사용하였나요?",
+      "context": "기본소양 1",
+      "follow": [],
+      "intent": "전공 관심도와 학업 지속 의지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "AI융합학부",
+      "type": "전공",
+      "q": "AI가 만들어내는 영상이나 이미지가 창작자에게 주는 영향은 좋은 영향일까요, 나쁜 영향일까요? 본인의 생각을 말해보세요",
+      "context": "전공적합성 1",
+      "follow": [],
+      "intent": "AI 기술 이해도와 가치관",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "AI융합학부",
+      "type": "전공",
+      "q": "많은 데이터를 학습시켜서 여러 정보를 제공하는 AI의 한계는 무엇인지 자신의 생각을 이야기해 보세요.",
+      "context": "전공적합성 3",
+      "follow": [],
+      "intent": "AI 이해도",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신이 평소에 가장 존경하는 인물은 누구이며, 그 이유에 대해서 말해보세요.",
+      "context": "인성 1",
+      "follow": [],
+      "intent": "의미 있는 타자를 통해 형성된 가치관과 삶의 목표",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 선택과 결정 과정에서 최우선 순위로 두는 것은 무엇인지요?",
+      "context": "인성 3",
+      "follow": [],
+      "intent": "의식수준과 학습에 임하는 태도",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신은 평소에 불편한 관계의 상대를 만나게 될 경우에 어떻게 의사소통을 하는지요?",
+      "context": "인성 6",
+      "follow": [],
+      "intent": "인간관계 문제 해결과 의사소통 방식",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "수시 학생부교과(전 전형 공통)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신이 타인으로부터 가장 많이 들었던 장점과 단점은 무엇이며, 그 이유는 무엇이라고 생각하는가?",
+      "context": "인성 7",
+      "follow": [],
+      "intent": "장점 향상과 보완점 개선에 대한 자기 인식",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 별도(학원)로 준비하지 않아도 되며 질문에 정직하게 답하면 된다고 안내. 면접 당일 수험표·신분증 지참, 면접시간 30분 전 입실. 결시하거나 일정 기준 미달이면 불합격.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=Y&fileId=00000000000000257440&fileSn=1&menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000191"
+    },
+    {
+      "text": "블라인드 면접이므로 성명·수험번호·출신고교·부모 신상 등을 말하거나 유추할 수 있는 정보를 제공하면 안 되며 교복 착용 불가.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=Y&fileId=00000000000000257440&fileSn=1&menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000191"
+    },
+    {
+      "text": "채점은 '질문 내용을 잘 이해하고 질문에 적합하게 답변했는지'를 A~F로 평가. 문항 해설은 단순 줄거리·감상 요약이 아니라 경험에서 얻은 깨달음이 성장과 생각 변화로 어떻게 이어졌는지 구체적으로 말하라고 설명.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    }
+  ],
+  "changes_2028": "2028 시행계획(대교협 제출본) 기준 수시는 일반학생(학생부70+면접30, 간호학과 수능최저 2개 영역 합 7등급), 목회자추천(60+40, 68명), 고른기회·정원외 3개 전형(70+30)으로 구성되며, 2027의 교과성적우수자전형(학생부80+면접20)은 2028 계획 표에 보이지 않음(원문 확인 필요).",
+  "sources": [
+    {
+      "title": "한국성서대학교 2028 대입전형계획(서울시교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 한국성서대학교 수시모집요강(어디가)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=Y&fileId=00000000000000257440&fileSn=1&menuId=PCUVTINF2000&searchSyr=2027&unvCd=0000191",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 한국성서대학교 선행학습 영향평가 보고서(서울시교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%84%B1%EC%84%9C%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "한국성서대학교 교육이념(인재상 및 핵심역량)",
+      "url": "https://www.bible.ac.kr/ko/intro/ideology1",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학생부종합전형이 없어 학생부 기반 질문은 없음. 보고서에는 2026 80개·2025 72개 문항카드가 있어 그중 29개만 골라 수록(정시 문항 제외). 평가영역별 배점은 미공개. 2028 계획의 교과성적우수자전형 존속 여부는 원문 표에서 확인되지 않아 추가 확인 필요. 2024 이전 보고서와 입학처 '기출문제' 게시판은 열람하지 않음."
+}

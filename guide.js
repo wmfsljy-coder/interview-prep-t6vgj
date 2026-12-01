@@ -98,6 +98,7 @@ window.GUIDE_HTML = `
 <tr><td><a href="https://jinhakai.pen.go.kr/information/interview?type=detail" target="_blank" rel="noopener noreferrer">부산교육청 진학 PEN AI · 면접후기분석자료</a></td><td>2023~2026학년도 대학별 면접 후기(상황, 질문, 답변)</td></tr>
 <tr><td><a href="https://use.go.kr/jinhak/user/bbs/BD_selectBbsList.do?q_bbsSn=1095" target="_blank" rel="noopener noreferrer">울산진로진학지원센터 대입 자료실</a></td><td>대입 면접후기 자료집, 부울경 대학 정보 안내서, 2028 시행계획(부울경)</td></tr>
 <tr><td><a href="https://jinhak.gne.go.kr/" target="_blank" rel="noopener noreferrer">경남대입정보센터 (경남교육청)</a></td><td>학생부 기반 면접 전략 자료집, 대입 자료실</td></tr>
+<tr><td><a href="https://cafe.naver.com/suhui" target="_blank" rel="noopener noreferrer">수만휘 카페 · 면접+논술 후기</a></td><td>수험생이 면접을 보고 기억으로 남긴 후기. 이 앱의 대학 정보에 \"수험생 면접 후기\"로 질문만 짧게 정리해 두었습니다(2024~2027학년도). <b>공식 자료가 아니므로</b> 표현이 실제와 다를 수 있고, 질문 경향을 보는 참고용으로만 쓰세요.</td></tr>
 <tr><td><a href="https://www.academyinfo.go.kr/" target="_blank" rel="noopener noreferrer">대학알리미</a></td><td>대학 기본 정보(위치, 규모, 취업률 등) 공식 공시</td></tr>
 </table>
 <p class="hint">학교 진학부에 선배들의 면접 후기가 있다면 가장 값진 자료입니다. 후기를 모아 ② 면접 문항 화면의 '학생 메모'나 대학별 기출과 함께 보면 좋습니다.</p>

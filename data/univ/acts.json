@@ -1,0 +1,364 @@
+{
+  "id": "acts",
+  "name": "아세아연합신학대학교",
+  "short": "아신대",
+  "campus": "본교(경기 양평군 옥천면)",
+  "region": "경기",
+  "city": "경기 양평군",
+  "address": "경기도 양평군 옥천면 경강로 1276",
+  "lat": 37.4811,
+  "lng": 127.5519,
+  "type": "사립",
+  "admission_url": "https://admission.acts.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음(수시·정시 모두 학생부교과 60 + 면접 40).",
+    "source": "https://www.acts.ac.kr/modules/board/bd_download.asp?idx=27342",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 일반학생·기독학생·성인학습자·기회균형(수시 및 정시 나군)",
+      "kind": "교과",
+      "units": "일반학생: 기독교교육과·미디어학과·기독교상담학과·사회복지선교학과 / 기독학생 특별전형: 신학과 등",
+      "stage": "학생부 교과 60%(600점) + 면접 40%(400점) 일괄합산, 수능 미반영",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": "면접위원 3~5명이 수험생 3명 내외를 대상으로 실시(조별)",
+      "eval": [
+        {
+          "name": "신앙생활",
+          "weight": "",
+          "desc": "교회생활·신앙생활·소명"
+        },
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "지원동기, 성격, 관계"
+        },
+        {
+          "name": "지적능력",
+          "weight": "",
+          "desc": "독서, 시사, 학습 준비"
+        }
+      ],
+      "notes": "교과 지식과 무관한 구술면접. 학교폭력 조치사항은 면접점수(400점 만점)에서 감점. 2027학년도 수시 면접일 2026.10.16(금) 10시, 지원학과·전형별 면접. 출신고교를 알 수 있는 복장(교복, 배지 등) 착용 금지. 재외국민·외국인 전형은 면접 100%.",
+      "source": "https://www.acts.ac.kr/modules/board/bd_download.asp?idx=27342",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학에 입학하면 제일 하고 싶은 것이 무엇입니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "신학과(다른학과)가 무엇을 배우는 학과라고 생각하십니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성 (신학과 지원자는 신학과, 타 학과 지원자는 해당 학과명으로 질문)",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "신학과(다른학과)를 졸업하고 어떤 길을 가길 원하십니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성 (신학과 지원자는 신학과, 타 학과 지원자는 해당 학과명으로 질문)",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "신학과(다른학과)를 지원하게 된 동기는 무엇입니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성 (신학과 지원자는 신학과, 타 학과 지원자는 해당 학과명으로 질문)",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "언제 가장 큰 성취감을 느꼈습니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "무슨 일을 할 때 가장 즐겁습니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "가장 큰 영향을 준 분, 혹은 가장 존경하는 사람은 누구입니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인을 어떤 색깔과 동물로 표현하시겠습니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인의 성격(MBTI)이 무엇입니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "친구와 갈등이 생겼을 때 해결할 수 있는 좋은 방법은 무엇이라고 생각합니까?",
+      "context": "면접 문항 예시 영역: 지원동기 및 인성",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "교회생활을 하면서 변화된 부분은 무엇입니까?",
+      "context": "면접 문항 예시 영역: 신앙과 생활",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "하나님과의 관계에서 가장 행복했던 기억은 무엇입니까?",
+      "context": "면접 문항 예시 영역: 신앙과 생활",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 소명에 대해서 생각해 본 적이 있습니까?",
+      "context": "면접 문항 예시 영역: 신앙과 생활",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "어떤 그리스도인이 되고 싶습니까?",
+      "context": "면접 문항 예시 영역: 신앙과 생활",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "신앙생활을 하는데 가장 중요한 것은 무엇이라고 생각합니까?",
+      "context": "면접 문항 예시 영역: 신앙과 생활",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "지난 한 주 하나님과 관계는 어떠하였습니까?",
+      "context": "면접 문항 예시 영역: 신앙과 생활",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "좋아하는 찬양(CCM)은 무엇입니까?",
+      "context": "면접 문항 예시 영역: 신앙과 생활",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "최근에 읽은 책 중 가장 기억에 남는 책과 그 이유를 설명해 주세요.",
+      "context": "면접 문항 예시 영역: 학습능력",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "최근의 시사 이슈 중 가장 심각하게 생각하는 문제는 무엇인가요?",
+      "context": "면접 문항 예시 영역: 학습능력",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "한국 사회를 위해 교회가 해야 할 일은 무엇이라고 생각합니까?",
+      "context": "면접 문항 예시 영역: 학습능력",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "전공",
+      "q": "내가 하고 싶은 일(직업)은 무엇이고 왜 그런 생각을 하는지 설명해주세요.",
+      "context": "면접 문항 예시 영역: 학습능력",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신이 근래 집중하고 몰두해서 했던 일이 무엇인지 설명해 주세요.",
+      "context": "면접 문항 예시 영역: 학습능력",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(일반학생·기독학생 등) 면접",
+      "unit": "공통",
+      "type": "전공",
+      "q": "선택한 전공을 공부하기 위해 본인 스스로 갖추었다고 생각하는 것이 무엇인가요?",
+      "context": "면접 문항 예시 영역: 학습능력",
+      "follow": [],
+      "intent": "신앙생활·인성·지적능력 확인(교과 지식과 무관)",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "src_title": "2027학년도 수시모집 면접고사 문항 예시(아신대 입학처 공지 이미지)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접 시 출신고교를 알 수 있는 복장(교복·배지 등)을 착용하지 않도록 안내함.",
+      "source": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1247&id=univ_admission&ca_no=&left=admi7"
+    },
+    {
+      "text": "입학처가 매년 면접 문항 예시를 공개하며, 면접은 신앙생활·인성·지적능력 확인이고 교과 지식과 관련 없음.",
+      "source": "https://www.acts.ac.kr/modules/board/bd_download.asp?idx=27007"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획에서도 수시·정시 나군 모두 학생부교과 60 + 면접 40 구조로 2027과 큰 변화 없음(공지 PDF 기준).",
+  "sources": [
+    {
+      "title": "2028학년도 아신대학교 대학입학 시행계획",
+      "url": "https://www.acts.ac.kr/modules/board/bd_download.asp?idx=27342",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 수시모집 면접고사 문항 예시(공지 이미지)",
+      "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=1246&id=univ_admission&ca_no=&left=admi7",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 아신대학교 선행학습 영향평가 결과보고서",
+      "url": "https://www.acts.ac.kr/modules/board/bd_download.asp?idx=27007",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상·서류평가 요소는 확인하지 않음(학종 없음). 문항은 2027학년도 예시 23개이며 2026학년도 보고서의 20개 예시는 같은 내용이라 별도 등재하지 않음. 2025학년도 이전 영향평가 문항은 확보하지 못함. 면접 시간은 공식 자료에 명시 없음."
+}

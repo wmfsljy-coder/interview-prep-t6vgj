@@ -1,0 +1,493 @@
+{
+  "id": "chungwoon",
+  "name": "청운대학교",
+  "short": "청운대",
+  "campus": "홍성캠퍼스(충남 홍성)",
+  "region": "충남",
+  "city": "충남 홍성군 홍성읍",
+  "address": "충청남도 홍성군 홍성읍 대학길 25",
+  "lat": 36.605,
+  "lng": 126.654,
+  "type": "사립",
+  "admission_url": "https://home.chungwoon.ac.kr/enter/",
+  "talent": {
+    "summary": "공식 인재상 문구는 확인하지 못함. 입학처 면접 평가항목은 태도 및 기초 예절, 성실성·공동체의식, 전공 관심도·직업관, 전공관련 경험·수행능력, 발전가능성·창의적 사고로 제시됨. 대학 홈페이지 소개에서는 AI·K-컬처·지역혁신을 축으로 한 교육혁신을 강조(총장 인터뷰).",
+    "keywords": [
+      "성실성",
+      "공동체의식",
+      "전공 관심도",
+      "발전가능성",
+      "창의적 사고"
+    ],
+    "source": "https://home.chungwoon.ac.kr/enter/contents.do?key=67"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "청운인재전형은 서류평가 없이 학생부 교과·출석 성적과 면접 점수를 합산하는 교과 면접 전형이어서 학종 서류평가 요소는 없음.",
+    "source": "https://home.chungwoon.ac.kr/enter/contents.do?key=67",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 청운인재전형(면접)",
+      "kind": "교과",
+      "units": "홍성: 공연기획경영·호텔조리베이커리경영·항공서비스경영·자율전공학부·스포츠과학과 (인천캠퍼스는 별도, 본 파일 제외)",
+      "stage": "일괄합산 800점: 교과 380 + 출석 20 + 면접 400 (실질반영비율 44%:12%:44%), 수능최저 없음",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "기초역량-기본소양",
+          "weight": "",
+          "desc": "태도 및 기초 예절"
+        },
+        {
+          "name": "기초역량-인성 및 가치관",
+          "weight": "",
+          "desc": "성실성, 공동체의식"
+        },
+        {
+          "name": "전공역량-전공적합성",
+          "weight": "",
+          "desc": "전공 관심도, 직업관"
+        },
+        {
+          "name": "전공역량-전공준비도",
+          "weight": "",
+          "desc": "전공관련 경험, 전공 수행능력"
+        },
+        {
+          "name": "전공역량-전공잠재력",
+          "weight": "",
+          "desc": "발전가능성, 창의적 사고"
+        }
+      ],
+      "notes": "2인 이상의 학과 교수 면접위원과 1인 이상의 외부(또는 내부) 면접위원에 의한 다대다(또는 다대일) 면접. 단정한 복장. 지원자 면접 미응시는 불합격. 면접일 2026.10.19(월)~23(금) 중 지정(2027학년도).",
+      "source": "https://home.chungwoon.ac.kr/enter/contents.do?key=67",
+      "basis_year": 2027
+    },
+    {
+      "track": "청운인재전형 항공서비스경영학과(및 농어촌학생 항공서비스경영학과)",
+      "kind": "교과",
+      "units": "항공서비스경영학과",
+      "stage": "교과 380 + 출석 20 + 면접 400 (일괄합산)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "인성과 적성",
+          "weight": "",
+          "desc": "긍정성, 인내심, 관계지향성, 직업관과 비전"
+        },
+        {
+          "name": "태도와 소양",
+          "weight": "",
+          "desc": "배려심, 공감력, 기초 예절, 교양과 상식"
+        },
+        {
+          "name": "외적 서비스 역량",
+          "weight": "",
+          "desc": "편안함, 세련됨, 균형성, 건강미"
+        },
+        {
+          "name": "내적 서비스 역량",
+          "weight": "",
+          "desc": "고객지향성, 문제해결능력, 상황응대능력, 서비스리더십"
+        },
+        {
+          "name": "언어 서비스 역량",
+          "weight": "",
+          "desc": "논리력, 이해력, 표현력, 음성과 발음"
+        }
+      ],
+      "notes": "복장·용모 규정(단정한 복장, 이마와 얼굴을 가리지 않는 머리, 기초화장만 가능). 2027학년도 영어 질문은 영어 기내방송문 읽기(카드 1장 추첨)로 진행(입학처 기출 공지).",
+      "source": "https://home.chungwoon.ac.kr/enter/contents.do?key=67",
+      "basis_year": 2027
+    },
+    {
+      "track": "평생학습자전형 1·2, 재직자특별전형(사회서비스대학)",
+      "kind": "기타",
+      "units": "사회서비스대학 야간 학과(만 30세 이상 등)",
+      "stage": "면접 400점(100%)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "일반영역",
+          "weight": "",
+          "desc": "기본소양, 인성 및 가치관"
+        },
+        {
+          "name": "전공영역",
+          "weight": "",
+          "desc": "전공적합성, 전공준비도, 전공잠재력"
+        }
+      ],
+      "notes": "고교 재학생 대상 전형이 아님(성인 대상)이므로 참고용.",
+      "source": "https://home.chungwoon.ac.kr/enter/contents.do?key=67",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "공연기획경영학과",
+      "type": "전공",
+      "q": "우리 학과에 지원하게 된 동기는 무엇인지",
+      "context": "기초역량-기본소양",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "공연기획경영학과",
+      "type": "인성",
+      "q": "현재까지 어떤 봉사활동을 하였으며, 봉사활동을 하면서 느낀점",
+      "context": "기초역량-기본소양(학생부 봉사활동 기반 질문)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "공연기획경영학과",
+      "type": "인성",
+      "q": "사람들은 모두 성공한 삶을 살고자 하는데, 인생에서의 성공이란?",
+      "context": "기초역량-인성 및 가치관",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "공연기획경영학과",
+      "type": "전공",
+      "q": "예술작품, 소비자, 예술가 중 무엇이 가장 중요한지",
+      "context": "전공역량-전공적합성",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "공연기획경영학과",
+      "type": "전공",
+      "q": "최근 문화산업의 현상에 대한 개인적인 생각",
+      "context": "전공역량-전공준비도",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "공연기획경영학과",
+      "type": "전공",
+      "q": "최근 관람한 공연 중에서 인상깊었던 공연 혹은 자신에게 영향을 준 공연은?",
+      "context": "전공역량-전공잠재력",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "호텔조리베이커리경영학과",
+      "type": "상황",
+      "q": "손님이 요리(서비스) 도중 음식에 문제가 있다고 한다면 어떻게 대응하실건가요?",
+      "context": "기초역량-기본소양",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "호텔조리베이커리경영학과",
+      "type": "인성",
+      "q": "고교시절 사회봉사 활동이나 동아리 활동을 한 경험이 있다면 말해보시오",
+      "context": "기초역량-인성 및 가치관",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "호텔조리베이커리경영학과",
+      "type": "전공",
+      "q": "요리를 전공으로 정하면서 직면했던 가장 큰 어려움은 무엇이고 그것을 어떻게 극복하였나요?",
+      "context": "전공역량-전공적합성",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "호텔조리베이커리경영학과",
+      "type": "전공",
+      "q": "AI시대 외식산업의 전망에 대한 자신의 견해를 말하고 그 근거를 대세요.",
+      "context": "전공역량-전공준비도",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "호텔조리베이커리경영학과",
+      "type": "전공",
+      "q": "본과를 졸업한 후에 어떤 직군에서 어떤 일을 하고 싶은가요?",
+      "context": "전공역량-전공잠재력",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "항공서비스경영학과",
+      "type": "전공",
+      "q": "서비스 직무 수행에 필요한 핵심 역량은 무엇이라고 생각하며, 그 이유는 무엇인가요?",
+      "context": "기초역량-인성과 적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "항공서비스경영학과",
+      "type": "인성",
+      "q": "본인이 스트레스를 받았던 경험과 이를 어떻게 해결했는지 구체적으로 설명해 주세요.",
+      "context": "기초역량-인성과 적성",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "항공서비스경영학과",
+      "type": "인성",
+      "q": "봉사활동 또는 타인을 도운 경험을 소개하고, 그 과정에서 배운점은 무엇인가요?",
+      "context": "기초역량-태도와 소양",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "항공서비스경영학과",
+      "type": "상황",
+      "q": "고객이 원하는 서비스를 제공하지 못하는 상황에서 어떻게 대응하시겠습니까?",
+      "context": "전공역량-내적 서비스 역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "항공서비스경영학과",
+      "type": "상황",
+      "q": "긴급 상황(예: 응급환자 발생)에서 승무원으로서 어떻게 행동해야 한다고 생각하나요?",
+      "context": "전공역량-내적 서비스 역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "항공서비스경영학과",
+      "type": "전공",
+      "q": "항공 승무원이 되었을 때 이루고 싶은 목표와 그 이유를 설명해 주세요.",
+      "context": "전공역량-언어 서비스 역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "스포츠과학과",
+      "type": "전공",
+      "q": "리더(주장)의 역할은 무엇이라 생각하는가?",
+      "context": "기초역량-기본소양(리더십)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "스포츠과학과",
+      "type": "상황",
+      "q": "어려운 팀원과의 갈등을 어떻게 해결하나요?(구체적인 사례를 들어 설명)",
+      "context": "기초역량-기본소양(자기극복의지)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "스포츠과학과",
+      "type": "인성",
+      "q": "과거에 참여했던 봉사활동 중 가장 기억에 남는 경험은 무엇이며 그 경험이 본인에게 어떠한 영향을 미쳤나요?",
+      "context": "기초역량-인성 및 가치관(봉사정신)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "청운인재전형(면접)",
+      "unit": "스포츠과학과",
+      "type": "전공",
+      "q": "스포츠 활동에서 실패한 경험이 있다면 그 경험에서 무엇을 배웠고, 이후 어떻게 개선했나요?",
+      "context": "전공역량-스포츠경기수행역량(도전정신)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "평생학습자전형·재직자특별전형(사회서비스대학)",
+      "unit": "사회서비스대학",
+      "type": "인성",
+      "q": "누군가 나에게 선입견을 가지고 부당한 대우를 한다면 어떻게 할 것인가?",
+      "context": "기초역량-인성 및 가치관",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "평생학습자전형·재직자특별전형(사회서비스대학)",
+      "unit": "사회서비스대학",
+      "type": "전공",
+      "q": "해당 학과에 지원한 이유와 향후 어떠한 목표를 가지고 있는가?",
+      "context": "전공역량-전공적합성",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "청운인재전형(면접)",
+      "unit": "호텔조리베이커리경영학과",
+      "type": "상황",
+      "q": "주위에서 조리사가 되는 것을 반대한다면 어떻게 하겠는가?",
+      "context": "기초역량-기본소양",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(사본)"
+    },
+    {
+      "year": 2025,
+      "track": "청운인재전형(면접)",
+      "unit": "호텔조리베이커리경영학과",
+      "type": "전공",
+      "q": "조리사가 갖추어야할 덕목에 대해 말하시오. 그 중 가장 중요한 덕목은?",
+      "context": "전공역량-전공적합성",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(사본)"
+    },
+    {
+      "year": 2025,
+      "track": "청운인재전형(면접)",
+      "unit": "호텔조리베이커리경영학과",
+      "type": "전공",
+      "q": "학과에 지원하겠다고 결정한 것은 언제부터이며 지원한 이유는?",
+      "context": "전공역량-전공적합성",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(사본)"
+    },
+    {
+      "year": 2025,
+      "track": "청운인재전형(면접)",
+      "unit": "공연기획경영학과",
+      "type": "전공",
+      "q": "공연기획자가 하는 일은?",
+      "context": "전공역량-전공적합성(2025 보고서 별첨, 2026과 다수 문항 동일)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 교과 지식과 무관한 학업능력, 기본소양, 인·적성, 이해력, 표현력, 리더십, 사회성, 성실성, 태도를 확인하는 단순한 질문이라고 대학이 밝힘.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "면접위원에게 객관화된 면접문항을 제시해 그 범위 내에서 질문하도록 교육한다고 보고서에 명시. 입학처는 2027학년도 대비 전년도 면접 기출 문항을 공지로 공개.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    }
+  ],
+  "changes_2028": "2028학년도 청운대 시행계획 원문은 확인하지 못함. 2027학년도 변경: 청운인재전형 모집학과에 자율전공학부 추가, 교과 380·출석 20·면접 400 구조 유지.",
+  "sources": [
+    {
+      "title": "청운대학교 입학처 청운인재전형(정원 내)",
+      "url": "https://home.chungwoon.ac.kr/enter/contents.do?key=67",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(어디가·시도교육청 서버 게시 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 청운대학교 선행학습 영향평가 자체평가보고서 별첨 면접문항(사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90/%EC%B2%AD%EC%9A%B4%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028학년도 시행계획 원문 미확인(2027 기준). 공식 인재상 원문 미확인. 면접 1인 시간·구체 배수 미확인. 입학처 공지 「2027학년도 면접고사 대비 2026학년도 예시 질문」은 보고서 별첨과 같은 내용으로 보여 별도 수록하지 않음. 2024학년도 이전 보고서 질문 미확인. 인천캠퍼스(별도 캠퍼스) 문항은 제외. 좌표는 대략값."
+}

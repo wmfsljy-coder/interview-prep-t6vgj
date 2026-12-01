@@ -1,0 +1,318 @@
+{
+  "id": "hanseo",
+  "name": "한서대학교",
+  "short": "한서대",
+  "campus": "서산캠퍼스(해미면)·태안캠퍼스",
+  "region": "충남",
+  "city": "충남 서산시",
+  "address": "충청남도 서산시 해미면 한서1로 46",
+  "lat": 36.7,
+  "lng": 126.547,
+  "type": "사립",
+  "admission_url": "https://helper.hanseo.ac.kr/",
+  "talent": {
+    "summary": "창의·신념·공헌을 건학이념으로 하며, 인재상은 인성·전문성·국제적 소양을 갖춘 'H형 인재상(Humanist/Specialist/Global Leader)'이다. 핵심역량은 RAINBOW 7가지(3대 핵심역량: 탐구·상생·진취).",
+    "keywords": [
+      "창의",
+      "신념",
+      "공헌",
+      "H형 인재",
+      "Humanist",
+      "Specialist",
+      "Global Leader"
+    ],
+    "source": "https://www.hanseo.ac.kr/sub/info.do?m=010203&page=010203&s=hs"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "한서인재전형은 학생부교과(60%) + 면접(40%) 구조이며 서류평가(학종) 요소는 없음. 면접이 학생부 비교과 기반 인성·발전가능성 평가의 핵심.",
+    "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34312&atch_no=1",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 한서인재전형(학생부+면접)",
+      "kind": "교과",
+      "units": "전 학과(항공관광학과는 모든 전형에서 별도 면접)",
+      "stage": "일괄합산: 학생부교과 60% + 면접 40% (항공관광학과는 52:48)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "발전가능성",
+          "weight": "",
+          "desc": "학생부 비교과를 활용한 지원동기·학업계획 등을 통한 발전가능성 평가"
+        },
+        {
+          "name": "자기주도성·논리적 표현",
+          "weight": "",
+          "desc": "자기주도성과 논리적 표현 능력 평가"
+        },
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "도덕성, 사회성에 대한 인성평가"
+        }
+      ],
+      "notes": "다대다 구술면접. 학생부 활용. 인성문항 예상문항 사전공개. 항공관광학과는 단정한 복장 규정(2026학년도 안내).",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34312&atch_no=1",
+      "basis_year": 2028
+    },
+    {
+      "track": "충남형 계약학과(조기취업형) 전형",
+      "kind": "교과",
+      "units": "전 학과(첨단항공학과, 항공서비스경영학과, 모빌리티융합디자인학과 등)",
+      "stage": "학생부교과 60% + 면접 40%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "다대다 구술면접. 참여 기업별 예상문항이 따로 공개됨(2027학년도).",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34312&atch_no=1",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기위주 일반전형(경호비서학과)",
+      "kind": "기타",
+      "units": "경호비서학과",
+      "stage": "학생부 20% + 실기 30% + 면접 50% (2028학년도 시행계획 표기)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "실기고사(10m 왕복달리기, 윗몸일으키기) 후 면접 이동. 다대다 구술면접.",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34312&atch_no=1",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "20대에 꼭 한번 해보고 싶은 일이 있다면 무엇인가?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "미래에 대한 직업 동향, 적정 등의 평가 / 합리적 근거에 대한 적정성 제시 능력 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34212&atch_no=1",
+      "src_title": "2026학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 7쪽)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "단체 생활에서 상호 의견 충돌이 일어날 경우 어떻게 해결하겠는가?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "책임감, 이타심",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34212&atch_no=1",
+      "src_title": "2026학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 7쪽)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인이 생각하는 훌륭한 리더의 조건은 무엇이라고 생각하는지, 가장 중요한 3가지만 말해보시오.",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "리더십에 대한 개념정의에 대한 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34212&atch_no=1",
+      "src_title": "2026학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 7쪽)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "여러 가지 직업 중 가장 높은 도덕성을 필요로 하는 직업은 무엇이라고 생각하는가? 그 이유는?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "직무에 대한 이해와 도덕성 이해",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34212&atch_no=1",
+      "src_title": "2026학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 7쪽)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학에 입학해서 제일 먼저 하고 싶은 일을 한 가지 말해보시오.",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "미래에 대한 직업 동향, 적정 등의 평가 / 합리적 근거에 대한 적정성 제시 능력 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34212&atch_no=1",
+      "src_title": "2026학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 7쪽)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학 신입생으로서 가져야 할 마음가짐은 어떠해야 한다고 생각하는가?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "성취지향성, 주도성, 사회성",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=29554&atch_no=1",
+      "src_title": "한서대학교 2025학년도 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "길을 가다가 전혀 모르는 사람이 오해를 해서 다짜고짜 본인에게 호통을 치고 대든다면, 어떻게 대응하겠는가? 구체적으로 말해보시오.",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "낯선 사람과의 갈등해결 방법 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=29554&atch_no=1",
+      "src_title": "한서대학교 2025학년도 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "앞으로 10년 후 자신의 모습이 어떤 모습이기를 바라는지(어떤 일을 하고, 어느 곳에서 누구와 살고 싶은지 등등) 구체적으로 설명해보시오.",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "삶의 목표의식에 대한 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=29554&atch_no=1",
+      "src_title": "한서대학교 2025학년도 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "하루 중 스마트폰(혹은 인터넷)을 사용하는 시간은 대략 어느 정도인가? 자신을 스마트폰 중독 상태라고 인식한 적이 있는가? 있다면, 자신의 행동변화를 시도한 적이 있는가?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "생활습관 인식 및 변화 가능성 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=29554&atch_no=1",
+      "src_title": "한서대학교 2025학년도 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 가장 큰 경쟁력은 무엇이라고 생각하는가?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "자기 확신 및 신념 표현 / 미래에 대한 자신감 표현",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=29554&atch_no=1",
+      "src_title": "한서대학교 2025학년도 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학 신입생으로서 가져야 할 마음가짐은 어떠해야 한다고 생각하는가?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "성취지향성, 주도성, 사회성",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=25896&atch_no=1",
+      "src_title": "2024학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "길을 가다가 전혀 모르는 사람이 오해를 해서 다짜고짜 본인에게 호통을 치고 대든다면, 어떻게 대응하겠는가? 구체적으로 말해보시오.",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "낯선 사람과의 갈등해결 방법 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=25896&atch_no=1",
+      "src_title": "2024학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "앞으로 10년 후 자신의 모습이 어떤 모습이기를 바라는지(어떤 일을 하고, 어느 곳에서 누구와 살고 싶은지 등등) 구체적으로 설명해보시오.",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "삶의 목표의식에 대한 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=25896&atch_no=1",
+      "src_title": "2024학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "하루 중 스마트폰(혹은 인터넷)을 사용하는 시간은 대략 어느 정도인가? 자신을 스마트폰 중독 상태라고 인식한 적이 있는가? 있다면, 자신의 행동변화를 시도한 적이 있는가?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "생활습관 인식 및 변화 가능성 평가",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=25896&atch_no=1",
+      "src_title": "2024학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 한서인재전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 가장 큰 경쟁력은 무엇이라고 생각하는가?",
+      "context": "인성문제출제위원회 출제, 예상문항으로 홈페이지에 사전 공개된 인성면접 문항",
+      "follow": [],
+      "intent": "자기 확신 및 신념 표현 / 미래에 대한 자신감 표현",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=25896&atch_no=1",
+      "src_title": "2024학년도 한서대학교 선행학습 영향평가 자체평가보고서(입학처 공지, 5쪽)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 학생부 비교과와 인성 중심이며 교과지식 문항은 없다. 인성면접 예상문항은 홈페이지에 공개해 공정성을 확보한다.",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34212&atch_no=1"
+    },
+    {
+      "text": "2027학년도 면접부터 대입 미반영 비교과 영역은 문항에서 제외하고 지원동기, 향후 학업계획, 전공적합성과 자질, 논리적 표현 능력, 인성 문제로 평가할 예정(보고서).",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34212&atch_no=1"
+    },
+    {
+      "text": "대학은 면접 안내에서 수험생에게 불필요한 면접 준비를 자제해 달라고 안내(2026학년도 면접 안내문).",
+      "source": "https://helper.hanseo.ac.kr/_prog/_board/?mode=V&no=31510&code=notice&site_dvs_cd=kr&menu_dvs_cd=0102&gubun01=susi"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획상 면접 대상 전형(한서인재, 항공관광학과 모든 전형, 충남형 계약학과, 경호비서학과)·면접 기준·방법(다대다 구술)은 이전과 동일하게 확인됨.",
+  "sources": [
+    {
+      "title": "한서대학교 2028학년도 대학입학전형시행계획",
+      "url": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34312&atch_no=1",
+      "year": 2028
+    },
+    {
+      "title": "2026학년도 대학별고사 선행학습 영향평가 자체평가보고서",
+      "url": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=34212&atch_no=1",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 대학별고사 선행학습 영향평가 결과보고서",
+      "url": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=29554&atch_no=1",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 선행학습 영향평가 결과보고서",
+      "url": "https://helper.hanseo.ac.kr/_prog/_board/common/download.php?code=notice&ntt_no=25896&atch_no=1",
+      "year": 2024
+    },
+    {
+      "title": "한서대 인재상(대학소개)",
+      "url": "https://www.hanseo.ac.kr/sub/info.do?m=010203&page=010203&s=hs",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2025·2024 보고서의 인성면접 문항 5개는 동일해 학년도별로 각각 표기. 2027학년도 면접고사 예상문항(학교생활영역·인성영역·충남형 계약학과) 원문 PDF는 입학처 공지 목록에서 찾지 못해 수록하지 못함. 면접 1인 시간·면접관 수·서류 평가 요소 미확인. 좌표는 대략값. 2023학년도 이전 보고서 미확인."
+}

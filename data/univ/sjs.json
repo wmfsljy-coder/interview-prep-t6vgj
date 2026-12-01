@@ -1,0 +1,47 @@
+{
+  "id": "sjs",
+  "name": "서울장신대학교",
+  "short": "서울장신대",
+  "campus": "본교(경기 광주시 오포읍)",
+  "region": "경기",
+  "city": "경기 광주시",
+  "address": "경기도 광주시 오포읍 왕림로 139",
+  "lat": 37.378,
+  "lng": 127.229,
+  "type": "사립",
+  "admission_url": "https://www.sjs.ac.kr/admission/main/index.php",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "",
+    "source": "",
+    "basis_year": 2027
+  },
+  "interviews": [],
+  "questions": [],
+  "tips": [],
+  "changes_2028": "",
+  "sources": [
+    {
+      "title": "2027학년도 서울장신대학교 수시모집 전형 일정·전형일 안내(공지 이미지)",
+      "url": "https://www.sjs.ac.kr/lms_bbs/dn.php?downloadname=%EC%88%98%EC%8B%9C%EC%A0%84%ED%98%95%EC%95%88%EB%82%B4.jpg&filename=20260928154324.jpg&bbs_idx=50506",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 서울장신대학교 선행학습 영향평가 자체평가 보고서(공고 게시글)",
+      "url": "https://www.sjs.ac.kr/admission/w_03ed/3000.php?bbsid=site3000&bbs_idx=48626&pagekind=c&gopage=/admission/w_03ed/3000.php",
+      "year": 2026
+    },
+    {
+      "title": "2028학년도 서울장신대학교 대학입학전형시행계획(hwp 공지)",
+      "url": "https://www.sjs.ac.kr/admission/w_03ed/3000.php?bbsid=site3000&bbs_idx=48916&pagekind=c&gopage=/admission/w_03ed/3000.php",
+      "year": 2028
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "국내 일반 지원자 대상 2028 면접 전형 없음으로 판단: 2027학년도 수시 전형일 안내에 교역자추천자(신학과)·일반전형(사회복지학과·상담심리학과·자율전공학부)·농어촌·특수교육대상 전형은 면접을 진행하지 않는다고 명시, 면접은 재외국민 신학과 1명과 실용음악과 실기고사만 있음. 2026학년도 선행학습 영향평가 보고서는 면접 문항 예시를 싣지 않음. 2028 시행계획은 hwp로만 게시되어 내용 미확인(2027 기준 판단)."
+}

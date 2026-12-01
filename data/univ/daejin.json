@@ -1,0 +1,490 @@
+{
+  "id": "daejin",
+  "name": "대진대학교",
+  "short": "대진대",
+  "campus": "본교(경기 포천시 선단동)",
+  "region": "경기",
+  "city": "경기 포천시",
+  "address": "경기도 포천시 호국로 1007",
+  "lat": 37.8763,
+  "lng": 127.1567,
+  "type": "사립",
+  "admission_url": "https://admission.daejin.ac.kr/",
+  "talent": {
+    "summary": "'성실·경건·신념의 정신으로 국가와 인류사회 발전에 공헌할 최고의 지성과 인격을 갖춘 창의적 인재 양성'을 교육목적으로, '상생하는 교양인, 창의적인 전문인, 도전하는 미래인'을 인재상으로 제시. 입학전형 슬로건은 '학생성공에 가치를 더하는 교육, 미래를 선도하는 창의융합인재 양성'.",
+    "keywords": [
+      "상생하는 교양인",
+      "창의적인 전문인",
+      "도전하는 미래인",
+      "성실·경건·신념",
+      "창의융합인재"
+    ],
+    "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20260605113828476_2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "40%",
+        "items": []
+      },
+      {
+        "name": "진로역량",
+        "weight": "30%",
+        "items": []
+      },
+      {
+        "name": "공동체역량",
+        "weight": "30%",
+        "items": []
+      }
+    ],
+    "note": "학생부종합(윈윈대진전형-서류형·면접형) 공통. 입학사정관이 학생부(교과/비교과)를 종합평가. 세부 평가항목(하위 요소)은 2028 주요사항에 없음.",
+    "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20260605113828476_2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(윈윈대진전형-면접형)",
+      "kind": "학종",
+      "units": "인문·사회계열, 자연·공학계열 300명",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "학업역량",
+          "weight": "30%",
+          "desc": ""
+        },
+        {
+          "name": "진로역량",
+          "weight": "30%",
+          "desc": ""
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": ""
+        }
+      ],
+      "notes": "2인 이상 면접위원, 개인별 10분 내외 블라인드 면접. 학교생활기록부 내용을 바탕으로 면접. 항목별 8단계(A~H) 평가. 교복·출신고 노출 금지, 개인정보 언급 시 경고·감점. 2028에 면접 비율 30%→40%, 서류형 신설.",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20260605113828476_2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(학생부우수자전형)",
+      "kind": "교과",
+      "units": "인문·사회계열, 자연·공학계열 226명",
+      "stage": "일괄: 교과 60% + 면접 30% + 출결 10%",
+      "format": "기타",
+      "time_min": 5,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "논리적 사고력 및 창의능력",
+          "weight": "50%",
+          "desc": "용어 의미 이해, 근거, 대안, 논리 타당성, 독창성 5개 준거"
+        },
+        {
+          "name": "전공적성 능력",
+          "weight": "35%",
+          "desc": "전공 이해도 + 동기·흥미(계획성·독립성·결정성·직업세계 이해·전공 태도)"
+        },
+        {
+          "name": "인성(태도 및 가치관 포함)",
+          "weight": "15%",
+          "desc": ""
+        }
+      ],
+      "notes": "블라인드 개별면접. 계열별 사전 공개 3문항 중 추첨 1문항(논리적 사고력) + 지원동기(전공적성). 항목별 8단계(A~H).",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20260605113828476_2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(종단추천자전형)",
+      "kind": "교과",
+      "units": "대순종학과 14명",
+      "stage": "일괄: 교과 60% + 면접 30% + 출결 10%",
+      "format": "기타",
+      "time_min": 5,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "논리적 사고력 및 창의능력",
+          "weight": "50%",
+          "desc": ""
+        },
+        {
+          "name": "전공적성 능력",
+          "weight": "35%",
+          "desc": ""
+        },
+        {
+          "name": "인성(태도 및 가치관 포함)",
+          "weight": "15%",
+          "desc": ""
+        }
+      ],
+      "notes": "학생부우수자전형과 같은 면접(사전 공개 문항). 대순진리회 수임선감 추천 필요.",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20260605113828476_2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "공통",
+      "type": "제시문",
+      "q": "자율주행차, 의료 AI 등 기술 발전으로 인해 알고리즘이 생사와 관련된 결정을 내리는 상황이 현실화되고 있습니다. 이러한 윤리적 판단을 인간이 아닌 AI에게 맡길 수 있는지에 대해 찬반 양 측의 입장을 고려하여 본인의 견해를 설명하시오.",
+      "context": "논리적 사고력 및 창의능력 문항(사전 공개 3문항 중 추첨 1문항). 인문사회·자연공학·자율전공 공통 1번",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "최근 '워라밸(Work-Life Balance)' 중시 문화가 확산되면서, 주 4일 근무제 도입을 지지하는 주장과 기업 경쟁력 약화 및 생산성 저하를 우려하는 반론이 공존하고 있습니다. 주 4일 근무제가 우리 사회에 미칠 영향을 긍정적·부정적 측면에서 분석하고, 본인의 견해를 설명하시오.",
+      "context": "인문사회계열(대순종학대학·인문사회대학) 2번, 자율전공학부 2번",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "최근 전쟁과 국제 갈등으로 인해 석유와 가스 가격이 크게 오르면서 전기요금과 물가도 함께 상승하고 있습니다. ... 이러한 문제를 해결하기 위해 정부가 가장 먼저 해야 할 일은 무엇이라고 생각하는지 본인의 견해를 설명하시오.",
+      "context": "인문사회계열 3번. 에너지 가격 상승이 국민 생활 부담과 기업 활동에 미치는 영향을 전제로 함",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "최근 태양광·풍력 등 신재생에너지 비중이 빠르게 증가하고 있지만, 전력의 안정적 공급에는 한계가 있다는 지적도 있습니다. 이러한 한계의 원인과 이를 극복하기 위한 기술적 해결방안을 설명해 보세요.",
+      "context": "자연공학계열(보건과학대학·AI공과대학) 2번, 자율전공학부 3번",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "현실 세계를 가상 공간에 똑같이 구현하는 '디지털 트윈(Digital Twin)' 기술이 도시, 공장, 의료 등 다양한 분야에 적용되고 있습니다. 디지털 트윈이 어떤 원리로 작동하며, 이 기술이 가져올 수 있는 사회적 변화 또는 한계를 설명해 보세요.",
+      "context": "자연공학계열 3번",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리학과에 지원한 동기가 무엇인가요?",
+      "context": "전공적성 능력 문항(전 계열 공통, 매년 동일)",
+      "follow": [],
+      "intent": "지원동기를 통해 학과 선호도·학과 이해도·장래 희망과 전공 적합성을 평가(2026 보고서 채점 방향)",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2027,
+      "track": "실기우수자(영화영상학과 심층면접)",
+      "unit": "영화영상학과",
+      "type": "전공",
+      "q": "최근 장항준 감독의 <왕과 사는 남자>가 1,600만 관객을 동원한 흥행요인은 무엇이라 생각합니까?",
+      "context": "실기고사 '연출 및 스태프' 심층면접. 공개 3문항 중 2문항 이상 질문",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2027,
+      "track": "실기우수자(영화영상학과 심층면접)",
+      "unit": "영화영상학과",
+      "type": "전공",
+      "q": "영화에서 '좋은 시나리오'란 무엇이라고 생각합니까?",
+      "context": "실기고사 심층면접",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2027,
+      "track": "실기우수자(영화영상학과 심층면접)",
+      "unit": "영화영상학과",
+      "type": "전공",
+      "q": "AI 기술의 발달이 가져올 영화 제작의 변화를 예측하고, 창작자가 끝까지 지켜내야 할 영화의 '본질적 가치'는 무엇이라고 생각합니까?",
+      "context": "실기고사 심층면접",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "src_title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "공통",
+      "type": "제시문",
+      "q": "AI와 로봇 같은 기술이 급속히 발달함에 따라 향후 일자리가 더욱 줄어들 것으로 예상되고 있습니다. 이런 변화에 따라 앞으로 학생이 준비해야 할 역량은 무엇이라고 생각하나요?",
+      "context": "인문사회·자연공학 공통 1번(1인 5분 이내, 문제당 약 2분 30초)",
+      "follow": [],
+      "intent": "기술 발전이 가져올 고용 환경 변화를 이해하고 미래사회 핵심 역량을 통찰하며 자기 주도적 진로 설계 능력을 갖추었는지 평가",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "환경 보호와 경제 성장 중 어떤 것이 우선되어야 하는지에 대해 본인의 견해를 설명하시오.",
+      "context": "기후위기 속에서 환경 보호를 경제 성장보다 우선해야 한다는 주장과 개발도상국에서는 경제 발전이 더 중요하다는 입장이 맞서는 상황",
+      "follow": [],
+      "intent": "환경과 성장 사이에서 균형감 있는 관점, 세계적 맥락의 지속가능성과 국가발전 전략 이해를 평가",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "이러한 상황에서 허위정보 규제가 표현의 자유보다 우선될 수 있는지에 대한 본인의 견해를 설명하시오.",
+      "context": "가짜 뉴스·딥페이크 확산으로 허위정보 강력 규제 주장과 검열·정치적 악용을 우려하는 반론이 존재",
+      "follow": [],
+      "intent": "정보 왜곡의 사회적 위협 이해, 표현의 자유와 공익 사이 균형의 논리적 구성, 사회적 신뢰 회복에 대한 책임의식 평가",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "탄소중립을 위해 일상생활 속에서 실천할 수 있는 방법을 제안해 보세요.",
+      "context": "기후 변화 대응을 위한 탄소중립 실현은 전 세계 과제이며 주변의 작은 실천도 큰 변화를 만들 수 있다는 전제",
+      "follow": [],
+      "intent": "환경 문제에 대한 창의적 접근 능력 평가",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "자율주행차 기술이 사회 전반에 가져올 변화를 긍정적인 영향과 부정적인 영향을 설명해주시고, 이에 대한 본인의 의견을 제시해주세요",
+      "context": "자율주행차 보급 확대 상황",
+      "follow": [],
+      "intent": "기술의 사회적 파급력에 대한 균형 있는 시각 평가",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "공통",
+      "type": "제시문",
+      "q": "이러한 기술의 급속한 발전과 더불어 이와 관련된 윤리적 문제가 발생하기도 합니다. 이때 발생하는 윤리 문제와 이를 해결할 수 있는 방안에 대해서 답변해 주세요.",
+      "context": "동물복제, 인공지능 기반 챗GPT 등 첨단기술의 발전(인문사회·자연공학 공통 1번)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "다양한 SNS의 발달이 사람들 간 소통의 질을 개선하고 있는지 아니면 악화시키고 있는지 사례를 들어 설명하고, 보완할 점이 있다면 어떤 것이 있을지에 대해서 말씀해 주세요.",
+      "context": "카·페·인(카카오톡·페이스북·인스타그램)으로 대표되는 SNS의 일상화",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "딥페이크 기술의 긍정적인 사용과 순기능에 대해 예를 들어 설명하고, 부작용을 줄일 수 있는 방안에 대해서도 말씀해 주세요.",
+      "context": "유튜브에서 딥페이크 영상이 재미 목적뿐 아니라 가짜뉴스·특정인 음해 등 부작용도 초래",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "자연·공학계열을 지원하는 학생으로서 지원하는 전공에서 가상세계 기술을 활용할 수 있는 방안과 그 효과에 대해 말씀해 주세요.",
+      "context": "가상세계 구현 기술개발이 활발한 상황",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "이러한 기술의 발전이 일상생활에 미치는 긍정적 영향과 부정적 영향에 대해 예를 들어 답변해 주세요.",
+      "context": "4차 산업혁명과 IOT(사물인터넷) 기술의 급속한 발전",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "공통",
+      "type": "제시문",
+      "q": "ChatGPT의 긍정적, 부정적 영향에 대해 답변해주세요.",
+      "context": "대화형 인공지능 ChatGPT라는 '초거대 AI'의 등장(공통 1번)",
+      "follow": [],
+      "intent": "현재 가장 이슈가 되는 과학기술에 대한 관심도와 기술 이해도 판단",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20240329092053442_2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf",
+      "src_title": "2024학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "촉법소년 적용연령을 하향 조정하자는 주장이 제기되고 있습니다. 이에 대한 본인의 견해를 논거를 들어 설명하십시오.",
+      "context": "만14세 미만 촉법소년 제도를 악용한 범죄 사례 보도",
+      "follow": [],
+      "intent": "사회적 쟁점의 정확한 파악, 논리적 전개 능력, 사회적 약자에 대한 배려의 시각",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20240329092053442_2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf",
+      "src_title": "2024학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "이러한 흐름에 대해 찬성과 반대의 입장이 사회적으로 팽팽하게 대립하고 있는데 이에 대한 의견을 말씀해 보십시오.",
+      "context": "노키즈 존에 이어 60세 이상 손님을 제한하는 노시니어 존도 생겨나는 흐름",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20240329092053442_2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf",
+      "src_title": "2024학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "탄소중립이란 무엇이며 탄소중립을 실천하기 위한 방안에 대해 답변해주시면 감사하겠습니다.",
+      "context": "2020년 '2050 탄소중립 선언' 및 '2050 탄소중립 비전' 선포",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20240329092053442_2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf",
+      "src_title": "2024학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부우수자·종단추천자)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "안전사고의 가장 큰 원인은 무엇이라고 생각하며 이를 방지하기 위한 예방대책에 대해 답변해주시면 감사하겠습니다.",
+      "context": "안산시 사업장에서 알루미늄 분진 집진기 점검·청소 중 폭발로 사상자 발생",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20240329092053442_2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf",
+      "src_title": "2024학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서"
+    }
+  ],
+  "tips": [
+    {
+      "text": "학생부교과 면접의 논리적 사고력 문항은 매년 6월 전후 입학처 공지와 수시모집요강에 계열별 3문항이 미리 공개되고, 면접장에서 추첨으로 1문항을 답한다(5분 내외).",
+      "source": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300"
+    },
+    {
+      "text": "논리적 사고력 및 창의능력 채점 준거: 용어의 의미를 알고 문맥에 맞게 사용하는가, 근거가 있는가, 대안이 있는가, 논리가 타당한가, 견해가 독창적인가(충족 개수로 A~H 판정).",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "전공적성(동기와 흥미) 채점 준거: 계획성, 독립성(스스로 선택), 결정성(확고한 의지), 전공과 직업 세계에 대한 이해성, 전공 태도(흥미와 학습 동기).",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "블라인드 면접: 교복·출신고를 알 수 있는 액세서리 착용 금지, 면접 중 성명·출신고교·가족관계·출신지역·사교육 요소 언급 시 1차 경고, 2차 감점 등 불이익.",
+      "source": "https://admission.daejin.ac.kr/file/download.do?sfn=20260605113828476_2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf"
+    },
+    {
+      "text": "학생부종합 면접은 별도 문항 없이 학생부 교과·비교과 내용 확인 면접으로 진행된다고 대학이 밝힘.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    }
+  ],
+  "changes_2028": "학생부종합 윈윈대진전형이 면접형(1단계 서류 100% 3배수 → 2단계 1단계 60% + 면접 40%, 면접 비율 30%→40%)과 서류형(서류 100%)으로 나뉨. 학생부교과(학생부우수자·종단추천자)는 교과 70%+면접 30% → 교과 60%+면접 30%+출결 10%, 교과 반영 과목 18→15개.",
+  "sources": [
+    {
+      "title": "2028학년도 대진대학교 대학입학전형 주요사항",
+      "url": "https://admission.daejin.ac.kr/file/download.do?sfn=20260605113828476_2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%a3%bc%ec%9a%94%ec%82%ac%ed%95%ad.pdf",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 대진대학교 수시모집요강",
+      "url": "https://admission.daejin.ac.kr/file/pdfDown.pdf?sfn=20260907111853095_(%EB%8C%80%EC%A7%84%EB%8C%80)2027+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95(20260907).pdf&ofn=(%EB%8C%80%EC%A7%84%EB%8C%80)2027+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95(20260907).pdf",
+      "year": 2027
+    },
+    {
+      "title": "'27 학생부교과전형 면접고사 및 영화영상학과 심층면접 문항 안내(대진대 입학처 공지, 2026.06.18)",
+      "url": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10300",
+      "year": 2027
+    },
+    {
+      "title": "'27 수시 학생부종합(윈윈대진전형) 1단계 합격자 유의사항 및 면접 안내",
+      "url": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10894",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서(서울시교육청 진학정보 서버 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90/%EB%8C%80%EC%A7%84%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 대진대학교 대학별고사 선행학습 영향평가 결과 보고서",
+      "url": "https://admission.daejin.ac.kr/file/download.do?sfn=20240329092053442_2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc+%eb%b3%b4%ea%b3%a0%ec%84%9c(%eb%8c%80%ec%a7%84%eb%8c%80%ed%95%99%ea%b5%90).pdf",
+      "year": 2024
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학생부종합(윈윈대진) 면접은 학생부 기반이라 보고서에 문항이 없고 학생부 기반 예시 문항도 공개 자료에서 찾지 못함. 학종 서류평가 하위 요소 미확인. 2023학년도 이전 보고서 미확인. 2025 보고서 원본은 HWP라 교육청 서버 PDF 사본을 사용."
+}

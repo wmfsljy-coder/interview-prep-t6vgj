@@ -1,0 +1,363 @@
+{
+ "id": "tu",
+ "name": "동명대학교",
+ "short": "동명대",
+ "campus": "부산캠퍼스(단일)",
+ "region": "부산",
+ "city": "부산 남구",
+ "address": "부산광역시 남구 신선로 428",
+ "lat": 35.1334,
+ "lng": 129.099,
+ "type": "사립",
+ "admission_url": "https://www.tu.ac.kr/iphak/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "면접 전형(일반고면접전형)은 서류평가 없이 학생부 교과성적 70% + 면접 30%(2028 시행계획(안)) 방식이라 학종식 서류평가 요소 없음.",
+  "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149432",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "일반고면접전형(2027학년도 명칭: 학생부교과 면접전형)",
+   "kind": "교과",
+   "units": "일반고 졸업(예정)자 대상, 간호학과 포함 전 모집단위(256명)",
+   "stage": "단계 심사 없이 지원자 전원 면접. 학생부 교과 70% + 면접 30%(2028 시행계획(안)). 2027학년도는 교과 80% + 면접 20%, 비대면 영상 녹화",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": 2,
+   "eval": [
+    {
+     "name": "인성 및 품성",
+     "weight": "",
+     "desc": "일반 상식 질의응답으로 가치관·예의·품성·사회성 평가"
+    },
+    {
+     "name": "의사소통능력",
+     "weight": "",
+     "desc": "특정 주제에 대한 의사표현력·논리성·어휘 구사력·사고력·설득력 평가"
+    }
+   ],
+   "notes": "2028 시행계획(안): 대면 고사, 평가위원 2인 1팀이 수험생 1~5명씩 면접, 간호학과만 수능최저(2027 기준 4개 영역 중 2개 등급 합 9 이내). 2027학년도는 비대면(공통문항 1+영역별 선정문항 1, 3분 이내 녹화 업로드, 면접문항 사전 공개, 간호학과는 당일 공개). 교과지식을 묻는 문항은 출제하지 않음. 스포츠우수자전형(면접 30%+실기 20%)은 2028 시행계획(안)에서 폐지로 표기.",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149432",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2026,
+   "track": "학생부교과 면접전형",
+   "unit": "공통",
+   "type": "인성",
+   "q": "○○학부(학과)를 지원하게 된 동기와 자기소개를 해주세요.",
+   "context": "필수 문항(인성 및 품성 영역)",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과 면접전형",
+   "unit": "공통",
+   "type": "인성",
+   "q": "고교 재학 중 학업 이외의 일에 도전한 경험이 있나요? 있다면 도전했던 이유와 노력한 과정을 이야기해 보세요.",
+   "context": "인성 및 품성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과 면접전형",
+   "unit": "공통",
+   "type": "상황",
+   "q": "현대사회에서 소셜 네트워크 서비스(SNS)의 역할과 부작용은 무엇이라 생각하나요?",
+   "context": "의사소통능력 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과 면접전형(간호학과)",
+   "unit": "간호",
+   "type": "인성",
+   "q": "간호학과를 지원하게 된 동기는 무엇입니까?",
+   "context": "필수 문항(인성 및 품성 영역)",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과 면접전형(간호학과)",
+   "unit": "간호",
+   "type": "인성",
+   "q": "감정적으로 힘든 상황일 때 어떻게 조절하는지 본인의 경험을 기반으로 이야기해 주세요.",
+   "context": "인성 및 품성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과 면접전형(간호학과)",
+   "unit": "간호",
+   "type": "인성",
+   "q": "최근 스스로 부족하다고 느낀 점은 무엇이며 어떻게 보완하려고 하나요?",
+   "context": "인성 및 품성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과 면접전형(간호학과)",
+   "unit": "간호",
+   "type": "상황",
+   "q": "양심과 규칙 사이에서 갈등했던 경험을 기반으로 본인이 어떤 기준으로 어떤 결정을 내렸는지 이야기해 주세요.",
+   "context": "의사소통능력 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "스포츠우수자전형",
+   "unit": "축구·스포츠산업",
+   "type": "인성",
+   "q": "본인 소개와 본인이 이 학과에 반드시 합격해야 하는 이유를 말씀해 주세요.",
+   "context": "인성 및 품성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "스포츠우수자전형",
+   "unit": "축구·스포츠산업",
+   "type": "인성",
+   "q": "본인의 강점과 약점 그리고 꾸준히 노력해서 성과를 낸 경험을 말씀해 주세요.",
+   "context": "인성 및 품성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "스포츠우수자전형",
+   "unit": "축구·스포츠산업",
+   "type": "전공",
+   "q": "본인이 졸업 후 전공 관련 진로 계획을 말씀해 주세요.",
+   "context": "의사소통능력 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "스포츠우수자전형",
+   "unit": "K-sports태권도",
+   "type": "인성",
+   "q": "태권도를 하면서 주변 사람에게 예의를 지킨 경험이 있다면 하나 말해보세요.",
+   "context": "인성 및 품성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=424284",
+   "src_title": "2026학년도(전년도) 수시모집 면접고사 기출문제(공지, 첨부 PDF)"
+  },
+  {
+   "year": 2026,
+   "track": "스포츠우수자전형",
+   "unit": "K-sports태권도",
+   "type": "인성",
+   "q": "친구나 동료와 의견이 달랐을 때 어떻게 해결했는지 예를 들어 말해보세요.",
+   "context": "인성 및 품성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "스포츠우수자전형",
+   "unit": "K-sports태권도",
+   "type": "상황",
+   "q": "만약 지도자가 잘못된 지시를 내렸을 때, 본인의 생각을 어떻게 표현하고 조율하겠습니까?",
+   "context": "의사소통능력 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "src_title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서"
+  },
+  {
+   "year": 2025,
+   "track": "스포츠우수자전형",
+   "unit": "K-sports태권도",
+   "type": "인성",
+   "q": "본인이 동명대 태권도학과에 반드시 합격해야 하는 이유를 말씀해 주세요.",
+   "context": "",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=136829",
+   "src_title": "2025학년도 수시모집 스포츠우수자전형 면접문제(공지 첨부 PDF)"
+  },
+  {
+   "year": 2025,
+   "track": "스포츠우수자전형",
+   "unit": "K-sports태권도",
+   "type": "인성",
+   "q": "지금까지 생활하면서 가장 즐거웠던 경험과 힘들었던 경험을 말씀해 주세요.",
+   "context": "",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=136829",
+   "src_title": "2025학년도 수시모집 스포츠우수자전형 면접문제(공지 첨부 PDF)"
+  },
+  {
+   "year": 2025,
+   "track": "스포츠우수자전형",
+   "unit": "K-sports태권도",
+   "type": "전공",
+   "q": "본인은 어떤 지도자가 되길 원하는지 말씀해 주세요.",
+   "context": "의사소통능력 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=136829",
+   "src_title": "2025학년도 수시모집 스포츠우수자전형 면접문제(공지 첨부 PDF)"
+  },
+  {
+   "year": 2025,
+   "track": "스포츠우수자전형",
+   "unit": "축구·레저승마",
+   "type": "인성",
+   "q": "본인의 강점과 약점 그리고 좌우명에 대해 말씀해 주세요.",
+   "context": "",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=136829",
+   "src_title": "2025학년도 수시모집 스포츠우수자전형 면접문제(공지 첨부 PDF)"
+  },
+  {
+   "year": 2024,
+   "track": "체육·군사인재전형",
+   "unit": "K-sports태권도·축구",
+   "type": "인성",
+   "q": "초·중·고 과정에서의 봉사활동 경험이 있으신가요? 경험이 있다면 들려주시기 바랍니다.",
+   "context": "인성 및 품성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=115699",
+   "src_title": "2024학년도 수시모집 체육군사인재전형 면접고사 문제(공지 첨부 PDF)"
+  },
+  {
+   "year": 2024,
+   "track": "체육·군사인재전형",
+   "unit": "K-sports태권도",
+   "type": "전공",
+   "q": "태권도인이 지녀야 할 중요한 덕목은 무엇이라고 생각하나요?",
+   "context": "의사소통능력 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=115699",
+   "src_title": "2024학년도 수시모집 체육군사인재전형 면접고사 문제(공지 첨부 PDF)"
+  },
+  {
+   "year": 2023,
+   "track": "체육·군사인재전형",
+   "unit": "군사",
+   "type": "상황",
+   "q": "단체생활 간 의견 차이로 갈등이 생겼을 때 어떤 식으로 해결하시겠습니까?",
+   "context": "표현력/인성 및 사회성 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=83709",
+   "src_title": "2023학년도 수시모집 군사학과 면접문항(공지 첨부 PDF)"
+  },
+  {
+   "year": 2023,
+   "track": "체육·군사인재전형",
+   "unit": "군사",
+   "type": "전공",
+   "q": "장교가 가져야 할 중요한 덕목은 무엇이라고 생각하는지 말씀해 주세요.",
+   "context": "지원동기/국가관 및 안보관 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=83709",
+   "src_title": "2023학년도 수시모집 군사학과 면접문항(공지 첨부 PDF)"
+  },
+  {
+   "year": 2023,
+   "track": "체육·군사인재전형",
+   "unit": "군사",
+   "type": "전공",
+   "q": "군사학과 학생으로서 어떠한 국가관과 안보관이 필요한지 말씀해 주세요.",
+   "context": "지원동기/국가관 및 안보관 영역",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=83709",
+   "src_title": "2023학년도 수시모집 군사학과 면접문항(공지 첨부 PDF)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "면접 문항은 교과지식이 아니라 인성·품성과 의사소통능력을 보는 일반 질문으로, 입학처가 매년 면접문항을 사전 공개하거나 전년도 기출을 공지한다(2027학년도 일반학과 문항은 사전 공개, 간호학과는 면접 당일 공개).",
+   "source": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=425520"
+  }
+ ],
+ "changes_2028": "2028 시행계획(안): 면접전형 명칭이 일반고면접전형으로 변경, 학생부 교과 70% + 면접 30%, 대면 면접(2인 1팀, 수험생 1~5명씩), 스포츠우수자전형 폐지로 표기.",
+ "sources": [
+  {
+   "title": "2026학년도 동명대학교 선행학습 영향평가 결과 보고서",
+   "url": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149427",
+   "year": 2026
+  },
+  {
+   "title": "2028학년도 대학입학전형 시행계획(안)",
+   "url": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=149432",
+   "year": 2028
+  },
+  {
+   "title": "2027학년도 수시모집 면접 문제 사전 공개(공지)",
+   "url": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=425520",
+   "year": 2027
+  },
+  {
+   "title": "2026학년도(전년도) 수시모집 면접고사 기출문제(공지)",
+   "url": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=424284",
+   "year": 2026
+  },
+  {
+   "title": "2025학년도(전년도) 수시모집 면접고사 기출문제(공지)",
+   "url": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=136829",
+   "year": 2025
+  },
+  {
+   "title": "2024학년도(전년도) 수시모집 면접고사 기출문제(공지)",
+   "url": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=115699",
+   "year": 2024
+  },
+  {
+   "title": "2023학년도(전년도) 수시모집 면접고사 기출문제(공지)",
+   "url": "https://www.tu.ac.kr/iphak/sub06_01.do?mode=view&articleNo=83709",
+   "year": 2023
+  }
+ ],
+ "checked": "2026-12-01",
+ "gaps": "공식 인재상 미확인. 일반학과 2023~2027학년도 면접문항 PDF는 스캔 이미지(글자가 이미지로 가려져 판독 불가)라 2026 보고서에 실린 예시만 수록(문항 수 적음). 2027 면접 상세 시간 등은 비대면 3분 녹화 외 확인 못 함. 2028은 시행계획(안) 기준이라 모집요강 확정 시 변경 가능."
+}

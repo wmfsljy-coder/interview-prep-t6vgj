@@ -1,0 +1,462 @@
+{
+  "id": "kwu",
+  "name": "광주여자대학교",
+  "short": "광주여대",
+  "campus": "광주 광산구 산정동 본교(단일 캠퍼스)",
+  "region": "광주",
+  "city": "광주 광산구",
+  "address": "광주광역시 광산구 광주여대길 40",
+  "lat": 35.1917,
+  "lng": 126.8177,
+  "type": "사립",
+  "admission_url": "https://ipsi.kwu.ac.kr/",
+  "talent": {
+    "summary": "학칙에 밝힌 인재상은 '지식과 지혜가 조화로운 여성 전문인'이며, 비전은 '세상을 아름답게 가꾸는 MAUM교육 선도 대학'이다. 교육목표는 전문지식을 활용한 실천능력, 미래지향적 창의력 및 종합적 사고력, 사회의 공동체 가치 실현 능력 함양이고, 핵심역량은 전문(의사소통·전문지식·자원정보활용)·창의(자기주도·종합적사고·문제해결)·나눔(공감·협동·공동체)이다.",
+    "keywords": [
+      "지식과 지혜가 조화로운 여성 전문인",
+      "MAUM교육",
+      "전문·창의·나눔",
+      "효·지·애 여성교육",
+      "화·진·선 미래교육"
+    ],
+    "source": "https://www.kwu.ac.kr/mod/page/view.do?MID=KWU_C01010301"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형이 없어 서류평가 요소 없음. 수시는 모두 학생부교과(교과 성적 280점 + 출결 35점 = 315점, 전학년 100%)이며, 일반학생전형Ⅰ만 면접(29.9%, 항공서비스·스포츠재활 39%)을 더함.",
+    "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252311&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2028",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "kind": "교과",
+      "units": "면접 실시 학과(2027 기준 항공서비스·미용과학·치위생·간호·물리치료·스포츠재활), 2028 모집인원 192명",
+      "stage": "일괄합산: 학생부 70.1% + 면접 29.9% (항공서비스학과·스포츠재활학과는 학생부 61% + 면접 39%)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성·가치관",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "학업능력·동기",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "목표의식·수학계획",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "의사소통력·사고력",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "전공분야 이해도",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "면접 135점 만점(최저 115점, 항공서비스·스포츠재활 105점). 면접위원 2인이 개별 또는 집단(다대다) 면접으로 평가해 평균. 학과별 예상 질문을 면접 전 입학처 홈페이지에 공개하고, 실제로는 영역별 1문항씩 총 3문항을 무작위 출제. 2027은 항공서비스·미용과학·치위생 대면, 간호·물리치료·스포츠재활 비대면(온라인). 수능최저 없음.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252311&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2028",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "광주여대 항공서비스학과를 지원한 동기는 무엇인가요?",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "항공서비스학과",
+      "type": "인성",
+      "q": "10년 후 본인의 모습에 대해 말씀해 주세요.",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "승무원에게 가장 중요한 덕목은 무엇이라고 생각하나요?",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "외국인에게 우리나라 음식을 추천한다면 무엇이 좋을까요?",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "미용과학과",
+      "type": "인성",
+      "q": "최근 칭찬을 받거나 인정을 받은 경험을 말해보세요.",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "미용과학과",
+      "type": "전공",
+      "q": "AI시대 미용인의 역할은 무엇이라 생각하십니까?",
+      "context": "사전 공개 예상 질문(목표의식·수학계획/의사소통력·사고력 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "미용과학과",
+      "type": "상황",
+      "q": "우리 대학과 미용학과가 본인에게 맞지 않는다면 어떻게 하시겠습니까?",
+      "context": "사전 공개 예상 질문(목표의식·수학계획/의사소통력·사고력 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "미용과학과",
+      "type": "전공",
+      "q": "새로운 미용 트렌드를 이해하기 위해서 미용전공을 어떻게 학습할지 그 방법을 말해보세요",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "스포츠재활학과",
+      "type": "인성",
+      "q": "본인에게 가장 소중한 가치관은 무엇이며, 그 이유는 무엇인가요?",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "스포츠재활학과",
+      "type": "상황",
+      "q": "협력하는 과정에서 갈등이 발생하면 어떻게 문제를 해결하시겠습니까?",
+      "context": "사전 공개 예상 질문(목표의식·수학계획/의사소통력·사고력 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "스포츠재활학과",
+      "type": "전공",
+      "q": "운동을 할 때 부상을 예방하기 위해 가장 기본적으로 지켜야 할 습관은 무엇이라고 생각하나요?",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "공동체 생활에서 가장 중요하다고 생각하는 덕목은 무엇인가요? 그 이유도 함께 말씀해 주세요.",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호사에게 필요하다고 생각하는 자질을 3개 이상 말해보세요.",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "모둠 활동에서 조원들과 불편한 상황이 발생했다면 어떻게 대처하실 건가요?",
+      "context": "사전 공개 예상 질문(목표의식·수학계획/의사소통력·사고력 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "현 디지털 발전과 관련하여 간호가 나아가야 할 방향은 무엇이라고 생각하세요.",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "최근 PA간호사를 합법화하는 간호법이 통과되었습니다. 아는 대로 말씀해 주세요.",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "물리치료학과",
+      "type": "전공",
+      "q": "물리치료사에게 필요하다고 생각하는 자질 3가지와 그 이유에 대해 말해주세요.",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "물리치료학과",
+      "type": "인성",
+      "q": "자신이 가지고 있는 최대 장점은 무엇이며, 이러한 장점이 물리치료사가 되는데 어떠한 영향을 줄 수 있을지에 대해 말해주세요.",
+      "context": "사전 공개 예상 질문(목표의식·수학계획/의사소통력·사고력 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "물리치료학과",
+      "type": "전공",
+      "q": "고령화 사회가 물리치료사 업무 및 역할에 미치는 영향에 대해 말해주세요.",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "치위생학과",
+      "type": "상황",
+      "q": "대학 생활 중 어려운 상황이나 문제에 직면했을 때, 어떻게 대처하실 계획인가요?",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "치위생학과",
+      "type": "인성",
+      "q": "우리 대학 치위생학과 홈페이지를 방문한 경험이 있다면, 가장 인상깊었던 부분과 이유를 말씀해 주세요.",
+      "context": "사전 공개 예상 질문(목표의식·수학계획/의사소통력·사고력 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "치위생학과",
+      "type": "전공",
+      "q": "환자에게 신뢰를 줄 수 있는 치과위생사의 자세나 태도에 대해 말씀해주세요",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "치위생학과",
+      "type": "전공",
+      "q": "구강병 예방과 관련하여 치과위생사의 주요 업무는 무엇이라고 생각하시나요?",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "src_title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "전공 교육을 통해 가장 배우고 싶은 것은 무엇인가요?",
+      "context": "사전 공개 예상 질문(목표의식·수학계획/의사소통력·사고력 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234519&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2026",
+      "src_title": "2025학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "최근 어떤 봉사활동을 했나요? 봉사활동을 하면서 느낀점은 무엇인가요?",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234519&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2026",
+      "src_title": "2025학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "최근 이슈가 되는 간호법에 대해 필요한 이유를 설명해 보세요.",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234519&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2026",
+      "src_title": "2025학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "스포츠학과",
+      "type": "인성",
+      "q": "본인이 생각하는 행복의 조건은 무엇인가요?",
+      "context": "사전 공개 예상 질문(인성·가치관/학업능력·동기 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234519&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2026",
+      "src_title": "2025학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "스포츠학과",
+      "type": "인성",
+      "q": "지금까지 삶에서 가장 힘들었던 시련과, 그 시련을 어떻게 극복하였는가요?",
+      "context": "사전 공개 예상 질문(목표의식·수학계획/의사소통력·사고력 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234519&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2026",
+      "src_title": "2025학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반학생전형Ⅰ)",
+      "unit": "스포츠학과",
+      "type": "전공",
+      "q": "스포츠인으로서 갖추어야 할 덕목은 무엇이고, 그 이유는 무엇인가요?",
+      "context": "사전 공개 예상 질문(전공분야 이해도 영역). 실제 면접은 영역별 1문항씩 총 3문항 무작위 출제",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234519&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2026",
+      "src_title": "2025학년도 광주여자대학교 선행학습 영향평가 결과보고서 부록(면접고사 질문예시)(어디가 게시 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 단순 인성면접으로 고교 교과 지식을 묻지 않으며, 학과별 면접 예상 질문과 면접 응시 가이드를 면접 전에 입학처 홈페이지(ipsi.kwu.ac.kr)에 공지한다. 공개된 예상 질문 중 영역별 1문항씩 3문항이 무작위로 출제되므로 공개 질문 전체를 준비하는 것이 좋다.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027"
+    },
+    {
+      "text": "면접 응시자는 수험표와 신분증을 반드시 지참해야 하며, 면접 결시자·불응자는 예비합격자에서 제외된다.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000247286&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027"
+    }
+  ],
+  "changes_2028": "스포츠재활학과도 항공서비스학과처럼 면접 39%(학생부 61%) 반영으로 변경. 일반학생전형Ⅰ 모집인원 177명(2027)→192명. 학교폭력 조치사항 감점 강화(8호 15점, 9호 20점 감점). 면접 영역 5개는 유지.",
+  "sources": [
+    {
+      "title": "2028학년도 광주여자대학교 대학입학전형시행계획(안)(어디가 게시 사본)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252311&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2028",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 광주여자대학교 수시 신입생 모집요강(어디가 게시 사본)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000247286&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 광주여자대학교 선행학습 영향평가 결과보고서(어디가 게시 사본)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249247&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2027",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 광주여자대학교 선행학습 영향평가 결과보고서(어디가 게시 사본)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234519&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000076&searchSyr=2026",
+      "year": 2025
+    },
+    {
+      "title": "광주여자대학교 교육목표·인재상",
+      "url": "https://www.kwu.ac.kr/mod/page/view.do?MID=KWU_C01010301",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공개 문항은 실제 출제 문항이 아니라 학과별 사전 공개 예상 질문(보고서 부록)이며, 2025 보고서에는 항공서비스·간호·물리치료·스포츠학과만 실려 있음(미용과학·치위생 2025 질문은 미수록). 2024학년도 이전 질문, 1인 면접 시간, 2028 면접 대면/비대면 방식은 확인하지 못함. 2028 일반학생전형Ⅰ 학과별 모집인원은 시행계획 표가 깨져 정확히 읽지 못함."
+}

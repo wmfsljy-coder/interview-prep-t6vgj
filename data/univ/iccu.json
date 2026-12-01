@@ -1,0 +1,402 @@
+{
+  "id": "iccu",
+  "name": "인천가톨릭대학교",
+  "short": "인천가톨릭대",
+  "campus": "송도국제캠퍼스(인천 연수구, 주 캠퍼스)·강화캠퍼스(신학과)",
+  "region": "인천",
+  "city": "인천 연수구",
+  "address": "인천광역시 연수구 송도문화로 119",
+  "lat": 37.3846,
+  "lng": 126.6571,
+  "type": "사립",
+  "admission_url": "https://admission.iccu.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "면접 전형은 모두 학생부교과 위주로, 학생부종합 서류평가는 없음.",
+    "source": "https://admission.iccu.ac.kr/sc_pdf/2028_plan.pdf",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 학교생활우수자 / ICCU 미래인재 (송도: 간호학과·문화콘텐츠학과·자유전공)",
+      "kind": "교과",
+      "units": "간호학과(학교생활우수자), 문화콘텐츠학과·자유전공(ICCU 미래인재)",
+      "stage": "1단계 학생부 교과 100(4배수) → 2단계 1단계 70 + 면접 30",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": "2~3명(수험생 2~5명 조별 면접)",
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "잠재적 가능성",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "전공 적합성·관심도",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "표현력·면접 태도",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "인성 면접 위주. 지원자 2~5명이 함께 들어가는 조별 면접으로 보이며(면접위원 2~3인·수험생 2~5인, 10분 내외) 교과 지식은 묻지 않고 학교생활·지원동기·경험·소질을 평가. 어학성적·해외연수 질문은 지양. 외부 심사위원 미포함.",
+      "source": "https://admission.iccu.ac.kr/sc_pdf/2028_plan.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 가톨릭지도자 추천·수도자·농어촌학생·기회균형 (송도 간호학과·문화콘텐츠학과)",
+      "kind": "교과",
+      "units": "간호학과, 문화콘텐츠학과",
+      "stage": "일괄합산 학생부 교과 60 + 면접 40",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": "2~3명",
+      "eval": [
+        {
+          "name": "인성·잠재적 가능성·전공 적합성·관심도·표현력·면접 태도",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "송도국제캠퍼스 인성 면접 위주(위와 동일 방식). 신학과 대건안드레아도 같은 반영비율.",
+      "source": "https://admission.iccu.ac.kr/sc_pdf/2028_plan.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 대건안드레아 (강화캠퍼스 신학과)",
+      "kind": "교과",
+      "units": "신학과(정원 12명)",
+      "stage": "일괄합산 학생부 교과 60 + 면접 40",
+      "format": "혼합",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": "4명 이상(구술면접) + 교리문답 별도",
+      "eval": [
+        {
+          "name": "교리문답",
+          "weight": "",
+          "desc": "가톨릭 교리상식, 교리논술, 성경 및 교리영어(출제도서: 간추린 가톨릭 교회교리서, 공관복음서 원문 번역)"
+        },
+        {
+          "name": "구술면접",
+          "weight": "",
+          "desc": "영성생활, 신앙생활, 고교생활, 본당 및 수도회 생활"
+        }
+      ],
+      "notes": "교리문답은 필답(선다형·논술 등) 후 구술면접(면접위원 4인 이상+수험생 1인, 10분 내외)으로 종합 평가. 사제 지망 전형이라 신앙·영성 평가 비중이 큼.",
+      "source": "https://admission.iccu.ac.kr/sc_pdf/2028_plan.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "ICCU 미래인재·가톨릭지도자 추천·기회균형(문화콘텐츠학과)",
+      "unit": "문화콘텐츠학과",
+      "type": "인성",
+      "q": "인천가톨릭대학교의 교육이념에 대해 설명해 주세요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "ICCU 미래인재·가톨릭지도자 추천·기회균형(문화콘텐츠학과)",
+      "unit": "문화콘텐츠학과",
+      "type": "전공",
+      "q": "우리 학과에 진학한 후 해보고 싶은 작업은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "ICCU 미래인재·가톨릭지도자 추천·기회균형(문화콘텐츠학과)",
+      "unit": "문화콘텐츠학과",
+      "type": "인성",
+      "q": "자신이 잘하는 것과 못하는 것에 대해 구체적인 사례를 들어 설명해 주세요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "ICCU 미래인재·가톨릭지도자 추천·기회균형(문화콘텐츠학과)",
+      "unit": "문화콘텐츠학과",
+      "type": "상황",
+      "q": "자신과 생각이 맞지 않는 사람들이 같은 그룹에 있을 때, 어떻게 문제를 해결하시나요?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학교생활우수자·가톨릭지도자 추천·농어촌·기회균형(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "인천가톨릭대학교의 교육이념과 본인의 지원동기를 연결해서 간단히 말씀해 보세요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학교생활우수자·가톨릭지도자 추천·농어촌·기회균형(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호학과를 오기 위해 준비한 것이 있나요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학교생활우수자·가톨릭지도자 추천·농어촌·기회균형(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호사가 갖추어야 할 소양은 무엇이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학교생활우수자·가톨릭지도자 추천·농어촌·기회균형(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "자신은 행복한 삶이 무엇이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "대건안드레아(신학과, 강화캠퍼스)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "하느님은 어떤 분이라고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "대건안드레아(신학과, 강화캠퍼스)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "친구와 오해를 풀기 위해 노력한 사례가 있나요? 소통에 대한 자신의 의견을 말해보세요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "대건안드레아(신학과, 강화캠퍼스)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "사제란? 또한 사제에게 가장 중요한 덕목은 무엇이라고 생각하십니까? 그리고 본인은 그 덕목을 갖추고 있다고 생각하십니까?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "ICCU 미래인재·가톨릭지도자 추천·기회균형(문화콘텐츠학과)",
+      "unit": "문화콘텐츠학과",
+      "type": "전공",
+      "q": "우리 학과에 진학한 후 해보고 싶은 작업은 무엇인가요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "ICCU 미래인재·가톨릭지도자 추천·기회균형(문화콘텐츠학과)",
+      "unit": "문화콘텐츠학과",
+      "type": "전공",
+      "q": "콘텐츠 창작을 위해 사용해본 장비나 소프트웨어는 어떤 것이 있나요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "ICCU 미래인재·가톨릭지도자 추천·기회균형(문화콘텐츠학과)",
+      "unit": "문화콘텐츠학과",
+      "type": "전공",
+      "q": "우리 학과를 졸업한 후 어떤 분야에서 일하고 싶고, 그 이유는 무엇인지 설명해 주세요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "ICCU 미래인재·가톨릭지도자 추천·기회균형(문화콘텐츠학과)",
+      "unit": "문화콘텐츠학과",
+      "type": "상황",
+      "q": "자신과 생각이 맞지 않는 사람이 같은 그룹에 있을 때, 어떻게 문제를 해결하시나요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학교생활우수자·가톨릭지도자 추천·농어촌·기회균형(간호학과)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호학과를 오기 위해 준비한 것이 있나요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학교생활우수자·가톨릭지도자 추천·농어촌·기회균형(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "교사나 주변 동료로부터 받은 피드백 중 가장 기억에 남는 것이 무엇이고, 그 피드백을 어떻게 활용했는지 말씀해보세요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학교생활우수자·가톨릭지도자 추천·농어촌·기회균형(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "입학 후 전공 관련 학습 외에 하고 싶은 활동이 있나요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학교생활우수자·가톨릭지도자 추천·농어촌·기회균형(간호학과)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "본인의 단점은 무엇이라고 생각하며 이를 극복할 방법을 말씀해보세요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "대건안드레아(신학과, 강화캠퍼스)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "스스로가 생각하는 자신의 장점과 단점은?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "대건안드레아(신학과, 강화캠퍼스)",
+      "unit": "신학과",
+      "type": "생기부기반",
+      "q": "학교생활, 동아리 등에서 본인이 주도적으로 참여했던 활동이 무엇인지 설명해 주세요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "대건안드레아(신학과, 강화캠퍼스)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "사제직을 지향함에 있어서 적성과 열정의 차이와 그것이 미래와 어떤 연관이 있을까요",
+      "context": "",
+      "follow": [],
+      "intent": "인성 면접(교과 지식과 무관, 학교생활 위주)",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 외부 스펙이 아닌 학교생활에서의 경험·활동·재능·관심사·노력을 평가하며, 국어·영어·수학·사회·과학 등 교과 지식을 묻는 질문은 지양한다고 면접위원 오리엔테이션에서 안내함.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "어학성적, 어학연수, 해외연수 등에 대한 질문은 하지 않도록 면접위원에게 안내함.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획상 면접은 송도 간호학과·문화콘텐츠학과·자유전공(단계별 2단계 면접 30%)과 신학과(교과 60+면접 40) 중심으로 2027과 동일 구조로 확인(2027 대비 상세 비교는 하지 않음).",
+  "sources": [
+    {
+      "title": "2028학년도 인천가톨릭대학교 대학입학전형 시행계획",
+      "url": "https://admission.iccu.ac.kr/sc_pdf/2028_plan.pdf",
+      "year": 2028
+    },
+    {
+      "title": "2026학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 인천가톨릭대학교 선행학습 영향평가 자체평가 보고서(서울진로진학정보센터 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%EC%B2%9C%EA%B0%80%ED%86%A8%EB%A6%AD%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문구와 학종 서류평가 요소는 확인하지 않음(학종 없음). 2024학년도 이전 영향평가 문항은 사본 서버에 없어 확보하지 못함(2025·2026만, 인성 면접이라 문항 공개는 학과별 대표 예시 수준). 2028 시행계획 PDF 텍스트에서 면접 인원 표기가 깨져 있어 조별 면접 인원은 '면접위원 2~3인, 수험생 2~5인'으로만 읽힘."
+}

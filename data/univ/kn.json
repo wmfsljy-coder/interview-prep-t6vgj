@@ -1,0 +1,262 @@
+{
+ "id": "kn",
+ "name": "국립한국농수산대학교",
+ "short": "한농대",
+ "campus": "본교(전주)",
+ "region": "전북",
+ "city": "전북 전주시",
+ "address": "전북특별자치도 전주시 덕진구 농생명로 1515",
+ "lat": 35.865,
+ "lng": 127.072,
+ "type": "국립",
+ "admission_url": "https://www.af.ac.kr/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "서류평가 없이 학생부 교과 + 출석(출결) 정량 반영. 수시 일반·특별전형 1단계: 내신 70% + 출석 30%(모집인원의 3배수), 2단계: 내신 40% + 출석 10% + 면접 50%.",
+  "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb298c0ad21019f179fa2251cb4",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "수시 일반전형(1차·2차), 농수산전형, 사회통합전형, 지역균형전형",
+   "kind": "교과",
+   "units": "전체 18개 전공(식량작물·특용작물·버섯·산림·조경·채소·원예환경시스템·과수·화훼·한우·낙농·양돈·가금·말산업반려동물·농수산푸드테크·농수산비즈니스·산업곤충·수산양식), 수시 모집 570명",
+   "stage": "1단계 내신 70% + 출석 30%(3배수) → 2단계 내신 40% + 출석 10% + 면접 50%. 2차 일반전형은 영농기반 가산점 5점·자격증 2점 추가(1단계 반영)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
+    {
+     "name": "영농·영어 역량",
+     "weight": "",
+     "desc": "지원동기, 입학 후 배우고 싶은 것, 졸업 후 영농·영어 계획"
+    },
+    {
+     "name": "공동체 역량",
+     "weight": "",
+     "desc": "타인 배려, 갈등 해결 경험, 장단점·단점 극복 노력"
+    },
+    {
+     "name": "의사소통 역량 및 면접태도",
+     "weight": "",
+     "desc": "피면접자의 답변과 태도를 통해 간접 평가"
+    }
+   ],
+   "notes": "2028 시행계획: 수시 1차 면접 2027.11.10, 수시 2차 면접 2027.12.10, 면접 불참자는 불합격, 수능·수능최저 없음, 실기 미실시. 면접 문항은 입학팀이 제공하는 예시 문항 중심의 개인 경험·의견 질문이며 교과 지식 질문은 없음. 2023학년도 보고서에는 면접 당일 사전질문지 답변과 학생부·자기소개서 기재사항을 확인하는 방식으로 소개됨. 면접 평가위원 사전 교육에서 전공 전문지식 질문 금지.",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb298c0ad21019f179fa2251cb4",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2026,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "우리 대학에 지원한 동기(배경)에 대해 말해 보세요.",
+   "context": "영농·영어 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb398c0bcec019d416054ba7941",
+   "src_title": "2026학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "졸업 후 본인의 영농·영어 계획에 대해 말해 보세요.",
+   "context": "영농·영어 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb398c0bcec019d416054ba7941",
+   "src_title": "2026학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "타인 배려를 위해 평소 본인이 하는 행동에 대해 말해 보세요.",
+   "context": "공동체 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb398c0bcec019d416054ba7941",
+   "src_title": "2026학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "본인의 장단점과 단점 극복을 위한 노력에 대해 말해 보세요.",
+   "context": "공동체 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb398c0bcec019d416054ba7941",
+   "src_title": "2026학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2025,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "우리 대학에 지원한 동기(배경)에 대해 말해 보세요.",
+   "context": "영농·영어 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=2723f4db85b342f5b8293fb9e2dd2533",
+   "src_title": "2025학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2025,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "입학 후 가장 배우고 싶은 것과 이유를 말해 보세요.",
+   "context": "영농·영어 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=2723f4db85b342f5b8293fb9e2dd2533",
+   "src_title": "2025학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2025,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "타인과 갈등을 겪고 해결한 경험에 대해 말해 보세요.",
+   "context": "공동체 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=2723f4db85b342f5b8293fb9e2dd2533",
+   "src_title": "2025학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2025,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "본인의 장단점과 단점 극복을 위한 노력에 대해 말해 보세요.",
+   "context": "공동체 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=2723f4db85b342f5b8293fb9e2dd2533",
+   "src_title": "2025학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "우리 대학에 지원한 동기(배경)에 대해 말해 보세요.",
+   "context": "영농·영어 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=25f81c9e883440ec896f8a5e4343cf79",
+   "src_title": "2024학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "입학 후 가장 배우고 싶은 것과 이유를 말해 보세요.",
+   "context": "영농·영어 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=25f81c9e883440ec896f8a5e4343cf79",
+   "src_title": "2024학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "본인이 부지런하거나 성실하다고 생각하는 면이 있는지 말해 보세요.",
+   "context": "영농·영어 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=25f81c9e883440ec896f8a5e4343cf79",
+   "src_title": "2024학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "타인과 갈등을 겪고 해결한 경험에 대해 말해 보세요.",
+   "context": "공동체 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=25f81c9e883440ec896f8a5e4343cf79",
+   "src_title": "2024학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "인간관계에서 가장 중요하다고 생각하는 것은 무엇인지 말해 보세요.",
+   "context": "공동체 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=25f81c9e883440ec896f8a5e4343cf79",
+   "src_title": "2024학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "수시 일반·특별전형(면접 단계)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "본인의 장단점과 단점 극복을 위한 노력에 대해 말해 보세요.",
+   "context": "공동체 역량 영역 예시",
+   "follow": [],
+   "intent": "교과지식과 무관하게 개인의 경험·의견으로 영농·영어 역량, 공동체 역량, 의사소통 역량과 면접태도를 확인",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=25f81c9e883440ec896f8a5e4343cf79",
+   "src_title": "2024학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서"
+  }
+ ],
+ "tips": [
+  {
+   "text": "면접은 교과 지식이 아니라 지원동기, 영농·영어 계획, 공동체 경험, 장단점 등 개인의 경험과 의견을 묻는 문항으로만 진행되며, 의사소통 역량과 면접태도는 답변과 태도로 간접 평가한다.",
+   "source": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb398c0bcec019d416054ba7941"
+  }
+ ],
+ "changes_2028": "2028 시행계획(2026.6)에서 수시 1차·2차 면접 전형 유지(1단계 내신 70%+출석 30%, 2단계 면접 50%). 면접 일정은 2027.11.10(1차)·12.10(2차).",
+ "sources": [
+  {
+   "title": "2026학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서",
+   "url": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb398c0bcec019d416054ba7941",
+   "year": 2026
+  },
+  {
+   "title": "2025학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서",
+   "url": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=2723f4db85b342f5b8293fb9e2dd2533",
+   "year": 2025
+  },
+  {
+   "title": "2024학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서",
+   "url": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=25f81c9e883440ec896f8a5e4343cf79",
+   "year": 2024
+  },
+  {
+   "title": "2023학년도 한국농수산대학교 대학별고사 선행학습 영향평가 자체평가 보고서",
+   "url": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=55a99f3d0bfc47dfa3b2e990b862f5ca",
+   "year": 2023
+  },
+  {
+   "title": "2028학년도 한국농수산대학교 입학전형 시행계획(전문대학 입학전형)",
+   "url": "https://www.af.ac.kr/board/post/view.do?boardUid=ff80808193e265060193e2a63cbf0034&codeUids=&menuUid=ff80808193e179bd0193e1cd1a42004d&postUid=8a148fb298c0ad21019f179fa2251cb4",
+   "year": 2028
+  }
+ ],
+ "checked": "2026-12-01",
+ "gaps": "한국농수산대학교는 3년제 전문대학(학제 3년)으로 시행계획도 전문대학 입학전형으로 공표됨(4년제 대학 아님). 공식 인재상 미확인. 보고서에 실린 면접 예시 문항(연도별 4~6개)만 공개되어 총 14개이며 문장형 기출 전문은 공개되지 않음. 1인 면접 시간·면접위원 수는 2028 시행계획에 없어 미확인. 위도·경도는 대략값."
+}

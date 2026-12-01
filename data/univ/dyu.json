@@ -1,0 +1,47 @@
+{
+  "id": "dyu",
+  "name": "동양대학교",
+  "short": "동양대",
+  "campus": "영주캠퍼스(본교, 경북 영주시 풍기읍). 동두천캠퍼스(경기)는 제외",
+  "region": "경북",
+  "city": "경북 영주시",
+  "address": "경상북도 영주시 풍기읍 동양대로 145",
+  "lat": 36.875,
+  "lng": 128.527,
+  "type": "사립",
+  "admission_url": "https://ipsi.dyu.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "",
+    "source": "",
+    "basis_year": 2028
+  },
+  "interviews": [],
+  "questions": [],
+  "tips": [],
+  "changes_2028": "2027·2028학년도 수시 면접전형(학생부 60% + 면접 40%)은 동두천캠퍼스 모집단위(게임학부·e스포츠학과·디자인학부·생활체육학과·영상미디어학과 등)에만 있고, 영주캠퍼스 모집단위에는 면접전형이 없음.",
+  "sources": [
+    {
+      "title": "2028학년도 대학입학전형 시행계획 주요사항(수시모집 인원표, 캠퍼스별)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8F%99%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(%EB%B6%81%EC%84%9C%EC%9A%B8)/%EB%8F%99%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(%EB%B6%81%EC%84%9C%EC%9A%B8)_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 신입학 수시모집요강(면접전형 모집단위: 동두천)",
+      "url": "https://ipsi.dyu.ac.kr/wp-content/uploads/2026/06/2027%ED%95%99%EB%85%84%EB%8F%84-%EB%8F%99%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90-%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91-%EC%9A%94%EA%B0%95.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 동양대학교 선행학습 영향평가 자체평가보고서",
+      "url": "https://ipsi.dyu.ac.kr/wp-content/uploads/2026/03/%EB%8F%99%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%EC%9E%85%EC%A0%84%ED%98%95%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80-%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%EB%B3%B4%EA%B3%A0%EC%84%9C-2.pdf",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "영주캠퍼스(본교)는 2027·2028학년도 수시에 면접전형이 없어(면접전형 73명은 모두 동두천캠퍼스 모집단위) 면접 자료를 수집하지 않음. 2026학년도 보고서의 면접문항 중 영주캠퍼스 학과는 철도운전제어학과 1개뿐이고 현재 면접전형 대상이 아님. 동두천캠퍼스는 별도 캠퍼스라 제외."
+}

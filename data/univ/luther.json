@@ -1,0 +1,257 @@
+{
+  "id": "luther",
+  "name": "루터대학교",
+  "short": "루터대",
+  "campus": "본교(경기 용인시 기흥구 상갈동)",
+  "region": "경기",
+  "city": "경기 용인시 기흥구",
+  "address": "경기도 용인시 기흥구 금화로82번길 20",
+  "lat": 37.2636,
+  "lng": 127.108,
+  "type": "사립",
+  "admission_url": "http://ltu-admission.ac.kr/",
+  "talent": {
+    "summary": "공식 인재상 원문은 확인하지 못함. 면접 평가에서 섬김/나눔·공동체 의식(공동체역량 40%)을 가장 크게 반영하며, 2026 보고서는 면접에서 지원 동기와 \"본 대학 설립정신에 대한 생각\"을 평가한다고 밝힘.",
+    "keywords": [
+      "섬김",
+      "나눔",
+      "디아코니아",
+      "공동체 의식"
+    ],
+    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합(섬김인재·고른기회) 1단계 서류(학생부) 100%(5배수). 서류평가 세부 요소는 확인하지 못함.",
+    "source": "http://ltu-admission.ac.kr/sub01.php",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 일반전형·지역균형전형(정원외 농어촌학생·장애인등 대상자 포함)",
+      "kind": "교과",
+      "units": "휴먼케어디자인학부(단일 모집, 2학년 때 신학·상담심리·사회복지·언어치료·자율설계 전공 선택)",
+      "stage": "일괄: 학생부교과 60% + 면접 40%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "학업역량",
+          "weight": "30%",
+          "desc": "전공적합성·진로이해(전공 관련 교과 학습활동 학업성취, 학업 노력 및 학습 경험)"
+        },
+        {
+          "name": "진로역량",
+          "weight": "30%",
+          "desc": "창의성·잠재역량(전공에 대한 관심과 열정, 사고력과 문제해결 능력)"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": "섬김/나눔·공동체 의식(봉사 활동 참여, 협력 및 갈등 극복 사례)"
+        }
+      ],
+      "notes": "교과 지식이 아닌 인성면접. 5단계 평가척도(A~E), 면접 400점 만점. 예상 질문을 입학 홈페이지에 사전 공지. 블라인드(가번호 부여, 교복 금지). 2028 지역균형전형 10명(대교협 2028 주요사항).",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000251957&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000108&searchSyr=2027",
+      "basis_year": 2027
+    },
+    {
+      "track": "학생부종합 섬김인재전형·고른기회전형",
+      "kind": "학종",
+      "units": "휴먼케어디자인학부",
+      "stage": "1단계 서류(학생부) 100%(5배수) → 2단계 1단계 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "학업역량",
+          "weight": "30%",
+          "desc": "전공적합성·진로이해(전공 관련 교과 학습활동 학업성취, 학업 노력 및 학습 경험)"
+        },
+        {
+          "name": "진로역량",
+          "weight": "30%",
+          "desc": "창의성·잠재역량(전공에 대한 관심과 열정, 사고력과 문제해결 능력)"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": "섬김/나눔·공동체 의식(봉사 활동 참여, 협력 및 갈등 극복 사례)"
+        }
+      ],
+      "notes": "학생부(서류) 기반 면접. 평가항목·비율은 교과전형과 동일하게 안내됨.",
+      "source": "http://ltu-admission.ac.kr/sub01.php",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "전공",
+      "q": "루터대학교(휴먼케어디자인학부)에 지원하게 된 동기는 무엇인가?",
+      "context": "보고서 면접 문항(예시). 학업역량(전공적합성·진로이해)",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "전공",
+      "q": "진학하고 싶은 전공에 대해 어느 정도 알고 있나?",
+      "context": "학업역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "생기부기반",
+      "q": "관심 전공과 관련하여 중·고등학교 시절 학습한 활동이 있는가?",
+      "context": "학업역량(전공 관련 교과 학습활동·학업 노력 및 학습 경험)",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "전공",
+      "q": "2학년 진학 시 선택하고 싶은 전공과 선택 이유는 무엇인가?",
+      "context": "진로역량(창의성·잠재역량). 휴먼케어디자인학부는 2학년 때 전공 선택",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "전공",
+      "q": "졸업 후 전공을 살려 하고 싶은 일에 대한 계획이 있다면?",
+      "context": "진로역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "인성",
+      "q": "내 인생의 지침이 되는 인물, 책, 또는 문구는?",
+      "context": "진로역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "인성",
+      "q": "사회봉사에 대한 본인의 경험이 있는가?",
+      "context": "공동체역량(섬김/나눔·공동체 의식)",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "인성",
+      "q": "자원봉사를 한 경험이 있다면 가장 인상적이었던 경험은 무엇인가?",
+      "context": "공동체역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "인성",
+      "q": "지금껏 지내면서 힘들었던 일이나, 학교, 직장(알바), 대인관계 등에서 생긴 어려움을 어떻게 극복했는가?",
+      "context": "공동체역량(협력 및 갈등 극복 사례)",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "수시·정시 면접(교과·종합 공통 인성면접)",
+      "unit": "휴먼케어디자인학부",
+      "type": "인성",
+      "q": "공동체 생활에서 자신이 가지고 있는 장점 / 단점은 무엇인가?",
+      "context": "공동체역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "src_title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 전형별 2~3명의 면접위원(교수)이 출제 문항 중 평가영역별로 2~3개 정도 질문하고 지원자가 답하는 형식.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab"
+    },
+    {
+      "text": "블라인드 면접: 대기실에서 가번호 스티커를 받고, 학교·이름·수험번호·부모의 직업 등을 말하지 않는다. 출신고교를 알 수 있는 교복·액세서리 착용 금지.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000251957&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000108&searchSyr=2027"
+    },
+    {
+      "text": "학생부교과전형은 예상 질문지를, 학생부종합전형은 학생부 서류기반 면접임을 입학 홈페이지 공지사항으로 안내한다(2027은 2026.10.22 공지).",
+      "source": "http://ltu-admission.ac.kr/board/bbs/board.php?bo_table=501&wr_id=340"
+    }
+  ],
+  "changes_2028": "대교협 2028 주요사항 기준 지역균형전형 10명 신설(2027 시행계획 대비). 세부 면접 방식은 2028 시행계획 원문을 열람하지 못해 미확인.",
+  "sources": [
+    {
+      "title": "2028학년도 루터대학교 대학입학전형시행계획 안내(입시안내 공지)",
+      "url": "http://ltu-admission.ac.kr/board/bbs/board.php?bo_table=501&wr_id=325",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 신입생 모집 면접전형 예상 질문 안내(학생부 교과전형)",
+      "url": "http://ltu-admission.ac.kr/board/bbs/board.php?bo_table=501&wr_id=340",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 루터대학교 정시(다)군 신입학 모집요강(어디가 사본)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000251957&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000108&searchSyr=2027",
+      "year": 2027
+    },
+    {
+      "title": "루터대학교 수시모집안내(전형유형별 반영비율)",
+      "url": "http://ltu-admission.ac.kr/sub01.php",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 루터대학교 대학별고사 선행학습 영향평가 결과 보고서(경기도교육청 진학정보 서버 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871553&q_fileId=85d843ae-e415-4ead-afa8-66008bd59aab",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "입학처 게시판 첨부(2028 시행계획, 2027 예상 질문지)는 다운로드가 막혀 열람하지 못함(2027 예상 질문 미수록). 공식 인재상·학종 서류평가 요소·면접 시간·면접위원 수(2026 수시는 교수 4명이 면접위원) 미확인. 기출은 2026 보고서의 예시 10개뿐(목표 15개 미달), 2025 이전 보고서 미확인."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "jesus",
+  "name": "예수대학교",
+  "short": "예수대",
+  "campus": "전주 캠퍼스(전북특별자치도 전주시 완산구)",
+  "region": "전북",
+  "city": "전북 전주시 완산구",
+  "address": "전북특별자치도 전주시 완산구 서원로 383",
+  "lat": 35.8150,
+  "lng": 127.1215,
+  "type": "사립",
+  "admission_url": "https://jesus.ac.kr/enter",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음. 수시는 학생부 교과성적(900점)+출결(100점)과 수능최저학력기준으로 선발(간호학부 단일 모집단위, 입학정원 121명).",
+    "source": "https://www.jesus.ac.kr/enter?menu=190&mode=view&no=692",
+    "basis_year": 2027
+  },
+  "interviews": [],
+  "questions": [],
+  "tips": [],
+  "changes_2028": "2028학년도 시행계획(안)에서도 모집인원은 2027과 동일(수시 106명·정시 15명)하며 교과성적 반영방법만 변경(진로선택과목 포함·융합선택 제외, 석차등급 5등급제 점수표). 시행계획(안) 본문에서 면접 관련 기재는 발견되지 않음.",
+  "sources": [
+    {"title": "2027학년도 수시모집 FAQ 안내(면접고사 미실시)", "url": "https://www.jesus.ac.kr/enter?menu=190&mode=view&no=692", "year": 2027},
+    {"title": "2026학년도 예수대학교 대학별고사 선행학습 영향평가 결과 보고서", "url": "https://www.jesus.ac.kr/enter?menu=190&mode=view&no=689", "year": 2026},
+    {"title": "2028학년도 예수대학교 대학입학전형 시행계획(안)", "url": "https://www.jesus.ac.kr/enter?menu=190&mode=view&no=690", "year": 2028},
+    {"title": "2027학년도 예수대학교 신입학(정시) 모집요강", "url": "https://www.jesus.ac.kr/enter?menu=190&mode=view&no=694", "year": 2027}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028학년도 면접 전형 없음(입학처 FAQ: 학생부 교과성적과 출결만 반영하며 별도 면접고사 미실시; 2028 시행계획(안)·2027 정시요강에도 면접 기재 없음). 재외국민·외국인 특별전형(정원 외)에만 면접이 있었으나 2026학년도 지원자 없어 미실시이며, 해당 면접은 지원동기·전공적성·문제해결능력·의사소통능력 질문(문항 비공개). 공식 인재상 문구 미확인."
+}

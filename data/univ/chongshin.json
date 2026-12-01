@@ -1,0 +1,525 @@
+{
+  "id": "chongshin",
+  "name": "총신대학교",
+  "short": "총신대",
+  "campus": "사당캠퍼스(서울 동작구)",
+  "region": "서울",
+  "city": "서울 동작구",
+  "address": "서울특별시 동작구 사당로 143",
+  "lat": 37.4877,
+  "lng": 126.969,
+  "type": "사립",
+  "admission_url": "https://admission.csu.ac.kr/",
+  "talent": {
+    "summary": "설립이념 '개혁신학·개혁신앙·개혁실천', 교육목적 '예수님의 방법으로 교회와 이웃을 섬기는 실천적 인재양성'. 인재상은 경건한 인성인(코람데오 인성역량)·창조적 지성인(자기개발과 지식탐구, 창의와 통섭)·글로컬 실천인(소통 및 윤리적 행동, 글로컬 시민역량).",
+    "keywords": [
+      "개혁신학·개혁신앙·개혁실천",
+      "경건한 인성인",
+      "창조적 지성인",
+      "글로컬 실천인",
+      "코람데오",
+      "섬김"
+    ],
+    "source": "http://www.chongshin.ac.kr/main/intro/competency.do"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "2028 시행계획상 학생부종합(목회자추천자·코람데오인재·총신고른기회·대안학교출신자 등)은 학생부(대체자료)·목회자추천서(목회자추천자)를 입학사정관이 정성평가한다고만 밝힘. 세부 평가항목·비율은 공식 문서에서 확인하지 못함. 모든 전형은 출석교회 담임목사 추천을 받은 세례교인만 지원 가능.",
+    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=3693277b-a5e7-4ea5-8495-85301e6b7635",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 코람데오인재전형",
+      "kind": "학종",
+      "units": "자율전공학부·신학·아동·사회복지·중독상담·기독교교육·영어교육·역사교육·유아교육 (2028 119명)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 70% + 구술면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "신앙",
+          "weight": "",
+          "desc": "출제 문항 1개(신앙 A/B형)"
+        },
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "출제 문항 1개(인성 A/B형, 사회 이슈·상황형 포함)"
+        }
+      ],
+      "notes": "구술면접은 2019학년도부터 전공적성(교과) 문항을 폐지하고 신앙·인성 문항만 출제. 문항당 예상 소요 3분, 채점은 답변 수준별 점수 척도. 제출서류(학생부) 사실 확인도 평가에 포함(2018 이후 기준). 학폭 조치사항은 면접 인성항목에서 등급 참고 정성평가.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=3693277b-a5e7-4ea5-8495-85301e6b7635",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 목회자추천자전형",
+      "kind": "학종",
+      "units": "자율전공학부·아동·사회복지·기독교교육·영어교육·유아교육 (2028 27명)",
+      "stage": "일괄합산: 서류 70% + 구술면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "신앙",
+          "weight": "",
+          "desc": "출제 문항 1개"
+        },
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "출제 문항 1개"
+        }
+      ],
+      "notes": "목회자추천서 제출. 외국어(영어)우수자전형과 같은 문항 세트 사용(2025·2026 보고서).",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=3693277b-a5e7-4ea5-8495-85301e6b7635",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 총신고른기회·대안학교출신자·기초생활수급자및차상위계층·특수교육대상자전형",
+      "kind": "학종",
+      "units": "전형별 일부 학과",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 70% + 구술면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "신앙",
+          "weight": "",
+          "desc": "출제 문항 1개"
+        },
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "출제 문항 1개"
+        }
+      ],
+      "notes": "4개 전형이 같은 날 같은 문항 세트로 면접.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=3693277b-a5e7-4ea5-8495-85301e6b7635",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 교과우수자전형",
+      "kind": "교과",
+      "units": "신학·아동·사회복지·중독상담·기독교교육·영어교육·역사교육·유아교육 (2028 46명)",
+      "stage": "일괄합산: 학생부 80% + 구술면접 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "신앙",
+          "weight": "",
+          "desc": "출제 문항 1개"
+        },
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "출제 문항 1개"
+        }
+      ],
+      "notes": "교과전형도 신앙·인성 구술면접 실시.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=3693277b-a5e7-4ea5-8495-85301e6b7635",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적위주 성경지식우수자·외국어(영어)우수자, 재외국민과외국인, 정시 수능위주 CS인재",
+      "kind": "기타",
+      "units": "성경지식우수자(신학과), 외국어(영어)우수자(영어교육과), 정시 가군 CS인재 등",
+      "stage": "성경지식우수자: 면접 40% + 성경고사 60% / 외국어(영어)우수자: 1단계 서류 100%(4배수) → 2단계 1단계 70% + 면접 30% / 정시 CS인재(가군): 수능 90% + 면접 10%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "모두 신앙·인성 구술면접. 성경지식우수자는 성경 필답고사(객관식 40·단답형 10문항) 병행.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=3693277b-a5e7-4ea5-8495-85301e6b7635",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부교과(교과우수자)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "성경에서 말하는 구원은 무엇인지 말해 보시오.",
+      "context": "신앙 A형(예상 소요 3분)",
+      "follow": [],
+      "intent": "성경에서 말하는 구원의 의미를 알고 있는지 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(교과우수자)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "학교 내 휴대폰 사용 금지 법안 도입에 대한 자신의 생각과 근거를 말해 보시오.",
+      "context": "인성 A형",
+      "follow": [],
+      "intent": "개인의 권리·교육 목표·사회적 책임이 충돌하는 상황에서 다각적 관점을 이해하고 논리적으로 주장하는 능력",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(교과우수자)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "기독교인의 삶의 목적에 대해 말해 보시오.",
+      "context": "신앙 B형",
+      "follow": [],
+      "intent": "기독교에서 사람의 제일 되는 목적을 어떻게 이해하는지 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(교과우수자)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "학교에서 배우는 과목이나 내용을 학생 개인이 스스로 정하는 것이 옳은가, 국가가 정하는 것이 옳은가? 자신의 생각과 그 이유를 말해 보시오.",
+      "context": "인성 B형",
+      "follow": [],
+      "intent": "학습자 자율성과 국가 주도 교육과정 사이의 긴장 관계 이해, 가치 판단의 일관성과 논리적 추론 능력",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(목회자추천자)·외국어(영어)우수자",
+      "unit": "공통",
+      "type": "인성",
+      "q": "하나님이 모든 것을 주관하신다면, 성도가 왜 기도해야 하는지 말해 보시오.",
+      "context": "신앙 A형",
+      "follow": [],
+      "intent": "기도의 의미가 무엇인지 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(목회자추천자)·외국어(영어)우수자",
+      "unit": "공통",
+      "type": "상황",
+      "q": "인공지능 기술의 급속한 확산으로 데이터센터의 전력 소비가 급증하고 있는데, 이러한 현상이 환경과 사회에 미치는 영향에 대해 말해 보시오.",
+      "context": "인성 A형",
+      "follow": [],
+      "intent": "기술 발전과 환경 보호가 충돌하는 상황에서 균형 잡힌 해결책을 제시하는 능력",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(목회자추천자)·외국어(영어)우수자",
+      "unit": "공통",
+      "type": "인성",
+      "q": "신앙생활을 할 때, 교회 공동체에 참여하는 것의 유익에 대해 말해 보시오.",
+      "context": "신앙 B형",
+      "follow": [],
+      "intent": "개인주의가 팽배한 시대의 신앙생활에 관한 이해와 태도",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(목회자추천자)·외국어(영어)우수자",
+      "unit": "공통",
+      "type": "상황",
+      "q": "",
+      "context": "자연을",
+      "follow": [],
+      "intent": "파괴하여",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(코람데오인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "기독교인은 기후 위기 문제에 어떻게 대처해야 하는지 말해 보시오.",
+      "context": "신앙 A형",
+      "follow": [],
+      "intent": "창조 세계를 돌보는 청지기적 사명 이해, 신앙과 환경 윤리의 연결",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(코람데오인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신이 가장 큰 성취감을 느꼈던 경험이 앞으로의 대학 생활에 어떤 영향을 줄 수 있을지 말해 보시오.",
+      "context": "인성 A형",
+      "follow": [],
+      "intent": "도전 정신·목표 설정을 통한 성취 경험, 자기주도적으로 학업을 구성할 수 있는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(코람데오인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "미디어 중독 문제가 심각한 사회에서 기독교인의 바람직한 미디어 활용 방안에 대해 말해 보시오.",
+      "context": "신앙 B형",
+      "follow": [],
+      "intent": "미디어 사용에 성경적 분별력을 발휘할 수 있는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(코람데오인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신이 실패를 경험하고 극복한 대표 사례를 말해 보시오.",
+      "context": "인성 B형",
+      "follow": [],
+      "intent": "회복탄력성, 긍정적 사고, 자기 성장 가능성",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(총신고른기회·대안학교출신자 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "기독교 신앙을 가진 이성과 결혼하는 것의 장점에 대해 말해 보시오.",
+      "context": "신앙 A형",
+      "follow": [],
+      "intent": "결혼과 신앙인의 가정 형성의 중요성 이해",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(총신고른기회·대안학교출신자 등)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "자율주행 버스와 같이 AI 기술은 우리 생활에 많은 변화를 주고 있습니다. AI 기술 발전이 가져올 긍정적인 측면과 부정적인 측면을 말해 보시오.",
+      "context": "인성 A형",
+      "follow": [],
+      "intent": "기술 발전의 명암을 파악하고 대안을 고민하는 자세, 공동체적 가치 추구",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(총신고른기회·대안학교출신자 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "기독교인은 다문화 이웃을 어떻게 대하는 것이 바람직할지 말해 보시오.",
+      "context": "신앙 B형",
+      "follow": [],
+      "intent": "다문화 시대의 포용성과 성경적 이웃 사랑의 연결",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(총신고른기회·대안학교출신자 등)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "AI가 생산한 자료를 무분별하게 사용하는 것에 대한 문제점을 지적하고, 대응 방안을 말해 보시오.",
+      "context": "인성 B형",
+      "follow": [],
+      "intent": "기술 이용에서 윤리적 가치를 인식하고 있는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(교과우수자)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "‘창조론’과 ‘진화론’ 중에 어떤 관점이 더 성경적인 관점이고 왜 그렇게 생각하는지에 대해 설명하시오.",
+      "context": "신앙 B형",
+      "follow": [],
+      "intent": "하나님의 창조 사역을 어떻게 이해하는 것이 성경적인지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(교과우수자)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "본인이 불공정한 상황을 목격했거나 경험했던 사례를 들어보시오. 그 상황을 해결하기 위해 어떤 노력을 하였는지, 또는 어떻게 대처할 수 있을지 말하시오.",
+      "context": "인성 B형",
+      "follow": [],
+      "intent": "윤리적 가치관, 사회 정의, 문제 해결 능력",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(목회자추천자)·외국어(영어)우수자",
+      "unit": "공통",
+      "type": "인성",
+      "q": "성경을 묵상하면서 얻게 되는 유익은 무엇인지 말하시오.",
+      "context": "신앙 A형",
+      "follow": [],
+      "intent": "성경 말씀의 기본적 유익을 알고 있는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(목회자추천자)·외국어(영어)우수자",
+      "unit": "공통",
+      "type": "상황",
+      "q": "친하게 잘 지내는 친구가 ‘내가 싫어하는 동급생의 얼굴을 사용하여 그를 비웃거나 조롱하는 내용을 담은 AI 딥페이크 영상’을 보여주었다면, 그 친한 친구에게 어떻게 말할 것인지를 설명하시오.",
+      "context": "인성 A형",
+      "follow": [],
+      "intent": "디지털 기술의 부적절한 사용이 타인에게 미치는 영향에 대한 성찰과 적절한 조치",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(목회자추천자)·외국어(영어)우수자",
+      "unit": "공통",
+      "type": "인성",
+      "q": "‘십계명’이 구약 시대 이스라엘 백성들이 받은 과거의 법임에도 불구하고, 현재 우리도 지켜야 하는 이유에 대해 설명하시오.",
+      "context": "신앙 B형",
+      "follow": [],
+      "intent": "십계명을 항구불변한 하나님의 법칙으로 이해하는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(목회자추천자)·외국어(영어)우수자",
+      "unit": "공통",
+      "type": "상황",
+      "q": "친한 친구들이 단체 채팅방에서 성적 농담을 하며 부적절한 콘텐츠를 공유할 때, 어떻게 대처할 것인지 구체적으로 설명하시오.",
+      "context": "인성 B형",
+      "follow": [],
+      "intent": "관계를 유지하면서 윤리적 문제를 인식하고 타인의 감정을 존중하는 태도",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(코람데오인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "기독교와 타종교 사이에서 구원받는 방식의 차이점에 대해 말하시오.",
+      "context": "신앙 A형",
+      "follow": [],
+      "intent": "기독교와 타종교의 차이를 이해하는지",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(코람데오인재)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "환경을 위해 일상생활에서 재활용을 잘하고 있었다. 하지만 재활용된 플라스틱의 상당 부분이 매립되거나 소각되어 재활용되지 않는다는 사실을 알게 되었다. 이를 어떻게 대처해 나갈 것인지 설명하시오.",
+      "context": "인성 A형",
+      "follow": [],
+      "intent": "재활용의 한계 인식, 지속 가능한 소비와 환경 보호를 위한 구체적 대처",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(코람데오인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "‘굳이 예수님을 믿지 않아도 아주 착하게 살기만 하면 구원받을 수 있다’라는 생각에 대해 어떻게 생각하는지 말하시오.",
+      "context": "신앙 B형",
+      "follow": [],
+      "intent": "기독교 구원론과 예수 그리스도의 유일한 중보자성 이해",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(코람데오인재)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "킥보드는 이동에 용이한 장점이 있으나 최근 안전사고가 많이 발생하고 있다. 전동 킥보드를 안전하게 이용할 수 있는 구체적인 대안과 방법이 무엇이 있는지 설명해 보시오.",
+      "context": "인성 B형",
+      "follow": [],
+      "intent": "생활 속 안전 문제에 대한 구체적 대안 제시",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(총신고른기회·대안학교출신자 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "돈이 충분히 있다면 사고 싶은 것 한 가지와, 돈으로는 절대 살 수 없다고 생각하는 것 한 가지를 이유와 함께 설명하시오.",
+      "context": "인성 A형",
+      "follow": [],
+      "intent": "창의성과 상상력, 중요하게 여기는 가치",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(총신고른기회·대안학교출신자 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인의 교회 또는 학교생활 중 경험했던 가장 큰 도전은 무엇이었나요? 그 상황을 어떻게 대처했고, 어떤 교훈을 얻었는지 설명하시오.",
+      "context": "인성 B형",
+      "follow": [],
+      "intent": "문제 해결 능력, 책임감, 도전 상황에서의 태도와 성장",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "구술면접은 교과 지식을 묻지 않고 신앙·인성 문항만 출제하며, 제한된 시간 안에 간결한 질문과 짧은 답변으로 진행되는 고사라고 보고서에서 설명. 지엽적·특수한 배경지식이 필요한 문항은 배제.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "채점은 '질문의 내용을 정확하게 파악하고 문항 의도에 적합하게 답변했는지'를 기준으로 6단계 점수 척도를 적용. 인성 문항은 찬반 한쪽만이 아니라 양쪽 관점을 고려하고 구체적·논리적 근거를 제시하는 답을 높게 봄(문항 해설).",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    }
+  ],
+  "changes_2028": "2028 시행계획: 수시 정원 내 267명(86.97%)·정시 40명으로 수시 비중 확대. 학생부교과 교과 반영 방법이 2028 졸업예정자부터 석차등급·성취도 환산점수로 변경. 구술면접 반영 비율(교과 20%, 목회자추천자 30%, 단계별 학종 2단계 30% 등)은 2028 계획에 위와 같이 명시.",
+  "sources": [
+    {
+      "title": "총신대학교 2028학년도 대학입학전형 시행계획(울산시교육청 진학정보 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=3693277b-a5e7-4ea5-8495-85301e6b7635",
+      "year": 2028
+    },
+    {
+      "title": "2026학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 총신대학교 대학별고사 선행학습 자체영향평가 결과보고서(서울시교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%B4%9D%EC%8B%A0%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "총신대학교 핵심역량 졸업인증(인재상)",
+      "url": "http://www.chongshin.ac.kr/main/intro/competency.do",
+      "year": 2026
+    },
+    {
+      "title": "총신대학교 2027학년도 수시모집요강(최종) PDF(입학 누리집)",
+      "url": "https://admission.csu.ac.kr/?m1=page&menu_id=2821",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 문항은 2025·2026 보고서의 신앙·인성 문항카드에서 28개만 수록(정시·재외국민 문항은 제외). 학생부 기반 개별 질문 예시는 공식 자료에 없음. 2027 수시모집요강 PDF가 글자 추출이 안 되는 형식이라 면접 시간·면접위원 수·평가요소 배점을 확인하지 못해 비워 둠. 입학처 '기출문제' 게시판(2024~2026)과 2024 이전 보고서는 열람하지 못함. 학종 서류평가 세부 항목 미확인."
+}

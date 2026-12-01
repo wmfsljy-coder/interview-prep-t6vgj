@@ -1,0 +1,78 @@
+{
+  "id": "daeshin",
+  "name": "대신대학교",
+  "short": "대신대",
+  "campus": "경산캠퍼스(단일)",
+  "region": "경북",
+  "city": "경북 경산시",
+  "address": "경상북도 경산시 경청로222길 33",
+  "lat": 35.825,
+  "lng": 128.78,
+  "type": "사립",
+  "admission_url": "https://www.daeshin.ac.kr/html/02_admission/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음(학생부교과·실기 위주).",
+    "source": "http://www.daeshin.ac.kr/admission/pages/main/popup_entr_2028plan.php",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(일반전형·목사추천전형·기회균형전형)",
+      "kind": "교과",
+      "units": "신학과, 선교학부(상담영어·사회복지·글로벌비즈니스·글로벌한국어), 문화예술학부(뷰티케어·스포츠건강복지), DSU자율전공학부",
+      "stage": "단계 없음. 2028 시행계획: 선교학부 학생부 70% + 면접·구술 30%(150점), 신학과 70%+30%, 문화예술학부·DSU자율전공학부 학생부 60%(300점) + 면접·구술 40%(200점)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "인성과 성품",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "지원동기",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "교양 및 상식",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "전공에 대한 학습능력",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "면접관 2~3명에 수험생 1명씩 개별 면접. 학과장·면접위원이 사전 면접질문지에 근거해 심층 면접. 고교 교육과정 지식 질의는 포함하지 않음. 신학과는 기독교 세례 받은 자만 지원 가능하고 목사추천 서류 필요(신학과 지원자). 면접 성적 30% 미만은 불합격 처리(외국인전형 규정). 2027학년도 수시 면접일 2026.10.19.",
+      "source": "https://www.daeshin.ac.kr/html/02_admission/03.php?AT=V&b_id=0000042699999999",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [],
+  "tips": [],
+  "changes_2028": "2028학년도 시행계획상 수시 학생부교과 일반전형 면접 비율은 학부에 따라 30%(선교학부·신학과) 또는 40%(문화예술학부·DSU자율전공학부)로 안내됨. 구체적 면접 변경 내용은 확인 못 함.",
+  "sources": [
+    {
+      "title": "2026학년도 대신대학교 선행학습 영향평가 결과 보고서(2026.3.31)",
+      "url": "https://www.daeshin.ac.kr/html/02_admission/03.php?AT=V&b_id=0000042699999999",
+      "year": 2026
+    },
+    {
+      "title": "2028학년도 대학입학전형 시행계획(입학사이트 팝업)",
+      "url": "http://www.daeshin.ac.kr/admission/pages/main/popup_entr_2028plan.php",
+      "year": 2028
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접 기출·예시 문항을 공식적으로 공개한 자료를 찾지 못함(선행학습 영향평가 보고서에 문항 없음, 별도 면접 질문지 공지 확인 못 함). 인재상·서류평가 요소는 확인하지 못함(학종 없음). 1인 면접 시간 미확인. 신학과·선교학부 등 면접 평가기준의 세부 배점은 2027 모집요강 원문(진학어플라이 연결 PDF)에서만 확인 가능."
+}

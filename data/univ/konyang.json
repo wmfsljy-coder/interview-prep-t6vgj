@@ -1,0 +1,529 @@
+{
+  "id": "konyang",
+  "name": "건양대학교",
+  "short": "건양대",
+  "campus": "논산 본교(충남 논산)·대전 메디컬캠퍼스(의과대학·간호대학 등)",
+  "region": "충남",
+  "city": "충남 논산시",
+  "address": "충청남도 논산시 가야곡면 선비로 158",
+  "lat": 36.1873,
+  "lng": 127.0987,
+  "type": "사립",
+  "admission_url": "https://ipsi.konyang.ac.kr/",
+  "talent": {
+    "summary": "건양의대 학생선발 인재상으로 공감/의사소통능력, 책임감, 문제해결능력, 다면적 사고력, 자기성찰능력을 평가기준으로 제시(2025학년도 면접문항 종합의 의학과 평가기준).",
+    "keywords": [
+      "공감·의사소통능력",
+      "책임감",
+      "문제해결능력",
+      "다면적 사고력",
+      "자기성찰능력"
+    ],
+    "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합 서류평가 요소는 확인하지 못함(기본계획은 \"평가지표는 학교생활기록부를 중심으로 구성\"이라고만 안내). 면접은 의학과 기준 인성·발전가능성·전공적합성 3영역으로 평가.",
+    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f9ed6e57-fe43-4d9e-9f90-b2e635b45577&q_fileSn=876932",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 일반교과[면접]·지역교과[면접]·지역기초[면접]·농어촌학생[면접]",
+      "kind": "교과",
+      "units": "의학과",
+      "stage": "1단계 학생부교과 70%+서류 30%(일반·지역교과 3배수, 지역기초·농어촌 5배수) → 2단계 1단계 80%+면접 20%",
+      "format": "혼합",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "공감·소통, 윤리적 판단, 자기성찰"
+        },
+        {
+          "name": "발전가능성",
+          "weight": "",
+          "desc": "지원동기, 의사로서의 비전, 사회문제 이해"
+        },
+        {
+          "name": "전공적합성",
+          "weight": "",
+          "desc": "제시 자료(지문) 이해와 논리적 발표"
+        }
+      ],
+      "notes": "수능최저 적용(일반교과 4등급, 지역교과 5등급, 지역기초 6등급: 국·수·영·과탐 중 3과목 합). 최근 기출은 지문·자료를 읽고 답하는 영역별 질문 형태.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f9ed6e57-fe43-4d9e-9f90-b2e635b45577&q_fileSn=876932",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 지역종합[면접]·지역의사",
+      "kind": "학종",
+      "units": "의학과",
+      "stage": "1단계 서류 100%(지역종합 3배수, 지역의사 5배수) → 2단계 1단계 70%+면접 30%",
+      "format": "혼합",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "지역종합은 수능최저 있음, 지역의사는 미적용. 의학과 면접은 기출상 인성·발전가능성·전공적합성 영역.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f9ed6e57-fe43-4d9e-9f90-b2e635b45577&q_fileSn=876932",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 일반종합[면접]",
+      "kind": "학종",
+      "units": "모집단위별 일부(메디컬캠퍼스·글로컬캠퍼스, 일반종합[면접] 10명 모집)",
+      "stage": "1단계 서류 100%(5배수) → 2단계 1단계 70%+면접 30%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "수능최저 없음. 면접 시간·방식 세부는 확인하지 못함.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f9ed6e57-fe43-4d9e-9f90-b2e635b45577&q_fileSn=876932",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 채용조건형계약학과",
+      "kind": "교과",
+      "units": "유무인항공학과, 방위산업공학전공 등",
+      "stage": "학생부교과 80% + 면접 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "발전가능성",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "전공적합성",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "2026학년도 기출은 인성·발전가능성·전공적합성 각 1문항 구성.",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "basis_year": 2028
+    },
+    {
+      "track": "군사학 / 정시 일반수능[면접]·지역수능[면접]",
+      "kind": "기타",
+      "units": "군사학과, 정시 일부",
+      "stage": "군사학: 1단계 교과 100%(5배수) → 2단계 1단계 70%+체력 10%+면접 20% / 정시 면접: 1단계 수능 100%(5배수) → 1단계 90%+면접 10%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "면접 세부 방식은 확인하지 못함.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f9ed6e57-fe43-4d9e-9f90-b2e635b45577&q_fileSn=876932",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "인성",
+      "q": "개인의 자유와 공공의 건강이 충돌할 때, 어느 쪽을 우선시해야 한다고 생각합니까? 그 이유는요?",
+      "context": "보건소·병원 무료 예방접종 프로그램 책임의사인데 일부 환자가 개인적 신념·불신·잘못된 정보로 접종을 거부하는 상황",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "인성",
+      "q": "환자가 예방접종을 거부하는 경우, 그들의 입장을 이해하고 예방접종의 중요성을 설득할 때 의사소통에서 가장 중요한 점은 무엇이라고 생각하나요?",
+      "context": "예방접종 거부 환자 상황 지문",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "인성",
+      "q": "의학적 지식과 현실(예: 환자의 불신, 문화적 차이 등) 사이의 괴리가 있는 상황에서 어떻게 대처하시겠습니까?",
+      "context": "예방접종 거부 환자 상황 지문",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "생기부기반",
+      "q": "고등학교 재학 중, 본인이 수행한 과학 탐구나 연구 관련 비교과 활동 중 가장 의미 있었다고 생각하는 경험을 소개해 주세요. 그 경험에서 어떤 문제의식을 가지고 어떻게 탐구했는지, 또 그 과정에서 무엇을 배우고 느꼈는지 말해 주세요.",
+      "context": "발전가능성 영역. 의사과학자(MD-PhD)와 건양대 Good Doctor 진로탐색캠프 기사 지문 제시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "건양대학교 의학과에서 제공하는 의사과학자 양성 교육과정이 본인의 진로에 어떤 도움이 될 것이라 생각하며, 그 이유를 구체적으로 말해 주세요.",
+      "context": "의사과학자 정의와 AI·로봇수술 사례 지문",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "의사와 과학자 두 가지 일을 함께 하는 것이 쉽지 않을 텐데, 이런 역할을 잘 해내려면 어떤 준비가 필요할까요?",
+      "context": "의사과학자 지문",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "[지문2], [지문3] 사례는 모두 “약물이 가진 작용기전과 실제 임상효과의 괴리”를 보여줍니다. 두 사례를 비교하여 공통점과 차이점을 설명하세요.",
+      "context": "탈리도마이드 비극(동물실험에서 부작용 미확인), 펜벤다졸 항암 사례 등 5개 지문",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "4체액설 시대의 치료 방식과 오늘날 근거기반의학(Evidence-Based Medicine)의 접근 방식은 어떤 점에서 가장 큰 차이를 보이나요?",
+      "context": "조지 워싱턴 사혈 치료 사례와 근거기반의학 정의 지문",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "의학과 지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "[지문1]에서 EU는 흰쥐 실험 결과를 근거로 THB 사용을 금지하는 ‘예방적 금지 조치(precautionary ban)’를 내렸습니다. 그러나 [지문5]의 근거기반의학은 “체계적 연구를 통해 얻어진 최상의 근거에 기반한 의사결정”을 강조합니다. 이 두 접근은 불확실한 상황에서 어떤 장단점을 가지며, 실제 임상이나 보건정책에서는 어떻게 균형 있게 적용되어야 하는가?",
+      "context": "THB 염색약 성분 규제 논란 지문",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "재외국민과 외국인특별전형",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "최근의 사회적 변화를 생각할 때, 현재 간호사의 역할에서 변화되어야 하는 것은 무엇이라고 생각하십니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "재외국민과 외국인특별전형",
+      "unit": "물리치료학과",
+      "type": "전공",
+      "q": "AI인공지능기술의 발전이 물리치료에 어떤 영향을 줄 수 있는지 이야기 해주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 채용조건형계약학과전형",
+      "unit": "방위산업공학전공",
+      "type": "인성",
+      "q": "국방과학기술 또는 방위산업 분야 무기체계는 생명과 직결되는 분야입니다. 기술 개발 과정에서 윤리적 딜레마가 발생한다면 어떻게 판단하고 행동하시겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 채용조건형계약학과전형",
+      "unit": "유무인항공학과",
+      "type": "인성",
+      "q": "맡은 역할을 끝까지 수행하기 위해 본인이 노력했던 사례를 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2026,
+      "track": "수시 채용조건형계약학과전형",
+      "unit": "방위산업공학전공",
+      "type": "인성",
+      "q": "팀 활동 과정 중 본인의 의견이 받아들여지지 않았던 경험이 있다면 말씀해 주세요. 그 상황에서 어떻게 대응했으며 무엇을 배웠나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "src_title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "인성",
+      "q": "이 모든 사실을 보고받은 의사인 당신은 일산화탄소중독 치료를 위해 어떻게 해야 한다고 생각하는가?",
+      "context": "말기암 환자가 마약성 진통제를 요구하다 귀가 후 일산화탄소 중독으로 응급실에 재후송, 보호자는 병원에 항의하고 환자는 치료 거부",
+      "follow": [],
+      "intent": "의사소통능력, 공감능력, 윤리적 판단능력, 자기성찰력",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "인성",
+      "q": "이 상황에 대해서 화내고 있는 환자 보호자에게 어떻게 설명하고 진정시키겠는가?",
+      "context": "마약성 진통제 처방 거부 후 일산화탄소 중독 사례",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "의사가 된 후 의사로서의 인생설계를 한다면, 의대 졸업 후 어떤 의사(의사상)를 꿈꾸나요?",
+      "context": "발전가능성 영역. 하나의 주제에 대한 4개 질문(졸업 후 의사상, 재학 중 노력 2가지, 전성기 모습, 은퇴 후 생활)",
+      "follow": [],
+      "intent": "의대 지원동기 및 의사로서의 발전 가능성 파악. 건양의대 학생선발 인재상(공감/의사소통능력, 책임감, 문제해결능력, 다면적 사고력, 자기성찰능력)",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "비만 치료에 있어 개인 맞춤형 치료를 실현하기 위한 접근 방법은 무엇인가?",
+      "context": "위고비 등 GLP-1 비만치료제, 허셉틴, CAR-T 치료법 지문",
+      "follow": [],
+      "intent": "논리적 사고, 발표능력, 지문파악능력, 상황대처능력",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "지문에서 언급된 치료법들은 경제적 접근성에 대한 우려가 있다. 이러한 문제를 해결하기 위해 어떤 대안이 필요한가?",
+      "context": "위고비·허셉틴·CAR-T 지문",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "의학과 일반학생전형[최저]·지역인재전형[최저]·농어촌",
+      "unit": "의학과",
+      "type": "인성",
+      "q": "지금까지 경험했던 가장 힘들거나 어려웠던 일(미응답 시 가장 성공적인 경험)은 무엇이며, 그 경험을 통해 느낀 점과 어떻게 해결했는지 간략하게 이야기해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "개방성과 의사소통 능력, 회복탄력성, 공감과 성찰능력",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "의학과 일반학생전형[최저]·지역인재전형[최저]·농어촌",
+      "unit": "의학과",
+      "type": "상황",
+      "q": "단순 감기 환자가 의학적으로 불필요한 상황임에도 불구하고 항생제 사용을 강력히 원하고 있다. (지문의 내용을 바탕으로) 항생제를 처방하지 않도록 설득해보자(1분 간, 의사가 환자에게 말하듯).",
+      "context": "항생제 부작용·내성, 항암제 내성 지문",
+      "follow": [],
+      "intent": "논리적 표현력, 공감능력, 지문파악능력",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "의학과 일반학생전형[최저]·지역인재전형[최저]·농어촌",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "항생제 내성과 항암제 내성 문제를 해결하기 위한 접근법은 어떻게 다를 수 있을까요?",
+      "context": "항생제 내성·항암제 내성(칵테일 요법) 지문",
+      "follow": [],
+      "intent": "지문 이해도, 문제해결능력, 논리적 사고, 발표력",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2025,
+      "track": "재외국민과 외국인특별전형",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "자신의 삶에서 가장 중요하게 생각하는 가치관 또는 인생관을 말하고, 이를 갖게 된 계기나 이유를 간략히 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "건전한 가치관, 인생관, 삶에 대한 태도",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "src_title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2024,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "상황",
+      "q": "내가 미 국무부 과장이라면 어떠한 결정을 내리겠는가? 그 이유는 무엇인가?",
+      "context": "이스라엘-하마스 분쟁 관련 기사 5건과 미 국무부 과장이 정부 정책을 비판하며 사직한 사례",
+      "follow": [],
+      "intent": "사태 파악 능력, 맥락파악능력, 공감능력, 사회적 책무성",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000195020&fileSn=0",
+      "src_title": "2024학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2024,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "우리나라 보건의료 문제점들을 제시하고, 정원 확대 정책의 실효성을 이야기하세요.",
+      "context": "의대 정원 확대에 대한 정부와 야당 입장 기사 두 건 제시",
+      "follow": [],
+      "intent": "논리적 사고, 발표 능력, 사회문제에 대한 이해 및 문제해결 능력",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000195020&fileSn=0",
+      "src_title": "2024학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2024,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "알고 있는 의사의 주요 업적을 기술하시오. 그리고 자신이 생각하는 의사로서의 중요한 덕목은 무엇인지 말해보시오.",
+      "context": "슈바이처, 이호왕, 이종욱 등 인물 자료 제시. 추가질문: 의대에 입학하려는 이유, 준비와 노력, 남들과 비교한 강점",
+      "follow": [],
+      "intent": "전공적합성 여부 파악. 논리적 사고력, 발표력, 순발력",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000195020&fileSn=0",
+      "src_title": "2024학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2023,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "상황",
+      "q": "환자는 고령이고 동반 질환이 많다. 대장암으로 수술이 필요하나 환자·보호자가 치료 순응도가 낮고 합병증 위험이 높아 의료 분쟁까지 갈 수 있다. 이런 경우 어떠한 선택을 할 것인가? 그 이유는? (1. 환자 및 보호자를 설득하여 수술 진행 / 2. 협의하여 다른 방법 강구)",
+      "context": "",
+      "follow": [],
+      "intent": "의학적 지식과 방어진료가 충돌하는 상황에서 의사로서의 책임감, 윤리성 평가(고교 생활과 윤리 연계)",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000181852&fileSn=0",
+      "src_title": "2023학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2023,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "제시된 자료를 보고 유추할 수 있는 현 의료의 문제점들에 대해 두 가지 이상 이야기해 보세요. 그리고 제시한 문제점들에 대한 각각의 해결 방법을 제시해 보세요.",
+      "context": "소아응급실 운영 중단·뇌출혈 수술 교수 부재로 전원된 사례 두 건",
+      "follow": [],
+      "intent": "한국 보건의료체제 관심, 문제분석력, 논리력, 통찰력, 창의성",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000181852&fileSn=0",
+      "src_title": "2023학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    },
+    {
+      "year": 2023,
+      "track": "의학과 일반학생전형[면접]·지역인재전형[면접]",
+      "unit": "의학과",
+      "type": "전공",
+      "q": "<보기 1~3> vs. <보기 4>의 염색체 이상 차이에 대하여 설명하시오. <보기 1~3> 중 monosomy(일염색체성)를 선택하고 이유를 설명하시오. 유산될 가능성이 가장 높은 것을 선택하고 이유를 설명하시오.",
+      "context": "이수성(aneuploidy), 일염색체성·삼염색체성 영문 지문과 핵형 그림 제시",
+      "follow": [],
+      "intent": "고등학교 생명과학Ⅰ 염색체 이상 단원 기반. 자료 해석 능력, 논리적 사고, 발표력",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000181852&fileSn=0",
+      "src_title": "2023학년도 건양대학교 면접문항 종합(전년도 면접기출문제)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "의학과 면접은 지문·자료를 읽고 상황을 판단하거나 설득·발표하는 방식이 많고, 질문마다 평가기준(논리적 사고, 발표력, 공감능력, 지문파악능력 등)이 공개되어 있음.",
+      "source": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0"
+    },
+    {
+      "text": "건양대는 입학처에 2017학년도부터 매년 면접 기출문제(지문 포함)를 공개함.",
+      "source": "https://www.konyang.ac.kr/cop/bbs/BBSMSTR_000000000619/selectBoardList.do"
+    }
+  ],
+  "changes_2028": "2028학년도 기본계획에 의학과 지역종합[면접]·지역의사 전형이 있고 면접 반영 비율(교과 20%, 종합 30%)이 명시됨. 2027 대비 면접 방식 변경은 확인하지 못함.",
+  "sources": [
+    {
+      "title": "2026학년도 건양대학교 면접문항 종합(전년도 면접기출문제)",
+      "url": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000220762&fileSn=0",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 건양대학교 면접문항 종합(전년도 면접기출문제)",
+      "url": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000207399&fileSn=0",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 건양대학교 면접문항 종합(전년도 면접기출문제)",
+      "url": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000195020&fileSn=0",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 건양대학교 면접문항 종합(전년도 면접기출문제)",
+      "url": "https://ipsi.konyang.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000181852&fileSn=0",
+      "year": 2023
+    },
+    {
+      "title": "2028학년도 건양대학교 대학입학전형 기본계획(use.go.kr 사본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f9ed6e57-fe43-4d9e-9f90-b2e635b45577&q_fileSn=876932",
+      "year": 2028
+    },
+    {
+      "title": "건양대 입학처 전년도 면접기출문제 게시판",
+      "url": "https://www.konyang.ac.kr/cop/bbs/BBSMSTR_000000000619/selectBoardList.do",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "기출은 대부분 의학과(및 재외국민·계약학과) 문항이며 일반종합[면접] 등 비의학 학종 면접의 실제 문항·면접시간·면접관 수는 확인하지 못함. 학종 서류평가 요소와 일반종합[면접] 세부 평가항목 미확인. 2022년 이전 기출(2017~2022 PDF 게시)은 이번에 정리하지 않음."
+}

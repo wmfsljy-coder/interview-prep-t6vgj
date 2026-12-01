@@ -1,0 +1,444 @@
+{
+  "id": "gimcheon",
+  "name": "김천대학교",
+  "short": "김천대",
+  "campus": "김천캠퍼스(단일)",
+  "region": "경북",
+  "city": "경북 김천시",
+  "address": "경상북도 김천시 대학로 214",
+  "lat": 36.1398,
+  "lng": 128.0935,
+  "type": "사립",
+  "admission_url": "https://ibhak.gimcheon.ac.kr/",
+  "talent": {
+    "summary": "기독교 정신에 입각해 인격의 완성과 학술 연마, 진리 탐구로 국가와 인류문화 발전에 공헌할 성실·봉사하는 창조적 인재 양성(이념). 목표: 사랑과 섬김의 인간중심교육, 맞춤식 특성화교육을 통한 창의적·실천적 전문고급인력, 국제적 능력을 갖춘 글로벌 인재.",
+    "keywords": [
+      "인의와 사랑",
+      "성실·봉사",
+      "창조적 인재",
+      "창의적·실천적 전문인력",
+      "글로벌 인재"
+    ],
+    "source": "http://unn.net/UnivInfo/UnivInfoDetail.asp?idx=113"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음(학생부교과 위주). 면접은 학생부교과(일반면접전형)에서만 실시하며 서류평가 요소가 따로 없다.",
+    "source": "https://ibhak.gimcheon.ac.kr/",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(일반면접전형)",
+      "kind": "교과",
+      "units": "전 학과 중 면접전형 모집단위(방사선·물리치료·치위생·안경광학·간호·경찰소방·스포츠재활·사회복지·상담심리·K-글로벌·신학 등, 생활체육·음악은 실기전형)",
+      "stage": "단계 없음. 교과 60% + 면접 30% + 출석 10%(2027학년도 입학처장 인터뷰 기사 기준)",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성 및 가치관",
+          "weight": "",
+          "desc": "협력·갈등해결 경험, 가치관"
+        },
+        {
+          "name": "지원동기 및 학업계획",
+          "weight": "",
+          "desc": "지원 동기, 입학 후 학업 목표·졸업 후 진로"
+        },
+        {
+          "name": "논리성 및 사고력",
+          "weight": "",
+          "desc": "사회·직업 이슈에 대한 의견과 근거"
+        },
+        {
+          "name": "전공 관심도",
+          "weight": "",
+          "desc": "전공 기초 개념·직무에 대한 이해(고교 교과 범위를 넘는 전문지식은 요구하지 않음)"
+        }
+      ],
+      "notes": "줌(ZOOM) 비대면 화상면접. 면접관 2명이 수험생 1~5명을 면접, 소요 5~15분. 블라인드 면접(이름·출신고·교복·명찰 노출 금지), 녹화·촬영·유출 금지, 면접 미응시는 최하점. 2027학년도 면접일 2026.10.17(토)(간호학과는 10.17 또는 10.24 중 1일). 평가: 미래 성장 가능성·전공 적합성·인성 및 가치관. 학과별 기출문항이 입학처에 공개됨.",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=130598",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "방사선학과",
+      "type": "인성",
+      "q": "지금까지 살아오면서 가장 힘들었던 기억과 이를 극복한 경험은?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "방사선학과",
+      "type": "전공",
+      "q": "방사선에 대한 나의 생각은? (위험성, 유용성, 활용성 등)",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "방사선학과",
+      "type": "전공",
+      "q": "방사선을 이용한 사회 활용분야는?",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "치위생학과",
+      "type": "상황",
+      "q": "만약 환자가 구강보건 교육에 잘 협조하지 않는 상황이라면, 어떻게 설득하고 교육 효과를 높일 수 있을까요? 본인의 방법을 설명해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "치위생학과",
+      "type": "전공",
+      "q": "최근 고령화 사회가 진행되면서 치과위생사의 역할도 변화하고 있습니다. 노인 환자를 돌볼 때 치과위생사가 특히 고려해야 할 점은 무엇이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "치위생학과",
+      "type": "전공",
+      "q": "충치가 발생하는 주요 원인과 그 과정에 대해 설명해 주세요. 또한, 충치를 예방하기 위한 효과적인 방법에 대해 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "물리치료학과",
+      "type": "상황",
+      "q": "언어장애나 인지장애를 가진 환자분들의 경우, 치료 상황에서 대화가 어렵거나 자신의 상황에 대한 불만을 표출할 경우가 있는데 어떤 방법으로 이러한 상황을 해결할지에 대하여 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "물리치료학과",
+      "type": "전공",
+      "q": "입학 후 물리치료 전공 학습이 생각했던 것보다 힘들고 어렵다면 어떻게 대처할 것인지 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "지원동기 및 학업계획",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "물리치료학과",
+      "type": "전공",
+      "q": "최근 이슈화되고 있는 보건-의료 분야의 정책이나 쟁점이 되는 부분에 대하여 설명하시오",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "최근 1년 내 또래와 갈등이 있었던 상황을 하나 고르고, 갈등원인-대응-결과-배운점이 무엇인지 말씀해 주십시오.",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "임상실습중 본인의 실수로 환자에게 피해가 발생한다면 어떻게 행동하겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "환자가 종교적 신념 때문에 치료를 거부한다면 간호사로서 어떤 태도를 취해야 한다고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호사에게 요구되는 전문적 윤리가 무엇이라고 생각하십니까?",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "4차 산업시대, 인공지능 시스템 등이 도입되어 향후 간호계에 어떤 영향을 미칠 것으로 보입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "응급실에서 여러 명의 환자가 동시에 들어왔을 때, 간호사로서 가장 먼저 고려해야할 기준은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "경찰소방학과",
+      "type": "상황",
+      "q": "학생이 한 그룹의 리더라고 할 때, 어떤 목표를 추진하는 과정에서 그룹 내 갈등이 발생한다면 리더로서 어떻게 해결하겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "경찰소방학과",
+      "type": "인성",
+      "q": "경찰관, 소방관이 되었을 때 누군가가 뇌물을 준다면 어떻게 할까요?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "경찰소방학과",
+      "type": "전공",
+      "q": "환경설계를 통한 범죄예방(CPTED)는 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "K-글로벌학과",
+      "type": "인성",
+      "q": "사회적 이익과 개인적 이익이 충돌하는 사례를 얘기하고 사회적 이익을 선택할지, 개인적 이익을 선택할지 결정하세요.",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "K-글로벌학과",
+      "type": "전공",
+      "q": "AI(인공지능)이 서비스업을 대체할 수 있다고 생각하는가?",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "다수를 위한 최저복지와 소수를 위한 최대복지 중 본인의 의견은",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "AI나 로봇으로 사회복지를 할 수 있을까요?",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "상담심리학과",
+      "type": "상황",
+      "q": "자신이 조장인 모임에서 다른 구성원들 사이에 발생하는 의견의 불일치를 조정하는 방법을 설명해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "상담심리학과",
+      "type": "전공",
+      "q": "가정폭력이나 학교폭력이 발생하는 이유는 무엇이라고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "생활체육학과",
+      "type": "전공",
+      "q": "초중고 학생선수 언어·신체·성폭력 등 인권침해 문제를 해결할 대책은 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "생활체육학과",
+      "type": "전공",
+      "q": "‘생활체육’과 ‘스포츠’의 차이점은 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "전공 관심도",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "“신앙과 이성은 조화를 이룰 수 있는가?”논리적으로 설명해주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "논리성 및 사고력",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(일반면접전형)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "일상에서 가치가 충돌할 때, 어떻게 균형을 잡으려 하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "인성 및 가치관",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "src_title": "2026학년도 김천대학교 수시모집 면접문항표(선행학습 영향평가 결과 공지 첨부)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접문항은 인성·가치관, 지원동기 및 학업계획, 논리성 및 사고력, 전공 관심도 4개 대분류로 구성되며 학과별 기출문항표가 공개된다. 교과 지식 평가형 문항은 출제하지 않는다.",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721"
+    },
+    {
+      "text": "사회적 이슈 질문은 정답이나 특정 입장을 요구하지 않고 사고력과 의견 표현 능력을 확인하는 범위에서 활용한다.",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=D&code=0301&site_dvs_cd=ibhak&ntt_no=126721&atch_no=1"
+    },
+    {
+      "text": "화상면접은 집 등 독립된 공간에서 단독으로 참여해야 하며, 면접 중 본인 이름과 출신 고교명 언급은 금지된다.",
+      "source": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=130598"
+    }
+  ],
+  "changes_2028": "",
+  "sources": [
+    {
+      "title": "2026학년도 선행학습 영향평가 결과 안내(면접 기출문제 포함)",
+      "url": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=126721",
+      "year": 2026
+    },
+    {
+      "title": "2026학년도 수시모집 면접문항표 PDF",
+      "url": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=D&code=0301&site_dvs_cd=ibhak&ntt_no=126721&atch_no=2",
+      "year": 2026
+    },
+    {
+      "title": "2026학년도 김천대학교 자체평가보고서(선행학습 영향평가)",
+      "url": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=D&code=0301&site_dvs_cd=ibhak&ntt_no=126721&atch_no=1",
+      "year": 2026
+    },
+    {
+      "title": "2027학년도 수시모집 비대면 면접 및 실기고사 안내",
+      "url": "http://ibhak.gimcheon.ac.kr/_prog/bbs/?mode=V&site_dvs_cd=ibhak&menu_dvs_cd=0301&code=0301&no=130598",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "문항은 2026학년도 면접문항표 1개 연도만 수집(과거 연도 문항표는 못 찾음). 2028학년도 전형계획의 면접 변경 사항은 확인 못 함. 면접 반영비율(교과60+면접30+출석10)은 입학처장 인터뷰 기사 기준이라 모집요강으로 재확인 필요. 인재상 문구는 한국대학신문 대학정보에 실린 대학 이념·목표를 인용(공식 인재상 페이지는 못 찾음). 생활체육·음악은 실기전형이라 면접 없음. 전체 면접문항표 PDF에 안경광학·스포츠재활 등 일부 학과가 포함되는지는 10쪽 중 위 9개 학과만 확인."
+}

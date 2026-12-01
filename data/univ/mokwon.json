@@ -1,0 +1,528 @@
+{
+  "id": "mokwon",
+  "name": "목원대학교",
+  "short": "목원대",
+  "campus": "대전캠퍼스(서구 도안동)",
+  "region": "대전",
+  "city": "대전 서구",
+  "address": "대전광역시 서구 도안북로 88",
+  "lat": 36.3262,
+  "lng": 127.3394,
+  "type": "사립",
+  "admission_url": "https://enter.mokwon.ac.kr/enter",
+  "talent": {
+    "summary": "학생중심 교육을 통한 전문인 양성과 채플·봉사·동아리 활동을 통한 인성 배양으로 실력과 인성을 겸비한 창의적 전문인을 인재상으로 제시. 교육목표는 신앙인·교양인·전문인·봉사자·세계인 양성(교훈: 진리·사랑·봉사).",
+    "keywords": [
+      "실력과 인성",
+      "창의적 전문인",
+      "학생중심교육",
+      "신앙인·교양인·전문인·봉사자·세계인"
+    ],
+    "source": "https://enter.mokwon.ac.kr/enter/html/sub02/020101.html"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "기초역량",
+        "weight": "80%",
+        "items": [
+          "기초수학능력",
+          "전공부합도",
+          "교과성적·성적 향상 추이·전공관련 과목 성취도"
+        ]
+      },
+      {
+        "name": "계열적합성",
+        "weight": "10%",
+        "items": [
+          "목표의식",
+          "자기계발",
+          "계열 교과목 이수·관심·활동"
+        ]
+      },
+      {
+        "name": "인성",
+        "weight": "10%",
+        "items": [
+          "사회성",
+          "봉사정신",
+          "성실성",
+          "동아리·리더십·봉사활동"
+        ]
+      }
+    ],
+    "note": "학생부종합전형 평가영역(입학처 안내). 2028학년도 MW인재전형은 서류 100%로 면접 없음.",
+    "source": "https://enter.mokwon.ac.kr/enter/html/sub02/020104.html",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 교과면접전형",
+      "kind": "교과",
+      "units": "전 모집단위",
+      "stage": "학생부교과 60% + 면접 40% (일괄)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성 및 잠재역량",
+          "weight": "",
+          "desc": "모집단위 기본지식·기본소양, 전공적성, 인성과 태도, 잠재력(면접평가 F등급은 0점 반영)"
+        }
+      ],
+      "notes": "다대일(일반면접), 영향평가 보고서상 그룹(다대다) 면접으로도 기술. 면접문항은 면접 5일 전쯤 입학홈페이지에 사전 공개. 교과 지식 문항 없음. 수능최저 없음.",
+      "source": "https://enter.mokwon.ac.kr/enter/html/sub06/0601.html?mode=D&no=d199536ae1d8764eb58274324277673b&file_id=20381",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "연극영화영상학부",
+      "type": "전공",
+      "q": "본 학부의 여러 세부 분야 중 특별히 관심이 있거나 지향하는 분야는 무엇입니까? 그 분야에 관심을 가지는 이유는 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "연극영화영상학부",
+      "type": "생기부기반",
+      "q": "원하는 세부 분야로 진학하고자 그동안 스스로 준비하거나 관심을 기울였던 활동이 있나요?",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "연극영화영상학부",
+      "type": "전공",
+      "q": "좋아하는 영화나 연극(희극) 아니면 좋아하는 작가나 감독(연출자)이 있다면 말하고 그 이유에 대해 설명해주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "국어교육과",
+      "type": "전공",
+      "q": "가장 인상 깊게 읽은 문학작품을 소개하고, 그 이유를 설명하세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "국어교육과",
+      "type": "교직",
+      "q": "청소년 의사소통의 특징은 무엇일까요? 평소에 생각한 바가 있으면 이야기해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "국어교육과",
+      "type": "생기부기반",
+      "q": "고등학교 국어 선택 과목 중 가장 어려웠던 과목은 무엇이고, 어떤 부분이 특히 어려웠으며, 그 어려웠던 부분을 어떠한 방법으로 극복했는지 구체적으로 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "유아교육과를 지원하는 데에 영향을 준 요인을 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "유아교육현장에서 디지털·AI 교육이 실행되는 것에 대한 본인의 의견을 말하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 교과면접전형",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "유아교사로서 본인이 갖추고 있는 덕목은 무엇입니까? 그렇게 생각한 이유를 말해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "src_title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 교과면접전형",
+      "unit": "국어교육과",
+      "type": "교직",
+      "q": "청소년 언어 생활에서 앞으로 계속 유지 또는 발전시켰으면 하는 면은 무엇이고, 왜 그렇게 생각하는지 얘기해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19977&mode=D&no=9f2d78bf7a7d54edae945deafd10c6dc",
+      "src_title": "2025학년도 목원대학교 선행학습 영향평가 결과 및 2026학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 교과면접전형",
+      "unit": "국어교육과",
+      "type": "생기부기반",
+      "q": "고등학교 국어 수업 시간을 떠올려보고, 가장 기억에 남는 국어 수업 경험에 대해 얘기해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19977&mode=D&no=9f2d78bf7a7d54edae945deafd10c6dc",
+      "src_title": "2025학년도 목원대학교 선행학습 영향평가 결과 및 2026학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 교과면접전형",
+      "unit": "유아교육과",
+      "type": "생기부기반",
+      "q": "본인이 가장 높은 성적을 받은 교과목과 가장 낮은 성적을 받은 교과목은 각각 무엇입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19977&mode=D&no=9f2d78bf7a7d54edae945deafd10c6dc",
+      "src_title": "2025학년도 목원대학교 선행학습 영향평가 결과 및 2026학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 교과면접전형",
+      "unit": "유아교육과",
+      "type": "인성",
+      "q": "본인의 노력으로 성취한 것은 무엇입니까? 어떤 노력으로 성취할 수 있었는지 말해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19977&mode=D&no=9f2d78bf7a7d54edae945deafd10c6dc",
+      "src_title": "2025학년도 목원대학교 선행학습 영향평가 결과 및 2026학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과 교과면접전형",
+      "unit": "연극영화영상학부",
+      "type": "전공",
+      "q": "좋아하는 영화나 연극(희극) 아니면 좋아하는 작가나 감독(연출자)이 있다면 말하고 그 이유에 대해 설명해주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19977&mode=D&no=9f2d78bf7a7d54edae945deafd10c6dc",
+      "src_title": "2025학년도 목원대학교 선행학습 영향평가 결과 및 2026학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 교과면접전형",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "목원대학교 사회복지학과에 지원한 동기를 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "src_title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 교과면접전형",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "졸업 후 희망하는 지원 분야 및 그 이유를 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "src_title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 교과면접전형",
+      "unit": "사회복지학과",
+      "type": "상황",
+      "q": "선별적 복지와 보편적 복지 중 한 개를 선택하고 그 이유에 대하여 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "src_title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 교과면접전형",
+      "unit": "경찰법학과",
+      "type": "상황",
+      "q": "공직자의 청렴의무에 대한 의견을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "src_title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 교과면접전형",
+      "unit": "경찰법학과",
+      "type": "상황",
+      "q": "경찰 수사권 조정에 대한 의견을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "src_title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 교과면접전형",
+      "unit": "국어교육과",
+      "type": "교직",
+      "q": "청소년 언어 생활의 가장 큰 문제점이 무엇인지 말하고, 개선을 위한 방안으로는 어떤 것들이 있는지 얘기해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "src_title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 교과면접전형",
+      "unit": "유아교육과",
+      "type": "생기부기반",
+      "q": "고등학교 재학 중 유아교육과 진학을 위해 개인적으로 노력한 일에 대해 구체적으로 제시하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "src_title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과 교과면접전형",
+      "unit": "유아교육과",
+      "type": "교직",
+      "q": "유치원 교사로서 갖추어야 할 가장 중요한 덕목 한 가지와 그 이유에 대해 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "src_title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과 교과면접전형",
+      "unit": "사회복지학과",
+      "type": "상황",
+      "q": "복지의 책임은 누구에게 있다고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19242&mode=D&no=1b1b46a7251ed5796dd8867db8366180",
+      "src_title": "2023학년도 목원대학교 선행학습 영향평가 결과 및 2024학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과 교과면접전형",
+      "unit": "사회복지학과",
+      "type": "상황",
+      "q": "최근 한국 사회에서 가장 심각한 사회문제는 무엇이라고 생각하십니까? 그리고 그 해결방안에 대해 말씀해주시기 바랍니다.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19242&mode=D&no=1b1b46a7251ed5796dd8867db8366180",
+      "src_title": "2023학년도 목원대학교 선행학습 영향평가 결과 및 2024학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과 교과면접전형",
+      "unit": "경영학과",
+      "type": "전공",
+      "q": "경영자의 자질 중 가장 중요한 덕목은 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19242&mode=D&no=1b1b46a7251ed5796dd8867db8366180",
+      "src_title": "2023학년도 목원대학교 선행학습 영향평가 결과 및 2024학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과 교과면접전형",
+      "unit": "경영학과",
+      "type": "전공",
+      "q": "4차 산업혁명이란 무엇이며 이것이 경영에 미치는 영향이 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19242&mode=D&no=1b1b46a7251ed5796dd8867db8366180",
+      "src_title": "2023학년도 목원대학교 선행학습 영향평가 결과 및 2024학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과 교과면접전형",
+      "unit": "소방안전학부",
+      "type": "전공",
+      "q": "소방관서에서 수행하는 업무에 대하여 설명하여 보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19242&mode=D&no=1b1b46a7251ed5796dd8867db8366180",
+      "src_title": "2023학년도 목원대학교 선행학습 영향평가 결과 및 2024학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과 교과면접전형",
+      "unit": "영어교육과",
+      "type": "교직",
+      "q": "중·고등학교 시절, 기억에 남는 선생님을 말해 주세요. 그 선생님을 보며 느낀 점과 자신에게 미친 영향을 말해주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19242&mode=D&no=1b1b46a7251ed5796dd8867db8366180",
+      "src_title": "2023학년도 목원대학교 선행학습 영향평가 결과 및 2024학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합 목원사랑인재전형(현 MW인재)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "좋아하는 성경구절과 인물을 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/enter/html/sub01/0103.html?file_id=18993&mode=D&no=bcc5c4f4297cf0e42e467b16744b197f",
+      "src_title": "2022학년도 목원대학교 선행학습 영향평가 결과 및 2023학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합 목원사랑인재전형(현 MW인재)",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "본인이 생각하는 바람직한 목회자 상은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/enter/html/sub01/0103.html?file_id=18993&mode=D&no=bcc5c4f4297cf0e42e467b16744b197f",
+      "src_title": "2022학년도 목원대학교 선행학습 영향평가 결과 및 2023학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2022,
+      "track": "학생부교과 교과면접전형·지역인재전형",
+      "unit": "역사학과",
+      "type": "전공",
+      "q": "교과서를 제외하고 읽었던 역사관련 책들이 있나요? 그 중에 가장 기억에 남는 책은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/enter/html/sub01/0103.html?file_id=18993&mode=D&no=bcc5c4f4297cf0e42e467b16744b197f",
+      "src_title": "2022학년도 목원대학교 선행학습 영향평가 결과 및 2023학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2022,
+      "track": "학생부교과 교과면접전형·지역인재전형",
+      "unit": "역사학과",
+      "type": "전공",
+      "q": "역사적 인물 가운데 한 사람을 골라서 개인적인 평가를 내려 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/enter/html/sub01/0103.html?file_id=18993&mode=D&no=bcc5c4f4297cf0e42e467b16744b197f",
+      "src_title": "2022학년도 목원대학교 선행학습 영향평가 결과 및 2023학년도 대입전형 반영 계획"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합 목원사랑인재전형(현 MW인재)",
+      "unit": "영어교육과",
+      "type": "교직",
+      "q": "왜 우리가 영어를 공부해야 하는지에 대해서, 미래의 제자들에게 들려주고 싶은 얘기를 해주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "교과 지식과 무관한 학과특성·인성·일반상식 확인",
+      "source": "https://enter.mokwon.ac.kr/enter/html/sub01/0103.html?file_id=18993&mode=D&no=bcc5c4f4297cf0e42e467b16744b197f",
+      "src_title": "2022학년도 목원대학교 선행학습 영향평가 결과 및 2023학년도 대입전형 반영 계획"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접문항은 면접고사일 5일 전에 입학홈페이지에 공개하며, 학과특성·인성·일반상식·학생부 기재사항 중심으로 구성(교과 지식 문항 없음).",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7"
+    },
+    {
+      "text": "매년 「면접고사 준비하기」(면접평가 길라잡이)를 발행해 건학이념·인성·학생부 중심 면접임을 안내.",
+      "source": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7"
+    }
+  ],
+  "changes_2028": "2028학년도에도 면접은 교과면접전형(교과 60% + 면접 40%)에서 실시. 학종(MW인재)은 서류 100%로 면접 없음. 2027학년도와 면접 방식 변경은 확인하지 못함.",
+  "sources": [
+    {
+      "title": "2026학년도 목원대학교 선행학습 영향평가 결과 및 2027학년도 대입전형 반영 계획",
+      "url": "http://enter.mokwon.ac.kr/enter/html/sub06/0601.html?file_id=20379&mode=D&no=dccd02c8d7e6c50187869fca7f0bc2c7",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 목원대학교 선행학습 영향평가 결과 및 2026학년도 대입전형 반영 계획",
+      "url": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19977&mode=D&no=9f2d78bf7a7d54edae945deafd10c6dc",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 목원대학교 선행학습 영향평가 결과 및 2025학년도 대입전형 반영 계획",
+      "url": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19650&mode=D&no=68327c0235b6e467b2f5da7064354aa5",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 목원대학교 선행학습 영향평가 결과 및 2024학년도 대입전형 반영 계획",
+      "url": "https://enter.mokwon.ac.kr/site/enter/html/sub06/0601.html?file_id=19242&mode=D&no=1b1b46a7251ed5796dd8867db8366180",
+      "year": 2023
+    },
+    {
+      "title": "2022학년도 목원대학교 선행학습 영향평가 결과 및 2023학년도 대입전형 반영 계획",
+      "url": "https://enter.mokwon.ac.kr/enter/html/sub01/0103.html?file_id=18993&mode=D&no=bcc5c4f4297cf0e42e467b16744b197f",
+      "year": 2022
+    },
+    {
+      "title": "2028학년도 목원대학교 대학입학전형 시행계획",
+      "url": "https://enter.mokwon.ac.kr/enter/html/sub06/0601.html?mode=D&no=d199536ae1d8764eb58274324277673b&file_id=20381",
+      "year": 2028
+    },
+    {
+      "title": "목원대 입학처 학생부종합전형 인재상",
+      "url": "https://enter.mokwon.ac.kr/enter/html/sub02/020101.html",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접 시간·면접관 수 등 세부 운영 방식은 2028 시행계획에 나타나지 않아 확인 못 함. 영향평가 보고서의 면접 문항은 학과별 예시 3문항 수준이며 일부 학과만 수록. 입학처 사전공개 면접문항(전 모집단위)은 이번에 확인하지 못함. 학종 MW인재 면접 문항은 2028 기준 해당 없음(2022학년도 목원사랑인재 예시만 일부 포함)."
+}

@@ -1,0 +1,443 @@
+{
+  "id": "dhu",
+  "name": "대구한의대학교",
+  "short": "대구한의대",
+  "campus": "삼성캠퍼스(경산)·수성캠퍼스 등 — 신입생 본교는 경산",
+  "region": "경북",
+  "city": "경북 경산시",
+  "address": "경상북도 경산시 한의대로 1",
+  "lat": 35.9,
+  "lng": 128.85,
+  "type": "사립",
+  "admission_url": "https://www.dhu.ac.kr/admission",
+  "talent": {
+    "summary": "대구한의대학교의 인재상은 ‘건강하고 창의적인 실천지성’이다. 면접·구술고사는 이 인재상에 부합하는 인재를 선발하는 것을 목적으로 하며, 지원자의 자기개발능력과 메타인지적 학습태도 등 미래 발전 가능성을 평가한다.",
+    "keywords": [
+      "건강하고 창의적인 실천지성",
+      "자기주도 학습능력",
+      "도덕성",
+      "공동체 의식"
+    ],
+    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=9b477440-748d-4f69-9b2e-6944e9563311&q_fileSn=821836"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": []
+      },
+      {
+        "name": "전공역량",
+        "weight": "40%",
+        "items": []
+      },
+      {
+        "name": "인성역량",
+        "weight": "30%",
+        "items": []
+      }
+    ],
+    "note": "2028학년도 시행계획의 학생부종합 서류 종합평가 반영기준. 복수의 입학사정관이 학교생활기록부로 독립 평가. 2028학년도 학생부종합(일반·지역인재·농어촌·기초및차상위)은 서류 100%로 면접 없음.",
+    "source": "https://www.dhu.ac.kr/cmsware/bbs_download.php?download=h&mv_data=aWR4PTE1MDIwNTgmc3RhcnRQYWdlPSZsaXN0Tm89JnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDExJm5hdl9jb2RlPWliczE2MzY1MjY4MTYmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0%3D%7C%7C&seq=0",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(면접전형)",
+      "kind": "교과",
+      "units": "간호학과 포함 해당 모집단위(2028 모집 간호 19명, 그 외 115명)",
+      "stage": "간호학과: 1단계(10배수) 교과 80%+출결 20% → 2단계 교과 60%+면접 25%+출결 15% / 그 외 모집단위: 일괄 교과 60%+면접 25%+출결 15%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "전공적성·인성 및 가치관·사고력 및 표현력·면접태도",
+          "weight": "25%(전형 전체의 면접 비율)",
+          "desc": "2028 시행계획의 면접 반영기준. 인·적성 면접"
+        },
+        {
+          "name": "인성 공통문항",
+          "weight": "",
+          "desc": "성장 잠재성, 대인관계 유능성, 사회정의와 도덕적 판단력(2027 예상문항 분류)"
+        },
+        {
+          "name": "전공적성 문항",
+          "weight": "",
+          "desc": "전공 관심도와 열정, 창의적 문제해결력, 진로계획(2027 예상문항 분류)"
+        }
+      ],
+      "notes": "인·적성 면접, 개별면접 원칙(필요시 다대다), 블라인드, 2027학년도부터 면접 전 과정 녹화·녹음. 면접 예상문항을 9월경 공개(공통 인성 3문항 + 학과·계열별 전공적성 3문항)하며 공개 문항 밖의 질문은 출제하지 않고 꼬리질문도 없음(2027 안내). 실제 면접은 인성 1개 + 전공적성 1~2개로 2~3문항 응답. 교과지식과 무관한 인·적성 확인 문항. 2028 면접 일정은 모집요강 확정 시 공지.",
+      "source": "https://www.dhu.ac.kr/cmsware/bbs_download.php?download=h&mv_data=aWR4PTE1MDIwNTgmc3RhcnRQYWdlPSZsaXN0Tm89JnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDExJm5hdl9jb2RlPWliczE2MzY1MjY4MTYmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0%3D%7C%7C&seq=0",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "스스로 세운 목표를 이루기 위해 꾸준히 노력했던 경험과 그 과정에서 예상치 못한 어려움을 어떻게 극복했는지 말해보세요.",
+      "context": "인성 공통문항(성장 잠재성)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "팀 활동 중 팀원의 의견(생각)이 내 의견(생각)과 다르다면 상대를 설득하거나 의견(생각)을 조율하기 위해 어떻게 행동할지 말해보세요.",
+      "context": "인성 공통문항(대인관계 유능성)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "최근 인공지능(AI)의 활용이 증가하고 있는데, 인공지능(AI)을 부적절하게 이용하여 다른 학우에게 피해를 주거나 공정성을 해치는 상황을 목격한다면 어떻게 판단하고 행동할 것인지 말해보세요.",
+      "context": "인성 공통문항(사회정의와 도덕적 판단력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "본인이 생각하는 간호란 무엇이며, 의사와 간호사의 역할 차이에 대해 말해보세요.",
+      "context": "전공적성(전공관심도와 열정)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "인공지능(AI) 시대에 간호사가 수행해야 할 중요한 역할은 무엇이며, 그 역할을 잘 수행하기 위해 필요한 역량은 무엇인지 말해보세요.",
+      "context": "전공적성(창의적 문제해결력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "학업 스트레스를 겪고 극복한 경험과 간호학과 입학 후 학업 및 스트레스 관리 계획을 말해보세요.",
+      "context": "전공적성(진로계획)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(면접전형)",
+      "unit": "물리치료학과",
+      "type": "전공",
+      "q": "회복이 느려 치료를 포기하려는 장기 재활 환자에게 물리치료사로서 자발적 참여를 이끌어낼 동기부여 방안을 말해보세요.",
+      "context": "전공적성(창의적 문제해결력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(면접전형)",
+      "unit": "체육학과",
+      "type": "전공",
+      "q": "본인이 경험한 체육활동 중 계획대로 진행되지 않았던 경험을 말해보세요. 이를 해결하거나 개선하기 위해 어떤 방법을 생각하고 실천했는지 말해보세요.",
+      "context": "전공적성(창의적 문제해결력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "새로운 분야나 익숙하지 않은 활동에 도전했던 경험이 있다면 무엇이 있는지 말해보세요. 그리고 그 경험을 통해서 무엇을 배웠는지 말해보세요.",
+      "context": "인성 공통문항(성장 잠재성)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "팀의 리더로 과제를 수행하는 중 팀원과 의견충돌이나 갈등 상황을 경험하게 된다면, 그 상황에서 문제를 해결하고자 어떤 노력을 할 것인지 구체적으로 말해보세요.",
+      "context": "인성 공통문항(대인관계 유능성)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "최근 CHAT-GPT와 같은 인공지능의 활용이 급증하고 있습니다. 이러한 경향은 대학생활에서도 나타나고 있습니다. 이와 같은 인공지능 기술을 사용하여 과제물을 작성할 경우 발생할 수 있는 문제점에 대해 말해보세요.",
+      "context": "인성 공통문항(사회정의와 도덕적 판단력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호학과에 지원하게 된 가장 중요한 이유는 무엇이며, 입학을 위해 어떤 노력을 하였는지 말해보세요.",
+      "context": "전공적성(전공 관심도와 열정)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(면접전형)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "교과목이나 과제를 수행하던 중 예상치 못한 문제가 발생하였을 때, 올바른 결과를 도출하기 위한 리더와 팀원의 역할은 무엇인지 말해보세요.",
+      "context": "전공적성(창의적 문제 해결력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "지금까지 살아오면서 가장 힘들었던 경험은 무엇이며, 그것을 극복하기 위해 어떤 노력을 하였는지 말해보세요.",
+      "context": "인문·자연계열 공통 인성문항 예상문항(성장 잠재성)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "성공하는 사람들의 특징은 무엇이라고 생각합니까? 그 특징들 중 본인이 가지고 있는 것은 무엇이라고 생각하는지 말해보세요.",
+      "context": "인성문항 예상문항(성장 잠재성)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "입학 후 학과 생활을 하면서 따돌림을 당하는 친구를 보게 된다면, 어떻게 할 것인지 본인의 생각을 말해보세요.",
+      "context": "인성문항 예상문항(사회정의와 도덕적 판단력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "현재 우리사회에 존재하는 여러 갈등이나 문제 중 가장 변화가 필요하다고 생각하는 것은 무엇입니까? 그 이유도 말해보세요.",
+      "context": "인성문항 예상문항(사회정의와 도덕적 판단력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(면접전형)",
+      "unit": "인문",
+      "type": "전공",
+      "q": "본 학과(전공)에서 배우게 될 지식을 통해 해결할 수 있는 사회문제를 한 가지만 말해보세요.",
+      "context": "인문·사회계열 전공적성 예상문항(창의적 문제해결력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(면접전형)",
+      "unit": "인문",
+      "type": "전공",
+      "q": "본인이 희망하는 진로는 무엇이며, 이를 위해 대학 4년 동안 어떤 역량을 가장 중점적으로 개발하고자 하는지 말해보세요.",
+      "context": "인문·사회계열 전공적성 예상문항(진로계획)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(면접전형)",
+      "unit": "자연",
+      "type": "전공",
+      "q": "입학 후 전공 공부 과정에서 아무리 노력해도 잘 습득되지 않는 교과목 또는 과제가 있다면 이를 극복하기 위해 어떤 노력을 더 해볼지 말해보세요.",
+      "context": "자연계열 전공적성 예상문항(창의적 문제해결력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(면접전형)",
+      "unit": "자연",
+      "type": "전공",
+      "q": "우리 사회에서 바꾸고 싶은 것이 있다면 어떤 것이 있나요? 그렇게 생각하는 이유를 말해보세요.",
+      "context": "자연계열 전공적성 예상문항(창의적 문제해결력)",
+      "follow": [],
+      "intent": ""
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고등학교 생활에서 본인 스스로 성장하였다고 느꼈던 경험이 있으면 말해보세요.",
+      "context": "인성문항 예상문항",
+      "follow": [],
+      "intent": "자신의 성장 경험을 이해하고 이를 통한 성장 잠재성을 평가하고자 함"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "어울리기 힘들었던 사람들과 어쩔 수 없이 함께한 경험이 있다면, 그때 인간관계를 위해 어떤 노력을 했는지 말해보세요.",
+      "context": "인성문항 예상문항",
+      "follow": [],
+      "intent": "서로 맞지 않는 타인과도 함께하려는 의지와 노하우, 소통과 배려 태도를 지니고 있는지 평가"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "과도한 경쟁사회에는 어떤 문제가 발생할 수 있으며, 이를 해결할 수 있는 방법을 말해보세요.",
+      "context": "인성문항 예상문항",
+      "follow": [],
+      "intent": "사회적 현상의 문제에 대한 이해와 판단 능력을 평가"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(면접전형)",
+      "unit": "인문",
+      "type": "전공",
+      "q": "팀 과제에서 조원들 간의 약속을 지키지 않는 친구가 있다면 어떻게 하겠는지 말해보세요.",
+      "context": "인문사회·예체능계열 적성문항 예상문항",
+      "follow": [],
+      "intent": "팀 과제에서 협력의 중요성을 이해하고 대인관계 문제해결 역량을 평가"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(면접전형)",
+      "unit": "인문",
+      "type": "전공",
+      "q": "본 학과(전공)에 인공지능, 빅데이터 등 새로운 디지털 기술을 적용할 수 있을만한 부분은 어떤 것이 있을지 말해보세요.",
+      "context": "인문사회·예체능계열 적성문항 예상문항",
+      "follow": [],
+      "intent": "새로운 디지털 기술이 전공에 어떤 영향을 줄 수 있는지와 융합적 사고 역량을 평가"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(면접전형)",
+      "unit": "자연",
+      "type": "전공",
+      "q": "본인이 알고 있는 과학자와 그의 업적이 사회에 끼친 영향은 무엇인지 말해보세요.",
+      "context": "자연계열 적성문항 예상문항",
+      "follow": [],
+      "intent": "평소 과학 및 과학자에 대한 관심과 이해 정도를 평가"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(면접전형)",
+      "unit": "자연",
+      "type": "전공",
+      "q": "지구의 평균온도가 계속 상승하며 지구온난화가 빠르게 진행되고 있습니다. 이를 늦추기 위해서 본인이 할 수 있는 행동은 무엇이 있는지 말해보세요.",
+      "context": "자연계열 적성문항 예상문항",
+      "follow": [],
+      "intent": "범사회적 문제에 대한 관심과 올바른 시각, 바람직한 행동을 평가"
+    },
+    {
+      "year": 2022,
+      "track": "학생부교과(면접전형)",
+      "unit": "한의예과",
+      "type": "인성",
+      "q": "‘온고지신(溫故知新)’이라는 고사성어의 의미를 설명하고, 한의학 공부에 비유한다면 어떤 의미로 해석될 수 있는지 말해보세요.",
+      "context": "2022학년도 한의예과 면접 기출문항(인성)",
+      "follow": [],
+      "intent": "한자성어에 대한 지식 정도와 학습한 것을 응용·논리적으로 분석하고 새로운 지식을 융합하는 능력 평가"
+    },
+    {
+      "year": 2022,
+      "track": "학생부교과(면접전형)",
+      "unit": "한의예과",
+      "type": "인성",
+      "q": "한방 진료를 하는 중에, 막무가내로 자신이 원하는 약을 지어달라는 환자가 찾아왔습니다. 이 환자를 어떻게 응대할 것인지 말해주세요.",
+      "context": "2022학년도 한의예과 면접 기출문항(인성)",
+      "follow": [],
+      "intent": "의료 관련 대인관계 상황에서 돌발 상황에 얼마나 잘 대처하는지 파악"
+    },
+    {
+      "year": 2022,
+      "track": "학생부교과(면접전형)",
+      "unit": "한의예과",
+      "type": "전공",
+      "q": "한의학을 보통 전통의학이라고도 하는데, 전통의 의미를 설명해보세요.",
+      "context": "2022학년도 한의예과 면접 기출문항(전공 적성). 답을 제대로 하지 못하면 전통을 지키는 방법이 과거의 고수인지 새것으로 바꾸어도 전통이 될 수 있는지 의견을 묻는 추가 질문",
+      "follow": [],
+      "intent": "한의학에 대한 이해도와 전통의학의 가치를 표현할 수 있는지 평가"
+    }
+  ],
+  "tips": [
+    {
+      "text": "공개된 면접 예상문항(공통 인성 3개 + 지원 학과/계열 전공적성 3개)만 준비하면 되며, 공개 문항 외의 질문과 꼬리질문은 출제하지 않는다. 실제 면접에서는 인성 공통문항 1개와 전공적성 1~2개를 묻는다(2027학년도 예상문항 안내).",
+      "source": "https://www.dhu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTE1MDMzMDkmc3RhcnRQYWdlPTAmbGlzdE5vPTIzJnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDEyJm5hdl9jb2RlPWliczE2MzY1MjY4NDQmc2VhcmNoX2l0ZW09c3ViamVjdCZzZWFyY2hfb3JkZXI966m07KCRJm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||"
+    },
+    {
+      "text": "면접은 전체 과정을 녹화·녹음하고 블라인드로 진행하므로 이름·수험번호·출신고교·가족관계 등 신상이 특정될 수 있는 내용을 언급하지 않아야 하며, 언급 시 불이익이 있을 수 있다.",
+      "source": "https://www.dhu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTE1MDMzMDkmc3RhcnRQYWdlPTAmbGlzdE5vPTIzJnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDEyJm5hdl9jb2RlPWliczE2MzY1MjY4NDQmc2VhcmNoX2l0ZW09c3ViamVjdCZzZWFyY2hfb3JkZXI966m07KCRJm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||"
+    },
+    {
+      "text": "뷰티계열·자연계열통합 등 통합 전공자율선택제 모집단위는 본인 지원 학과가 속한 계열의 예상문항을 확인해 준비해야 한다.",
+      "source": "https://www.dhu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTE1MDMzMDkmc3RhcnRQYWdlPTAmbGlzdE5vPTIzJnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDEyJm5hdl9jb2RlPWliczE2MzY1MjY4NDQmc2VhcmNoX2l0ZW09c3ViamVjdCZzZWFyY2hfb3JkZXI966m07KCRJm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획(2026.4.30 공지): 학생부교과(면접전형)은 간호학과가 1단계(10배수, 교과 80%+출결 20%) 후 2단계 교과 60%+면접 25%+출결 15%, 그 외 모집단위는 일괄 교과 60%+면접 25%+출결 15%(모집 간호 19명, 그 외 115명). 학생부종합 전형은 서류 100%(면접 없음). 면접·실기 상세 일정은 모집요강 확정 시 공지. 2027학년도 대비 면접 문항 방식의 변경은 확인하지 못함(2027 이후 공개 문항 외 출제 없음·꼬리질문 없음·녹화 녹음이 안내됨).",
+  "sources": [
+    {
+      "title": "2028학년도 대학입학전형 시행계획",
+      "url": "https://www.dhu.ac.kr/cmsware/bbs_download.php?download=h&mv_data=aWR4PTE1MDIwNTgmc3RhcnRQYWdlPSZsaXN0Tm89JnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDExJm5hdl9jb2RlPWliczE2MzY1MjY4MTYmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0%3D%7C%7C&seq=0",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 수시모집 학생부교과(면접전형) 면접 예상문항 공개",
+      "url": "https://www.dhu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTE1MDMzMDkmc3RhcnRQYWdlPTAmbGlzdE5vPTIzJnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDEyJm5hdl9jb2RlPWliczE2MzY1MjY4NDQmc2VhcmNoX2l0ZW09c3ViamVjdCZzZWFyY2hfb3JkZXI966m07KCRJm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 수시모집 학생부교과(면접전형) 면접예상문항 공개",
+      "url": "https://www.dhu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTE0OTkwNTQmc3RhcnRQYWdlPTAmbGlzdE5vPTIyJnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDEyJm5hdl9jb2RlPWliczE2MzY1MjY4NDQmc2VhcmNoX2l0ZW09c3ViamVjdCZzZWFyY2hfb3JkZXI966m07KCRJm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 대구한의대학교 선행학습 영향평가 보고서(경북진학정보 사본 use.go.kr)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=9b477440-748d-4f69-9b2e-6944e9563311&q_fileSn=821836",
+      "year": 2025
+    },
+    {
+      "title": "2023학년도 수시 학생부교과 면접전형 예상문항 공지",
+      "url": "https://www.dhu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTE0ODU1NjMmc3RhcnRQYWdlPTAmbGlzdE5vPTE4JnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDEyJm5hdl9jb2RlPWliczE2MzY1MjY4NDQmc2VhcmNoX2l0ZW09c3ViamVjdCZzZWFyY2hfb3JkZXI966m07KCRJm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||",
+      "year": 2023
+    },
+    {
+      "title": "2022학년도 면접전형 면접고사 기출문항 공지(한의예과)",
+      "url": "https://www.dhu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTE0ODUxNTcmc3RhcnRQYWdlPTAmbGlzdE5vPTE3JnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDEyJm5hdl9jb2RlPWliczE2MzY1MjY4NDQmc2VhcmNoX2l0ZW09c3ViamVjdCZzZWFyY2hfb3JkZXI966m07KCRJm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=||",
+      "year": 2022
+    },
+    {
+      "title": "2026학년도 대입전형 선행학습 영향평가 결과 공지",
+      "url": "https://www.dhu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTE1MDE4MDAmc3RhcnRQYWdlPTExMCZsaXN0Tm89NTIzJnRhYmxlPWNzX2Jic19kYXRhJmNvZGU9bm90aWNlMDExJm5hdl9jb2RlPWliczE2MzY1MjY4MTYmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0%3D%7C%7C",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접 시간·면접위원 수는 2027·2028 자료에서 확인하지 못함(null). 2024학년도·2025학년도 예상문항 원문(입학자료실 HWP)은 2025 선행학습 영향평가 보고서의 문항으로 대체했고 2024는 수록 못함. 2025 문항은 전 계열 예상문항 풀이며 해당 해의 실제 출제 문항 구분은 없음. 2027 간호·물리치료·반려동물·체육·뷰티·자연계열 전공적성 문항 중 일부만 수록. 2028 면접 일정·세부 평가 비율(인성/전공) 미공개. 위경도는 대략값. 학생부종합 전형은 면접 없음(서류 100%)."
+}

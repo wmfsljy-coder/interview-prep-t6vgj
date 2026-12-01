@@ -1,0 +1,421 @@
+{
+  "id": "dgau",
+  "name": "대구예술대학교",
+  "short": "대구예대",
+  "campus": "본교(경북 칠곡군 가산면). 대구교육관(대구 동구)은 제외",
+  "region": "경북",
+  "city": "경북 칠곡군",
+  "address": "경상북도 칠곡군 가산면 다부거문1길 202",
+  "lat": 36.09,
+  "lng": 128.521,
+  "type": "사립",
+  "admission_url": "https://ipsi.dgau.ac.kr/",
+  "talent": {
+    "summary": "지성과 감성을 겸비한 조화로운 전문 문화예술인을 양성하는 대학(2026 선행학습 영향평가 보고서의 표현).",
+    "keywords": [
+      "지성과 감성",
+      "조화로운 전문 문화예술인"
+    ],
+    "source": "https://www.dgau.ac.kr/notice_ent/39"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음. 면접은 실기/실적위주 포트폴리오전형(실기 90% + 면접 10%)과 장애인등대상자특별전형(학생부 70% + 면접 30%) 등에서만 실시.",
+    "source": "https://www.dgau.ac.kr/notice_ent/39",
+    "basis_year": 2026
+  },
+  "interviews": [
+    {
+      "track": "실기/실적위주 포트폴리오전형",
+      "kind": "기타",
+      "units": "애니웹툰학부, 회화작가전공",
+      "stage": "실기(포트폴리오) 90% + 면접 10% (정시 회화작가전공 나군은 실기 70% + 면접 30%)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "전공이해도",
+          "weight": "",
+          "desc": "작품·장르·전공 지식"
+        },
+        {
+          "name": "창의성",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "인성 및 가치관",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "면접위원 3명과 수험생 1명의 구술면접. 포트폴리오 실기와 면접을 같은 날 진행. 면접예상질문지가 사전 공개됨. 고교 교과지식과 무관한 인성 중심.",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "basis_year": 2027
+    },
+    {
+      "track": "장애인등대상자특별전형(정원외)",
+      "kind": "기타",
+      "units": "애니웹툰학부, 공연융합예술학과(무용전공)",
+      "stage": "학생부 70% + 면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "지원동기 및 적성과 소질",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "의사표현능력 및 품행",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "인성 및 가치관",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "애니웹툰학부 예상질문지 공개(2027).",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "본인 작품이 가진 특징이나 성격에 대해서 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "본인이 생각하는 좋은 만화 / 웹툰 / 일러스트 / 애니메이션의 조건은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "21세기 현대사회에서 캐릭터 산업에 대한 본인의 견해는?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "애니메이션 용어 중 프레임과 동화에 대해 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "한국과 일본, 미국만화/애니메이션의 차이점에 대해서 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "만화/애니메이션에서 좋은 작품을 만드는데 가장 중요한 능력요소 3가지를 이야기해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "상황",
+      "q": "지금 면접 장소에서 벌어질 수 있는 가장 만화적인 상황을 가정하여 이야기해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "AI의 시대, 웹툰과 일러스트가 생존할 수 있는 방법은 무엇이 있을까요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "예술가와 기술자의 차이점에 대해서 설명해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "인성",
+      "q": "고교시절에서 가장 기뻤던 순간과 가장 후회스러웠던 순간이 있다면 이야기해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "애니웹툰학부",
+      "type": "인성",
+      "q": "본인이 인생을 살아 가는데 있어 가장 중요하게 생각하는 3가지는?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "전공",
+      "q": "현대사회에서 예술이 가지는 의미는 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "전공",
+      "q": "온라인 전시와 오프라인 전시에 대한 본인의 생각은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "전공",
+      "q": "건식재료와 습식재료의 차이에 대해 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "전공",
+      "q": "구상과 추상작품에 대한 본인의 생각은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "전공",
+      "q": "입시미술에서 배울 수 있었던 3가지, 아직 배우지 못한 3가지가 있다면?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "전공",
+      "q": "대중들이 좋아하는 작품과 평론가들이 좋아하는 작품은 어떤 차이가 있다고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "전공",
+      "q": "예술작품의 궁극적 존재 가치는 무엇일까요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "인성",
+      "q": "본인이 속해있던 단체나 동아리가 있었다면 그 단체에서 본인이 담당했던 역할은 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "실기/실적위주 포트폴리오전형",
+      "unit": "회화작가전공",
+      "type": "인성",
+      "q": "입시미술에 대한 경험이 본인의 삶에 어떠한 영향을 끼쳤나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "장애인등대상자특별전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "한국적 애니메이션이란 무엇이라고 봅니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "장애인등대상자특별전형",
+      "unit": "애니웹툰학부",
+      "type": "전공",
+      "q": "조형요소에 대해 설명 해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "장애인등대상자특별전형",
+      "unit": "애니웹툰학부",
+      "type": "인성",
+      "q": "부정한 방법으로 얻은 결과에 가치가 있다고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "장애인등대상자특별전형",
+      "unit": "애니웹툰학부",
+      "type": "인성",
+      "q": "자신의 의견이 다수의 의견과 다를 경우 어떻게 할 것인지 말해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "장애인등대상자특별전형",
+      "unit": "애니웹툰학부",
+      "type": "인성",
+      "q": "지금까지 가장 힘들었던 일은 무엇입니까? 그 경험이 자신을 어떻게 변화시켰는지 말해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "src_title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 고교 교과지식과 무관한 인성 중심이며, 전공이해도·창의성·인성 및 가치관 영역의 면접예상질문지를 사전 공개한다.",
+      "source": "https://ipsi.dgau.ac.kr/notice_ear/106"
+    },
+    {
+      "text": "평가 요소: 학생의 전공이해도, 지원동기 및 적성과 소질, 의사표현능력 및 품행, 인성 및 가치관, 창의성.",
+      "source": "https://www.dgau.ac.kr/notice_ent/39"
+    }
+  ],
+  "changes_2028": "",
+  "sources": [
+    {
+      "title": "2027학년도 대구예술대학교 수시모집 면접예상질문지(입학처 공지)",
+      "url": "https://ipsi.dgau.ac.kr/notice_ear/106",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 대구예술대학교 선행학습 영향평가 결과 보고서",
+      "url": "https://www.dgau.ac.kr/notice_ent/39",
+      "year": 2026
+    },
+    {
+      "title": "대구예술대학교 입학처 수시모집",
+      "url": "https://ipsi.dgau.ac.kr/notice_ear",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접이 있는 전형이 소수(포트폴리오·장애인등대상자)이고 일반 학생부 전형(국제학부 1명 등)엔 면접 없음. 2028학년도 면접 전형 변경은 확인 못 함. 면접예상질문 위주이며 실제 출제 기출은 별도 공개 안 됨. 2026 보고서의 질문 유형은 2027 예상질문과 동일. 대구교육관 고사장은 같은 대학의 별도 고사장."
+}

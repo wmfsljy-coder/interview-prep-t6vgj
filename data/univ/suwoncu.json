@@ -1,0 +1,208 @@
+{
+  "id": "suwoncu",
+  "name": "수원가톨릭대학교",
+  "short": "수원가톨릭대",
+  "campus": "본교(경기 화성시 봉담읍)",
+  "region": "경기",
+  "city": "경기 화성시",
+  "address": "경기도 화성시 효행구 봉담읍 왕림1길 67",
+  "lat": 37.217,
+  "lng": 126.951,
+  "type": "사립",
+  "admission_url": "https://www.suwoncatholic.ac.kr/page/05_enter/enter_01.php",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음. 학생부(교과 80%, 출결 10%, 봉사 10%)와 면접으로 선발.",
+    "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "수시 일반학생(1단계 학생부 → 2단계 학생부+면접)",
+      "kind": "교과",
+      "units": "신학과 등 전 모집단위(일반학생)",
+      "stage": "1단계 학생부 100%(1,000점, 2배수) → 2단계 학생부 60%(600점) + 면접 40%(400점). 수능최저: 국·수·영·탐·한국사 5개 영역 모두 2등급 이내(2027 기준, 2028 시행계획에도 '5개 영역 모두 2등급 이내' 표기)",
+      "format": "기타",
+      "time_min": 50,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성·용모·태도",
+          "weight": "",
+          "desc": "인성적인 면 및 용모 및 태도"
+        },
+        {
+          "name": "성소에 대한 의지",
+          "weight": "",
+          "desc": "사제 성소에 대한 의지"
+        },
+        {
+          "name": "본당 활동 및 신앙생활",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "가톨릭 교리",
+          "weight": "",
+          "desc": "가톨릭 교리 등"
+        },
+        {
+          "name": "발전 가능성",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "면접은 1차와 2차로 진행하며 50분 내외(2027학년도 수시 모집요강). 면접 불응자는 불합격. 사제 양성 대학이라 신앙·성소 중심 평가.",
+      "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+      "basis_year": 2028
+    },
+    {
+      "track": "수시 하상바오로·수도자·성직지망 고교졸업(예정)자(교구장·수도회 추천 포함)·만학도",
+      "kind": "교과",
+      "units": "신학과(성직지망 등)",
+      "stage": "일괄합산 학생부 60%(600점) + 면접 40%(400점)",
+      "format": "기타",
+      "time_min": 50,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성·용모·태도",
+          "weight": "",
+          "desc": "인성적인 면 및 용모 및 태도"
+        },
+        {
+          "name": "성소에 대한 의지",
+          "weight": "",
+          "desc": "사제 성소에 대한 의지"
+        },
+        {
+          "name": "본당 활동 및 신앙생활",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "가톨릭 교리",
+          "weight": "",
+          "desc": "가톨릭 교리 등"
+        },
+        {
+          "name": "발전 가능성",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "2028학년도 시행계획 표상 학생부 60 + 면접 40 일괄합산. 면접 내용은 위와 동일(2027 모집요강 기준).",
+      "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+      "basis_year": 2028
+    },
+    {
+      "track": "정시(가군) 일반학생·성직지망자·성직지망 교구장추천",
+      "kind": "교과",
+      "units": "신학과",
+      "stage": "학생부 10% + 수능 50% + 면접 40% 일괄합산",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성·용모·태도",
+          "weight": "",
+          "desc": "인성적인 면 및 용모 및 태도"
+        },
+        {
+          "name": "성소에 대한 의지",
+          "weight": "",
+          "desc": "사제 성소에 대한 의지"
+        },
+        {
+          "name": "본당 활동 및 신앙생활",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "가톨릭 교리",
+          "weight": "",
+          "desc": "가톨릭 교리 등"
+        },
+        {
+          "name": "발전 가능성",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "2028학년도 시행계획 기준.",
+      "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+      "basis_year": 2028
+    },
+    {
+      "track": "재외국민과 외국인 (수시, 신학과)",
+      "kind": "기타",
+      "units": "신학과",
+      "stage": "필기(영어·수학) 50% + 면접(구술) 50%",
+      "format": "기타",
+      "time_min": 50,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성·용모·태도",
+          "weight": "",
+          "desc": "인성적인 면 및 용모 및 태도"
+        },
+        {
+          "name": "성소에 대한 의지",
+          "weight": "",
+          "desc": "사제 성소에 대한 의지"
+        },
+        {
+          "name": "본당 활동 및 신앙생활",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "가톨릭 교리",
+          "weight": "",
+          "desc": "가톨릭 교리 등"
+        },
+        {
+          "name": "발전 가능성",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "2027 모집요강 기준, 2028 시행계획에서도 필기 50 + 면접 50.",
+      "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=11",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [],
+  "tips": [],
+  "changes_2028": "2028학년도 기본계획에서 수시 일반학생 1단계 2배수, 2단계 학생부 60 + 면접 40, 정시(가군) 일반학생은 학생부 10 + 수능 50 + 면접 40으로 표기. 2027과 구조는 거의 동일.",
+  "sources": [
+    {
+      "title": "2028학년도 대학입학전형 기본계획(등급·환산점수 수정판)",
+      "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+      "year": 2028
+    },
+    {
+      "title": "2028학년도 입시계획(시행계획 1차수)",
+      "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=8",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 수시(재외국민 및 외국인 포함) 입학 모집요강",
+      "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=11",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공개된 면접 기출 문항·선행학습 영향평가 보고서를 입학자료실에서 찾지 못함(questions 비어 있음). 면접은 신학과(사제 성소 지원) 중심이며 면접 평가 항목은 모집요강의 문구뿐이고 구체 질문은 비공개. 공식 인재상 미확인. 1인 면접 시간 50분은 2027학년도 수시 요강 기준이며 2028 요강 미발표."
+}

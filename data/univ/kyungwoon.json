@@ -1,0 +1,442 @@
+{
+  "id": "kyungwoon",
+  "name": "경운대학교",
+  "short": "경운대",
+  "campus": "본교(구미시 산동읍). 대구교육관·산학융합캠퍼스는 제외",
+  "region": "경북",
+  "city": "경북 구미시",
+  "address": "경상북도 구미시 산동읍 강동로 730",
+  "lat": 36.279,
+  "lng": 128.383,
+  "type": "사립",
+  "admission_url": "https://www.ikw.ac.kr/ipsi/",
+  "talent": {
+    "summary": "건학이념 '도덕정신함양'을 바탕으로 전인적 품성과 창조적 지성, 사회친화적 실무역량을 갖춘 전문인재를 지향하며, 학부(과)별 인재상을 면접 예상 문항표에 함께 공개함(예: 간호 '인류愛를 지닌 전문간호인재', 항공운항 '하늘에 대한 꿈과 열정을 바탕으로 항공 지식과 국제적 감각을 갖춘 조종사').",
+    "keywords": [
+      "도덕정신함양",
+      "전인적 품성",
+      "창조적 지성",
+      "실무역량"
+    ],
+    "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass="
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "면접은 학생부교과 교과2전형에서 실시. 학생부종합(창의인재, 지역인재종합)은 서류 100%(종합평가, 인성 150점 평가항목)로 면접이 없고 평가요소 가중치는 2028 계획서에 없음.",
+    "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000081314&fileSeq=1",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 교과2전형(교과면접)",
+      "kind": "교과",
+      "units": "항공운항·항공서비스·항공산업대학통합·항공산업자율전공·AI소프트웨어·반도체·간호·물리치료·작업치료·치위생·임상병리·군사·경찰·항공보안경호학부 등(2027 면접 예상문항 공개 학과)",
+      "stage": "단계 없음. 2028 시행계획 기준 학생부 70% + 면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성 및 가치관",
+          "weight": "",
+          "desc": "좌우명, 성격 장단점, 도움 주고받은 경험, 동아리·봉사 경험"
+        },
+        {
+          "name": "전공 적합성",
+          "weight": "",
+          "desc": "지원 동기, 고교 시절 준비·노력, 입학 후 관심 분야, 학과 직무 이해"
+        }
+      ],
+      "notes": "블라인드 면접 원칙, 학외인사 참관 가능(개인정보 비제공), 교복 제외 단정한 복장, 미응시자는 최저성적. 면접예시 문항(학부별 인성 4 + 전공 6)이 사전 공개되며 교과 지식과 무관한 인성 위주. 2027학년도 면접일 2026.10.23~24(체육실적전형은 10.23).",
+      "source": "https://www.ikw.ac.kr/ipsi/board/detail.tc?_csrf=&boardCategory=&boardName=EARLYDECISIONNOTICE&boardNo=334378&categoryNo=48&mn=2415&mngNo=12&pageIndex=1&pageSeq=1608&preview=&previewTempl=&searchCondition=1&searchKeyword=&viewType=sub",
+      "basis_year": 2028
+    },
+    {
+      "track": "체육실적전형(항공보안경호학부)",
+      "kind": "기타",
+      "units": "항공보안경호학부",
+      "stage": "면접(전공 적합성) 포함, 비율 미확인",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성 및 가치관",
+          "weight": "",
+          "desc": ""
+        },
+        {
+          "name": "전공 적합성",
+          "weight": "",
+          "desc": "운동·지도 관련 질문 포함"
+        }
+      ],
+      "notes": "2027학년도 면접일 2026.10.23.",
+      "source": "https://www.ikw.ac.kr/ipsi/board/detail.tc?_csrf=&boardCategory=&boardName=EARLYDECISIONNOTICE&boardNo=334378&categoryNo=48&mn=2415&mngNo=12&pageIndex=1&pageSeq=1608&preview=&previewTempl=&searchCondition=1&searchKeyword=&viewType=sub",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 좌우명이나 삶의 지표가 되는 문구가 있으면 말하고 이유에 대해서 말해보세요.",
+      "context": "전 학부(과) 공통 인성 및 가치관 영역 예상 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 성격 및 장‧단점을 말하고 단점을 극복하기 위해(또는 장점을 잘 살리기 위해) 어떤 노력을 했는지 말해보세요.",
+      "context": "전 학부(과) 공통 인성 및 가치관 영역 예상 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인이 살아오면서 남에게 도움을 준 경험이나 받은 경험을 소개하고 그로 인해 본인에게 어떤 변화가 있었는지 말해보세요.",
+      "context": "전 학부(과) 공통 인성 및 가치관 영역 예상 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고교시절 참여한 동아리활동 또는 봉사활동 중 가장 기억에 남는 일을 말해보세요.",
+      "context": "전 학부(과) 공통 인성 및 가치관 영역 예상 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공운항학과",
+      "type": "전공",
+      "q": "조종사가 갖추어야 할 중요한 덕목은 무엇이라 생각하는지(덕목 2가지) 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공운항학과",
+      "type": "전공",
+      "q": "민간조종사 또는 군조종사로서 적합한 자신만의 경쟁력은 무엇이라 생각하는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "서비스란 무엇인지에 대하여 정의하고, 이와 관련한 본인의 강점을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공서비스학과",
+      "type": "전공",
+      "q": "승무원이 갖추어야 할 자질을 제시하고 본인이 이에 어떻게 부합하는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공산업대학통합",
+      "type": "전공",
+      "q": "항공분야의 기술이나 제도는 급격하게 변화하고 있습니다. 최근 항공업계나 관련 뉴스 중 인상 깊었던 사례를 하나 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공산업대학통합",
+      "type": "전공",
+      "q": "미래항공모빌리티 산업의 발전 전망에 대한 본인의 생각을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공산업자율전공",
+      "type": "전공",
+      "q": "항공산업자율전공은 여러 항공 관련 분야를 탐색한 후 자신의 진로를 구체화할 수 있는 전공입니다. 입학 후 전공을 탐색하고 선택하는 과정에서 어떤 기준을 가장 중요하게 생각할 것인지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "AI소프트웨어학부",
+      "type": "전공",
+      "q": "인공지능과 소프트웨어가 발전하는 사회에서 소프트웨어 엔지니어의 역할과 중요성에 대해서 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "반도체학과",
+      "type": "전공",
+      "q": "반도체 전문가가 갖추어야 할 가장 중요한 덕목은 무엇이라 생각하는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "간호학과",
+      "type": "상황",
+      "q": "다양한 이유로 치료를 거부하는 환자가 있다면 어떻게 대처할지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "간호학과",
+      "type": "전공",
+      "q": "간호사로서 갖추어야 할 덕목과 책무에 대해서 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "물리치료학과",
+      "type": "전공",
+      "q": "로봇재활, 웨어러블 기기, 동작분석 장비 등 최신 기술이 활용되는 재활 사례 중 관심있는 것을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "물리치료학과",
+      "type": "상황",
+      "q": "물리치료 도중 “해도 소용없다”며 치료를 거부하는 환자가 있다면 어떻게 환자에게 다가갈지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "작업치료학과",
+      "type": "전공",
+      "q": "재활분야에서 작업치료사의 역할과 중요성에 대해서 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "치위생학과",
+      "type": "전공",
+      "q": "치과위생사에게 가장 필요한 역량은 무엇이라 생각하는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "임상병리학과",
+      "type": "전공",
+      "q": "임상병리학과를 졸업하고 진출할 수 있는 취업분야는 무엇이며 본인이 가고 싶은 분야를 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "군사학과",
+      "type": "전공",
+      "q": "장교로서 갖추어야 할 중요한 덕목 3가지와 이유를 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "군사학과",
+      "type": "전공",
+      "q": "장교임관 후 장기복무에 선발되기 위하여 필요한 개인역량들에 대하여 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "경찰학과",
+      "type": "전공",
+      "q": "경찰관의 역할과 중요성에 대해서 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공보안경호학부",
+      "type": "전공",
+      "q": "항공보안요원이나 경호원이 갖추어야 하는 희생정신에 대해서 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과 교과2전형(면접)",
+      "unit": "항공보안경호학부",
+      "type": "전공",
+      "q": "항공보안요원이나 경호원에 적합한 자신만의 경쟁력은 무엇이라고 생각하는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "체육실적전형(면접)",
+      "unit": "항공보안경호학부",
+      "type": "전공",
+      "q": "운동기간 중 슬럼프가 왔을 때 극복했던 경험과 방법에 대해 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    },
+    {
+      "year": 2027,
+      "track": "체육실적전형(면접)",
+      "unit": "항공보안경호학부",
+      "type": "전공",
+      "q": "운동을 지도하는데 가장 필요한 덕목은 무엇이라고 생각하는지와 그 이유에 대해 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "src_title": "2027학년도 수시모집 학부(과)별 면접 예상 문항(입학처 공지)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접 질문은 교과 지식과 무관한 인성·가치관, 전공 적합성 중심이며 학부(과)별 예상 문항이 미리 공개된다. 고사 20분 전 통합대기실에서 안내를 받는다.",
+      "source": "https://www.ikw.ac.kr/ipsi/board/detail.tc?_csrf=&boardCategory=&boardName=EARLYDECISIONNOTICE&boardNo=334378&categoryNo=48&mn=2415&mngNo=12&pageIndex=1&pageSeq=1608&preview=&previewTempl=&searchCondition=1&searchKeyword=&viewType=sub"
+    },
+    {
+      "text": "면접은 블라인드로 진행되며 교복을 제외한 단정한 복장으로 참여한다.",
+      "source": "https://www.ikw.ac.kr/ipsi/board/detail.tc?_csrf=&boardCategory=&boardName=EARLYDECISIONNOTICE&boardNo=334378&categoryNo=48&mn=2415&mngNo=12&pageIndex=1&pageSeq=1608&preview=&previewTempl=&searchCondition=1&searchKeyword=&viewType=sub"
+    }
+  ],
+  "changes_2028": "2028학년도 시행계획상 학생부교과 교과2전형은 학생부 70% + 면접 30%. 면접 방식 변경 내용은 확인하지 못함.",
+  "sources": [
+    {
+      "title": "2027학년도 수시모집 면접 예시문항 안내(학부(과)별 면접예상 질문 PDF)",
+      "url": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000086480&fileSeq=1&pass=",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 수시모집 면접 및 실기고사 안내",
+      "url": "https://www.ikw.ac.kr/ipsi/board/detail.tc?_csrf=&boardCategory=&boardName=EARLYDECISIONNOTICE&boardNo=334378&categoryNo=48&mn=2415&mngNo=12&pageIndex=1&pageSeq=1608&preview=&previewTempl=&searchCondition=1&searchKeyword=&viewType=sub",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 경운대학교 선행학습 영향평가 결과보고서",
+      "url": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000080675&fileSeq=1",
+      "year": 2026
+    },
+    {
+      "title": "2028학년도 대학입학전형시행계획 주요사항",
+      "url": "https://www.ikw.ac.kr/jfile/readFile.tc?fileId=JF00000081314&fileSeq=1",
+      "year": 2028
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "문항은 2027학년도 예상문항 1개 연도만 수집(2026 선행학습 영향평가 보고서에는 면접 문항이 실려 있지 않고, 과거 연도 문항표는 못 찾음). 면접 1인 시간·면접위원 수·학생부종합 서류평가 요소는 확인 못 함. 대구교육관·산학융합캠퍼스 모집단위는 제외."
+}

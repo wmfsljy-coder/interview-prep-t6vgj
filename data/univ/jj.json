@@ -1,0 +1,56 @@
+{
+  "id": "jj",
+  "name": "전주대학교",
+  "short": "전주대",
+  "campus": "전주 본교(전북특별자치도 전주시 완산구)",
+  "region": "전북",
+  "city": "전북 전주시 완산구",
+  "address": "전북특별자치도 전주시 완산구 천잠로 303",
+  "lat": 35.8003,
+  "lng": 127.0894,
+  "type": "사립",
+  "admission_url": "https://iphak.jj.ac.kr/",
+  "talent": {
+    "summary": "영성·인성·지성의 전인교육을 바탕으로 학문과 교육의 실용화를 통해 사회적 가치를 창출하는 창의적 실용인재를 양성한다. 대학의 인재상은 실천하는 봉사인, 학습하는 교양인, 도전하는 전문인이다.",
+    "keywords": ["실천하는 봉사인", "학습하는 교양인", "도전하는 전문인", "창의적 실용인재", "영성·인성·지성"],
+    "source": "https://iphak.jj.ac.kr/iphak/early/talent.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업과 진로", "weight": "50점", "items": ["성장가능성(10점)", "관심 분야 학업성취 및 추이(10점)", "전공(계열) 관련 교과 성취도(10점)", "전공(계열)에 대한 관심과 이해(10점)"]},
+      {"name": "인성과 공동체", "weight": "", "items": []},
+      {"name": "발전 가능성", "weight": "", "items": []}
+    ],
+    "note": "학생부종합(일반학생전형) 서류평가 100%(1,000점), 수능최저 없음, 블라인드, 다수·다단계 평가. 인성과 공동체·발전 가능성의 배점/세부요소는 확인하지 못함.",
+    "source": "https://iphak.jj.ac.kr/iphak/early/guidelines.do?articleNo=523506&attachNo=257229&mode=download",
+    "basis_year": 2027
+  },
+  "interviews": [],
+  "questions": [
+    {"year": 2025, "track": "학생부교과(일반학생전형)", "unit": "운동처방학과·산업디자인학과·시각디자인학과", "type": "인성", "q": "인생을 살아가면서 가장 중요한 것은 무엇이라고 생각하는지, 그리고 그 이유는 무엇인지 설명해 주세요.", "context": "인성 및 가치관 영역 문항(교과 지식과 무관)", "follow": [], "intent": "인성 및 가치관", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=478390&attachNo=184080&mode=download", "src_title": "2025학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2025, "track": "학생부교과(일반학생전형)", "unit": "운동처방학과·산업디자인학과·시각디자인학과", "type": "전공", "q": "우리 학과의 전공 영역이나 배우게 될 내용과 관련이 있는 본인의 장점은 무엇이라고 생각하나요?", "context": "적성 및 지원동기 영역 문항", "follow": [], "intent": "적성 및 지원동기", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=478390&attachNo=184080&mode=download", "src_title": "2025학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2025, "track": "학생부교과(일반학생전형)", "unit": "운동처방학과·산업디자인학과·시각디자인학과", "type": "상황", "q": "지구온난화가 문제가 되는 이유는 무엇이라고 생각하나요?", "context": "교양 및 일반상식 영역 문항", "follow": [], "intent": "교양 및 일반상식", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=478390&attachNo=184080&mode=download", "src_title": "2025학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "수시 학생부교과(일반학생전형)", "unit": "신학과경배찬양학과·운동처방학과·공연방송연기학과·산업디자인학과·시각디자인학과·축구학과", "type": "인성", "q": "지원자는 대학생활을 어떻게 보내고 싶은지 구체적으로 말씀해주세요.", "context": "인성 및 가치관 영역 문항", "follow": [], "intent": "인성 및 가치관", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=3601&attachNo=3576&mode=download", "src_title": "2024학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "수시 학생부교과(일반학생전형)", "unit": "신학과경배찬양학과·운동처방학과·공연방송연기학과·산업디자인학과·시각디자인학과·축구학과", "type": "인성", "q": "자신이 이 학과를 지원하는데 가장 큰 영향을 주었던 것은 무엇인지 설명해주세요.", "context": "적성 및 지원동기 영역 문항", "follow": [], "intent": "적성 및 지원동기", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=3601&attachNo=3576&mode=download", "src_title": "2024학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "수시 학생부교과(일반학생전형)", "unit": "신학과경배찬양학과·운동처방학과·공연방송연기학과·산업디자인학과·시각디자인학과·축구학과", "type": "상황", "q": "chat GPT(챗 GPT)란 무엇인지 설명해주세요.", "context": "교양 및 일반상식 영역 문항", "follow": [], "intent": "교양 및 일반상식", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=3601&attachNo=3576&mode=download", "src_title": "2024학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "정시 학생부교과(일반학생전형)", "unit": "축구학과·태권도학과", "type": "인성", "q": "자신의 약점이 있다면 이를 극복하기 위해 어떠한 노력을 하였는지 사례(경험)를 말해주세요.", "context": "인성 및 가치관 영역 문항", "follow": [], "intent": "인성 및 가치관", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=3601&attachNo=3576&mode=download", "src_title": "2024학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "정시 학생부교과(일반학생전형)", "unit": "축구학과·태권도학과", "type": "인성", "q": "이 학과에 지원하게 된 결정적인 동기가 있다면 구체적으로 말해주세요.", "context": "적성 및 지원동기 영역 문항", "follow": [], "intent": "적성 및 지원동기", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=3601&attachNo=3576&mode=download", "src_title": "2024학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "정시 학생부교과(일반학생전형)", "unit": "축구학과·태권도학과", "type": "상황", "q": "MZ 세대의 특징을 설명하고, MZ 세대에 대해 자신은 어떻게 생각하는지 말해주세요.", "context": "교양 및 일반상식 영역 문항", "follow": [], "intent": "교양 및 일반상식", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=3601&attachNo=3576&mode=download", "src_title": "2024학년도 전주대학교 대학입학전형 선행학습 영향평가 자체평가 보고서"}
+  ],
+  "tips": [
+    {"text": "전주대는 2023학년도부터 학생부종합전형 면접을 폐지하고 서류 100%로 선발하며, 2026학년도부터 학생부교과 면접도 폐지했다. 학과별 면접 대비보다 학생부 기재 내용 점검이 중요하다.", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=478390&attachNo=184080&mode=download"},
+    {"text": "(과거 면접 시기 안내) 면접은 인성 및 가치관, 교양 및 일반상식, 적성 및 지원동기 3영역 질문을 바탕으로 의사표현능력과 전공교과관을 함께 평가했으며 교과 지식 문항은 출제하지 않았다.", "source": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=478390&attachNo=184080&mode=download"}
+  ],
+  "changes_2028": "2027학년도 수시에서 학생부교과·학생부종합 모두 면접을 실시하지 않는다고 입학처 FAQ에 안내(실기/실적 전형의 일부 모집단위만 실기고사). 2028학년도 시행계획에서도 면접 도입은 확인하지 못함(시행계획 PDF 본문은 열람하지 못함).",
+  "sources": [
+    {"title": "2026학년도 전주대학교 선행학습 영향평가 자체평가 보고서", "url": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=505672&attachNo=207020&mode=download", "year": 2026},
+    {"title": "2025학년도 전주대학교 선행학습 영향평가 자체평가 보고서", "url": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=478390&attachNo=184080&mode=download", "year": 2025},
+    {"title": "2024학년도 전주대학교 선행학습 영향평가 자체평가 보고서", "url": "https://iphak.jj.ac.kr/iphak/assistant/notice.do?articleNo=3601&attachNo=3576&mode=download", "year": 2024},
+    {"title": "전주대 입학처 수시 FAQ(2027 수시 면접 미실시 안내)", "url": "https://iphak.jj.ac.kr/iphak/early/faq.do?article.offset=0&mode=list", "year": 2027},
+    {"title": "2027학년도 전주대학교 수시모집요강(학생부종합 평가기준)", "url": "https://iphak.jj.ac.kr/iphak/early/guidelines.do?articleNo=523506&attachNo=257229&mode=download", "year": 2027},
+    {"title": "전주대 학생부종합전형 소개 및 인재상", "url": "https://iphak.jj.ac.kr/iphak/early/talent.do", "year": 2026},
+    {"title": "2028학년도 전주대학교 대학입학전형시행계획 공지", "url": "https://iphak.jj.ac.kr/iphak/early/notice.do?articleNo=522050&mode=view&title=2028%ED%95%99%EB%85%84%EB%8F%84%20%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D", "year": 2028}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2027학년도 수시는 면접 전형이 없고 2026학년도부터 학생부교과 면접도 폐지되어 interviews는 빈 배열(2028 시행계획 PDF 본문은 직접 확인하지 못했으므로 모집요강 확정 시 재확인 필요). questions 9개는 폐지 전(2024·2025학년도) 학생부교과 면접 기출이며 2018학년도 보고서(학종 면접 기출 포함)는 미확인. 학종 서류평가 중 인성과 공동체·발전 가능성의 세부 배점은 확인하지 못함."
+}

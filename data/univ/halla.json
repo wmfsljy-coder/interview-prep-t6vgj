@@ -1,0 +1,613 @@
+{
+  "id": "halla",
+  "name": "한라대학교",
+  "short": "한라대",
+  "campus": "원주 본캠퍼스(흥업면)",
+  "region": "강원",
+  "city": "강원 원주시",
+  "address": "강원특별자치도 원주시 한라대길 28",
+  "lat": 37.3012,
+  "lng": 127.933,
+  "type": "사립",
+  "admission_url": "https://ipsi.halla.ac.kr/",
+  "talent": {
+    "summary": "운곡인재전형의 인재상으로 '미래를 향한 꿈, 세상을 꿈꾸며 신념으로 끝까지 밀고 나가는 오뚝이 인재'를 제시한다. 설립자 운곡 정인영 회장의 기업가·교육자로서의 철학이 담겨 있다고 설명한다.",
+    "keywords": [
+      "통섭형 인재(인문학과 공학을 아우르는 실무 융합형)",
+      "자기주도적 인재",
+      "불굴의 인재",
+      "오뚝이 인재"
+    ],
+    "source": "https://ipsi.halla.ac.kr/lib/download.php?file_name=%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf&save_file=a_202606181358500.pdf&meta=free"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": [
+          "학업성취도",
+          "학업태도",
+          "탐구력"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "40%",
+        "items": [
+          "전공(계열) 관련 교과 이수 노력",
+          "전공(계열) 관련 교과 성취도",
+          "진로 탐색 활동과 경험"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "30%",
+        "items": [
+          "협업과 소통능력",
+          "나눔과 배려",
+          "성실성과 규칙준수",
+          "리더십"
+        ]
+      }
+    ],
+    "note": "운곡인재전형(학생부종합) 서류평가 기준. 이 전형은 서류 100%로 선발하며 면접이 없음(2027 요강). 평가위원 2인 평균, 점수 차 200점 이상이면 재평가.",
+    "source": "https://ipsi.halla.ac.kr/lib/download.php?file_name=%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf&save_file=a_202606181358500.pdf&meta=free",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 일반학생(면접중심)",
+      "kind": "교과",
+      "units": "2027 기준 미래모빌리티공학과, 미디어광고콘텐츠학과, 영상제작학과, 뷰티디자인학과, 스포츠학과(47명)",
+      "stage": "일괄합산: 교과 72% + 출결 8% + 면접 20%(500점 중 100점)",
+      "format": "기타",
+      "time_min": 5,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "고교 생활 속 경험·가치관, 나눔과 배려 등"
+        },
+        {
+          "name": "예의·단정성",
+          "weight": "",
+          "desc": "대학생으로서의 예의, 존중, 팀 활동 태도"
+        },
+        {
+          "name": "표현력",
+          "weight": "",
+          "desc": "자신의 강점·기억되고 싶은 모습 등을 표현하는 능력"
+        },
+        {
+          "name": "전공선택의지",
+          "weight": "",
+          "desc": "지원 동기, 전공 관련 관심과 준비"
+        },
+        {
+          "name": "교과능력",
+          "weight": "",
+          "desc": "자신 있는 교과, 성적 향상 노력, 전공 관련 학업 역량"
+        }
+      ],
+      "notes": "면접관 2인, 면접자 1~2인 동시 진행, 약 5분(2027 면접 안내). 블라인드(수험생 이름·출신고·부모 직업 비공개, 교복 착용 금지). 교과·학업 지식 질문이 아니라 5개 평가영역의 공통 인·적성 문항. 공인어학성적, 교과 관련 교외수상, 외국 거주 경험 등은 언급 불가.",
+      "source": "https://ipsi.halla.ac.kr/lib/download.php?file_name=%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf&save_file=a_202606181358500.pdf&meta=free",
+      "basis_year": 2027
+    },
+    {
+      "track": "실기/실적 체육특기자",
+      "kind": "기타",
+      "units": "스포츠학과",
+      "stage": "학생부교과 7% + 출결 3% + 면접 30% + 실적 60%",
+      "format": "기타",
+      "time_min": 5,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "고교 생활 속 경험·가치관, 나눔과 배려 등"
+        },
+        {
+          "name": "예의·단정성",
+          "weight": "",
+          "desc": "대학생으로서의 예의, 존중, 팀 활동 태도"
+        },
+        {
+          "name": "표현력",
+          "weight": "",
+          "desc": "자신의 강점·기억되고 싶은 모습 등을 표현하는 능력"
+        },
+        {
+          "name": "전공선택의지",
+          "weight": "",
+          "desc": "지원 동기, 전공 관련 관심과 준비"
+        },
+        {
+          "name": "교과능력",
+          "weight": "",
+          "desc": "자신 있는 교과, 성적 향상 노력, 전공 관련 학업 역량"
+        }
+      ],
+      "notes": "일반학생(면접중심)과 평가영역은 같고 전공선택의지·교과능력 영역에 체육특기자 전용 문항 추가. 면접관 3인.",
+      "source": "https://ipsi.halla.ac.kr/lib/download.php?file_name=%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf&save_file=a_202606181358500.pdf&meta=free",
+      "basis_year": 2027
+    },
+    {
+      "track": "성인학습자·특성화고 등을 졸업한 재직자(정원외)·만학도(정원외)",
+      "kind": "기타",
+      "units": "해당 전형 모집단위",
+      "stage": "학생부교과 72% + 출결 8% + 면접 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "고교 생활 속 경험·가치관, 나눔과 배려 등"
+        },
+        {
+          "name": "예의·단정성",
+          "weight": "",
+          "desc": "대학생으로서의 예의, 존중, 팀 활동 태도"
+        },
+        {
+          "name": "표현력",
+          "weight": "",
+          "desc": "자신의 강점·기억되고 싶은 모습 등을 표현하는 능력"
+        },
+        {
+          "name": "전공선택의지",
+          "weight": "",
+          "desc": "지원 동기, 전공 관련 관심과 준비"
+        },
+        {
+          "name": "교과능력",
+          "weight": "",
+          "desc": "자신 있는 교과, 성적 향상 노력, 전공 관련 학업 역량"
+        }
+      ],
+      "notes": "2027학년도 면접 예상문항은 성인학습자용으로 별도 공개(다양한 연령과 배경의 학우와 협력, 학습 계획 등).",
+      "source": "https://ipsi.halla.ac.kr/lib/download.php?file_name=%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf&save_file=a_202606181358500.pdf&meta=free",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "인공지능(AI)과 새로운 기술은 생활을 편리하게 하지만 개인정보가 드러나거나 사람들에게 불공평한 결과를 가져올 수도 있습니다. 대학에서 공부할 학생으로서 새로운 기술을 책임 있게 사용하기 위해 가장 중요한 태도와 그 이유를 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 인성",
+      "follow": [],
+      "intent": "평가영역 인성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 재학 중 극복하기 어려웠던 경험이 있다면, 이를 해결하기 위해 노력한 과정과 그 경험이 본인에게 어떤 변화를 주었는지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 인성",
+      "follow": [],
+      "intent": "평가영역 인성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 생활 중 자신의 가치관이나 태도 형성에 영향을 준 활동을 소개하고, 그 경험이 자신의 성장에 어떤 영향을 주었는지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 인성",
+      "follow": [],
+      "intent": "평가영역 인성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "다른 사람과 대화할 때 상대방의 의견이 자신과 다르더라도 존중하기 위해 어떤 태도가 필요하다고 생각하는지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 예의·단정성",
+      "follow": [],
+      "intent": "평가영역 예의·단정성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "팀 과제 수행 시 수행능력이 낮거나 팀 활동에 불참하는 팀원이 있다면 어떻게 할지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 예의·단정성",
+      "follow": [],
+      "intent": "평가영역 예의·단정성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "교우관계에서 가장 중요하게 생각하는 태도는 무엇이며, 그 이유를 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 예의·단정성",
+      "follow": [],
+      "intent": "평가영역 예의·단정성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "다른 사람들에게 본인이 어떤 사람으로 기억되고 싶은지 구체적인 이유와 함께 설명해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 표현력",
+      "follow": [],
+      "intent": "평가영역 표현력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인이 가진 강점 한 가지를 소개하고, 대학 생활에서 이를 어떻게 발전시켜 나갈 것인지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 표현력",
+      "follow": [],
+      "intent": "평가영역 표현력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학 생활에서 원활한 의사소통이 왜 중요하다고 생각하는지 구체적인 예를 들어 설명해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 표현력",
+      "follow": [],
+      "intent": "평가영역 표현력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "여러 전공 분야 중 자신이 지원한 전공을 선택한 이유와 입학 후 가장 배우고 싶은 내용을 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "지원한 전공 분야와 관련하여 최근 관심 있게 접한 주제나 변화가 있다면 소개하고, 이에 대한 자신의 생각을 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "지원한 학과에 진학하기 위해 고등학교 생활 동안 관심을 가지고 준비하거나 노력한 것이 있다면 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교까지의 학업 수행 동안 가장 자신 있는 교과목은 무엇이었고, 그 이유는 무엇인지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 교과능력",
+      "follow": [],
+      "intent": "평가영역 교과능력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교에서 배운 내용 중 지원한 전공과 관련 있다고 생각하는 교과 내용이 있다면, 그 이유와 함께 설명해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 교과능력",
+      "follow": [],
+      "intent": "평가영역 교과능력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "대학에서 지원 전공을 공부하기 위해 현재 자신에게 가장 보완이 필요하다고 생각하는 학업 능력과 그 보완 방법에 대해 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 교과능력",
+      "follow": [],
+      "intent": "평가영역 교과능력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "체육특기자(스포츠학과)",
+      "unit": "스포츠학과",
+      "type": "전공",
+      "q": "본인의 선수 경험이 스포츠학과 전공과 어떤 점에서 잘 맞는다고 생각하며, 입학 후 전공 공부를 위해 어떤 노력을 할 것인지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "체육특기자(스포츠학과)",
+      "unit": "스포츠학과",
+      "type": "전공",
+      "q": "스포츠학과에 입학한 후 가장 배우고 싶은 분야는 무엇이며, 이를 자신의 미래 진로와 어떻게 연결하고 싶은지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2027,
+      "track": "체육특기자(스포츠학과)",
+      "unit": "스포츠학과",
+      "type": "생기부기반",
+      "q": "운동과 학업을 병행하면서 가장 어려웠던 점은 무엇이며, 이를 극복하고 학업에 충실하기 위해 어떤 노력을 했는지 말해 보십시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 교과능력",
+      "follow": [],
+      "intent": "평가영역 교과능력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "src_title": "2027학년도 한라대학교 수시모집 면접고사 예상 문항(입학처 면접고사 기출문제 유형 게시판)"
+    },
+    {
+      "year": 2026,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 생활 중 가장 어려웠던 상황을 이야기해 보고 그 어려운 상황에서 포기하지 않고 끝까지 노력했던 경험, 그 과정에서 배운 점은 무엇인지 말해 보시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 인성",
+      "follow": [],
+      "intent": "평가영역 인성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230241",
+      "src_title": "2026학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2026,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "나 자신을 인격적으로 성숙하게 한 특별한 교내외 활동이나 경험이 있는가? 있었다면 구체적 사례와 그 활동을 통해 얻은 깨달음을 말해 보시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 인성",
+      "follow": [],
+      "intent": "평가영역 인성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230241",
+      "src_title": "2026학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2026,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "존중과 배려가 사회생활에서 중요한 이유를 본인의 경험을 바탕으로 1가지만 말해 보시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 예의·단정성",
+      "follow": [],
+      "intent": "평가영역 예의·단정성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230241",
+      "src_title": "2026학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2026,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리 학과에 입학하면 본인이 가진 어떤 장점을 가장 잘 활용할 수 있을지 설명해 보시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230241",
+      "src_title": "2026학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2026,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 재학 중 가장 성적이 많이 향상된 과목은 무엇이며, 그 향상을 위해 어떤 노력을 했는지 설명해 보시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 교과능력",
+      "follow": [],
+      "intent": "평가영역 교과능력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230241",
+      "src_title": "2026학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2026,
+      "track": "체육특기자(스포츠학과)",
+      "unit": "스포츠학과",
+      "type": "전공",
+      "q": "본인의 선수 경험이 스포츠학과 전공과 어떤 점에서 잘 맞는지, 그리고 그 경험으로 이 전공을 끝까지 해낼 의지를 어떻게 보여줄 수 있는지 설명하시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230241",
+      "src_title": "2026학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2025,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "지금까지 살아오면서 나눔과 배려를 실천한 경험을 1가지만 말해 보시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 인성",
+      "follow": [],
+      "intent": "평가영역 인성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230242",
+      "src_title": "2025학년도 한라대학교 수시 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2025,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "인터넷 기사에 달리는 비난 댓글을 근절하는 방법에는 어떤 것들이 있을지 말해 보시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 예의·단정성",
+      "follow": [],
+      "intent": "평가영역 예의·단정성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230242",
+      "src_title": "2025학년도 한라대학교 수시 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2025,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 생활 중 가장 성취감을 느꼈을 때는 언제였는지 말해 보시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 표현력",
+      "follow": [],
+      "intent": "평가영역 표현력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230242",
+      "src_title": "2025학년도 한라대학교 수시 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2025,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리 학부(과)에 지원하게 된 동기와 졸업 후 희망진로에 대해 설명하시오.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230242",
+      "src_title": "2025학년도 한라대학교 수시 면접고사 예상문항(입학처 게시판)"
+    },
+    {
+      "year": 2024,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "1분간 자기소개를 해 보세요. (성명, 지역, 재학 고교, 부모님 직업, 교외 수상실적 등은 언급 금지)",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 인성",
+      "follow": [],
+      "intent": "평가영역 인성",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8229287",
+      "src_title": "2024학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판 PDF)"
+    },
+    {
+      "year": 2024,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "가장 기억에 남는 책과 그 이유는 무엇인지 설명해 보세요.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 표현력",
+      "follow": [],
+      "intent": "평가영역 표현력",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8229287",
+      "src_title": "2024학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판 PDF)"
+    },
+    {
+      "year": 2024,
+      "track": "일반학생(면접중심)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리 학부(과)에 입학한다면 10년 후 자신의 모습은 어떤 모습일 것이며, 어떤 일을 하고 있을 것인지 말해 보세요.",
+      "context": "대학이 입학처에 공개한 면접 '예상문항'(실제 출제 문항 아님). 평가영역: 전공선택의지",
+      "follow": [],
+      "intent": "평가영역 전공선택의지",
+      "source": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8229287",
+      "src_title": "2024학년도 한라대학교 수시모집 면접고사 예상문항(입학처 게시판 PDF)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 교과 지식 질문이 아니라 인성·예의단정성·표현력·전공선택의지·교과능력 5개 영역의 인·적성 문항으로, 입학처가 매년 10월 초에 예상문항을 공개한다(실제 문항은 예상문항과 유사한 유형).",
+      "source": "http://ipsi.halla.ac.kr/lib/download.php?file_name=%5B%EB%B6%99%EC%9E%84%5D+2026%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&meta=free&save_file=a_202603311005590.pdf"
+    },
+    {
+      "text": "블라인드 면접: 이름·수험번호·출신고교·부모 직업·직장명을 말하면 안 되고, 교복 착용 금지(착용 시 가림용 스티커 부착). 공인어학성적, 교과 관련 교외수상, 외국 거주 경험은 면접에서 언급할 수 없다. 입실 시 '안녕하세요. ~학과 가번호 ~번입니다.'라고 인사하고 시작한다.",
+      "source": "https://ipsi.halla.ac.kr/community/data01.php?sub=1&admin_mode=read&no=8230238"
+    },
+    {
+      "text": "면접 1인당 약 5분으로 짧으므로 영역별 질문에 구체적 경험·이유 중심으로 간결하게 답하는 연습이 필요하다. 내부 검토위원은 '유사한 경험 서술로 답변이 정형화되기 쉬우니' 상황 기반·꼬리질문을 늘릴 계획이라고 밝혔다.",
+      "source": "http://ipsi.halla.ac.kr/lib/download.php?file_name=%5B%EB%B6%99%EC%9E%84%5D+2026%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&meta=free&save_file=a_202603311005590.pdf"
+    }
+  ],
+  "changes_2028": "2028 전형시행계획은 hwp 파일이라 열람하지 못함. 2026 보고서의 개선 계획은 상황 기반 문항 비중 확대, 전공 관련 문항을 [개념 이해→원리 적용→문제 해결] 3단계로 재설계, 꼬리질문 시나리오 정교화.",
+  "sources": [
+    {
+      "title": "2027학년도 한라대학교 수시모집요강",
+      "url": "https://ipsi.halla.ac.kr/lib/download.php?file_name=%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf&save_file=a_202606181358500.pdf&meta=free",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 수시모집 면접고사 안내(면접중심/체육특기자)",
+      "url": "https://ipsi.halla.ac.kr/community/data01.php?sub=1&admin_mode=read&no=8230238",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 면접고사 예상문제",
+      "url": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230240",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 면접고사 예상문항",
+      "url": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230241",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 면접고사 예상문항",
+      "url": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8230242",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 면접고사 예상문제",
+      "url": "https://ipsi.halla.ac.kr/community/data08.php?sub=8&admin_mode=read&no=8229287",
+      "year": 2024
+    },
+    {
+      "title": "2026학년도 한라대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "http://ipsi.halla.ac.kr/lib/download.php?file_name=%5B%EB%B6%99%EC%9E%84%5D+2026%ED%95%99%EB%85%84%EB%8F%84+%ED%95%9C%EB%9D%BC%EB%8C%80%ED%95%99%EA%B5%90+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&meta=free&save_file=a_202603311005590.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2028학년도 대학입학전형시행계획 안내(hwp)",
+      "url": "https://ipsi.halla.ac.kr/community/data01.php?sub=1&admin_mode=read&no=8230231",
+      "year": 2028
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 시행계획은 hwp라 열람 못 해 면접 전형 정보는 2027 요강 기준(basis_year 2027). 공개된 면접 문항은 실제 기출이 아니라 대학이 매년 공개하는 '예상문항'(2027·2026·2025·2024)이며 2019~2022학년도 기출·예상문제 게시물과 2021 이전 자료는 미수록. 선행학습 영향평가 보고서에는 문항 원문이 없음. 운곡인재(학종)는 면접 없이 서류 100%. 캠퍼스 좌표는 대략값."
+}

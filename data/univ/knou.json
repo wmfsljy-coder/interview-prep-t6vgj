@@ -1,0 +1,42 @@
+{
+ "id": "knou",
+ "name": "한국방송통신대학교",
+ "short": "방송대",
+ "campus": "본교(서울 종로구)",
+ "region": "서울",
+ "city": "서울 종로구",
+ "address": "서울특별시 종로구 대학로 86",
+ "lat": 37.5826,
+ "lng": 127.0027,
+ "type": "국립",
+ "admission_url": "https://admission.knou.ac.kr/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "",
+  "source": "",
+  "basis_year": 2027
+ },
+ "interviews": [],
+ "questions": [],
+ "tips": [],
+ "changes_2028": "",
+ "sources": [
+  {
+   "title": "2026학년도 2학기 신·편입학 전형 기본 계획(안) 한국방송통신대학교(전형 방법: 성적군별 성적순, 면접 없음)",
+   "url": "https://admission.knou.ac.kr/bbs/admission/29/267415/download.do",
+   "year": 2026
+  },
+  {
+   "title": "한국방송통신대학교 입학안내 지원방법(전형 기본원칙)",
+   "url": "https://admission.knou.ac.kr/admission/284/subview.do",
+   "year": 2027
+  }
+ ],
+ "checked": "2026-12-01",
+ "gaps": "2028 면접 전형 없음. 신입학은 고교 전 학년 성적(성적군별 성적순) 또는 수능 성적으로 선발하고, 외국학교 출신·성적산출 불가자는 학업계획서 심사순으로 선발함(면접·구술고사 없음). 방송대는 매 학기 모집하며 2028학년도 별도 전형 시행계획 원문은 확인하지 않음."
+}

@@ -1,0 +1,302 @@
+{
+  "id": "hytu",
+  "name": "서울한영대학교",
+  "short": "서울한영대",
+  "campus": "본교(서울 구로구 개봉동)",
+  "region": "서울",
+  "city": "서울 구로구",
+  "address": "서울특별시 구로구 경인로 290-42",
+  "lat": 37.4934,
+  "lng": 126.8522,
+  "type": "사립",
+  "admission_url": "https://ipsi.shyu.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형 없음. 수시 전 전형이 학생부교과(학생부 100%)이며 면접은 장애인 등 대상자전형에만 있음.",
+    "source": "https://ipsi.shyu.ac.kr/fro_end/html/dep_01/mozip/2027_susimozip.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "kind": "교과",
+      "units": "신학·상담심리·아동보육·사회복지·재활복지학과(2027 18명)",
+      "stage": "일괄합산: 학생부 60% + 면접 40%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "자기이해 및 표현력",
+          "weight": "",
+          "desc": "자신의 특성과 학업·생활 상황을 이해하고 강점과 어려움을 구체적 사례와 함께 설명"
+        },
+        {
+          "name": "의사소통능력",
+          "weight": "",
+          "desc": "질문을 정확히 이해하고 논리적·일관성 있게 답변(언어적·비언어적)"
+        },
+        {
+          "name": "전공적합성 및 진로의식",
+          "weight": "",
+          "desc": "지원 전공과 경험·흥미·목표의 연결, 학업·진로 계획의 일관성"
+        },
+        {
+          "name": "학업수행 의지 및 가능성",
+          "weight": "",
+          "desc": "학습상의 어려움을 인식하고 극복하기 위한 구체적 노력과 전략"
+        }
+      ],
+      "notes": "구술면접, 면접위원 3명(2026 보고서). 면접은 학생으로서의 자질과 인성, 품성 및 적성을 반영하며, 5개 항목 중 E등급 3개 이상이거나 합산 70점 미만이면 학생부 성적과 관계없이 불합격, 미응시 불합격(2027 요강). 장애학생 맞춤형 면접고사표 사용.",
+      "source": "https://ipsi.shyu.ac.kr/fro_end/html/dep_01/mozip/2027_susimozip.pdf",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "학과 지원동기는?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "사회구성원들이 가져야 할 기본적인 성품은 무엇이라고 생각하는가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "한국교회가 갖고 있는 가장 큰 문제는 무엇이라 생각하는가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "신학과",
+      "type": "인성",
+      "q": "지금까지 교회에서 활동한 것은 어떤 것들이 있는가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "이 사회와 나라에 한국교회의 사명이 무엇이라고 생각하는가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "상담심리학과",
+      "type": "인성",
+      "q": "상담심리 관련 봉사 경험이 있다면?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "상담심리학과",
+      "type": "전공",
+      "q": "상담심리사로서 갖추어야 할 소양은 무엇이라고 생각하는지?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "상담심리학과",
+      "type": "전공",
+      "q": "상담자에게 가장 중요한 경험은 무엇인가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "아동보육학과",
+      "type": "전공",
+      "q": "영유아에게 가장 중요한 경험은 무엇인가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "아동보육학과",
+      "type": "전공",
+      "q": "보육교사 또는 장애영유아교사로서 갖추어야 할 소양은 무엇이라고 생각하는가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "아동보육학과",
+      "type": "전공",
+      "q": "아동학대에 대해 어떻게 생각하는가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "사회복지학과",
+      "type": "인성",
+      "q": "사회복지 관련 봉사경험이 있다면?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "사회복지사에게 가장 중요한 덕목은 무엇이라고 생각하는가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "사회복지학과",
+      "type": "전공",
+      "q": "우리나라 사회문제 중 가장 심각하다고 생각하는 것은 무엇인가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "재활복지학과",
+      "type": "인성",
+      "q": "고등학교 재학 중 장애인을 대상으로 봉사활동경험이 있는지?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "재활복지학과",
+      "type": "전공",
+      "q": "장애인에 대한 인권침해나 부정적 인식으로 발생되는 문제는 어떤 것이 있는지?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과 장애인 등 대상자전형(정원외)",
+      "unit": "재활복지학과",
+      "type": "전공",
+      "q": "우리나라의 장애인과 관련된 사회문제 중 가장 심각하다고 생각하는 것은 무엇인가?",
+      "context": "면접 예시 문항(2025 보고서에도 같은 문항)",
+      "follow": [],
+      "intent": "교과지식과 무관한 의사소통능력 및 학업수행 가능성 확인",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접 5개 항목 중 E등급이 3개 이상이거나 합산 총점 70점 미만이면 학생부 성적과 관계없이 불합격이므로 최소 기준을 넘기는 것이 중요.",
+      "source": "https://ipsi.shyu.ac.kr/fro_end/html/dep_01/mozip/2027_susimozip.pdf"
+    },
+    {
+      "text": "대학은 학과에서 요구하는 학생을 선발하기 위해 면접 문항을 일괄 제시하지 않고 기본 평가항목에서 세부 질문을 개발한다고 밝힘(예시 문항은 참고용).",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    }
+  ],
+  "changes_2028": "2028학년도 대학입학전형 시행계획이 입학 홈페이지에 게시(2026.11.4)되었으나 내용은 열람하지 못함.",
+  "sources": [
+    {
+      "title": "2027학년도 서울한영대학교 수시모집요강",
+      "url": "https://ipsi.shyu.ac.kr/fro_end/html/dep_01/mozip/2027_susimozip.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 서울한영대학교 선행학습 영향평가 자체평가 보고서(서울시교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%ED%95%9C%EC%98%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "서울한영대학교 입학안내 공지사항",
+      "url": "https://ipsi.shyu.ac.kr/fro_end/html/dep_05/5000.php",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접은 정원외 장애인 등 대상자전형에만 있어 일반 지원자에게는 해당 없음. 공식 예시 문항은 2025·2026 보고서에 같은 17개(학과명만 일부 변경)만 있음. 2028 시행계획·공식 인재상 미확인. 면접 시간·항목별 배점(요강은 '5개 항목'이라 하나 보고서 면접고사표는 4개 역량) 불일치 미해결. 2024 이전 자료 미확인."
+}

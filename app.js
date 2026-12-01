@@ -539,7 +539,8 @@ function short(x) { x = x.replace(/\s+/g, " "); return x.length > 48 ? x.slice(0
 function pastFor(u, a) {
   const unit = (a && a.unit) || "";
   const mine = ((S.custom || {})[u.id] || []).map((c) => ({ year: c.year, unit: c.unit || "공통", type: "선배 후기", q: c.q, src_title: "우리 학교 선배 후기", follow: [] }));
-  const qs = mine.concat((u.questions || []).filter((q) => !isOldBasis(q)));
+  const rv = (u.reviews || []).map((r) => ({ year: r.year, unit: r.unit || "공통", type: "수험생 후기", q: r.q, src_title: "수만휘 면접 후기(수험생 기억, 비공식)", source: r.url, follow: [] }));
+  const qs = mine.concat((u.questions || []).filter((q) => !isOldBasis(q)), rv);
   const score = (q) => (unit && q.unit && (unit.includes(q.unit) || q.unit.includes(unit.replace(/(학과|학부|전공)$/, ""))) ? 5 : 0) + (q.unit === "공통" ? 2 : 0) + (q.year || 0) / 10000 + (q.type === "생기부기반" ? 1 : 0) + (q.type === "선배 후기" ? 3 : 0);
   return qs.slice().sort((x, y) => score(y) - score(x));
 }
@@ -764,9 +765,9 @@ let MAP_ON = false;
 function viewUniv() {
   $("#view").innerHTML = `
   <div class="card">
-    <div class="row"><h2 class="grow" style="margin:0">대학 정보 <small class="hint">${UNIVS.length}곳 · 서울·경기·인천, 부산·울산·경남 + 전국 국립대·교대·과기원</small></h2>
+    <div class="row"><h2 class="grow" style="margin:0">대학 정보 <small class="hint">${UNIVS.length}곳 · 전국 4년제 대학(분교·교대·과기원 포함)</small></h2>
       <a class="btn sm" href="${P28}" target="_blank" rel="noopener">2028 대입전형시행계획 찾아보기 ↗</a></div>
-    <p class="hint">인재상, 2028학년도 면접 전형, 평가요소, 기출 문항은 각 대학 공식 자료(입학처, 선행학습 영향평가 보고서, 학종 가이드북, 전형시행계획)에서 모았습니다. 대학마다 '2028 전형 보기'를 누르면 마산제일여고 진학지도부 자료의 해당 대학 화면이 열립니다.</p>
+    <p class="hint">인재상, 2028학년도 면접 전형, 평가요소, 기출 문항은 각 대학 공식 자료(입학처, 선행학습 영향평가 보고서, 학종 가이드북, 전형시행계획)에서 모았고, 수험생 면접 후기(수만휘 카페, 비공식)는 따로 표시했습니다. 대학마다 '2028 전형 보기'를 누르면 마산제일여고 진학지도부 자료의 해당 대학 화면이 열립니다.</p>
     <div class="chips" id="rgChips">${["전체", ...REGIONS].map((r) => `<button class="chip ${UF.region === r ? "on" : ""}" data-rg="${r}">${r}</button>`).join("")}</div>
     <div class="chips" id="fmChips">${["전체", "서류확인", "제시문", "MMI", "교직적성"].map((r) => `<button class="chip ${UF.fmt === r ? "on" : ""}" data-fm="${r}">${r === "전체" ? "면접 방식 전체" : r}</button>`).join("")}</div>
     <div class="row"><input type="search" id="uq" placeholder="대학 이름 검색" value="${esc(UF.q)}" style="max-width:320px"><button class="chip ${UF.nat ? "on" : ""}" id="natChip">국공립만 보기</button></div>
@@ -788,7 +789,7 @@ function drawUGrid() {
     <b>${esc(u.name)}</b> <span class="pill">${esc(u.region)}</span><span class="pill">${esc(u.type || "")}</span><br>
     <span class="hint">${esc(u.city || "")}</span>
     <div style="margin-top:4px">${(u.interviews || []).filter((i) => !isSpecial(i)).length ? [...new Set(u.interviews.filter((i) => !isSpecial(i)).map((i) => i.format))].map((f) => `<span class="pill acc">${esc(f)}</span>`).join("") : (u.interviews || []).length ? `<span class="pill warn">일반 학생 면접 없음</span>` : `<span class="pill warn">면접 전형 없음</span>`}
-    <span class="pill">기출 ${(u.questions || []).length}</span></div></div>`).join("") : `<div class="empty">조건에 맞는 대학이 없습니다.</div>`;
+    <span class="pill">기출 ${(u.questions || []).length}</span>${(u.reviews || []).length ? `<span class="pill">후기 ${u.reviews.length}</span>` : ""}</div></div>`).join("") : `<div class="empty">조건에 맞는 대학이 없습니다.</div>`;
   $$("[data-u]").forEach((el) => (el.onclick = () => showUniv(el.dataset.u)));
 }
 let LMAP = null, LLAYER = null, leafletP = null;
@@ -839,6 +840,8 @@ function showUniv(id) {
     ${(u.interviews || []).length ? `<table class="t"><tr><th>전형</th><th>방식</th><th>전형 방법</th><th>평가</th></tr>${u.interviews.map((iv) => `<tr><td><b>${esc(iv.track)}</b>${isSpecial(iv) ? ` <span class="pill warn">지원 자격 제한</span>` : ""}<br><span class="hint">${esc(iv.units || "")}</span></td><td>${esc(iv.format || "")}${iv.time_min ? `<br>${iv.time_min}분` : ""}${iv.prep_min ? ` (준비 ${iv.prep_min}분)` : ""}${iv.interviewers ? `<br>면접위원 ${iv.interviewers}명` : ""}</td><td>${esc(iv.stage || "")}${iv.notes ? `<div class="hint">${esc(iv.notes)}</div>` : ""}</td><td>${(iv.eval || []).map((e) => `<b>${esc(e.name)}</b>${e.weight ? " " + esc(e.weight) : ""}${e.desc ? `<div class="hint">${esc(e.desc)}</div>` : ""}`).join("")} ${srcLink(iv.source)}</td></tr>`).join("")}</table>` : `<p class="hint">이 대학은 2028학년도 면접 전형 자료를 찾지 못했거나 면접 전형이 없습니다.</p>`}
     ${u.changes_2028 ? `<div class="note"><b>2028 변경</b>: ${esc(u.changes_2028)}</div>` : ""}
     ${(u.tips || []).length ? `<h3 style="margin-top:14px">대학이 안내한 면접 유의사항</h3><ul>${u.tips.map((t) => `<li>${esc(t.text)} ${srcLink(t.source)}</li>`).join("")}</ul>` : ""}
+    ${(u.reviews || []).length ? `<h3 style="margin-top:14px">수험생 면접 후기 <small class="hint">수만휘 카페 '면접+논술 후기' 게시판 · 수험생이 기억으로 남긴 비공식 자료 · ${u.reviews.length}개</small></h3>
+      <div class="row"><select id="rvY" style="width:auto"><option value="">전체 학년도</option>${[...new Set(u.reviews.map((r) => r.year).filter(Boolean))].sort((a, b) => b - a).map((y) => `<option>${y}</option>`).join("")}</select><input type="search" id="rvQ" placeholder="학과·낱말 검색" style="max-width:220px"></div><div id="rvList" style="margin-top:8px"></div>` : ""}
     <h3 style="margin-top:14px">우리 학교 선배 면접 후기 <small class="hint">이 PC에만 저장 · 문항 만들 때 함께 씀</small></h3>
     <div id="cuList"></div>
     <div class="row noprint" style="margin-top:6px"><input type="number" id="cuY" placeholder="학년도" style="width:100px" value="${new Date().getFullYear() + (new Date().getMonth() >= 8 ? 1 : 0)}"><input type="text" id="cuU" placeholder="학과" style="width:160px"><input type="text" id="cuQ" class="grow" placeholder="선배가 받은 질문 (학생 이름은 쓰지 마세요)" style="width:auto"><button class="btn sm pri" id="cuAdd">추가</button></div>
@@ -859,6 +862,16 @@ function showUniv(id) {
   };
   if ($("#pqList")) { drawPQ(); $("#pqY").onchange = drawPQ; $("#pqT").onchange = drawPQ; $("#pqQ").oninput = debounce(drawPQ, 200); }
   drawCustom(u);
+  drawReviews(u);
+}
+function drawReviews(u) {
+  const box = $("#rvList"); if (!box) return;
+  const draw = () => {
+    const y = $("#rvY").value, k = ($("#rvQ").value || "").trim();
+    const list = (u.reviews || []).filter((r) => (!y || String(r.year) === y) && (!k || (r.q + (r.unit || "") + (r.track || "")).includes(k))).slice(0, 200);
+    box.innerHTML = list.map((r) => `<div class="qcard" style="padding:8px 12px"><span class="pill">${esc(r.year || "")}</span>${r.unit ? `<span class="pill">${esc(r.unit)}</span>` : ""}${r.track ? `<span class="pill">${esc(r.track)}</span>` : ""} <b>${esc(r.q)}</b> ${safeUrl(r.url) ? `<a class="src" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">[후기]</a>` : ""}</div>`).join("") || `<div class="hint">조건에 맞는 후기가 없습니다.</div>`;
+  };
+  draw(); $("#rvY").onchange = draw; $("#rvQ").oninput = debounce(draw, 200);
 }
 function drawCustom(u) {
   const box = $("#cuList"); if (!box) return;

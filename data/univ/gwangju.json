@@ -1,0 +1,50 @@
+{
+  "id": "gwangju",
+  "name": "광주대학교",
+  "short": "광주대",
+  "campus": "광주 남구 진월동 본교(단일 캠퍼스)",
+  "region": "광주",
+  "city": "광주 남구",
+  "address": "광주광역시 남구 효덕로 277",
+  "lat": 35.1101,
+  "lng": 126.8786,
+  "type": "사립",
+  "admission_url": "https://iphak.gwangju.ac.kr/",
+  "talent": {
+    "summary": "인재상은 인본지향 박애인(인간의 가치와 개성을 존중하는 인본형 인재), 미래지향 창의인(창의적 사고력으로 새로운 아이디어를 창출하는 미래형 인재), 실무지향 전문인(지역사회·산업현장의 문제를 해결하는 실무형 인재)이다. 교육목적은 올바른 인성과 합리적 사고력 및 실용적 능력을 배양하여 지역·국가·세계에 기여하는 인재 양성이며, 핵심역량은 소통협력·문제해결·자기주도 역량이다.",
+    "keywords": ["인본지향 박애인", "미래지향 창의인", "실무지향 전문인", "소통협력·문제해결·자기주도 역량", "공동체의식·창의적 사고력·현장실무능력"],
+    "source": "https://www.gwangju.ac.kr/page?mn=395&site=gwangju"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "2028학년도 수시는 학생부교과(일반학생·나눔인재·지역학생·수급자·차상위)와 실기/실적(실기일반)만 운영하며 학생부종합전형(서류평가)이 없음. 교과는 국어·영어·수학·사회+과학 교과별 우수 4과목씩 16과목 석차등급 반영, 나눔인재는 봉사시간 10% 반영.",
+    "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000253786&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2028",
+    "basis_year": 2028
+  },
+  "interviews": [],
+  "questions": [
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "인성", "q": "우리 학부(과)에 지원한 동기에 대해서 설명해주세요.", "context": "지원동기/학업계획 영역. 사전에 정한 질문이 자동 출제되는 비대면 면접 프로그램으로 실시", "follow": [], "intent": "교과 문제풀이나 학생부 비교과 질문 없이 단순 인성·구술 면접", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "인성", "q": "졸업 후 희망 진로는 무엇이고, 그 목표를 달성하기 위해 광주대학교에서 어떠한 노력을 할 것인지 말해주세요.", "context": "지원동기/학업계획 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "전공", "q": "지원한 학부(과) 전공 중 어떠한 분야에 관심이 있는지, 관심을 갖게 된 계기는 무엇인지 말해주세요.", "context": "전공 적합성 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "전공", "q": "해당 전공 분야의 전문인이 되기 위해서 갖춰야 할 능력, 소양 등은 어떤 것이 있을지 자신의 생각을 말해주세요.", "context": "전공 적합성 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "인성", "q": "학교생활 중 어려움에 처해있는 친구에게 도움을 주었거나, 친구(선후배 등)와 함께 어려운 상황을 이겨낸 경험이 있었나요? 그것을 통해 어떤 것을 느꼈는지 말해주세요.", "context": "인성/가치관 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "인성", "q": "가장 존경하는 인물이나 가장 감명 깊게 읽었던 책에 대해서 말하고, 그 인물의 삶 또는 읽은 책을 통해 어떤 것을 느끼고 배웠는지 말해주세요.", "context": "인성/가치관 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "인성", "q": "학교생활(수업, 동아리, 소모임, 스터디그룹 등)에서 본인이 주도적으로 참여했던 경험이 있다면 어떠한 활동을 했는지 설명해주세요.", "context": "리더십/갈등관리 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "상황", "q": "학교생활에서 친구와 갈등이 생겼거나, 의견이 충돌했을 때 이를 해결하기 위해 어떠한 노력을 했나요?", "context": "리더십/갈등관리 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "인성", "q": "대학생활에서 친구들과 주변사람들에게 긍정적인 영향을 미칠 수 있는 자신만의 장점(강점)이 무엇인지 말해주세요.", "context": "자기관리능력/사회적 역량 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"},
+    {"year": 2025, "track": "학생부교과(지역학생2) 비대면 면접(2026학년도부터 폐지)", "unit": "공통", "type": "인성", "q": "대학생이 되면 하고 싶은 교내외 활동에 대해서 자유롭게 말해주세요.", "context": "자기관리능력/사회적 역량 영역", "follow": [], "intent": "", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "src_title": "2025학년도 광주대학교 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)"}
+  ],
+  "tips": [
+    {"text": "실기/실적(실기일반) 사진영상미디어학과는 제출한 작품(사진 또는 동영상 택1)을 중심으로 사진·영상에 대한 이해, 적성 등을 파악하는 질의응답을 실시한다(실기 80%에 포함되는 예체능 실기고사).", "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000253786&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2028"}
+  ],
+  "changes_2028": "면접 전형 없음(2027과 동일). 나눔인재 봉사 반영 30%→10%, 실기일반 학생부 30%+실기 70% → 학생부 20%+실기 80%, 학교폭력 조치사항은 전체 취득 총점에서 감점(8·9호 부적격).",
+  "sources": [
+    {"title": "2028학년도 광주대학교 대학입학전형 시행계획(어디가 게시 사본)", "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000253786&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2028", "year": 2028},
+    {"title": "2027학년도 광주대학교 수시모집요강(어디가 게시 사본)", "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000247025&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2027", "year": 2027},
+    {"title": "2026학년도 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)", "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000250795&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2027", "year": 2026},
+    {"title": "2025학년도 대학입학전형 선행학습 영향평가 결과보고서(어디가 게시 사본)", "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233434&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000231&searchSyr=2026", "year": 2025},
+    {"title": "광주대학교 교육목표·인재상·핵심역량", "url": "https://www.gwangju.ac.kr/page?mn=395&site=gwangju", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 면접 전형 없음(수시·정시 모두 학생부교과·실기·수능 위주, 학생부종합 없음). 수록 문항은 2025학년도 학생부교과(지역학생2) 비대면 면접(사전 설정 질문 자동 출제, 2026학년도부터 폐지) 공통 문항으로 2028 지원자에겐 일반 인성 면접 연습용. 2024학년도 이전 면접 문항은 찾지 못함. 소재지가 전남광주통합특별시로 표기되기 시작했으나 스키마에 맞춰 광주로 기록."
+}
