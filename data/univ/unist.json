@@ -1,0 +1,113 @@
+{
+  "id": "unist",
+  "name": "울산과학기술원",
+  "short": "UNIST",
+  "campus": "울산 울주군 언양읍 단일 캠퍼스",
+  "region": "울산",
+  "city": "울산 울주군",
+  "address": "울산광역시 울주군 언양읍 유니스트길 50",
+  "lat": 35.5730, "lng": 129.1904,
+  "type": "국립",
+  "admission_url": "https://adm-u.unist.ac.kr/",
+  "talent": {
+    "summary": "UNIST는 인성과 창의성, 글로벌 마인드를 갖춘 인재를 다면적 평가를 통해 선발한다. 정직하고 남을 배려할 줄 아는, 글로벌 마인드를 가지고 적극적인 자세로 변화를 주도하는 인재를 기다린다.",
+    "keywords": ["인성", "창의성", "글로벌 마인드", "정직과 배려", "변화 주도", "글로벌 과학기술 리더"],
+    "source": "https://www.unist.ac.kr/unist/admissions/admissions.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "", "items": []},
+      {"name": "지원계열에 대한 관심", "weight": "", "items": []},
+      {"name": "학교생활 충실도 및 인성", "weight": "", "items": []},
+      {"name": "글로벌 과학기술 리더로서의 발전 가능성(종합)", "weight": "", "items": []}
+    ],
+    "note": "일반·지역인재·탐구우수·고른기회 전형은 제출한 모든 서류(학생부, 자기소개서, 탐구우수는 기타입증자료·설명서 포함)를 바탕으로 위 요소를 종합평가. 그릿인재전형은 포트폴리오 기반 역량, 잠재역량, 학교생활충실도 및 인성을 종합평가. 요소별 비율은 공개되지 않음.",
+    "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?mode=download&articleNo=280136&attachNo=575151",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "수시 탐구우수전형",
+      "kind": "학종",
+      "units": "이공계열(무학과) 90명 내외",
+      "stage": "1단계 서류평가(일정 배수 면접대상자, 2027은 3배수 내외) → 최종 1단계 서류 50% + 2단계 면접 50%, 수능최저 없음",
+      "format": "서류확인",
+      "time_min": 20,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "창의적인 탐구능력 및 수학능력", "weight": "", "desc": "제출서류(기타입증자료, 기타입증자료 설명서, 자기소개서, 학교생활기록부) 기반 질의응답으로 종합평가"},
+        {"name": "진로계획 및 발전가능성", "weight": "", "desc": ""},
+        {"name": "품행 및 인성", "weight": "", "desc": ""}
+      ],
+      "notes": "2027학년도 면접평가 안내 기준: 면접평가위원 2명 : 지원자 1인, 전체 면접시간 20분 내외. 제시문 없음. 교복 등 출신고교를 알 수 있는 복장 금지, 스마트안경 반입 시 실격. 기타입증자료는 탐구우수전형만 제출(총 15매 이내).",
+      "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?mode=download&articleNo=280136&attachNo=575151",
+      "basis_year": 2028
+    },
+    {
+      "track": "수시 그릿인재전형",
+      "kind": "학종",
+      "units": "계열무관(GRIT인재융합학부) 10명 내외",
+      "stage": "1단계 서류평가(일정 배수 면접대상자) → 최종 1단계 서류 30% + 2단계 면접 70%",
+      "format": "혼합",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "(개인) 심층 포트폴리오 면접", "weight": "50%", "desc": "사전 제출 포트폴리오 기반 개별 PT 면접. 자기주도적 탐구능력, 몰입도, 성취도 평가"},
+        {"name": "(단체) 융합 프로젝트 면접", "weight": "50%", "desc": "소그룹 팀 기반 면접. 융합적 연결력, 창의적 통찰력, 공동체 역량 평가"}
+      ],
+      "notes": "2027 모집요강 기준: 개인 면접은 포트폴리오 5~10분 내외 발표, 면접위원 2~3인. 단체 면접은 5명 내외 1팀, 1~2시간, 팀별 융합 프로젝트 제안서 작성(화이트보드, 컴퓨터 미제공), 면접위원 2~3인.",
+      "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?mode=download&articleNo=280136&attachNo=575151",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "탐구우수전형", "unit": "공통", "type": "전공", "q": "UNIST에 지원한 동기는 무엇인가요.", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210913&attachNo=470876&mode=download", "src_title": "2026학년도 UNIST 입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "탐구우수전형", "unit": "공통", "type": "생기부기반", "q": "본인의 관심분야와 고등학교때 수행한 관련 활동은 무엇인지", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210913&attachNo=470876&mode=download", "src_title": "2026학년도 UNIST 입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "탐구우수전형", "unit": "공통", "type": "인성", "q": "학업에서 어려움 및 역경을 극복한 경험이 있다면 말해보세요.", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210913&attachNo=470876&mode=download", "src_title": "2026학년도 UNIST 입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "탐구우수전형", "unit": "공통", "type": "생기부기반", "q": "본인이 제출한 탐구활동 분야에서 앞으로의 학업 및 연구 계획을 말해보세요.", "context": "제출한 기타입증자료(탐구활동) 기반", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210913&attachNo=470876&mode=download", "src_title": "2026학년도 UNIST 입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "탐구우수전형", "unit": "공통", "type": "생기부기반", "q": "탐구활동에서 본인의 역할과 얻을수 있었던 경험은 무엇인가요.", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210913&attachNo=470876&mode=download", "src_title": "2026학년도 UNIST 입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "탐구우수전형", "unit": "공통", "type": "전공", "q": "UNIST에 진학후 본인의 희망진로와 진로계획에 대해 말해보세요.", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210913&attachNo=470876&mode=download", "src_title": "2026학년도 UNIST 입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "특기자전형", "unit": "공통", "type": "인성", "q": "UNIST에서 본인을 선발해야 하는 이유가 무엇인가요.", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210911&attachNo=470874&mode=download", "src_title": "2024학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2024, "track": "특기자전형", "unit": "공통", "type": "생기부기반", "q": "교내 동아리활동에서 진행한 보고서 내용과 팀 내 본인의 역할에 대해 자세히 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210911&attachNo=470874&mode=download", "src_title": "2024학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2024, "track": "특기자전형", "unit": "공통", "type": "생기부기반", "q": "본인이 제출한 ‘특기’분야에서 앞으로의 학업 및 연구 계획을 말해보세요.", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210911&attachNo=470874&mode=download", "src_title": "2024학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2023, "track": "특기자전형", "unit": "공통", "type": "생기부기반", "q": "시스템반도체 전문가라는 구체적인 진로를 희망하는데 이유가 무엇인가요?", "context": "학생부·서류에 구체적 희망 진로가 기재된 경우", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210910&attachNo=470873&mode=download", "src_title": "2023학년도 UNIST 선행학습 영향평가 결과"},
+    {"year": 2023, "track": "특기자전형", "unit": "공통", "type": "생기부기반", "q": "교내 OO 대회에서 수상했는데 구체적으로 어떤 대회였나요?", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210910&attachNo=470873&mode=download", "src_title": "2023학년도 UNIST 선행학습 영향평가 결과"},
+    {"year": 2023, "track": "특기자전형", "unit": "공통", "type": "생기부기반", "q": "OO 동아리장을 했는데 본인이 담당한 역할은 무엇이었나요?", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210910&attachNo=470873&mode=download", "src_title": "2023학년도 UNIST 선행학습 영향평가 결과"},
+    {"year": 2023, "track": "특기자전형", "unit": "공통", "type": "전공", "q": "UNIST 입학 후 학업 계획에 대해 말해보세요.", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210910&attachNo=470873&mode=download", "src_title": "2023학년도 UNIST 선행학습 영향평가 결과"},
+    {"year": 2022, "track": "특기자전형", "unit": "공통", "type": "생기부기반", "q": "교내 OO 대회에서 수상을 했는데 대회 준비는 어떻게 했나요?", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210909&attachNo=470872&mode=download", "src_title": "2022학년도 UNIST 선행학습 영향평가 결과"},
+    {"year": 2022, "track": "특기자전형", "unit": "공통", "type": "생기부기반", "q": "OO 관련 동아리 활동을 하면서 힘들었던 점은 무엇이었나요?", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210909&attachNo=470872&mode=download", "src_title": "2022학년도 UNIST 선행학습 영향평가 결과"},
+    {"year": 2022, "track": "특기자전형", "unit": "공통", "type": "생기부기반", "q": "OO 관련 그룹 발표에서 본인이 담당한 역할은 무엇이었나요?", "context": "", "follow": [], "intent": "", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210909&attachNo=470872&mode=download", "src_title": "2022학년도 UNIST 선행학습 영향평가 결과"},
+    {"year": 2021, "track": "일반전형(영상 업로드 면접)", "unit": "공통", "type": "상황", "q": "[질문 1] 팀원들 중 두 명을 선택해야 한다면 어떤 팀원을 선택하여 앱 개발을 해야 공모전에서 입상을 할 것인가? [질문 2] 그렇게 선택할 경우 발생할 문제점을 기술하고, 본인의 장점을 활용하여 조장으로서 어떻게 앱 개발 프로젝트를 이끌어 나갈 것인지 설명하시오.", "context": "본인이 3인 앱 개발 팀의 조장이며, 장단점이 뚜렷한 후보 A~D(아이디어는 좋지만 마감을 못 지킴, 성실하지만 아이디어 없음, 능력은 뛰어나나 불참, 수상 경험 많지만 친화력 부족) 중 두 명을 골라야 하는 상황. 답변은 3분 내외 영상으로 업로드.", "follow": [], "intent": "팀워크 및 리더십이 요구되는 가상의 상황에서 학생의 문제해결 능력 및 리더십 관련 인성을 평가", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210907&attachNo=470870&mode=download", "src_title": "2021학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2021, "track": "일반전형(영상 업로드 면접)", "unit": "자연", "type": "제시문", "q": "[질문 1] 본인이 UNIST에서 공부하고자 하는 분야(혹은 관심 분야)에서 AI기술이 어떻게 접목될 수 있는지 설명해 보고, [질문 2] 그 과정에서 위의 윤리적 원칙 가운데 가장 중요하게 고려해야할 사항과 그 이유를 설명해 보시오.", "context": "2019년 유럽연합 집행위원회가 발표한 AI 신뢰 구축 7원칙(인간 감독, 견고성, 개인정보 보호, 설명 가능성, 차별 없는 접근, 사회적 지속성, 책임성)과 UNIST의 AI 교육 운영을 소개한 제시문.", "follow": [], "intent": "공부하고자 하는 분야와 인공지능 응용 분야에 대한 이해, 인공지능의 문제점과 한계를 극복할 방법에 대한 창의적 사고", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210907&attachNo=470870&mode=download", "src_title": "2021학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2021, "track": "특기자·기회균등전형", "unit": "자연", "type": "제시문", "q": "UNIST 입학하여 연구하려는 분야가 지역사회를 고령친화도시로 만드는데 어떻게 기여할 수 있을지, 위의 영역들을 참고하여 설명하세요.", "context": "WHO 고령친화도시 국제네트워크와 울산광역시의 인증 사실, 인증 시 고려되는 8개 영역(외부환경, 교통, 주거, 인적자원, 여가, 존중·통합, 의사소통, 건강·돌봄)을 제시.", "follow": [], "intent": "고령화 사회에 대한 관심, 사회 문제 해결에 대한 과학기술의 기여, UNIST 연구 분야에 대한 이해", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210907&attachNo=470870&mode=download", "src_title": "2021학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2021, "track": "일반전형(영상 업로드 면접)", "unit": "공통", "type": "제시문", "q": "지원자가 UNIST에서 공부하던 중, 뜻이 맞는 친구들과 회사 창업을 할 기회가 생겼습니다. 창업 회사의 기술이 잘 개발되면, 이후에 코로나 백신 개발의 공정을 줄이고 단가를 획기적으로 낮추리라 예상됩니다. 회사 대표로서 두 친구의 의견을 고려하여 어떻게 하는 게 좋을지 이야기해 봅시다.", "context": "테슬라·제너의 특허 포기 사례와, 공익성 강요가 연구 동기를 해칠 수 있다는 우려, 구글·페이스북의 무료 배포 전략을 제시. 친구 A는 특허 신청 후 대기업과 협력, 친구 B는 기술 공개를 주장.", "follow": [], "intent": "연구개발을 통한 부의 창출과 공익성이 상충하는 상황에 대한 이해", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210907&attachNo=470870&mode=download", "src_title": "2021학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2021, "track": "일반전형(영상 업로드 면접)", "unit": "자연", "type": "상황", "q": "[질문 1] UNIST 구성원으로서 기대하는 점이 무엇이며, 이를 통해 본인의 발전을 어떻게 도모할 것인지에 대해 설명하기 바랍니다. [질문 2] UNIST 생활의 특성 상 종종 본인과 잘 맞지 않는 학우들과 단체활동(예: 팀 프로젝트, 동아리, 기숙사 생활 등)을 하는 경우가 발생하는데, 이러한 상황을 효과적이고 발전적으로 극복할 수 있는 방법에 대해 본인의 경험 혹은 개인적인 특성을 바탕으로 구체적으로 제시하기 바랍니다.", "context": "UNIST는 학부생 전원이 기숙사 생활을 하며 학우들과 긴밀하게 연결된 생활을 한다는 설명.", "follow": [], "intent": "UNIST 공동체 생활에 대한 준비 정도와 대학생활 속 사회적 갈등 상황을 풀어나갈 능력", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210907&attachNo=470870&mode=download", "src_title": "2021학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2021, "track": "일반전형(영상 업로드 면접)", "unit": "자연", "type": "전공", "q": "[질문 1] 평소에 관심 있었던 연구주제는 무엇이고, 관심을 갖게 된 계기는 무엇인가요? [질문 2] 해당 연구 또는 유사한 연구를 진행하고 있는 유니스트 교수님이 있는지 찾아보고, 그 교수님이 진행하고 있는 연구들을 간단히 조사하여, 그 중에 제일 관심 있게 본 연구에 대해 간략하게 설명하세요.", "context": "UNIST에서는 인턴십 등 다양한 연구활동 참여 기회가 많다는 안내.", "follow": [], "intent": "지원 과정에서 충분히 고민했는지, '본인이 하고 싶은 연구'를 미리 찾아보고 공부하도록 유도", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210907&attachNo=470870&mode=download", "src_title": "2021학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2021, "track": "일반전형(영상 업로드 면접)", "unit": "자연", "type": "전공", "q": "[질문 1] 향후 100년 동안 인류가 달성하고자 하는 과학적/기술적인 목표, 또는 현재 인류가 직면한 문제의 해결이라는 측면에서 본인이 기여할 가능성이 있다고 생각하는 주제를 하나 제시하고 그 중요성을 설명하세요. [질문 2] 해당 목표를 달성하기 위해 필요한 과학적/기술적인 진보 또는 해결해야 하는 난관은 무엇인지 설명하세요. [질문 3] 본인의 UNIST에서의 학업이 그것과 어떤 연관성이 있으며, UNIST를 졸업한 이후 본인이 그 목표에 어떻게 기여할 수 있을지 설명하세요.", "context": "20세기 과학기술의 발전 사례를 나열하고 21세기 발전 방향을 예측하기 어렵다는 제시문.", "follow": [], "intent": "관심 전공·연구주제를 과학적으로 정확히 이해하고 설명하는 능력, 졸업 후 진로 계획 확인", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210907&attachNo=470870&mode=download", "src_title": "2021학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2020, "track": "일반·특기자·기회균등전형(종합다면면접)", "unit": "공통", "type": "제시문", "q": "각 조는 9팀 이하로 구성되며 구성 팀이 가장 많은 조와 가장 적은 조의 차이는 1을 넘지 않도록 한다고 하자. (…) 가능한 조의 개수 중 최솟값을 구하고 (…) 이 대회에서 최종 결승전이 끝났을 때, 총 몇 개의 경기가 열렸는가? (…) 팀 A와 B가 결승전에서 만날 확률을 구하라.", "context": "150개 팀이 참가하는 조기축구 대회를 조별 리그전 후 각 조 1위끼리 토너먼트로 치르는 상황. 조 편성, 총 경기 수, 특정 두 팀이 결승에서 만날 확률을 묻는 수학 제시문(수식 일부는 원문 PDF 참조).", "follow": [], "intent": "조건으로 수식·부등식을 세워 경우의 수를 줄여 최솟값에 도달하는지, 경우의 수와 확률 계산, 여러 변수를 고려한 사회 현상에 대한 논리적 사고", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210905&attachNo=470869&mode=download", "src_title": "2020학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"},
+    {"year": 2020, "track": "일반·특기자·기회균등전형(종합다면면접)", "unit": "공통", "type": "제시문", "q": "이 숲에 불임 수컷모기 100 마리를 풀어주었는데, 그 결과 모기를 퇴치하는 데 실패하였다(모기의 숫자가 10 마리 이하가 되면 퇴치된 것으로 한다). 그 이유가 무엇인가? 모기를 퇴치하려면 어떠한 조치를 취해야 할까?", "context": "게이츠 재단이 발표한 '인간에게 가장 위협적인 동물'(모기 연 725,000명 사망) 자료와, 유전자 편집으로 만든 불임 수컷 모기를 암수 100마리씩 사는 숲에 풀어놓는 가상 상황.", "follow": [], "intent": "확률 기본 지식으로 불임 수컷 모기 방제 시 고려 요소를 찾고, 개체수 추정 방법을 고안하며, 생태계 영향과 상충 의견을 조율하는 능력", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210905&attachNo=470869&mode=download", "src_title": "2020학년도 UNIST 입학전형 선행학습 영향평가 결과 보고"}
+  ],
+  "tips": [
+    {"text": "탐구우수 면접은 제시문 없이 제출서류에 기재된 사실 여부와 개인의 역할·경험·성취를 확인하는 방식이며, 고교 교육과정 외의 내용이나 선행학습을 요구하지 않는다.", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210913&attachNo=470876&mode=download"},
+    {"text": "면접 당일 교복 또는 출신고교·개인정보를 나타내는 복장 착용 금지. 신분증·수험표 지참. 면접장 내 휴대전화 등 통신기기 사용이나 외부 접촉 시도, 스마트안경 반입은 부정행위로 실격.", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=311513&attachNo=594851&mode=download"},
+    {"text": "그릿인재 단체면접(융합 프로젝트)은 팀별 결과보고서를 화이트보드에 작성하며 컴퓨터는 제공되지 않는다. 발표 역할은 팀 내 논의로 자유롭게 정한다.", "source": "https://adm-u.unist.ac.kr/admission/community/entire.do?mode=view&articleNo=311528"}
+  ],
+  "changes_2028": "탐구우수전형 모집인원 70명 → 90명 내외(일반전형 이공 무학과 320 → 300명). 면접 실시 전형은 탐구우수(서류 50% + 면접 50%)와 그릿인재(서류 30% + 면접 70%, 개인 포트폴리오 PT + 단체 융합 프로젝트 각 50%) 두 가지로 2027과 같음. 일반·지역인재·고른기회는 서류 100%로 면접 없음.",
+  "sources": [
+    {"title": "2028학년도 UNIST 대학입학전형 시행계획", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?mode=download&articleNo=280136&attachNo=575151", "year": 2028},
+    {"title": "2027학년도 UNIST 학부 신입생 모집요강", "url": "https://adm-u.unist.ac.kr/admission/guide/admissions-process.do?articleNo=105830&attachNo=575153&mode=download", "year": 2027},
+    {"title": "2027학년도 학부 수시모집 탐구우수전형 면접평가 안내", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=311513&attachNo=594851&mode=download", "year": 2027},
+    {"title": "2027학년도 탐구우수·그릿인재전형 면접평가 관련 FAQ", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?mode=view&articleNo=311528", "year": 2027},
+    {"title": "2026학년도 UNIST 입학전형 선행학습 영향평가 자체평가보고서", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210913&attachNo=470876&mode=download", "year": 2026},
+    {"title": "2024학년도 UNIST 선행학습 영향평가 결과 보고", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210911&attachNo=470874&mode=download", "year": 2024},
+    {"title": "2023학년도 UNIST 선행학습 영향평가 결과", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210910&attachNo=470873&mode=download", "year": 2023},
+    {"title": "2022학년도 UNIST 선행학습 영향평가 결과", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210909&attachNo=470872&mode=download", "year": 2022},
+    {"title": "2021학년도 UNIST 선행학습 영향평가 결과 보고", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210907&attachNo=470870&mode=download", "year": 2021},
+    {"title": "2020학년도 UNIST 선행학습 영향평가 결과 보고", "url": "https://adm-u.unist.ac.kr/admission/community/entire.do?articleNo=210905&attachNo=470869&mode=download", "year": 2020},
+    {"title": "UNIST 입학 안내(인재상)", "url": "https://www.unist.ac.kr/unist/admissions/admissions.do", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2025학년도 선행학습 보고서는 게시글에 첨부파일이 없어 확인 못 함. 2017~2019 보고서(종합다면면접 문항카드)는 내려받았지만 문항을 옮기지 않음. 그릿인재전형은 2027 신설이라 기출 문항 없음. 2028 면접 배수·면접시간·면접위원 수는 시행계획에 없어 2027 모집요강·면접 안내 기준. 서류평가 요소별 비율은 공개되지 않음. type은 과학기술원(특별법 법인)이라 스키마 선택지 중 '국립'으로 적음. 2020년 수학 문항은 PDF 추출 시 수식 기호가 빠져 일부를 (…)로 줄임."
+}

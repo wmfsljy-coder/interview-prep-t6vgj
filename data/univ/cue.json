@@ -1,0 +1,76 @@
+{
+  "id": "cue",
+  "name": "진주교육대학교",
+  "short": "진주교대",
+  "campus": "진주 본교",
+  "region": "경남",
+  "city": "경남 진주시",
+  "address": "경상남도 진주시 진양호로369번길 3",
+  "lat": 35.1758, "lng": 128.0717,
+  "type": "국립",
+  "admission_url": "https://www.cue.ac.kr/enter/Main.do",
+  "talent": {
+    "summary": "대학 비전은 '미래 교육을 선도하는 융합형 교육전문가 양성 대학'이다. 학생부종합전형은 고교생활에 충실하고 예비 초등교사로서의 잠재력을 갖춘 인재를 학업 및 인성역량 중심으로 선발한다.",
+    "keywords": ["미래 교육 선도", "융합형 교육전문가", "예비 초등교사 잠재력", "교직 적·인성"],
+    "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNDA0NjIsWQ=="
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업수행 역량", "weight": "245점(35%)", "items": ["교과 교육과정의 내용 및 기능을 충실히 수행하여 성취 기준을 이수하는 데 필요한 능력"]},
+      {"name": "자기주도 역량", "weight": "140점(20%)", "items": ["일상·학교생활에서 주도적으로 목표를 세우고 노력하며 결과를 성찰하고 책임지는 능력"]},
+      {"name": "공감 및 소통 역량", "weight": "140점(20%)", "items": ["타인의 감정과 입장 이해, 소통·협업, 공동체 구성원으로서 역할 수행"]},
+      {"name": "교직에 대한 가치와 태도", "weight": "175점(25%)", "items": ["교직에 두는 가치, 좋은 예비교사로 성장하기 위한 자질·태도 및 잠재력"]}
+    ],
+    "note": "학생부종합 8개 전형 공통. 학교생활기록부 교과·비교과를 평가위원 3명이 교차 평가해 평균 산출, 블라인드 평가. 1단계 700점.",
+    "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNDA0NjIsWQ==",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 전 전형(21세기형 교직 적성자·지역인재·국가보훈대상자·다문화·탈북학생·농어촌학생·기회균형·장애인 등 대상자·만학도) 심층면접",
+      "kind": "학종",
+      "units": "초등교육과 228명",
+      "stage": "1단계 서류평가 100%(2.5배수) → 2단계 서류 70% + 심층면접 30%(실질반영 36.4%), 수능최저 없음",
+      "format": "교직적성",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "긍정적 자아개념", "weight": "50점", "desc": "자신에 대한 애정과 신뢰, 긍정적 태도"},
+        {"name": "공동체 의식", "weight": "50점", "desc": "타인의 입장과 감정 존중, 배려와 공동체 의식"},
+        {"name": "예비 교사로서의 소명감", "weight": "50점", "desc": "지원 의지, 열정, 자질 및 적성"},
+        {"name": "발표력", "weight": "50점", "desc": "질문 의도를 파악해 자신의 생각을 논리적으로 표현"},
+        {"name": "특기영역", "weight": "50점", "desc": "예비 초등교사에게 요구되는 리더십, 지도력, 봉사정신"},
+        {"name": "교육 잠재력", "weight": "50점", "desc": "우수한 초등교사로 성장할 가능성"}
+      ],
+      "notes": "학교생활기록부 내용 및 교직관 등에 대한 질의응답(지원자별 개별 질문). 블라인드(관리번호 사용, 교복·명찰·출신고 가방 금지). 심층면접 300점 중 175점 미만이면 선발하지 않음. 면접 방식·배점은 2027 안내 자료 기준.",
+      "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNDAyOTMsWQ%3D%3D",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(심층면접)", "unit": "초등교육과", "type": "생기부기반", "q": "2학년 출결사항에 질병 및 미인정 출결사항이 많은 편인데, 이유가 무엇인가요?", "context": "학생부 출결상황에 결석·지각 기록이 많은 경우", "follow": [], "intent": "", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk4OTQsWQ==", "src_title": "2026학년도 진주교육대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(심층면접)", "unit": "초등교육과", "type": "생기부기반", "q": "1학년 창의적체험활동 부분에서 OOO활동이 있는데, 이 활동은 지원자가 교사로서의 자질을 키우는데 도움이 되었나요? 도움이 되었다면 어떤 부분일까요?", "context": "", "follow": [], "intent": "", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk4OTQsWQ==", "src_title": "2026학년도 진주교육대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(심층면접)", "unit": "초등교육과", "type": "생기부기반", "q": "동아리 활동이 많은데 특히 생각나는 활동이 있으면 소개해주고, 그 활동은 지원자가 교사가 된다면 어떻게 활용할 수 있다고 생각하시나요?", "context": "", "follow": [], "intent": "", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk4OTQsWQ==", "src_title": "2026학년도 진주교육대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(심층면접)", "unit": "초등교육과", "type": "교직", "q": "초등교사가 되려고 하는 이유가 무엇인가요?", "context": "", "follow": [], "intent": "", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk4OTQsWQ==", "src_title": "2026학년도 진주교육대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(심층면접)", "unit": "초등교육과", "type": "교직", "q": "초등교사로서 가장 중요한 역량은 무엇이라고 생각하고, 그 이유는 무엇인가요?", "context": "", "follow": [], "intent": "", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk4OTQsWQ==", "src_title": "2026학년도 진주교육대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(심층면접)", "unit": "초등교육과", "type": "상황", "q": "지원자가 교사라면, 본인 수업에 유달리 집중하지 못하는 학생이 있다면 어떻게 지도하면 좋을까요?", "context": "", "follow": [], "intent": "", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk4OTQsWQ==", "src_title": "2026학년도 진주교육대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "정시 수능위주(면접고사, 오전팀)", "unit": "초등교육과", "type": "제시문", "q": "인공지능(AI)의 도입에 따른 디지털 격차가 교육 격차로 이어지는 현상을 극복하기 위해, 초등교사로서 실천할 수 있는 방안에 대하여 설명해보시오.", "context": "AI 맞춤 학습이 교육 양극화의 대안이 될 수 있다는 주장과, AI 격차가 오히려 교육 격차를 키울 수 있다는 우려를 함께 소개한 신문 기사(부산일보 2022) 제시문. 2025학년도 정시 개별면접(10분 이내, 2인 이상 면접위원)으로 2026학년도부터 정시 면접은 폐지됨.", "follow": [], "intent": "교과 지식이 아닌 예비 초등교사로서의 교직 적인성 평가(개방형 문항)", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=e90107bf-8dc4-45cd-94eb-8aa6e0e8101f&q_fileSn=821838", "src_title": "2025학년도 진주교육대학교 선행교육 영향평가 자체평가 보고서"},
+    {"year": 2025, "track": "정시 수능위주(면접고사, 오후팀)", "unit": "초등교육과", "type": "제시문", "q": "최근 Reels, Youtube-Shorts, Tikcok과 같은 짧은 분량의 영상 정보를 선호하는 초등학생의 비율이 높아지고 있다고 한다. 이러한 상황이 초등학생에게 미칠 긍정적인 효과와 부정적인 효과에 대하여 설명해보시오.", "context": "[가] 15~59세의 숏폼 시청 경험 통계(68.9%), [나] 장기간 숏폼 노출이 학습력·집중력에 악영향을 준다는 뇌과학자 인터뷰를 제시.", "follow": [], "intent": "교과 지식이 아닌 예비 초등교사로서의 교직 적인성 평가(개방형 문항)", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=e90107bf-8dc4-45cd-94eb-8aa6e0e8101f&q_fileSn=821838", "src_title": "2025학년도 진주교육대학교 선행교육 영향평가 자체평가 보고서"}
+  ],
+  "tips": [
+    {"text": "면접실 입실 시 '안녕하십니까? 관리번호 ○○번입니다.'라고 인사하고, 성명·수험번호·출신고교·출신지역을 노출하지 말 것. 질문을 잘 못 들었거나 이해하지 못했으면 주저하지 말고 다시 질문해 달라고 요청할 수 있다.", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNDA0OTMsWQ=="},
+    {"text": "휴대전화·전자기기는 전원을 끄고 가방에 보관하며, 이후 가방에 손을 대거나 기기가 울리면 부정행위로 간주. 교복, 출신고교를 나타내는 명찰·가방 착용 불가.", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNDA0OTMsWQ=="},
+    {"text": "심층면접은 교과 지식을 묻지 않고 지원자별 학교생활기록부를 바탕으로 고교 생활 경험을 통해 예비 초등교사로서의 자질을 파악하는 개별 질의응답으로 진행된다.", "source": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk4OTQsWQ=="}
+  ],
+  "changes_2028": "2028 시행계획상 수시 학생부종합 8개 전형(228명) 모두 1단계 서류 100%(2.5배수) → 2단계 서류 70% + 심층면접 30%로 2027과 같음. 정시 수능위주 전형은 면접 없음(수능 100%). 남녀 성비 적용 안 함.",
+  "sources": [
+    {"title": "진주교육대학교 2028학년도 대학입학전형 시행계획", "url": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNDAyOTMsWQ%3D%3D", "year": 2028},
+    {"title": "(진주교대) 2027학년도 대학입학전형 안내", "url": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNDA0NjIsWQ==", "year": 2027},
+    {"title": "(진주교대) 2027학년도 수시모집 심층면접 안내 자료집", "url": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNDA0OTMsWQ==", "year": 2027},
+    {"title": "2026학년도 진주교육대학교 선행학습 영향평가 자체평가보고서", "url": "https://www.cue.ac.kr/enter/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk4OTQsWQ==", "year": 2026},
+    {"title": "2025학년도 진주교육대학교 선행교육 영향평가 자체평가 보고서(울산진로진학지원센터 게시본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=e90107bf-8dc4-45cd-94eb-8aa6e0e8101f&q_fileSn=821838", "year": 2025}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "인재상 원문은 안내 자료에 이미지로만 있어 비전 문구만 옮김. 2025 보고서는 대학 홈페이지 게시본을 찾지 못해 울산시교육청 진로진학지원센터 게시본을 씀. 2025 보고서에는 정시 문항만 있고 수시 심층면접 예시는 없음. 2024학년도 이전 보고서(2023 수시 기출 포함 가능)는 게시판 검색이 안 돼 확인 못 함."
+}

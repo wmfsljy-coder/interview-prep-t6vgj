@@ -1,0 +1,332 @@
+{
+  "id": "gwnu",
+  "name": "국립강릉원주대학교",
+  "short": "강릉원주대",
+  "campus": "강릉캠퍼스(본교, 강릉시 죽헌길)·원주캠퍼스. 2027학년도부터 '강원대학교(강릉캠퍼스·원주캠퍼스)' 이름으로 모집",
+  "region": "강원",
+  "city": "강원 강릉시",
+  "address": "강원특별자치도 강릉시 죽헌길 7",
+  "lat": 37.7704,
+  "lng": 128.8696,
+  "type": "국립",
+  "admission_url": "https://admission.kangwon.ac.kr/",
+  "talent": {
+    "summary": "통합 이후 강원대학교 인재상을 따른다: 대학이념 실사구시를 바탕으로 개인의 자아실현 및 공동체 진보를 구현하는 '실사구시형 창의·협동 인재'. 핵심역량에는 협동·실천·인성 등이 있다.",
+    "keywords": [
+      "실사구시형 창의·협동 인재",
+      "협동",
+      "실천",
+      "인성"
+    ],
+    "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=20260714042207179.pdf&fn=2027%20%ED%95%99%EC%83%9D%EB%B6%80%EC%9C%84%EC%A3%BC%EC%A0%84%ED%98%95%20%EC%A4%80%EB%B9%84%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81(%EC%B5%9C%EC%A2%85).pdf&path=/bbs/20260504144625"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": []
+      },
+      {
+        "name": "진로역량",
+        "weight": "50%",
+        "items": []
+      },
+      {
+        "name": "공동체역량",
+        "weight": "20%",
+        "items": []
+      }
+    ],
+    "note": "2028 강릉캠퍼스 학생부종합(미래인재면접전형) 서류평가 비율. 미래인재서류·강원인재서류·기회균형전형(학교생활우수자형)은 학업 50%·진로(자유전공학부는 자기주도) 30%·공동체 20%(2027은 35/40/25). 농어촌학생전형(치의예과) 서류는 학업 50·진로 30·공동체 20. 2인 평가위원 모두 기준점 이하이면 수학능력 부족자로 선발 제외.",
+    "source": "https://human.kangwon.ac.kr/bbs/iphak/1606/154156/download.do",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 미래인재면접전형 (강릉캠퍼스)",
+      "kind": "학종",
+      "units": "20명 (2027은 치의예과 12명만 해당; 수능최저는 치의예과만 국·수(필수)·영·통합과학 중 3개 합 6등급 이내)",
+      "stage": "1단계 서류 100%(500% 이내) → 2단계 서류 60%(120점) + 면접 40%(80점)",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "40%",
+          "desc": "2027 치의예과 기준: 공동체 의식, 공감·협업·의사소통 능력, 배려·윤리·봉사·나눔·상호 존중, 창의적 가치관·건설적 태도"
+        },
+        {
+          "name": "적성",
+          "weight": "60%",
+          "desc": "2027 치의예과 기준: 창의적 융합 인재(전공관심도, 전공 기초 능력), 학업의지와 태도, 문제해결력(논리력·사고력), 적성에 대한 자기주도학습 능력, 발전가능성"
+        }
+      ],
+      "notes": "2028 시행계획은 면접을 '서류기반 확인 면접', 1인 10분 내외 학교생활기록부 기반 블라인드 개별면접으로 안내. 2027 수시요강(치의예과)은 면접 형식을 '인·적성평가', 면접위원 2명·10분 이내, 과락 시 불합격으로 안내. 공인어학성적·교외수상·외국 거주 경험, 부모 직업 등 발언 금지, 교복·체육복 착용 불가. 평가 비율(인성 40·적성 60)은 2027 기준.",
+      "source": "https://human.kangwon.ac.kr/bbs/iphak/1606/154156/download.do",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 농어촌학생전형 (정원외, 치의예과)",
+      "kind": "학종",
+      "units": "치의예과 2명",
+      "stage": "1단계 서류 100%(500%) → 2단계 서류 60% + 면접 40%, 수능최저 3개 합 6등급 이내",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "서류기반 확인 면접(1인 10분 내외).",
+      "source": "https://human.kangwon.ac.kr/bbs/iphak/1606/154156/download.do",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재면접·기회균형면접·농어촌학생)",
+      "unit": "치의예과",
+      "type": "인성",
+      "q": "치의예과 입학 후 학업이나 대인관계에서 극심한 스트레스를 겪게 될 때 어떻게 대처할 것인지를 이야기해 보십시오.",
+      "context": "면접위원 사전교육용 면접 평가 질문 예시",
+      "follow": [],
+      "intent": "인·적성 확인(교과 지식 평가 아님)",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1773116972686100.tmp&path=/DATA/gwnu/1606&fn=2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EA%B0%95%EB%A6%89%EC%9B%90%EC%A3%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C(03.10).pdf",
+      "src_title": "2026학년도 국립강릉원주대학교 선행학습영향평가 자체평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재면접·기회균형면접·농어촌학생)",
+      "unit": "치의예과",
+      "type": "전공",
+      "q": "환자가 \"당분을 포함한 음식이 왜 충치를 일으키나요?\"라고 묻는다면, 고등학교 수준의 생물학 및 화학 지식을 활용하여 치아 표면에서 일어나는 과정을 '산(acid)'과 '탈회(demineralization)'라는 단어를 포함하여 설명해 보십시오.",
+      "context": "면접 평가 질문 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1773116972686100.tmp&path=/DATA/gwnu/1606&fn=2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EA%B0%95%EB%A6%89%EC%9B%90%EC%A3%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C(03.10).pdf",
+      "src_title": "2026학년도 국립강릉원주대학교 선행학습영향평가 자체평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재면접·기회균형면접·농어촌학생)",
+      "unit": "치의예과",
+      "type": "전공",
+      "q": "치의학 교육과정을 마치는데 필수적인 역량은 무엇이라고 생각하며, 그 이유는 무엇인가요?",
+      "context": "면접 평가 질문 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1773116972686100.tmp&path=/DATA/gwnu/1606&fn=2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EA%B0%95%EB%A6%89%EC%9B%90%EC%A3%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C(03.10).pdf",
+      "src_title": "2026학년도 국립강릉원주대학교 선행학습영향평가 자체평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(특수교육대상자전형)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "○○○학과에 지원 동기를 말씀해 주세요.",
+      "context": "특수교육대상자전형 면접 평가 질문 예시(지원동기·학업계획 확인)",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1773116972686100.tmp&path=/DATA/gwnu/1606&fn=2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EA%B0%95%EB%A6%89%EC%9B%90%EC%A3%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C(03.10).pdf",
+      "src_title": "2026학년도 국립강릉원주대학교 선행학습영향평가 자체평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(특수교육대상자전형)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 재학 중 가장 의미있었던 활동을 이야기해 주세요.",
+      "context": "특수교육대상자전형 면접 평가 질문 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1773116972686100.tmp&path=/DATA/gwnu/1606&fn=2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EA%B0%95%EB%A6%89%EC%9B%90%EC%A3%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C(03.10).pdf",
+      "src_title": "2026학년도 국립강릉원주대학교 선행학습영향평가 자체평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(특수교육대상자전형)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "본인이 진로결정을 위해 도움을 준 도서가 있다면 그 이유와 함께 이야기해주세요.",
+      "context": "특수교육대상자전형 면접 평가 질문 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1773116972686100.tmp&path=/DATA/gwnu/1606&fn=2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EA%B0%95%EB%A6%89%EC%9B%90%EC%A3%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C(03.10).pdf",
+      "src_title": "2026학년도 국립강릉원주대학교 선행학습영향평가 자체평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(특수교육대상자전형)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "대학에 오신다면 어떤 활동을 가장 하고 싶으신가요?",
+      "context": "특수교육대상자전형 면접 평가 질문 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1773116972686100.tmp&path=/DATA/gwnu/1606&fn=2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EA%B0%95%EB%A6%89%EC%9B%90%EC%A3%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C(03.10).pdf",
+      "src_title": "2026학년도 국립강릉원주대학교 선행학습영향평가 자체평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "3학년 생명과학Ⅱ시간에 생명과학연구분석 활동에서 불소를 처리하면 구강 세균의 점착력이 떨어진다는 실험과정과 결과를 찾아 발표한 내용에 대해 설명해 주세요.",
+      "context": "학교생활기록부 확인 면접 문항 예시",
+      "follow": [],
+      "intent": "발전가능성·전공관심도·인성 종합 평가, 학생부 기반 질문 도출 및 사실 검증",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "생명과학 주제탐구 발표회에서 첨단 바이오 의약품 개발에 대한 높은 목표의식을 갖고 인체의 면역 시스템을 탐구하기위해 면역 시스템과 T세포의 작용을 주제로 프레젠테이션을 진행한 부분에 대해 이야기 해주세요.",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "의료분야와 관련된 동아리 활동을 하였는데 본인에게 가장 의미 있는 활동은? 그 이유는?",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "‘골든아워2’라는 책을 선정하여 한 학기 동안 읽었는데 이 책을 선정한 이유와 느낀점은?",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "창의적 체험활동 - 진로활동 중에 치아 착색 방지에 대해 관심을 갖고 일상생활에서 실천 할 수 있는 치아 미백 방법과 치과에서 행해지는 미백 치료 방법을 탐구한 활동에 대해 소개해 줄 수 있나요?",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "‘줄기세포를 이용한 치아 재생탐구’를 주제로 자율 탐구를 수행하며 관련 논문을 읽고 보고서를 작성한 내용을 소개해주세요.",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "오늘의 이슈를 살펴보는 학급활동에서 '구강장치 이용의 문제점'에 대한 내용을 소개한 내용에 대해 이야기해 주세요.",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "1학년, 통합과학 시간에 세포 소기관에 대해 학습하고 세포의 크기가 어느 정도 크기일지 궁금증을 느껴 세포 소기관의 크기 및 미시적 세계의 단위를 조사하고 발표한 내용이 있는데 세포 소기관에 대해 설명해주세요.",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "생기부기반",
+      "q": "3학년, 동아리 활동에서 “텔로미어 개념을 학습한 후 말단 복제 문제가 일어날 수 밖에 없는 구조적 문제를 파악”했다고 되어 있는데 텔로미어에 대해 설명해주세요.",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합",
+      "unit": "치의예과",
+      "type": "전공",
+      "q": "본인이 치의예과를 지원하게된 계기가된 진로활동등의 체험 혹은 탐구활동이 있었는지와 그에 대한 이야기를 해주세요.",
+      "context": "면접문항 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "src_title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 학생부 기반 블라인드 면접이다. 공인어학성적, 수학·과학·외국어 교외 수상실적, 외국 거주 경험, 부모(친인척)의 실명·직업·직장·직위는 말하면 안 되고, 교복·체육복 등 출신고교를 알 수 있는 옷은 입을 수 없다(대체복 착용).",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=20260710092209399.pdf&fn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B0%95%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90(%EA%B0%95%EB%A6%89%EC%BA%A0%ED%8D%BC%EC%8A%A4%C2%B7%EC%9B%90%EC%A3%BC%EC%BA%A0%ED%8D%BC%EC%8A%A4)%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_V.9.pdf&path=/bbs/20260504144625"
+    },
+    {
+      "text": "대기실에서는 전자기기를 쓸 수 없으므로 면접 준비 자료는 반드시 종이로 출력해 가져갈 것.",
+      "source": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1762476050872100.tmp&fn=(%EC%B9%98%EC%9D%98)2026%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EC%8B%9C%20%ED%95%99%EC%83%9D%EB%B6%80%EC%A2%85%ED%95%A9%EC%A0%84%ED%98%95%20%EC%B9%98%EC%9D%98%EC%98%88%EA%B3%BC%201%EB%8B%A8%EA%B3%84%20%ED%95%A9%EA%B2%A9%EC%9E%90%20%EA%B3%B5%EA%B3%A0%20%EB%B0%8F%20%EC%95%88%EB%82%B4%EB%AC%B8.pdf&path=/DATA/gwnu/1606"
+    }
+  ],
+  "changes_2028": "2028 강릉캠퍼스 시행계획: 미래인재면접Ⅰ전형(치의예과 12명)이 미래인재면접전형(20명)으로 바뀌고 서류 60% + 면접 40%(1단계 500% 이내) 유지. 기회균형면접전형(치의예과)은 기회균형전형에 통합되어 표에서 사라짐. 농어촌학생(치의예과 2명) 면접 유지. 원주캠퍼스는 2028에 면접 전형 없음. 학생부교과 강원인재-정성평가전형(치의예과 9명) 신설, 교과 반영에 출결 가감점 추가.",
+  "sources": [
+    {
+      "title": "강원대학교 [강릉] 2028학년도 대학입학전형시행계획(26.04.30.)",
+      "url": "https://human.kangwon.ac.kr/bbs/iphak/1606/154156/download.do",
+      "year": 2028
+    },
+    {
+      "title": "강원대학교 [원주] 2028학년도 대학입학전형시행계획(26.04.30.)",
+      "url": "https://human.kangwon.ac.kr/bbs/iphak/1606/154157/download.do",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 강원대학교(강릉캠퍼스·원주캠퍼스) 수시모집요강",
+      "url": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=20260710092209399.pdf&fn=2027%ED%95%99%EB%85%84%EB%8F%84%20%EA%B0%95%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90(%EA%B0%95%EB%A6%89%EC%BA%A0%ED%8D%BC%EC%8A%A4%C2%B7%EC%9B%90%EC%A3%BC%EC%BA%A0%ED%8D%BC%EC%8A%A4)%20%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_V.9.pdf&path=/bbs/20260504144625",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 국립강릉원주대학교 선행학습영향평가 자체평가 결과 보고서",
+      "url": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=temp_1773116972686100.tmp&path=/DATA/gwnu/1606&fn=2026%ED%95%99%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EA%B0%95%EB%A6%89%EC%9B%90%EC%A3%BC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EC%9E%90%EC%B2%B4%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C(03.10).pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 국립강릉원주대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.gwnu.ac.kr/bbs/iphak/1606/144764/download.do",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 미래인재면접전형 20명의 모집단위별 배정은 시행계획 붙임표에서 명확히 읽지 못함(2027은 치의예과만, 붙임표상 치의예과 14명으로 보이나 확인 필요). 2028 면접 평가요소 비율은 '수시모집요강 참조'로만 되어 있어 2027 치의예과 기준(인성 40·적성 60)을 기재. 2024 이전 보고서 문항은 수집하지 않음. 통합 이후 독자 인재상이 없어 강원대 인재상을 기재."
+}

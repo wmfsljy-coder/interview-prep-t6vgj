@@ -1,0 +1,215 @@
+{
+  "id": "hufs",
+  "name": "한국외국어대학교",
+  "short": "한국외대",
+  "campus": "서울캠퍼스(동대문구)·글로벌캠퍼스(용인)",
+  "region": "서울",
+  "city": "서울 동대문구",
+  "address": "서울특별시 동대문구 이문로 107",
+  "lat": 37.5974,
+  "lng": 127.0587,
+  "type": "사립",
+  "admission_url": "https://adms.hufs.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "면접형·SW인재 30% / 서류형·기회균형 50%",
+        "items": [
+          "학업성취도",
+          "학업태도",
+          "탐구력"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "면접형·SW인재 50% / 서류형·기회균형 30%",
+        "items": [
+          "전공(계열) 관련 교과 이수 노력",
+          "전공(계열) 관련 교과 성취도",
+          "진로 탐색 활동과 경험"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "20%",
+        "items": [
+          "협업과 소통능력",
+          "나눔과 배려",
+          "성실성과 규칙준수",
+          "리더십"
+        ]
+      }
+    ],
+    "note": "2027학년도 학생부전형가이드북 기준(평가자 2인, 블라인드 서류평가). 면접형은 학교생활기록부의 계열 관련 교과 중심, 서류형은 전 교과 중심으로 평가한다고 안내. 2028 시행계획에는 \"제출서류를 바탕으로 한 정성적·종합적 역량 평가\"로만 기재되어 요소별 비율 미공개.",
+    "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?BBS_SEQ=80&BOARD_SEQ=6&SITE_NO=2&gbn=b02",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 학생부종합전형(면접형)",
+      "kind": "학종",
+      "units": "서울·글로벌캠퍼스 면접형 모집단위(601명; 자유전공학부·컴퓨터공학부 등 일부 제외)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 50% + 면접(인·적성면접) 50%, 수능최저 없음",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "진로개발역량",
+          "weight": "60%",
+          "desc": "진로탐색과 실천능력, 논리적 사고력, 자기주도성"
+        },
+        {
+          "name": "협력적소통역량",
+          "weight": "40%",
+          "desc": "의사소통 능력, 면접태도"
+        }
+      ],
+      "notes": "학교생활기록부 등 제출서류 기반 개별 블라인드 면접(인·적성면접). 공통질문 없음, 외국어 사용 불가(전 과정 한국어), 가번호 순 진행, 교복 착용·수험표 패용 금지. 평가요소 비율·시간·평가자 수는 2027 가이드북 기준이며 2028 시행계획에는 미기재.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "동아리 활동에서 어떤 역할을 하였나요? 본인의 역할에 만족하나요?",
+      "context": "공통 질문 없이 제출서류 기반으로 묻는 면접문항 예시(2024·2025 보고서에도 같은 예시 수록)",
+      "follow": [],
+      "intent": "학업역량, 진로역량, 공동체역량을 종합적으로 평가",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=4&SITE_NO=2&BBS_SEQ=21185&FILE_SEQ=2",
+      "src_title": "2026학년도 한국외국어대학교 선행학습 영향평가 결과 보고서 (Ⅲ-4 문항 분석 및 평가, p.12)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교 3년간 가장 의미 있었던 활동은 무엇인가요? 그 이유는 무엇인가요?",
+      "context": "면접문항 예시(2024·2025 보고서에도 같은 예시 수록)",
+      "follow": [],
+      "intent": "학업역량, 진로역량, 공동체역량을 종합적으로 평가",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=4&SITE_NO=2&BBS_SEQ=21185&FILE_SEQ=2",
+      "src_title": "2026학년도 한국외국어대학교 선행학습 영향평가 결과 보고서 (Ⅲ-4 문항 분석 및 평가, p.12)"
+    },
+    {
+      "year": 2026,
+      "track": "재외국민특별전형(전 교육과정 해외이수자·북한이탈주민, 면접영상 업로드)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 본인의 학업성취도 향상과 진로 탐색을 위해 어떤 노력을 했었는지 각각 설명해주세요.",
+      "context": "재외국민특별전형 면접영상 업로드 문항(고교생활 관련 질문)",
+      "follow": [],
+      "intent": "",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=4&SITE_NO=2&BBS_SEQ=21185&FILE_SEQ=2",
+      "src_title": "2026학년도 한국외국어대학교 선행학습 영향평가 결과 보고서 (Ⅲ-4 문항 분석 및 평가, p.12)"
+    },
+    {
+      "year": 2026,
+      "track": "재외국민특별전형(전 교육과정 해외이수자·북한이탈주민, 면접영상 업로드)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 동료들과 협업을 한 경험이나 갈등이 있었을 때 어떤 식으로 해결을 했었는지 말씀해주세요.",
+      "context": "재외국민특별전형 면접영상 업로드 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=4&SITE_NO=2&BBS_SEQ=21185&FILE_SEQ=2",
+      "src_title": "2026학년도 한국외국어대학교 선행학습 영향평가 결과 보고서 (Ⅲ-4 문항 분석 및 평가, p.12)"
+    },
+    {
+      "year": 2025,
+      "track": "재외국민특별전형(전 교육과정 해외이수자·북한이탈주민, 면접영상 업로드)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 본인의 진로 탐색을 위해 어떤 노력을 했었는지 그리고 교과(학업) 관련해서 가장 의미 있었던 성취는 무엇이었는지 설명해주세요.",
+      "context": "재외국민특별전형 면접영상 업로드 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국외국어대학교 대학별고사 선행학습 영향평가 자체평가보고서 (서울시교육청 진학정보 아카이브 사본)"
+    },
+    {
+      "year": 2025,
+      "track": "재외국민특별전형(전 교육과정 해외이수자·북한이탈주민, 면접영상 업로드)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 리더십을 발휘한 경험이나 동료와의 갈등이 있었을 때 어떤 식으로 해결을 했었는지 말씀해주세요.",
+      "context": "재외국민특별전형 면접영상 업로드 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국외국어대학교 대학별고사 선행학습 영향평가 자체평가보고서 (서울시교육청 진학정보 아카이브 사본)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 2인의 평가자가 블라인드 처리된 제출서류를 바탕으로 10분 내외 진행하며 공통질문이 없다. 전 과정 한국어로 진행되고 외국어 사용은 불가.",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?BBS_SEQ=80&BOARD_SEQ=6&SITE_NO=2&gbn=b02"
+    },
+    {
+      "text": "진로개발역량은 적성과 흥미를 바탕으로 진로 방향을 탐색·구체화하고 계획을 세워 실천하는 능력과 스스로 학습을 설계·실행하는 주도적 태도를, 협력적소통역량은 원활한 소통 기반의 협력 능력과 예의·성실성을 갖춘 자세로 생각을 명확히 전달하는 역량을 본다.",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?BBS_SEQ=80&BOARD_SEQ=6&SITE_NO=2&gbn=b02"
+    },
+    {
+      "text": "2026학년도 면접(2단계 50% 반영)을 통해 최초합격 기준 합격·불합격이 바뀐 비율은 서울캠퍼스 평균 40.4%, 글로벌캠퍼스 평균 39.2%였다.",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?BBS_SEQ=80&BOARD_SEQ=6&SITE_NO=2&gbn=b02"
+    },
+    {
+      "text": "면접 당일 교복 착용 금지, 면접실 입장 시 수험표 소지·패용 금지, 수험번호가 아닌 가번호에 따른 임의 순서로 진행(순서 변경 불가).",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?BBS_SEQ=80&BOARD_SEQ=6&SITE_NO=2&gbn=b02"
+    },
+    {
+      "text": "면접관은 학생부에 기록된 경험 자체보다 \"경험에 대한 동기, 과정, 결과\"를 확인하고 싶어 한다. 자신이 한 활동의 동기·과정·결과에 대한 생각을 정리해 두고, 학업·진로·공동체 역량별로 예상 질문을 만들어 연습할 것(2025 가이드북 면접 Final Check).",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?gbn=b02&SITE_NO=2&BOARD_SEQ=6&BBS_SEQ=51"
+    },
+    {
+      "text": "면접관은 뛰어난 말솜씨가 아니라 역량과 소양을 확인하려 한다. 의견과 근거를 논리적으로 답하고, 밝고 큰 목소리·자신감·공손한 태도를 갖출 것. 모의면접을 촬영해 피드백하는 연습을 권장.",
+      "source": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?gbn=b02&SITE_NO=2&BOARD_SEQ=6&BBS_SEQ=51"
+    }
+  ],
+  "changes_2028": "면접형 모집인원 확대(2027 478명 → 2028 601명), 전형방법(1단계 서류 100% 3배수 → 2단계 1단계 50% + 면접 50%)과 수능최저 미적용은 유지. 서류형(464명)에는 수능최저 신설(서울 2합6, 글로벌 2합7). 학교폭력 조치사항은 면접형 1단계 서류평가에서 호수별 감점.",
+  "sources": [
+    {
+      "title": "한국외국어대학교 2028학년도 대학입학전형계획 (서울시교육청 진학정보 아카이브 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 한국외국어대학교 학생부전형가이드북",
+      "url": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?BBS_SEQ=80&BOARD_SEQ=6&SITE_NO=2&gbn=b02",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 한국외국어대학교 수시 모집요강",
+      "url": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?BBS_SEQ=83&BOARD_SEQ=6&SITE_NO=2&gbn=b02",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 한국외국어대학교 선행학습 영향평가 결과 보고서",
+      "url": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileDown.do?gbn=d01&BOARD_SEQ=4&SITE_NO=2&BBS_SEQ=21185&FILE_SEQ=2",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 한국외국어대학교 선행학습 영향평가 자체평가보고서 (아카이브 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "2025학년도 한국외국어대학교 학생부전형가이드북",
+      "url": "https://adms.hufs.ac.kr/ajaxfile/FileCpnt/fileView.do?gbn=b02&SITE_NO=2&BOARD_SEQ=6&BBS_SEQ=51",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "대학 공식 인재상 문구를 찾지 못해 talent 비움. 선행보고서(2024~2026)에는 학종 면접 예시가 매년 같은 2문항뿐이고 모집단위별 실제 기출은 비공개 → 목표 15~30개에 크게 못 미침(재외국민 영상면접 문항 4개로 보충). 2023 이전 보고서 미확인. 2028 시행계획 PDF는 입학처 원본 링크를 찾지 못해 서울시교육청 진학정보 아카이브(negagea) 사본 사용. 2028 면접 평가요소 비율·시간은 미공개(2027 기준 기재). 2025·2027 학생부전형가이드북에도 모집단위별 면접 질문 예시는 없음(면접 준비 체크리스트·합격생 인터뷰만 수록). 교육청 자료집에 인용된 \"2023·2024학년도 면접 질문 예시\"는 원 출처 공식 문서를 찾지 못해 미수록. 가이드북이 안내한 공식 면접 TIP 영상은 확인하지 않음."
+}

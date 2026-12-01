@@ -1,0 +1,423 @@
+{
+  "id": "ks",
+  "name": "경성대학교",
+  "short": "경성대",
+  "campus": "대연캠퍼스(부산 남구)",
+  "region": "부산",
+  "city": "부산 남구",
+  "address": "부산광역시 남구 수영로 309",
+  "lat": 35.1379,
+  "lng": 129.1004,
+  "type": "사립",
+  "admission_url": "https://kscms.ks.ac.kr/entr/main.do",
+  "talent": {
+    "summary": "인재상: 자기주도적으로 디지털 사회와 소통하는 창의·융합형 글로벌 인재. 교육목표는 융합 지식·공감 인성·창의 감성을 갖춘 참된 인재 양성이며, 4대 핵심역량은 자기관리·디지털기술·공감소통·창의융합 역량.",
+    "keywords": [
+      "자기주도",
+      "디지털 사회와 소통",
+      "창의·융합형 글로벌 인재",
+      "자기관리역량",
+      "디지털기술역량",
+      "공감소통역량",
+      "창의융합역량"
+    ],
+    "source": "https://kscms.ks.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN036"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량 및 진로(전공)역량",
+        "weight": "",
+        "items": [
+          "학업성취도",
+          "학업태도",
+          "전공에 대한 관심과 이해",
+          "진로탐색 활동과 경험"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "",
+        "items": [
+          "협업과 소통능력",
+          "나눔과 배려",
+          "성실성",
+          "리더십"
+        ]
+      }
+    ],
+    "note": "학생부종합(학교생활우수자, 2027 지역인재Ⅱ) 서류평가 100% 일괄합산, 평가위원 2인 이상이 정성·종합평가. 역량별 비율 미공개. 2027 수시모집요강 기준.",
+    "source": "https://kscms.ks.ac.kr/attach/CONTENTS/PDF/ContentMgr/PDFViewer/2026/8/L1NmBKIjHfbh2XkE.PDF",
+    "basis_year": 2027
+  },
+  "interviews": [],
+  "questions": [
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "인문문화학부",
+      "type": "전공",
+      "q": "인문문화학부에는 세 개의 전공(국어국문, 일어일문, 역사문화) 영역이 있습니다. 현재 본인이 희망하는 전공이 있는지, 그리고 있다면 전공과 관련하여 본인의 강점이라고 생각하는 부분을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "인문문화학부",
+      "type": "인성",
+      "q": "가장 감명 깊게 본 책이나 영화는 무엇이며, 어떤 점에서 감명을 받았는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "영어영문학과",
+      "type": "상황",
+      "q": "자신의 희망진로가 부모님의 희망진로와 다른 경우에 어떻게 의견조정을 할 것인지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "영어영문학과",
+      "type": "인성",
+      "q": "본인이 고등학교 수업 외의 활동 중 가장 의미 있었다고 생각하는 것에 대하여 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "문헌정보학과",
+      "type": "전공",
+      "q": "본인이 지원한 전공에 대한 정보를 얻기 위해 어떤 노력을 하였는지 구체적으로 이야기해보세요.",
+      "context": "여러 학과에서 공통으로 출제(심리학과, 경제금융물류학부, 기계자동차공학과 등)",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "문헌정보학과",
+      "type": "인성",
+      "q": "자신의 성격에서 단점이 무엇인지 말해보고, 단점을 극복하기 위해 어떤 노력을 했는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "유아교육과",
+      "type": "전공",
+      "q": "우리 전공과 관련된 전문가가 되기 위해서 어떤 자질이 필요하다고 생각하는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "심리학과",
+      "type": "인성",
+      "q": "가족이나 친구 등 다른 사람을 위한 나눔이나 배려를 실천한 사례를 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "심리학과",
+      "type": "전공",
+      "q": "본인의 진로를 결정하는 과정에서 가장 중요하게 고려하는 것은 무엇인지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "법학과",
+      "type": "인성",
+      "q": "자신의 삶에서 가장 중요한 가치(예를 들어, 건강, 사랑, 우정, 돈, 직업 등)가 무엇인지 말해보고 그 이유를 말해보세요.",
+      "context": "가장 많은 학과에서 공통 출제된 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "법학과",
+      "type": "상황",
+      "q": "살다 보면 화가 나거나 짜증이 날 때가 있습니다. 어떻게 자신의 감정을 조절하시겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "법학과",
+      "type": "인성",
+      "q": "진로를 결정할 때 가장 영향을 많이 준 위인이나 주변 인물 1명을 말하고 그 이유를 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "경찰행정학과",
+      "type": "생기부기반",
+      "q": "경찰행정학과 진학을 위해 고등학교 재학 중 어떤 활동을 하였습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "경찰행정학과",
+      "type": "전공",
+      "q": "경찰행정학과에 입학 후에 경찰 관련 분야에 진출하기 위해 어떤 노력을 기울일 예정입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "미디어커뮤니케이션학과",
+      "type": "전공",
+      "q": "지원한 전공을 통하여 사회에 어떤 기여를 할 수 있다고 생각하는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "미디어커뮤니케이션학과",
+      "type": "인성",
+      "q": "자신이 좋아하는 과목을 공부하면서 어려웠던 점을 말하고, 어떻게 극복하였는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "광고홍보학과",
+      "type": "인성",
+      "q": "자신의 삶의 좌우명이 있다면 말해보고 좌우명대로 살기 위해 어떤 노력을 했는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "사회복지학과",
+      "type": "인성",
+      "q": "자신이 속한 공동체나 팀을 위해 중요한 역할을 한 사례를 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "경제금융물류학부",
+      "type": "인성",
+      "q": "고등학교에서 자신의 성적을 향상시키기 위해 노력했던 방법을 소개해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "경제금융물류학부",
+      "type": "인성",
+      "q": "대학생활에서 가장 중요한 덕목(예를 들어, 성실, 근면, 정직, 용기, 배려, 공감 등)은 무엇이라고 생각하는지 그 이유와 함께 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "호텔관광경영학전공",
+      "type": "상황",
+      "q": "고등학교에서 수업시간이나 모둠활동 시간 등 친구들과 의견충돌이 있었던 상황을 한 가지 말해보고, 그것을 조정하기 위하여 본인이 했던 노력을 이야기 해보세요",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "외식서비스경영학전공",
+      "type": "인성",
+      "q": "자신이 어떤 사람의 멘토가 된다면 어떤 멘토가 되고 싶습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "경영학과",
+      "type": "인성",
+      "q": "자신이 실제 만나보거나 경험한 사람 중에서 가장 존경하는 사람은 누구이며 어떤 점이 존경스러웠는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "국제무역통상학과",
+      "type": "전공",
+      "q": "전공과 관련하여 해외여행의 기회가 주어진다면 어느 나라로 가고 싶은지, 그 이유는 무엇인지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "토목공학과",
+      "type": "상황",
+      "q": "중요한 과제 수행을 위한 팀을 구성해야 하는 역할을 부여받았다면 팀원을 어떻게 구성하고 싶은지 말해보세요.(본인 제외 3명 이내)",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "환경공학과",
+      "type": "인성",
+      "q": "자신의 성격에서 장점이 무엇인지 말해보고, 그 장점이 성공적인 대학 생활에서 어떻게 활용될 수 있는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "산업경영공학과",
+      "type": "상황",
+      "q": "자신이 반드시 해야 하는 일이 있는데 그 일을 하기 싫은 경우에 어떻게 대처하시겠습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반계고면접전형)",
+      "unit": "신소재공학과",
+      "type": "전공",
+      "q": "신소재공학과는 어떤 분야를 다루는 학과라 생각하며, 신소재공학과에 지원하게 된 동기는 무엇입니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "src_title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "2025 일반계고면접전형 문항은 지원동기, 전공 관련 노력·강점, 진로 계획, 인상 깊은 책·영화, 삶의 가치, 장단점, 갈등 조정 경험 등 교과지식과 무관한 인성·전공 질문으로 구성되었고 여러 학과에서 같은 문항이 반복 출제됨.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026"
+    }
+  ],
+  "changes_2028": "2028 시행계획 기준 수시·정시 모든 전형에 면접 없음(학생부교과 100%, 학생부종합 학교생활우수자 서류 100%, 체육특기자 교과 20 + 비교과 10 + 실적 70). 면접은 정원외 외국인 특별전형에만 있음. 2028 변경: 학생부교과 반영과목 변경(국·수·영·사/과 각 3과목, 지역인재는 상위 10과목), 약학과 지역인재Ⅱ 폐지 후 학교생활우수자 5명, 학교폭력 1~9호 전 전형 부적격.",
+  "sources": [
+    {
+      "title": "2028학년도 경성대학교 대학입학전형 시행계획(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252826&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2028",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 경성대학교 수시모집요강",
+      "url": "https://kscms.ks.ac.kr/attach/CONTENTS/PDF/ContentMgr/PDFViewer/2026/8/L1NmBKIjHfbh2XkE.PDF",
+      "year": 2027
+    },
+    {
+      "title": "경성대학교 교육목표 및 인재상",
+      "url": "https://kscms.ks.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN036",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 경성대학교 대학입학전형 대학별고사 선행학습 영향평가 결과보고서(부록Ⅱ 출제 문항)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233243&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000062&searchSyr=2026",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 면접 전형 없음(국내 고교생 대상; 외국인 특별전형만 면접). 2027부터 교과·종합 모두 면접 없음. 기출은 폐지된 일반계고면접전형(2025학년도)의 학과별 출제 문항이며, 2017~2024 보고서(학교생활우수자 면접 문항 포함 가능)는 확인하지 못함. 서류평가 역량별 비율 미공개."
+}

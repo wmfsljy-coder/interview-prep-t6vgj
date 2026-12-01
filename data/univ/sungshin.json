@@ -1,0 +1,115 @@
+{
+  "id": "sungshin",
+  "name": "성신여자대학교",
+  "short": "성신여대",
+  "campus": "돈암수정캠퍼스(성북구 동선동)·운정그린캠퍼스(강북구 미아동)",
+  "region": "서울",
+  "city": "서울 성북구",
+  "address": "서울특별시 성북구 보문로34다길 2",
+  "lat": 37.5913, "lng": 127.0221,
+  "type": "사립",
+  "admission_url": "https://ipsi.sungshin.ac.kr/",
+  "talent": {
+    "summary": "학생부종합(자기주도인재전형) 선발 인재상: 고교 재학 중 전공분야에 대한 확고한 목표의식과 열정을 가지고 자기주도적인 탐구역량을 갖춘 인재.",
+    "keywords": ["전공분야에 대한 확고한 목표의식", "열정", "자기주도적인 탐구역량"],
+    "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=dataroom&file_seq=2919"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "진로역량", "weight": "50%", "items": ["진로설계역량", "진로학업역량", "진로탐색역량"]},
+      {"name": "학업역량", "weight": "30%", "items": ["학업 태도", "학업 성취도", "학업적 목표의식"]},
+      {"name": "공동체역량", "weight": "20%", "items": ["성실성", "소통과 협력의 리더십", "나눔과 배려"]}
+    ],
+    "note": "자기주도인재·특수교육대상자 1단계 서류평가 기준(일반모집단위). 사범대학은 공동체역량 대신 교직 적성·인성 20%(교직소양, 교직발전가능성). 학교생활기록부만 평가(자기소개서 없음), 입학사정관 2인 블라인드 정성평가. 기회균형Ⅰ 등 다른 전형은 반영비율이 다름.",
+    "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=dataroom&file_seq=2919",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 자기주도인재전형",
+      "kind": "학종",
+      "units": "전 모집단위(예체능 실기 학과 등 일부 제외, 모집요강 확인)",
+      "stage": "1단계 학교생활기록부(서류) 100%(3배수) → 2단계 1단계 서류평가 점수 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "진로역량", "weight": "50%", "desc": "대학에서 학업을 원활히 수행하기 위한 진로에 대한 관심 및 노력(진로설계역량·진로학업역량·진로탐색역량)"},
+        {"name": "학업역량", "weight": "30%", "desc": "지원한 전공의 학업을 수행할 수 있는 기초학업능력(학업 태도·학업 성취도·학업적 목표의식)"},
+        {"name": "공동체역량", "weight": "20%", "desc": "공동체 구성원으로 요구되는 가치와 태도를 통해 발현되는 개인적 품성 및 사회성(성실성·소통과 협력의 리더십·나눔과 배려). 사범대학은 이 자리에 교직 적성·인성 20%(교직소양·교직발전가능성)"}
+      ],
+      "notes": "학교생활기록부 기반 블라인드 확인면접(입학사정관 2명:지원자 1명, 약 10분). 학생부 사실 확인 및 검증 → 추가 질문 순. 공통문항·전공지식 평가·실기 없음. 개인정보 언급 방지를 위해 '자기소개' 질문을 하지 않음. 교복 착용 불가, 대기실에서는 학교생활기록부만 열람 가능. 2028 전형방법(1단계 3배수, 2단계 서류60+면접40)은 2028 기본계획 주요사항 기준, 평가항목 세부는 2027 모집요강 기준.",
+      "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2944&save_file_nm=notice_20260826093955_8507.pdf&user_file_nm=%5B%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%5D%202028%ED%95%99%EB%85%84%EB%8F%84%20%EB%8C%80%EC%9E%85%EC%A0%84%ED%98%95%20%EA%B8%B0%EB%B3%B8%EA%B3%84%ED%9A%8D%20%EC%A3%BC%EC%9A%94%EC%82%AC%ED%95%AD(20260701).pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 특수교육대상자전형(정원외)",
+      "kind": "학종",
+      "units": "일부 모집단위(인문·사회·사범 계열, 모집요강 확인)",
+      "stage": "1단계 학교생활기록부(서류) 100%(3배수) → 2단계 1단계 서류평가 점수 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "진로역량", "weight": "50%", "desc": "자기주도인재전형과 동일"},
+        {"name": "학업역량", "weight": "30%", "desc": "자기주도인재전형과 동일"},
+        {"name": "공동체역량(사범대학은 교직 적성·인성)", "weight": "20%", "desc": "자기주도인재전형과 동일"}
+      ],
+      "notes": "면접 방식은 자기주도인재전형과 같음(2027 모집요강 면접평가 공통사항). 2028년 모집정원 감소.",
+      "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2944&save_file_nm=notice_20260826093955_8507.pdf&user_file_nm=%5B%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%5D%202028%ED%95%99%EB%85%84%EB%8F%84%20%EB%8C%80%EC%9E%85%EC%A0%84%ED%98%95%20%EA%B8%B0%EB%B3%B8%EA%B3%84%ED%9A%8D%20%EC%A3%BC%EC%9A%94%EC%82%AC%ED%95%AD(20260701).pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "국어국문학과", "type": "생기부기반", "q": "진로활동을 통해 한국 문화를 알리기 위해 국어국문학이 중요하다고 생각한 이유는 무엇인가요? 스토리텔링과 문화콘텐츠가 핵심요소라고 생각한 까닭은 무엇인가요?", "context": "학생부 진로활동에 한국 문화 홍보와 국어국문학 관련 기록이 있는 경우", "follow": [], "intent": "진로역량 가이드 문항(2025·2026 보고서에 같은 문항 게시)", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "법학부", "type": "생기부기반", "q": "진로 발표 주제였던 사법시스템과 국민의 법 감정 간 괴리를 해소해야할 까닭은 무엇인가요? 그 간극을 어떻게 좁힐 수 있을까요?", "context": "진로 발표 기록이 있는 경우", "follow": [], "intent": "진로역량 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "자연", "type": "생기부기반", "q": "동아리 활동을 통해 유용미생물 EM을 활용한 수 처리에 대해서 공부하였는데, 이에 관하여 설명해 보세요.", "context": "동아리 활동 기록에 근거한 질문", "follow": [], "intent": "진로역량 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "인문", "type": "생기부기반", "q": "통합사회 시간에 문화상대주의가 경계해야 할 점과 보편 윤리의 중요성에 대해 고민하였는데, 이를 소개해보세요.", "context": "통합사회 세특 기록에 근거한 질문", "follow": [], "intent": "진로역량 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "공학계열", "type": "생기부기반", "q": "우리 학과는 공과대학기반이므로 물리에 대해 기초기식도 필요합니다. 편제표를 살펴보면 물리학 Ⅰ/Ⅱ를 선택하지 않았는데, 입학 후 어떻게 극복할 계획인가요?", "context": "전공 관련 과목을 이수하지 않은 경우(과목 선택 확인)", "follow": [], "intent": "학업역량 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "자연", "type": "생기부기반", "q": "수학Ⅱ에서 경사하강법에 대해 조사한 경험이 있는데, 경사하강법이란 무엇인가요?", "context": "수학Ⅱ 세특에 탐구 기록이 있는 경우", "follow": [], "intent": "학업역량 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "국어국문학과", "type": "생기부기반", "q": "한국고전문학 관련하여 칼럼을 제작한 것이 인상적인데, 탐독하였던 숙향전의 경우 주인공의 어떤 점이 영웅적 면모로 느껴졌는지 말해보세요.", "context": "독서·칼럼 제작 기록이 있는 경우", "follow": [], "intent": "학업역량 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "자연", "type": "생기부기반", "q": "진로탐구활동에서 조사했던 RNA와 DNA의 구조적 차이에 대해 설명하시오.", "context": "진로탐구활동 기록에 근거한 질문", "follow": [], "intent": "가이드 예시 문항(학업역량)", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "사범", "type": "교직", "q": "교육 관련 봉사활동 경험과 활동에서 향후 되고자 하는 교사상에 영향을 미친 점이 있다면 말해보세요.", "context": "", "follow": [], "intent": "사범대학 교직 적성·인성 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "사범", "type": "교직", "q": "교사와 갈등이 있었던 경험이 있다면? 만약, 본인이 교사의 입장이었다면 동일한 상황에서 어떠한 결정을 할 것인지 말해보세요?", "context": "", "follow": [], "intent": "사범대학 교직 적성·인성 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(자기주도인재)", "unit": "사범", "type": "교직", "q": "교육에 대한 관심이 많다고 서술되어 있는데, 진로 선택에 도움이 되었던 경험이 있다면 무엇인가요?", "context": "", "follow": [], "intent": "사범대학 교직 적성·인성 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "src_title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "무단출결(결석/지각/조퇴/결과)이 ○○회 있던데, 그 이유나 상황을 설명해보겠어요?", "context": "출결상황 항목", "follow": [], "intent": "출결상황 확인 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "인성", "q": "(학급/학년/전교) 회장/부회장/부장으로서 가장 힘들었던 사례를 들고, 그 어려움을 어떻게 극복했는지 말해보세요.", "context": "자율활동 항목", "follow": [], "intent": "자율활동 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "상황", "q": "대학에 입학하면 여러 과목에서 팀프로젝트를 수행해야 하는데, 적극적으로 참여하지 않는 친구가 있다면 본인은 그 상황에서 어떻게 대처할지 해결방안을 말해보세요.", "context": "자율활동 항목", "follow": [], "intent": "자율활동 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "인성", "q": "본인이 생각하기에 학교생활 중 의미 있는 리더십(혹은 팔로워십)의 자세를 보여준 활동은 무엇이 있었으며 그것이 왜 본인에게 의미가 있었는지 말해보세요.", "context": "자율활동 항목", "follow": [], "intent": "자율활동 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "동아리 활동에서 문제상황에 직면했을 때 창의적인 발상으로 해결책을 가지고 극복하고자 노력한 경험이 있으면 말해보세요.", "context": "동아리활동 항목", "follow": [], "intent": "동아리활동 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "동아리 활동에서 ○○주제와 관련하여 경험하였는데, △와 □ 개념의 차이에 대해 설명해 보세요.", "context": "동아리활동 항목", "follow": [], "intent": "동아리활동 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "진로희망이 변경된 구체적인 계기나 동기가 있나요? 진로를 바꾸기까지 구체적으로 노력한 점은 무엇인가요?", "context": "진로활동 항목", "follow": [], "intent": "진로활동 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "전공", "q": "지원전공과 관련하여 자신의 가장 우수한 역량은 무엇이라고 생각하나요? 어떤 활동을 통해 그 역량을 키웠나요?", "context": "진로활동 항목", "follow": [], "intent": "진로활동 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "세부능력 및 특기사항에 기재 된 연구활동 중 ○○주제와 관련하여 해당 주제를 선택하게 된 이유와 진행 과정에서 어려웠던 점을 말해보세요.", "context": "교과 세부능력 특기사항 항목", "follow": [], "intent": "세특 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "지원자를 멘토로 따르는 후배가 있다면, 그 멘티에게 알려주고 싶은 학습방법(학습 노하우)에 대해 설명해보세요.", "context": "교과 세부능력 특기사항 항목", "follow": [], "intent": "세특 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "전공 관련 스스로 선택하여 수강한 과목은 무엇이며, 그 과목의 이수나 도전적인 과제를 완수하기 위해 어떤 노력을 하였나요?", "context": "교과 세부능력 특기사항 항목", "follow": [], "intent": "세특 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "(지원자의 발전가능성과 관련하여 기재된 내용이 있다면) \"~하다\"라는 담임선생님의 종합의견 내용과 관련한 구체적 활동 사례가 무엇이 있었는지 말해보세요.", "context": "행동특성 및 종합의견 항목", "follow": [], "intent": "행특 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(자기주도인재)", "unit": "사범", "type": "교직", "q": "○○ 교사가 되기 위해 어떤 분야에 대한 관심과 도전이 필요하다고 생각하는지요?", "context": "", "follow": [], "intent": "사범대학 교직 적성·인성 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "src_title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "인성", "q": "공동의 목표를 위해 자신의 역할에 책임을 다하고 협동하며, 그 목표를 완수한 경험이 있으면 말해보세요.", "context": "인성(성실성, 공동체의식) 영역", "follow": [], "intent": "인성 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2002&save_file_nm=notice_20230410164355_9036.pdf", "src_title": "2023학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "전공", "q": "전공 관련 동아리 활동을 찾기가 어려운데, 그 이유와 동아리 활동 이외의 다른 부분에서 전공 관련 노력이 있으면 말해보세요.", "context": "전공적합성/학업역량 영역", "follow": [], "intent": "전공적합성 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2002&save_file_nm=notice_20230410164355_9036.pdf", "src_title": "2023학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "전공", "q": "진로 희망 및 전공 관련 읽은 책 중 기억이 남은 것은 무엇이며, 읽고 느낀 점은?", "context": "전공적합성/학업역량 영역", "follow": [], "intent": "전공적합성 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2002&save_file_nm=notice_20230410164355_9036.pdf", "src_title": "2023학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(자기주도인재)", "unit": "공통", "type": "생기부기반", "q": "자기소개서에 언급된 것 중 고교 재학 기간 중 특별히 의미를 두었던 활동 중 자기주도성과 도전정신을 발휘한 사례를 구체적으로 말해보세요.", "context": "발전가능성 영역(2023은 자기소개서도 면접 자료였음, 2024부터 학생부만)", "follow": [], "intent": "발전가능성(자기주도성, 도전정신) 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2002&save_file_nm=notice_20230410164355_9036.pdf", "src_title": "2023학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(자기주도인재)", "unit": "사범", "type": "교직", "q": "교육에 대한 관심이 많다고 서술되어 있으나, 실제 교육과 관련된 활동이 적은 이유를 말해보세요.", "context": "교직소양 영역", "follow": [], "intent": "사범대학 교직소양 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2002&save_file_nm=notice_20230410164355_9036.pdf", "src_title": "2023학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(자기주도인재)", "unit": "사범", "type": "교직", "q": "○○ 교사는 어떤 역할을 하고 무엇을 가르치는 교사라고 생각하는지 말해보세요.", "context": "교직 발전가능성 영역", "follow": [], "intent": "사범대학 교직 발전가능성 가이드 문항", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2002&save_file_nm=notice_20230410164355_9036.pdf", "src_title": "2023학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "면접은 학교생활기록부 사실 확인 및 검증 → 추가 질문 순으로 진행되며, 블라인드 면접이라 '자기소개' 질문을 하지 않는다. 본인 신분을 드러낼 수 있는 교복은 입을 수 없다.", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=dataroom&file_seq=2919"},
+    {"text": "면접대기실에서는 학교생활기록부만 열람할 수 있고 그 외 자료는 볼 수 없다. 가번호는 임의 배정되며 면접 시간·순서 변경은 불가.", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=dataroom&file_seq=2919"},
+    {"text": "별도의 공통문항, 전공 관련 지식평가, 실기는 제시하지 않는 서류기반 확인면접이다.", "source": "https://ipsi.sungshin.ac.kr/guide/junhyung3.php"},
+    {"text": "가이드 문항을 바탕으로 학교생활기록부에 기재된 내용 이외의 면접 질문은 하지 않는다(선행학습 영향평가 보고서).", "source": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf"}
+  ],
+  "changes_2028": "2028 기본계획 주요사항 기준 자기주도인재·특수교육대상자 면접 방식(1단계 3배수, 2단계 서류60+면접40)은 2027과 같고, 특수교육대상자 모집정원만 감소. 2027학년도에 면접평가요소에 공동체역량이 도입됨(일반모집단위 진로70·학업30 → 진로50·학업30·공동체20), 반영비율도 서류70+면접30에서 서류60+면접40으로 바뀜.",
+  "sources": [
+    {"title": "2028학년도 성신여대 대입전형 기본계획 주요사항", "url": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2944&save_file_nm=notice_20260826093955_8507.pdf&user_file_nm=%5B%EC%84%B1%EC%8B%A0%EC%97%AC%EB%8C%80%5D%202028%ED%95%99%EB%85%84%EB%8F%84%20%EB%8C%80%EC%9E%85%EC%A0%84%ED%98%95%20%EA%B8%B0%EB%B3%B8%EA%B3%84%ED%9A%8D%20%EC%A3%BC%EC%9A%94%EC%82%AC%ED%95%AD(20260701).pdf", "year": 2028},
+    {"title": "2027학년도 성신여자대학교 수시 신입생 모집요강", "url": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=dataroom&file_seq=2919", "year": 2027},
+    {"title": "2026학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2824&save_file_nm=notice_20260330180305_8457.pdf", "year": 2026},
+    {"title": "2025학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2591&save_file_nm=notice_20250331171604_1286.pdf", "year": 2025},
+    {"title": "2024학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2236&save_file_nm=notice_20240403113402_5809.pdf", "year": 2024},
+    {"title": "2023학년도 성신여자대학교 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2002&save_file_nm=notice_20230410164355_9036.pdf", "year": 2023},
+    {"title": "성신여대 입학안내 - 학생부종합전형 서류·면접평가 안내", "url": "https://ipsi.sungshin.ac.kr/guide/junhyung3.php", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 수시 모집요강 미발표(평가항목 세부는 2027 모집요강 기준). 대학 전체 인재상(교육목표 차원)은 확인 못 해 자기주도인재 선발 인재상으로 대체. 2017~2022학년도 보고서의 면접 예시 문항은 확인 못 함(2019·2020 보고서에는 예시 문항 없음). 2025·2026 보고서의 일반학과 예시 문항은 같은 문항이 반복 게시됨. 입학처 '학생부종합전형' 안내 페이지에는 사범대 면접비율이 진로50·학업50·교직20으로 표기되어 모집요강(50·30·20)과 다름(모집요강 기준으로 기재)."
+}

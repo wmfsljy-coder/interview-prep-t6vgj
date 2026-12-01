@@ -1,0 +1,59 @@
+{
+  "id": "dgist",
+  "name": "대구경북과학기술원",
+  "short": "DGIST",
+  "campus": "대구 달성군 현풍읍 단일 캠퍼스",
+  "region": "대구",
+  "city": "대구 달성군",
+  "address": "대구광역시 달성군 현풍읍 테크노중앙대로 333",
+  "lat": 35.6950, "lng": 128.4697,
+  "type": "특수법인",
+  "admission_url": "https://www.dgist.ac.kr/adm/",
+  "talent": {
+    "summary": "입학처는 차별화된 교육·연구 환경과 학생 맞춤형 프로그램으로 '미래 사회의 변화를 주도해 나갈 지식 창조형 글로벌 리더'로 성장하도록 한다고 밝힌다. 2028 학교장추천전형 추천기준으로는 과학·수학 학업 역량이 탁월한 학생, 자기주도적 학습능력과 탐구역량이 뛰어난 학생, 리더로서의 잠재력과 따뜻한 인성을 지닌 학생, DGIST에서 학습하고자 하는 의지가 강한 학생을 제시.",
+    "keywords": ["지식 창조형 글로벌 리더", "과학·수학 학업 역량", "자기주도적 학습능력", "탐구역량", "리더 잠재력", "따뜻한 인성"],
+    "source": "https://www.dgist.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000162410Lg8&fileSn=0"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업 및 탐구역량", "weight": null, "items": []},
+      {"name": "사회적 역량", "weight": null, "items": []}
+    ],
+    "note": "2028 일반·학교장추천·고른기회전형은 제출서류로 '학업 및 탐구역량, 사회적 역량'을 다수 평가자 다단계 종합평가(서류 100%). 과학인재전형 1단계는 '과학활동 우수성, 사회적 역량'을 평가. 세부 항목·비율은 시행계획에 없음. 학교폭력 조치 4~9호 기재자는 지원 불가.",
+    "source": "https://www.dgist.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000162410Lg8&fileSn=0",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "과학인재전형 (실기/실적)",
+      "kind": "기타",
+      "units": "기초학부 20명 내외",
+      "stage": "1단계 서류 100%(과학활동 우수성·사회적 역량, 5배수 내외) → 2단계 1단계 평가 50% + 면접 50%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "과학활동 우수성", "weight": null, "desc": "제출한 과학활동 우수성 입증 자료 기반 확인"},
+        {"name": "탐구활동의 충실성", "weight": null, "desc": ""},
+        {"name": "진로계획", "weight": null, "desc": ""}
+      ],
+      "notes": "다수 평가자에 의한 대면면접. 교과 문제 풀이 없이 제출서류(학교생활기록부, 자기소개서, 과학활동 우수성 입증 자료)를 바탕으로 지원동기, 입학 후 학업 계획, 인성, 과학활동 내용 등 기초소양을 확인(2026 선행학습영향평가 보고서). 수능최저 없음, 수시 6회 제한 예외(전형 간 중복지원 불가).",
+      "source": "https://www.dgist.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000162410Lg8&fileSn=0",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [],
+  "tips": [
+    {"text": "과학인재전형 면접은 제출한 과학활동 우수성 입증 자료를 중심으로 묻는다. 교과 지식 문제는 내지 않고 지원동기, 입학 후 학업 계획, 인성, 과학활동 내용을 확인한다.", "source": "https://www.dgist.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000159384Ls7&fileSn=0"}
+  ],
+  "changes_2028": "2028 시행계획: 일반전형(기초학부 105, AI대학 100, 반도체공학과 30 정원외)·학교장추천(55)·고른기회(20)는 서류 100%로 면접 없음. 국내 학생 대상 면접은 과학인재전형(20명 내외, 2027 15명에서 확대)뿐이며 서류 50% + 면접 50%. 외국인전형·GKS는 별도 구술면접.",
+  "sources": [
+    {"title": "DGIST 2028학년도 학부 입학전형 시행 계획", "url": "https://www.dgist.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000162410Lg8&fileSn=0", "year": 2028},
+    {"title": "DGIST 2026학년도 선행학습 영향평가 자체평가보고서", "url": "https://www.dgist.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000159384Ls7&fileSn=0", "year": 2026},
+    {"title": "DGIST 2025학년도 선행학습 영향평가 자체평가보고서 (울산교육청 진로진학지원센터 게시 사본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=91e00567-666b-44f8-a32d-bc2e0e3244e3&q_fileSn=821837", "year": 2025},
+    {"title": "DGIST 입학 홈페이지", "url": "https://www.dgist.ac.kr/adm/", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 면접 기출·예시 문항을 찾지 못함: 2025·2026 선행학습 보고서는 '과학활동 우수성 입증 자료 기반 관련 질문'이라고만 적고 문항을 싣지 않음(2024 이전 보고서와 2027 모집요강·학종 안내 자료는 확인 못 함). 면접 시간·면접위원 수 공식 자료 없음. 서류평가 세부 항목·비율 비공개. 공식 '인재상' 문구는 확인 못 해 입학처 소개 문구와 학교장추천 기준으로 대신함."
+}

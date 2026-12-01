@@ -1,0 +1,453 @@
+{
+  "id": "gnue",
+  "name": "광주교육대학교",
+  "short": "광주교대",
+  "campus": "광주 북구 풍향동 단일 캠퍼스",
+  "region": "광주",
+  "city": "광주 북구",
+  "address": "광주광역시 북구 필문대로 55",
+  "lat": 35.1593,
+  "lng": 126.9244,
+  "type": "국립",
+  "admission_url": "https://entrance.gnue.ac.kr/",
+  "talent": {
+    "summary": "교시 '우리는 眞理를 탐구하고, 正義롭게 행동하며 자랑스런 스승의 길을 간다'를 바탕으로 '격조 높은 초등 교원'을 인재상으로 제시한다. 비전은 '새로운 100년의 미래교육을 주도하는 지속가능한 교육공동체'이며, 학종 서류평가는 미래 초등교사로서 수업을 이끌어 갈 수 있는 역량을 본다.",
+    "keywords": [
+      "격조 높은 초등 교원",
+      "진리 탐구",
+      "정의로운 행동",
+      "자랑스런 스승의 길",
+      "인간다움과 미래다움"
+    ],
+    "source": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2027_ghilla.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "40",
+        "items": [
+          "학업성취도",
+          "학업태도",
+          "문제해결력"
+        ]
+      },
+      {
+        "name": "교직역량",
+        "weight": "40",
+        "items": [
+          "교육 및 교직에 대한 탐색 활동과 경험",
+          "문화적 소양"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "20",
+        "items": [
+          "협업과 소통능력",
+          "나눔과 배려",
+          "성실성과 규칙준수"
+        ]
+      }
+    ],
+    "note": "2027학년도부터 학업역량(50)·교직적합성(30)·교직인성(20)에서 학업역량(40)·교직역량(40)·공동체역량(20)으로 변경. 학교생활기록부 교과·비교과를 7등급 척도(A+~E)로 정성·종합평가, 평가위원 2인 평균, 일정 점수 이상 차이 시 재평가. 특정 계열에 치우치지 않는 균형 있는 이수와 예체능 포함 전 과목 성취를 본다. 학교폭력 조치사항은 서류·면접에서 정성 반영.",
+    "source": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2027_ghilla.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(교직적성우수자전형)·다문화·농어촌학생·기초/차상위/한부모",
+      "kind": "학종",
+      "units": "초등교육과: 교직적성우수자 50명, 다문화 5명, 농어촌 9명(정원외), 기초/차상위/한부모 6명(정원외)",
+      "stage": "일괄합산 서류평가 70% + 면접(비대면) 30%, 수능최저 없음",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "교직인성",
+          "weight": "",
+          "desc": "예비 초등교원으로서 올바른 교직관, 답변의 논리성과 타당성 (4등급 A·B·C·F)"
+        }
+      ],
+      "notes": "비대면 녹화 면접: 지정일 오전 공개된 면접 문항(제시문형)에 대한 답변을 앱(컴패스톡)으로 당일 녹화·업로드, 면접위원 2인 1조가 영상 평가. 업로드 기간 후 제출은 미응시 F(0점). 미리 찍은 영상 업로드, 답변지 읽기, 립싱크·대리응시 금지. 블라인드 원칙 위반 시 부적격 0점. 2027 기준 지원자 전원이 응시(1단계 없음). 2028은 다문화전형이 학생부교과에서 학생부종합으로 바뀌어 이 그룹에 포함(사전예고).",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2027_ghilla.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(지역인재·전남교육감추천·전남교육감다문화·사회통합·장애인대상자·만학도)",
+      "kind": "학종",
+      "units": "초등교육과: 지역인재 60명, 전남교육감추천 50명, 전남교육감다문화 10명, 사회통합 7명, 장애인대상자 10명(정원외), 만학도 10명(정원외, 전형기간 자율화)",
+      "stage": "1단계 서류 100%(전남교육감추천·전남교육감다문화·지역인재 2.5배수, 사회통합·장애인·만학도 4배수) → 2단계 1단계 성적 70% + 면접(대면) 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "문제해결역량",
+          "weight": "40%",
+          "desc": "문제인식 및 상황대처능력(20), 논리적 표현력(20)"
+        },
+        {
+          "name": "교직적합성",
+          "weight": "30%",
+          "desc": "예비교사로서 기본 소양 및 관심정도(20), 발전가능성(10)"
+        },
+        {
+          "name": "교직인성",
+          "weight": "30%",
+          "desc": "면접 참여의 태도와 적극성(20), 올바른 가치관과 도덕성(10)"
+        }
+      ],
+      "notes": "학교생활기록부 기반 블라인드 개별 면접, 평가위원 2인 1조, 지원자 1인당 10분 내외. 서류 진위 확인을 넘어 심화 질문으로 서류에서 드러나지 않는 역량을 평가. 평가요소 배점은 2025 대입전형 길라잡이 기준(2027부터 서류평가 요소가 바뀌어 면접 요소도 달라졌을 수 있음). 면접 중 본인·부모 정보 언급 시 경고, 반복·고의 시 불이익.",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2025_ghilla.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부종합(교직적성우수자·농어촌·기초/차상위/한부모, 비대면)",
+      "unit": "초등교육과",
+      "type": "제시문",
+      "q": "AI가 초등교육에 미치는 영향을 긍정적인 점과 부정적인 점으로 구분하여 각각 2가지씩 설명하고, 그중 제시한 부정적인 점을 해결할 수 있는 방안을 예비 초등교사의 입장에서 각각 제시하시오.",
+      "context": "제시문 요약: AI 발전으로 '인간이란 무엇인가'라는 질문에 직면했고, AI가 인간 의도와 다른 결과를 내며 기술이 인간 통제를 벗어난다는 우려, 인간 소외 문제가 제기됨. 사전 공개 문항에 대해 녹화 영상 제출",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=1a0eaaa8e1525&fileSeq=1",
+      "src_title": "2027학년도 광주교육대학교 수시 비대면 면접고사 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(3-논술) 3학년 논술 과목에서 '핀란드 교육혁명'을 읽고 비평 활동을 했습니다. 지원자가 진행했던 주요 활동과 그를 통해 느낀 교육적 시사점을 이야기해주세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(3-확률과 통계) 통계자료를 활용하여 '대한민국 사교육비 지출에 따른 교육 불평등 해석'을 주제로 보고서를 작성하였는데, 주요 내용을 설명하고 교육 불평등 해소 방안에 대한 본인의 생각을 설명해 보세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(3-생활과 윤리) 다문화 이해교육과 관련한 정책의 보완점을 분석해보며 실질적인 해결방안을 모색하였다고 기술되어 있는데, 지원자가 파악한 한국 다문화 이해 교육의 문제점과 해결방안을 차례로 얘기해보세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(2-행특) \"학급 내 의사소통 과정에서 이견이 있을 때 친구들의 의견을 잘 조율\"했다고 나오는데, 비결은? 향후 교사가 되어 학생들 간의 불협화음이 생겨 이를 조정해야 할 때 어떻게 하면 좋을지 자신의 경험을 바탕으로 이야기해보세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "(3-진로) \"AI가 바꾸는 학교 수업 챗GPT 교육 활용\"을 읽은 것으로 확인됩니다. 미래교실에서 AI는 어떻게 사용되고 자리매김할 수 있는지 생각해 본적이 있나요? 있다면 자신이 그리는 미래 교실의 AI의 활용방안에 대해서 설명해주세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "(3-교육학) 교사로서 가져야 할 교육 리더십에 관해 알아보았는데, 지원자는 교사는 어떤 리더십을 가져야 된다고 생각하나요? 그 이유는 무엇인가요?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "1학년 때 의학에 관심이 있었던 것 같은데, 교사로서의 꿈을 갖게 된 계기는 무엇이고 본인이 생각하는 훌륭한 교사란 어떤 교사인가요?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(2-출결) 미인정 지각이 2회 있네요. 원격수업 중에 발생한 것인가요? 지원자의 성실성을 보여주는 사례를 소개해 주세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "자율, 동아리) 윤리적 문제에 관련한 탐구활동이 많습니다. 교사의 직업윤리는 무엇이라고 생각합니까?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "src_title": "2025학년도 광주교육대학교 수시모집 면접 문항"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(3-윤리와 사상) 듀이의 사상에 대해 탐구했다고 했는데, 듀이의 실용주의 교육철학의 특징과 시사점에 대해 설명해 보세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(1-정보) 변수를 이용하여 삼각형의 넓이를 출력하는 프로그램을 작성하였다고 했는데, 해당 변수의 개념에 대해 설명하고 초등학생들에게 변수를 쉽게 설명하는 방법을 이야기해 보세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(3-사회문화) 아동기에 또래 효과가 중요하고 상호작용을 잘할 수 있는 구체적인 방안에 대한 고민도 해 보았는데, 긍정적 효과와 부정적 효과까지 모두 고려하여 초등 교실에서 또래 효과를 긍정적으로 최적화할 수 있는 구체적인 방안을 설명할 수 있을까요?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "'교권과 학생인권'을 주제로 관련된 탐구활동을 했다고 하는데 이 두 가지 권리가 충돌할 때, 어떻게 해야 한다고 생각하는지 자신의 생각을 말해보세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "함께 살아가는 다문화 사회를 만들기 위해 초등교사로서 갖추어야 할 역량이 있다면 무엇이라고 생각하는지 말해보세요.",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "인성",
+      "q": "공동체의 리더로서 자신의 리더십을 유감없이 발휘해 볼 수 있었던 경험에 관해 구체적으로 소개해 본다면?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "초등교사에게 요구되는 덕목이나 자질들이 많은데, 그중 본인이 생각하는 가장 중요한 것은 무엇이며, 관련하여 본인 스스로 객관적으로 평가해 본다면?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "(진로) ChatGPT의 교육적 활용 가능성에 대해 먼저 말해보고, 그와 함께 우려되는 요소들에 관해서도 부연해 본다면?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "(2, 행특) 공식적인 학급 임원을 맡지 않았는데 임시반장을 자원하여 그 수행을 아주 잘했다는 기록이 있습니다. 어떤 이유와 생각에서 임시 반장에 자원했나요?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "src_title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "'사회문제탐구' 과목에서 '교육 불평등 해결의 개인적 측면과 구조적 측면'에 대한 보고서를 작성하였다고 하는데, 보고서의 내용을 간략하게 요약하고 교육 불평등을 해결하기 위한 방안은 무엇이라고 생각하는지?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18750a2b15877&fileSeq=1",
+      "src_title": "2023학년도 광주교육대학교 수시모집 면접평가 문항"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "과학에 흥미가 없는 학생들에게 과학을 재미있게 가르칠 수 있는 방법에는 어떤 것들이 있을까요?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18750a2b15877&fileSeq=1",
+      "src_title": "2023학년도 광주교육대학교 수시모집 면접평가 문항"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "기술·가정 시간에 아동기의 발달 특징에 관하여 조사를 하였는데 아동기 발달에 따른 교사의 역할은 무엇인가?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18750a2b15877&fileSeq=1",
+      "src_title": "2023학년도 광주교육대학교 수시모집 면접평가 문항"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "2-2학기 성적이 다른 학기에 비해 상대적으로 낮은 것으로 보이는데 특별한 이유가 있나요?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18750a2b15877&fileSeq=1",
+      "src_title": "2023학년도 광주교육대학교 수시모집 면접평가 문항"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(대면면접 전형)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "윤리 시사논술 활동에서 '아동학대를 마주한 교사의 대처'에 관한 윤리적 딜레마와 그 쟁점에 대해 칸트와 공리주의 윤리의 입장에서 타당한 근거를 들어 논증하였는데, 본인이 교사가 된다면 어떻게 대처할 것인가요?",
+      "context": "지원자 개별 면접 질의 일부 발췌(괄호는 학생부 근거 항목)",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18750a2b15877&fileSeq=1",
+      "src_title": "2023학년도 광주교육대학교 수시모집 면접평가 문항"
+    }
+  ],
+  "tips": [
+    {
+      "text": "학교생활기록부를 꼼꼼히 확인하고, 평가자 입장에서 기록만으로 설명이 부족한 부분을 찾아 예상 질문을 만들며, 키워드 중심으로 답변을 정리하고 동영상 모의면접으로 연습하라고 안내한다.",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2025_ghilla.pdf"
+    },
+    {
+      "text": "질문 의도를 정확히 파악해 답하고, 답이 바로 떠오르지 않으면 \"잠시 생각할 시간을 주시겠습니까?\"라고 말한 뒤 끝까지 답변하라. 머리 만지기, 다리 떨기, 불안한 시선은 피한다.",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2025_ghilla.pdf"
+    },
+    {
+      "text": "비대면 면접은 공개 문항에 대한 생각을 정리하되 답변지를 그대로 읽으면 금지사항 위반이며, 앱의 모의면접 기능으로 자연스럽게 말하는 연습을 하라고 안내한다.",
+      "source": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2027_ghilla.pdf"
+    }
+  ],
+  "changes_2028": "학생부교과(다문화전형)을 학생부종합(다문화전형, 서류 70% + 비대면 면접 30%)으로 변경, 학생부종합(지역인재전형) 50명→60명 확대, 수능위주전형에 출결 10% 반영, 장애인대상자전형은 정시로 이월하지 않음(2027 대입전형 길라잡이 사전예고). 2027부터 교직적성우수자전형 Ⅰ·Ⅱ를 학생부종합으로 통합, 광주·전남인재를 지역인재로 통합.",
+  "sources": [
+    {
+      "title": "2027학년도 광주교육대학교 대입전형 길라잡이(2028 변경사항 사전예고 포함)",
+      "url": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2027_ghilla.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2025학년도 광주교육대학교 대입전형 길라잡이",
+      "url": "https://entrance.gnue.ac.kr/groups/entrance/file/entrance_2025_ghilla.pdf",
+      "year": 2025
+    },
+    {
+      "title": "2027학년도 광주교육대학교 수시 비대면 면접고사 문항",
+      "url": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=1a0eaaa8e1525&fileSeq=1",
+      "year": 2027
+    },
+    {
+      "title": "2025학년도 광주교육대학교 수시모집 면접 문항",
+      "url": "https://entrance.gnue.ac.kr/groups/entrance/file/susi_2025_effect.pdf",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 광주교육대학교 선행학습 영향평가 자체평가보고서(부록 3. 대학별고사(면접) 문항)",
+      "url": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18e88bdfdc996&fileSeq=1",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 광주교육대학교 수시모집 면접평가 문항",
+      "url": "https://portal.gnue.ac.kr/jfile/readDownloadFile.do?fileId=18750a2b15877&fileSeq=1",
+      "year": 2023
+    },
+    {
+      "title": "2028학년도 대학입학전형시행계획(변경) 공지(HWP)",
+      "url": "https://entrance.gnue.ac.kr/planweb/board/view.9is?dataUid=4a9f18ab5ea9092f015eb81025a12642&nttId=9016907&boardUid=4a9f18ab75bfe2b00175ceb5ac2b02bd&contentUid=4a9f18ab7591d6de017592138b3200be&layoutUid=&portalBoardId=BBSMSTR_000000000867",
+      "year": 2028
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 시행계획 원문은 HWP라 직접 확인하지 못하고 2027 길라잡이의 2028 사전예고표 기준으로 정리. 2027·2028 대면 면접 평가요소·배점은 확인 못 해 2025 길라잡이 기준. 비대면 면접의 답변 시간·문항 수 미확인. 2026학년도 면접 문항(비대면 기출, 대면 발췌)과 2026학년도 선행학습 보고서는 입학처에서 찾지 못함(2027 면접 길라잡이에 2026 비대면 기출이 실렸다는 목차가 있으나 공식 게시본 미확인). 면접 문항은 개별 학생부 기반이라 해당 기록이 있는 지원자에게만 해당."
+}

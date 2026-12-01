@@ -1,0 +1,83 @@
+{
+  "id": "knsu",
+  "name": "한국체육대학교",
+  "short": "한국체대",
+  "campus": "본교(송파구 오륜동)",
+  "region": "서울",
+  "city": "서울 송파구",
+  "address": "서울특별시 송파구 양재대로 1239",
+  "lat": 37.5193, "lng": 127.1312,
+  "type": "국립",
+  "admission_url": "https://www.knsu.ac.kr/ipsi/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형(서류 정성평가) 없음. 수시는 체육특기자·경기입상실적우수자·교과성적우수자(학생부+실기, 일부 면접)·특별전형, 정시는 일반학생(수능+학생부+실기, 일부 면접)·수능성적우수자 위주.",
+    "source": "https://www.knsu.ac.kr/ipsi/plan/plan.do?mode=download&articleNo=56025&attachNo=122153",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "교과성적우수자전형(수시) 특수체육교육과",
+      "kind": "교과",
+      "units": "특수체육교육과",
+      "stage": "1단계 학생부 100% → 2단계 1단계 성적 70% + 실기 20% + 면접 10% (수능최저: 상위 2개 영역 합 6등급 이내)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 5,
+      "eval": [{"name": "인성·논리성·창의성·학업적성·전공 관련 기초지식", "weight": "10%", "desc": "평가위원 5인이 평가해 최고·최저점을 뺀 3인 점수 평균으로 환산"}],
+      "notes": "면접고사 불참 시 불합격. 정시 일반학생전형(수능 65% + 실기 25% + 면접 10%), 국가보훈대상자(면접 10%), 특수교육대상자(면접 20%) 전형에도 같은 기준의 면접.",
+      "source": "https://www.knsu.ac.kr/ipsi/plan/plan.do?mode=download&articleNo=56025&attachNo=122153",
+      "basis_year": 2028
+    },
+    {
+      "track": "교과성적우수자전형(수시)·일반학생전형(정시) 공연예술학과(K-콘텐츠융합무용학과)",
+      "kind": "교과",
+      "units": "공연예술학과(2028 K-콘텐츠융합무용학과로 명칭 변경 예정)",
+      "stage": "수시: 학생부 70% + 실기 20% + 면접 10% / 정시: 학생부 20% + 수능 50% + 면접 10% + 실기 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [{"name": "전공 적합성, 학업 의지 및 발전 가능성, 의사소통 능력, 인성 및 태도", "weight": "10%", "desc": "종합 평가"}],
+      "notes": "",
+      "source": "https://www.knsu.ac.kr/ipsi/plan/plan.do?mode=download&articleNo=56025&attachNo=122153",
+      "basis_year": 2028
+    },
+    {
+      "track": "특수교육대상자 특별전형(수시) 경기지도학과(AI스포츠코칭학과)",
+      "kind": "기타",
+      "units": "경기지도학과·특수체육교육과",
+      "stage": "경기지도학과 학생부 20% + 면접 20% + 입상실적 60% / 특수체육교육과 학생부 10% + 면접 20% + 입상실적 70%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 5,
+      "eval": [{"name": "인성·논리성·창의성·학업적성·전공 관련 기초지식", "weight": "20%", "desc": ""}],
+      "notes": "재외국민·외국인·북한이탈주민 전형은 면접 100%(일반상식, 전공적성능력, 한국어능력, 품성 및 태도, 수학능력, 60점 미만 불합격).",
+      "source": "https://www.knsu.ac.kr/ipsi/plan/plan.do?mode=download&articleNo=56025&attachNo=122153",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "면접고사(특수체육교육과 등)", "unit": "특수체육교육과", "type": "인성", "q": "장애인에 대한 사회적인 인식에 대하여 본인의 평소 생각을 말해주세요", "context": "인성·논리성·창의성 등을 확인하는 면접", "follow": [], "intent": "인성", "source": "https://www.knsu.ac.kr/ipsi/notice/notice.do?articleNo=55204&attachNo=120701&mode=download", "src_title": "한국체육대학교 선행학습 영향평가 자체평가보고서(2026.3)"},
+    {"year": 2026, "track": "면접고사(특수체육교육과 등)", "unit": "특수체육교육과", "type": "상황", "q": "부의 사교육비 경감 대책에도 불구하고 사교육비 지출이 많은 이유를 설명해주세요", "context": "보고서 원문 그대로('부의'는 '정부의'의 오기로 보임)", "follow": [], "intent": "논리성", "source": "https://www.knsu.ac.kr/ipsi/notice/notice.do?articleNo=55204&attachNo=120701&mode=download", "src_title": "한국체육대학교 선행학습 영향평가 자체평가보고서(2026.3)"},
+    {"year": 2026, "track": "면접고사(특수체육교육과 등)", "unit": "특수체육교육과", "type": "전공", "q": "장애인을 위한 서비스나 제품을 혁신적으로 개발한다면 어떤 아이디어가 있습니까?", "context": "", "follow": [], "intent": "창의성", "source": "https://www.knsu.ac.kr/ipsi/notice/notice.do?articleNo=55204&attachNo=120701&mode=download", "src_title": "한국체육대학교 선행학습 영향평가 자체평가보고서(2026.3)"},
+    {"year": 2026, "track": "면접고사(특수체육교육과 등)", "unit": "공통", "type": "인성", "q": "본인이 가장 좋아하며 하고 싶은 공부는 무엇이며 그 이유를 3가지 이내로 요약하여 2분 이내에 말해주세요.", "context": "", "follow": [], "intent": "학업적성", "source": "https://www.knsu.ac.kr/ipsi/notice/notice.do?articleNo=55204&attachNo=120701&mode=download", "src_title": "한국체육대학교 선행학습 영향평가 자체평가보고서(2026.3)"}
+  ],
+  "tips": [
+    {"text": "면접은 평가위원 5인이 평가하고 최고점과 최저점을 뺀 3인의 평균으로 환산하며, 면접에 불참하면 불합격(외국인군 등은 60점 미만도 불합격).", "source": "https://www.knsu.ac.kr/ipsi/plan/plan.do?mode=download&articleNo=56025&attachNo=122153"}
+  ],
+  "changes_2028": "2028학년도 경기지도학과→AI스포츠코칭학과, 스포츠산업학과→스포츠융합산업학과, 공연예술학과→K-콘텐츠융합무용학과로 명칭 변경 예정(시행계획에는 기존 명칭). 교과성적우수자전형 운영 학과 모두 실기 반영.",
+  "sources": [
+    {"title": "2028학년도 한국체육대학교 대학입학전형 시행계획(2026.7.16 수정본)", "url": "https://www.knsu.ac.kr/ipsi/plan/plan.do?mode=download&articleNo=56025&attachNo=122153", "year": 2028},
+    {"title": "한국체육대학교 선행학습 영향평가 자체평가보고서(2026.3)", "url": "https://www.knsu.ac.kr/ipsi/notice/notice.do?articleNo=55204&attachNo=120701&mode=download", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학생부종합(서류기반) 면접 전형 없음. 면접은 특수체육교육과·공연예술학과(교과/정시) 등 일부 학과와 특별전형에서 10~20% 비중으로만 실시. 공식 예시 문항은 2026 보고서의 4개뿐(이전 연도 보고서 미확인). 대학 인재상·면접 시간 미확인."
+}

@@ -1,0 +1,150 @@
+{
+  "id": "knu",
+  "name": "경북대학교",
+  "short": "경북대",
+  "campus": "대구캠퍼스(본교, 북구 산격동)·상주캠퍼스·동인동(의대) 캠퍼스",
+  "region": "대구",
+  "city": "대구 북구",
+  "address": "대구광역시 북구 대학로 80",
+  "lat": 35.8906, "lng": 128.6121,
+  "type": "국립",
+  "admission_url": "https://ipsi1.knu.ac.kr/",
+  "talent": {
+    "summary": "'세계를 주도하는 첨성인, 미래를 선도하는 경북대'. 첨성대를 세운 신라인의 진리 탐구, 긍지 추구, 봉사 실천의 정신을 바탕으로 미래를 개척하고 세계를 주도하는 창의적 인재 '글로벌 창의인재 첨성인'을 기른다. 핵심역량은 첨단(창의·융합), 성찰(비판·탐색), 인성(소통·책임).",
+    "keywords": ["글로벌 창의인재 첨성인", "진리·긍지·봉사", "창의", "융합", "비판", "탐색", "소통", "책임"],
+    "source": "https://www.knu.ac.kr/wbbs/wbbs/contents/index.action?menu_idx=8&menu_url=intro%2Fabout03"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "45%", "items": ["학업성취도(15%)", "학업태도 및 탐구노력(30%)"]},
+      {"name": "진로역량", "weight": "40%", "items": ["진로 관련 교과 이수 정도(10%)", "진로 탐색활동 및 노력(30%)"]},
+      {"name": "공동체역량", "weight": "15%", "items": ["바람직한 공동체 의식과 실천(15%)"]}
+    ],
+    "note": "위 비율은 면접이 있는 지역인재·지역의사선발·지역인재 학교장추천·영농창업인재·SW특별(2028 AI특별)·농어촌·장애인등·고졸재직자·모바일과학인재 및 일반학생(의·치·수의예) 기준. 일반학생전형(서류 100%, 면접 없음)은 학업역량 30%(학업태도 및 탐구노력)·진로역량 50%(진로 관련 교과 이수 15%, 진로 탐색활동 35%)·공동체역량 20%. 자율학부는 학업 45%·진로 35%(진로 탐색활동)·공동체 20%. 블라인드 평가, 학교생활기록부만 평가.",
+    "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 지역인재전형",
+      "kind": "학종",
+      "units": "전 모집단위 360명 (대구·경북 고교 전 과정 이수자; 의·치·약·수의예는 1단계 5배수, 수능최저 적용)",
+      "stage": "1단계 서류 100%(4배수, 의·치·약·수의예 5배수) → 2단계 1단계 성적 70%(350점) + 면접 30%(150점)",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "학업역량", "weight": "35%", "desc": "고교 교육과정에 충실하며 스스로 탐구하고 노력했는가, 의미 있는 학습 경험과 구체적 성과, 교과·탐구활동을 통한 지식 확장 노력"},
+        {"name": "진로역량", "weight": "45%", "desc": "진로 관련 심화과목 이수 노력, 진로 지식 확장을 위한 탐구 성과, 관련 활동 적극 참여, 경험의 폭 확장"},
+        {"name": "공동체역량", "weight": "20%", "desc": "규칙·규율 준수, 맡은 역할에 최선, 협력을 이끌어내거나 갈등 해결·화합을 위한 리더십"}
+      ],
+      "notes": "학교생활기록부 기반 개별면접(지원자 1명, 면접위원 2인, 10분 내외). 블라인드 면접: 수험번호·성명·출신고교 등 언급 금지, 교복·생활복 착용 불가(자유복). 면접 순서는 당일 공개. 면접 성적이 반영점수의 60% 미만이면 불합격. 질문 사례는 학생부종합전형 가이드북에 학과별로 공개. 평가 비율·방식은 2027 수시 모집요강 기준(2028 시행계획(안)에도 같은 전형방법·배점·10분 내외 명시).",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=886fdeac-5af2-4951-87ce-a3ee47687f34",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 지역의사선발전형 (의예과)",
+      "kind": "학종",
+      "units": "의예과 33명 (경북 진료권역별 + 대구·경북 광역권)",
+      "stage": "1단계 서류 100%(5배수) → 2단계 1단계 성적 70% + 면접(인·적성 포함) 30%, 수능최저 적용",
+      "format": "혼합",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "학생부 기반 면접에 '의학을 전공하는데 필요한 자질, 적성과 인성(인·적성)'을 포함하여 평가할 수 있음. 면접 성적 60% 미만 불합격. 2027학년도 신설 전형.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=886fdeac-5af2-4951-87ce-a3ee47687f34",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 지역인재 학교장추천·AI특별·고졸재직자·영농창업인재·농어촌학생·장애인등대상자·특성화고졸재직자전형",
+      "kind": "학종",
+      "units": "전형별 해당 모집단위 (AI특별: 컴퓨터학부 인공지능컴퓨팅전공 7명 등)",
+      "stage": "1단계 서류 100%(3~5배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "학업역량", "weight": "35%", "desc": "지역인재전형과 같음"},
+        {"name": "진로역량", "weight": "45%", "desc": ""},
+        {"name": "공동체역량", "weight": "20%", "desc": ""}
+      ],
+      "notes": "지역인재전형과 같은 학생부 기반 확인면접. 2028학년도에 SW특별전형이 AI특별전형으로 개편.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=886fdeac-5af2-4951-87ce-a3ee47687f34",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 모바일과학인재전형 (전자공학부 모바일공학전공)",
+      "kind": "학종",
+      "units": "전자공학부 모바일공학전공 5명 (정원외)",
+      "stage": "1단계 서류 100%(5배수) → 2단계 1단계 성적 50% + 면접 50%(250점), 수능최저 적용",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "면접 비중 50%. 면접 성적 60% 미만 불합격.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=886fdeac-5af2-4951-87ce-a3ee47687f34",
+      "basis_year": 2028
+    },
+    {
+      "track": "정시 가군 의예과 인·적성 면접",
+      "kind": "기타",
+      "units": "의예과",
+      "stage": "수능 90% + 교과 10%, 인·적성 면접은 합·불 자료로만 활용",
+      "format": "MMI",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "2026학년도에는 상황/제시문 기반 면접으로 수험생 1인당 3개 고사장에서 진행(선행학습영향평가 보고서 부록7). 평가역량 예: 자기성찰과 책임감, 사회적 관계 능력, 윤리 의식과 태도.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=886fdeac-5af2-4951-87ce-a3ee47687f34",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "국어국문학과", "type": "생기부기반", "q": "‘한국어는 고립어인가?’에 대한 자신의 주장과 근거를 이야기해 보세요.", "context": "학업역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "국어국문학과", "type": "생기부기반", "q": "‘시와 인공지능’에서 시를 쓰는 일을 AI가 대체할 수 없다고 했는데 그 이유나 근거는 무엇이라고 생각하나요?", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "사학과", "type": "생기부기반", "q": "친구들에게 한국사를 가르쳐 주며 멘토역할을 하면서 깨달은 역사 교사로서의 역할이나 책임은 무엇인지 언급해 주세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "사회복지학부", "type": "생기부기반", "q": "사회문화 시간에 탐구한 내용을 토대로 아동학대 문제를 사회구조적 관점에서 설명하고 이를 해결하기 위한 대책을 제시해 보세요.", "context": "학업역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "사회복지학부", "type": "생기부기반", "q": "학생회 예산을 담당하면서 가장 어려웠던 점은 무엇이며 학생회 구성원과의 갈등과 어려운 점이 있었을 때 어떻게 해결하였는지 경험을 이야기해 주세요.", "context": "공동체역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "물리학과", "type": "생기부기반", "q": "마찰력을 탐구하기 위해 본인이 스스로 설계하고 만든 실험장치에 대해 설명하고, 얻은 결과와 개선점에 대해 설명하시오.", "context": "학업역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "화학과", "type": "생기부기반", "q": "동아리 활동시간에 함께 조사한 탄소발자국이 화학적으로 어떤 의미를 가지는지, 온실가스가 기후변화를 일으키는 원리를 설명해 보세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "생명공학부", "type": "생기부기반", "q": "진로 활동 중 ‘합성생물학의 연구방법과 응용’주제로 심화탐구 하였는데, 인공적으로 세포를 제작하는 최신 연구사례들을 포함하여 탐구내용을 설명해주세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "경제통상학부", "type": "생기부기반", "q": "본인이 제안했던 복도 구역을 나누어 청소하는 방안이 무엇이었는지 설명하고, 다른 학생이 의견을 듣고 절충안을 만드는 과정에서 느낀점을 설명하시오.", "context": "공동체역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "경영학부", "type": "생기부기반", "q": "수학Ⅱ에서 학습한 미분개념을 활용해서, 한계 비용과 한계 수입을 설명하고 기업 이윤 극대화를 위한 의사결정에 어떻게 적용되는지 설명해주세요.", "context": "학업역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "신소재공학과", "type": "생기부기반", "q": "리튬 이온 전지의 구조와 작동원리를 설명하고 기존 전지의 한계와 기술발전의 의미를 설명해 주세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "기계공학부", "type": "생기부기반", "q": "미적분 수업 활동에서 딥러닝 모델의 학습에서 사용되는 역전파 알고리즘 원리를 설명해주세요.", "context": "학업역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "공학 첨단자율학부", "type": "생기부기반", "q": "과학실험에서 모둠원들의 갈등을 해결하였거나 적극적인 참여를 유도하기 위해 활용한 방안에 대해 소개해보세요.", "context": "공동체역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "전자공학부(인공지능전공)", "type": "생기부기반", "q": "함수 극값을 찾는 문제에서 도함수와 이를 보완하는 경사하강법을 살펴봤는데 간단히 설명해보세요.", "context": "학업역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "학생부종합(면접 실시 전형)", "unit": "컴퓨터학부(심화컴퓨팅전공)", "type": "생기부기반", "q": "노인고독사에 대해 발표 조사한 내용을 바탕으로 그것의 주요원인과 자신의 견해를 구체적으로 말해주세요.", "context": "공동체역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2026, "track": "정시 의예과 인·적성 면접", "unit": "의예과", "type": "상황", "q": "지원자가 수한이라면 이 상황에 어떻게 대처하겠습니까?", "context": "고3 수한이는 2학년 시험 기간에 떠드는 친구들에게 화를 내며 욕하고 책상을 뒤엎은 일로 '욱하는 아이'라는 낙인이 찍혔고, 3학년 조별 수행평가 조 구성에서 아무도 같은 조가 되려 하지 않는다. 가족은 당당히 사과하고 변한 모습을 보이라 하고, 몇몇 친구는 나서면 역효과가 날 것이라 조언한다.", "follow": ["지문 속 내용에서 수한이는 지금 어떤 마음일까요?", "본인은 과거의 행동으로 인해 신뢰가 무너진 상황을 어떻게 받아들이고, 이를 회복하기 위해 가장 먼저 무엇을 하겠습니까?", "본인의 변화가 진정성 있다는 것을 동료들에게 어떤 행동으로 보여줄 수 있을까요?", "편견이나 낙인에 대해 어떻게 생각하나요?"], "intent": "편견이나 낙인을 인식하고 헤쳐 나가는 방향에 대해 살펴보며, 편견이나 낙인을 대하는 태도를 평가(평가역량: 자기성찰과 책임감, 사회적 관계 능력, 윤리 의식과 태도). 합격/결격 판정.", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록7 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "국어국문학과", "type": "생기부기반", "q": "토론의 사회자 역할을 맡은 경험이 있는데 사회자는 어떤 통솔력이 필요하고 사전에 어떤 능력을 갖추고 있어야한다고 생각하는지 말해보세요.", "context": "공동체역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "사학과", "type": "생기부기반", "q": "한국사 시간에 배운 갑신정변은 쿠테타인가 혁명인가의 주제로 작성한 보고서의 본인의 생각을 말해주세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "일어일문학과", "type": "생기부기반", "q": "양성평등교육을 통해 느낀점을 토대로 사회에서 서로 다르게 여기는 것을 무조건 차별이라고 느끼면 안되는 이유를 설명해 주세요.", "context": "공동체역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "심리학과", "type": "생기부기반", "q": "고등학교 리더십 프로그램에 참여하면서 느낀점과 좋은리더십이란 어떤것인지 의견을 말해주세요.", "context": "공동체역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "사회복지학부", "type": "생기부기반", "q": "‘미등록 이주 아동’의 실태와 개선 방안에 대해 조사하였는데 본인이 조사한 미등록 이주 아동의 문제점과 방안에 대해 언급하고 본인의 생각을 말해주세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "수학과", "type": "생기부기반", "q": "수학 분야의 전문성을 키우기 위해 여러 수학공식을 찾아보고 이를 직접 증명하였다고 했는데 구체적인 예를 들어 설명해주세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "물리학과", "type": "생기부기반", "q": "본인이 물리학 실험교과 과정에서 실험한 파동의 간섭에 대해 이중 슬릿 실험과 함께 설명해 보세요.", "context": "학업역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "생명공학부", "type": "생기부기반", "q": "진로활동으로 대사성질환과 후성유전학에 대한 탐구를 하였는데 대사성질환의 예를 들고 이를 후성유전학과 연관지어 설명하세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "경제통상학부", "type": "생기부기반", "q": "학생이 탐구한 보이지 않는 손 이론과 시장의 실패에 대하여 논리적으로 설명하세요.", "context": "학업역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"},
+    {"year": 2025, "track": "학생부종합(면접 실시 전형)", "unit": "경영학부", "type": "생기부기반", "q": "경제탐구 프로젝트로 진행한 최저임금제도에 대해 본인의 견해를 설명하세요.", "context": "진로역량 문항", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 부록8 (교육청 진학정보 서버 사본)"}
+  ],
+  "tips": [
+    {"text": "면접은 블라인드로 진행된다. 수험번호·성명·출신고교 등 인적사항을 말하면 불이익을 받을 수 있고, 출신학교를 알 수 있는 교복·생활복은 입을 수 없다(자유복).", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf"},
+    {"text": "면접 질문은 제출한 학교생활기록부에 기재된 내용을 바탕으로 하며, 학과별 질문 사례는 학생부종합전형 가이드북에 공개된다. 학과마다 학업역량·진로역량·공동체역량 문항이 2개씩 실린다.", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"},
+    {"text": "면접 성적이 면접 배점의 60%에 못 미치면 모집인원과 관계없이 불합격이므로, 서류 성적이 높아도 면접 준비를 소홀히 하면 안 된다.", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=886fdeac-5af2-4951-87ce-a3ee47687f34"}
+  ],
+  "changes_2028": "2028 시행계획(안) 기준: 학종 지역인재 360명(1단계 4배수, 의·치·약·수의예 5배수 → 면접 30%, 개인별 10분 내외), 지역의사선발 33명으로 확대(2027 26명, 면접에 인·적성 포함 가능), SW특별전형이 AI특별전형(7명)으로 개편, 모바일과학인재(면접 50%) 유지. 일반학생전형은 서류 100%로 면접 없음. 정시 의예과 인·적성 면접(합·불) 유지. 수시 면접 기간 2027.9.24~12.20.",
+  "sources": [
+    {"title": "경북대학교 2028학년도 대학입학전형 시행계획(안) (울산교육청 진로진학지원센터 게시 사본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=886fdeac-5af2-4951-87ce-a3ee47687f34", "year": 2028},
+    {"title": "경북대학교 2027학년도 수시모집 요강 (교육청 진학정보 서버 사본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%88%98%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf", "year": 2027},
+    {"title": "2026학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 (교육청 진학정보 서버 사본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "year": 2026},
+    {"title": "2025학년도 경북대학교 입학전형 선행학습영향 자체평가 보고서 (교육청 진학정보 서버 사본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90/%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "year": 2025},
+    {"title": "경북대학교 교육목표(글로벌 창의인재 첨성인)", "url": "https://www.knu.ac.kr/wbbs/wbbs/contents/index.action?menu_idx=8&menu_url=intro%2Fabout03", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 학종 서류·면접 평가요소 비율은 2028 시행계획(안)에 없어 2027 수시 모집요강 기준으로 기재. 2027·2028 학생부종합전형 가이드북 원문 PDF는 확인하지 못함(2026 보고서 부록8과 같은 형식으로 면접 문항 수록된다고 안내됨). 2024학년도 이전 보고서의 학종 문항은 수집하지 않음. 지역의사선발전형 면접의 인·적성 문항 형식·시간 공식 자료 없음. 문항 원문의 오탈자는 보고서 원문 그대로 둠."
+}

@@ -1,0 +1,126 @@
+{
+  "id": "kyungnam",
+  "name": "경남대학교",
+  "short": "경남대",
+  "campus": "본교(창원시 마산합포구 월영동)",
+  "region": "경남",
+  "city": "경남 창원시 마산합포구",
+  "address": "경상남도 창원시 마산합포구 경남대학로 7",
+  "lat": 35.1814, "lng": 128.5622,
+  "type": "사립",
+  "admission_url": "https://ipsi.kyungnam.ac.kr/",
+  "talent": {
+    "summary": "인재상은 '세계 속의 지역발전을 주도하는 창의융합 지역인재'이다. 교육이념 진리·자유·창조 아래 교양 있는 전문인, 지역발전의 창도자, 주체성 있는 세계인 양성을 교육목표로 한다.",
+    "keywords": ["창의융합 지역인재", "교양 있는 전문인", "지역발전의 창도자", "주체성 있는 세계인", "인문지혜", "소통협업", "창의융합", "문제해결", "미래혁신", "글로컬시민"],
+    "source": "https://www.kyungnam.ac.kr/ko/4250/subview.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "30", "items": ["주요 교과 성취 수준", "교과 선택 및 이수 노력", "자기주도적 학업태도 및 탐구활동"]},
+      {"name": "진로역량", "weight": "50", "items": ["전공 관련 교과목 이수 노력 및 성취도", "전공 관련 교과 활동 노력", "교과 외 활동 과정 적극성"]},
+      {"name": "공동체역량", "weight": "20", "items": ["협력활동 및 소통을 통한 공동체 기여도", "자기주도성과 창의적 문제해결 능력"]}
+    ],
+    "note": "학생부종합(일반전형, 서류 100%, 면접 없음) 평가기준. 2027학년도는 학업 30·진로 40·공동체 30이었고 2028에 진로 50·공동체 20으로 바뀜. 면접 전형(일반면접전형)은 학생부교과 전형이라 서류 정성평가가 아닌 교과성적으로 1단계를 뽑음.",
+    "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3302/download.do",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 일반면접전형",
+      "kind": "교과",
+      "units": "일부 모집단위 55명(2027 기준: 문화유산복원예술, 식품영양, 스포츠재활학, 간호, 물리치료, 외식조리, 미술교육, 음악교육, 디지털마케팅, 경찰학부, 미디어영상, 경호보안, 군사학과, 건축학부, 게임학과 등)",
+      "stage": "1단계 학생부 100%(4배수) → 2단계 1단계 성적 60% + 면접 40%, 수능최저 없음",
+      "format": "기타",
+      "time_min": 5,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "진학동기", "weight": "15", "desc": "진학동기 및 도전정신 (전공적합성 및 발전가능성)"},
+        {"name": "학문적 소양과 전공지식", "weight": "20", "desc": "학문적 소양과 전공 분야의 지식 수준"},
+        {"name": "기초학업능력", "weight": "15", "desc": "학업역량 및 전공적성 정도"},
+        {"name": "인성 및 사명감", "weight": "15", "desc": "원만하고 건전한 가치관과 태도 (인성 및 의사소통능력)"},
+        {"name": "의사소통능력", "weight": "15", "desc": "전달하고자 하는 내용을 정확하게 표현하는 능력 및 태도"}
+      ],
+      "notes": "면접문항을 입학처 홈페이지에 사전 공개(공통 문항 2개 + 일부 모집단위 학과별 문항). 2인 이상 평가위원, 블라인드 면접(교복·교표 금지), 전공능력 평가를 위해 간단한 시연·실기 요구 가능. 음악교육과는 계명창(문제지 추첨 → 구상 3분 → 면접). 2027 안내문 기준 평가위원 2명, 1인당 3~5분. 결시자 불합격.",
+      "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3302/download.do",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 군사학과전형",
+      "kind": "교과",
+      "units": "군사학과 20명",
+      "stage": "1단계 학생부 100%(5배수) → 2단계 1단계 성적 70% + 면접 20% + 실기(체력검정) 10%, 인성검사·신체검사 합불, 신원조회",
+      "format": "혼합",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "대면면접", "weight": "20%", "desc": "1면접(개인발표/집단토론), 2면접(개별)"}
+      ],
+      "notes": "2027학년도에는 1단계 AI면접(대인관계 기술 및 행동역량) + 2단계 대면면접이었으나 2028 시행계획에는 대면면접만 기재. 체력검정은 국민체력100 인증서로 대체. 2028 계획표의 수능최저는 × 표기(2027은 ○).",
+      "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3302/download.do",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적 체육특기자전형",
+      "kind": "기타",
+      "units": "체육교육과 등 60명",
+      "stage": "학생부 20% + 실적 60% + 면접 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "신체조건 및 건강상태", "weight": "", "desc": "체격조건/건강, 부상·슬럼프 극복, 건강한 생활 습관"},
+        {"name": "태도 및 품성", "weight": "", "desc": "화합/협동심, 체육특기자로서 품성과 자질, 공명정대한 태도"},
+        {"name": "성장 가능성", "weight": "", "desc": "대학생활 설계, 자기 경기력 분석, 열정, 실현 가능한 목표 설정"}
+      ],
+      "notes": "2인 이상의 평가위원이 평가요소별로 평가(간단한 시연·실기 요구 가능). 평가 항목은 2026 선행학습 보고서 기준.",
+      "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3302/download.do",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "공통", "type": "전공", "q": "○○학과에 지원하게 된 동기와 대학에서 해보고 싶은 일, 졸업 후 어떤 일을 하고 싶은지 얘기해 보세요.", "context": "사전 공개 공통 면접문항(2026학년도에도 같은 문항)", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "공통", "type": "생기부기반", "q": "고등학교에서 배운 과목 중 본인이 좋아하는 과목과 동아리, 봉사활동 경험은 무엇인지 얘기해 보세요.", "context": "사전 공개 공통 면접문항(2026학년도에도 같은 문항)", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "디지털마케팅학과", "type": "전공", "q": "주변에 디지털(온라인) 마케팅을 성공적으로 수행한 사례를 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "건축학부", "type": "전공", "q": "가장 관심 있는 건축가, 건축물 혹은 도시 공간에 대해서 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "군사학과", "type": "인성", "q": "장교가 갖추어야 할 기본적인 덕목(자질) 중 가장 중요한 것은 무엇이며, 그렇게 생각하는 이유는?", "context": "기본 제식동작 확인(차려, 열중쉬어, 좌(우)향 좌(우), 뒤로 돌아) 병행", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "군사학과", "type": "인성", "q": "장교가 되기 위해서 본인이 기울인 체력적/정신적/지적 노력은 어떠한 것이 있는가?", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "경찰학부", "type": "전공", "q": "본인이 생각하기에 어떤 범죄가 가장 나쁘다고 생각하는지, 그리고 그 이유를 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "경찰학부", "type": "인성", "q": "경찰(또는 외교·안보 전문가)에게 가장 필요한 자질은 무엇이라고 생각하는지 본인의 의견을 이야기해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "경찰학부", "type": "전공", "q": "최근 관심 있게 본 사회문제나 치안문제는 무엇이며, 그 이유를 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "게임학과", "type": "전공", "q": "재미있게 플레이했던 게임 혹은 아쉬웠던 게임과 그 이유를 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "문화유산복원예술학과", "type": "전공", "q": "기억에 남는 문화유산과 그 이유를 이야기해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "외식조리학과", "type": "전공", "q": "본인의 장점은 무엇이며, 그 장점을 경남대 외식조리학과에서 어떻게 활용 할 수 있을지 이야기해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "식품영양학과", "type": "전공", "q": "최근 식품이나 영양과 관련된 사회적 이슈(예: 비만, 저속노화 식단, AI 기반 맞춤형 영양관리, 푸드테크, 식품안전, 식중독 사고와 식품위생 등) 중 하나를 선택하여 설명하고, 그 이슈에 대한 자신의 생각을 이야기해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "스포츠과학부 스포츠재활학전공", "type": "전공", "q": "스포츠재활트레이너가 갖추어야할 덕목이 무엇인지 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "간호학과", "type": "인성", "q": "간호학과에 지원하는 데 있어 본인이 가진 강점은 무엇이라고 생각하는지 이야기해 보세요. 관련된 경험이나 사례가 있다면 함께 이야기해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "물리치료학과", "type": "인성", "q": "물리치료사가 갖추어야 할 자질(인성)은 무엇이며, 이러한 자질(인성)을 갖추기 위해서는 어떻게 해야하는지 간략히 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "미술교육과", "type": "전공", "q": "미술작품 중에서 가장 인상 깊은 작품이 있다면 이유가 무엇인지 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2027, "track": "학생부교과(일반면접전형)", "unit": "음악교육과", "type": "전공", "q": "계명창 실시", "context": "진행순서: 대기실 → 문제지 추첨 → 구상(3분) → 면접고사(공통문항 + 계명창). 2026학년도는 악보 4문항 중 당일 1문항 추첨.", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "src_title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항(사전공개)"},
+    {"year": 2026, "track": "학생부교과(일반면접전형)", "unit": "웹툰·디자인학과", "type": "전공", "q": "웹툰과 디자인 중 관심 있는 분야는 무엇입니까?", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do", "src_title": "2026학년도 경남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(일반면접전형)", "unit": "스포츠과학부 스포츠재활학전공", "type": "생기부기반", "q": "운동 중 부상경험이나 재활경험이 있는지 이야기해 보세요", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do", "src_title": "2026학년도 경남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(일반면접전형)", "unit": "간호학과", "type": "인성", "q": "간호학과를 지원하는데 있어서 지원자가 갖추었다고 생각하는 역량은 무엇인지 이야기해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do", "src_title": "2026학년도 경남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(일반면접전형)", "unit": "작업치료학과", "type": "전공", "q": "작업치료사가 되기 위해서 입학하면 어떤 노력을 할 것인가요?", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do", "src_title": "2026학년도 경남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(일반면접전형)", "unit": "여행항공관광학과", "type": "전공", "q": "졸업 후 어떤 직업을 갖고 싶은지와 그 이유에 대해 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do", "src_title": "2026학년도 경남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(일반면접전형)", "unit": "기계공학부 스마트기계융합공학전공", "type": "전공", "q": "자신이 생각하는 스마트제조란 무엇인지 간단히 설명해 보세요.", "context": "", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do", "src_title": "2026학년도 경남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(일반면접전형)", "unit": "건축학부", "type": "전공", "q": "건축설계/건축공학/인테리어 전공에 관심을 가지게 된 계기를 이야기해 보세요.", "context": "2027학년도에도 같은 문항", "follow": [], "intent": "", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do", "src_title": "2026학년도 경남대학교 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "일반면접전형 면접문항은 입학처 홈페이지에 사전 공개되며, 공통 문항만 쓰는 모집단위와 공통 + 학과별 문항을 쓰는 모집단위로 나뉘므로 지원 모집단위 문항을 확인할 것.", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3340/download.do"},
+    {"text": "블라인드 면접: 수험번호·성명·학교 등 개인정보를 유추할 수 있는 내용 언급 시 불이익, 교복·교표 착용 불가. 신분증 지참, 대기 중 정보통신기기 사용 시 부정행위로 불합격. 결시자 불합격.", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3340/download.do"},
+    {"text": "대학은 인성과 가치관, 기본소양을 바탕으로 답할 수 있는 인성면접 위주로 출제하고 면접문항을 간소화·사전공개한다고 밝힘.", "source": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do"}
+  ],
+  "changes_2028": "학생부교과 일반면접전형 모집인원 127명(2027) → 55명(2028)으로 축소. 학생부종합(일반전형)은 서류 100%로 면접 없음, 평가비율이 학업30·진로40·공동체30에서 학업30·진로50·공동체20으로 변경. 군사학과전형 면접은 2028 계획에 대면면접(1면접 개인발표/집단토론, 2면접 개별)만 기재(2027은 1단계 AI면접 포함).",
+  "sources": [
+    {"title": "경남대학교 2028학년도 대학입학전형시행계획", "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3302/download.do", "year": 2028},
+    {"title": "경남대학교 2027학년도 대학입학전형시행계획", "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3294/download.do", "year": 2027},
+    {"title": "2027학년도 수시모집 학생부교과 일반면접전형 면접문항", "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3333/download.do", "year": 2027},
+    {"title": "2027 수시 일반면접전형 면접고사 수험생 안내문", "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3340/download.do", "year": 2027},
+    {"title": "2026학년도 경남대학교 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.kyungnam.ac.kr/bbs/ipsi/1213/3281/download.do", "year": 2026},
+    {"title": "경남대학교 대학발전계획 한마비전 2030(인재상)", "url": "https://www.kyungnam.ac.kr/ko/4250/subview.do", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 시행계획 PDF는 직접 내려받기가 안 돼(0바이트) 검색 결과로 확인된 원문 발췌(전형요약·평가기준·대학별고사)만 반영. 2025학년도 이전 선행학습 보고서 문항은 확인하지 않음. 학과별 문항 배치는 PDF 표 추출 순서가 섞여 내용으로 모집단위를 맞춤(원문 확인 권장). 군사학과전형 면접 세부 문항·시간 미공개. 체육특기자 면접시간 미공개."
+}

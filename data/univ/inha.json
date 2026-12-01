@@ -1,0 +1,119 @@
+{
+  "id": "inha",
+  "name": "인하대학교",
+  "short": "인하대",
+  "campus": "용현캠퍼스(인천 미추홀구)",
+  "region": "인천",
+  "city": "인천 미추홀구",
+  "address": "인천광역시 미추홀구 인하로 100",
+  "lat": 37.4505, "lng": 126.6572,
+  "type": "사립",
+  "admission_url": "https://admission.inha.ac.kr/",
+  "talent": {
+    "summary": "창학이념(인격도야, 진리탐구, 사회봉사)을 바탕으로, 현재의 성과가 아닌 성장 잠재력을 갖춘 미래인재로서 학업에 충실하고, 관심 분야에 열정을 지니고 있으며, 타인을 배려하는 마음으로 공동체를 긍정적으로 변화시키고자 노력하는 학생을 선발한다.",
+    "keywords": ["인격도야", "진리탐구", "사회봉사", "성장 잠재력", "학업 충실", "관심 분야에 대한 열정", "타인 배려·공동체"],
+    "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "기초학업역량", "weight": "30% (면접형) / 50% (서류형)", "items": ["학업능력(면접형 20%, 서류형 30%): 전체 교과 성취, 교과별·학년별 성적 추이", "학습태도(면접형 10%, 서류형 20%): 수업 능동적 참여, 부족한 부분 보완 노력"]},
+      {"name": "진로탐구역량", "weight": "50% (면접형) / 30% (서류형)", "items": ["진로관심(면접형 20%, 서류형 10%): 희망진로 관련 교과 이수 및 성취도, 진로 연계 활동 참여", "탐구역량(면접형 30%, 서류형 20%): 지식의 깊이를 더하려는 노력, 활동 과정을 통한 지적 성장"]},
+      {"name": "공동체역량", "weight": "20%", "items": ["성실", "리더십", "배려", "협업 등 (공동체 내 가치관과 태도)"]}
+    ],
+    "note": "인하미래인재(면접형)는 진로탐구역량 50%, 인하미래인재(서류형)는 기초학업역량 50%. 고른기회·농어촌학생 등 기타 학종은 서류형과 동일 비율(2026 가이드북 기준). 서류평가는 지원자 1인당 평가위원 2명.",
+    "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 인하미래인재(면접형)",
+      "kind": "학종",
+      "units": "전 모집단위 (2028 계획 740명, 의예과는 별도 운영)",
+      "stage": "1단계 서류종합평가 100%(3.5배수) → 2단계 1단계 70% + 면접 30%. 수능최저 없음(단, 2028부터 의예과는 국·수·영·탐 중 3개 합 4등급 이내 신설)",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "기초학업역량", "weight": "1/3 (동일 비율)", "desc": "교과 과정의 핵심 원리·개념에 대한 이해도"},
+        {"name": "진로탐구역량", "weight": "1/3 (동일 비율)", "desc": "교과·비교과 연계 심화 탐구 경험, 탐구 계기와 결과"},
+        {"name": "의사소통역량", "weight": "1/3 (동일 비율)", "desc": "협력·배려 경험, 질문 의도에 맞는 전달"}
+      ],
+      "notes": "학교생활기록부 기반 확인 면접(진위 확인·추가 설명). 개별면접 8~10분 내외, 면접위원 2명. 수험번호·소속고교·성명·서류평가 결과 블라인드. 의예과는 2개 면접실(각 2명) 운영. 공통질문 없음.",
+      "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 지역의사선발",
+      "kind": "학종",
+      "units": "의예과 (2028 계획 7명)",
+      "stage": "인하미래인재(면접형) 의예과와 평가방식 동일 (1단계 서류 → 2단계 서류 70% + 면접 30%)",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "기초학업역량", "weight": "", "desc": "면접실1"},
+        {"name": "진로탐구역량", "weight": "", "desc": "면접실1·2"},
+        {"name": "의사소통역량", "weight": "", "desc": "면접실2"}
+      ],
+      "notes": "2027학년도 신설. 의예과 면접은 2개 면접실(각 면접위원 2명) 순환. 면접실별 평가요소 구성은 2026 선행학습 영향평가 보고서의 의예과 면접관 교육자료 기준.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적(실기우수자) 연극영화학과(연출)",
+      "kind": "기타",
+      "units": "연극영화학과(연출)",
+      "stage": "1단계 실기 70 + 학생부교과 30(3.5배수) → 2단계 1단계 70 + 면접 30",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "2028학년도 전형방법 변경으로 면접 도입. 면접 세부 방식은 2028 모집요강에서 확인 필요.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "공통", "type": "생기부기반", "q": "물리학Ⅰ 세부능력 및 특기사항을 보니 수업시간에 배운 열역학 제2법칙에 관심이 많았던 것 같은데, 열역학 제2법칙이 무엇인지 설명해주세요.", "context": "평가요소: 기초학업역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "공통", "type": "생기부기반", "q": "경제 수업시간에 미국과 중국의 무역 분쟁으로 인한 경상수지에 대해 알아본 것 같은데, 경상수지란 무엇인지 설명해주세요.", "context": "평가요소: 기초학업역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "공통", "type": "생기부기반", "q": "1학년 때부터 꾸준히 광합성이라는 주제에 관심을 갖고 있는 것 같은데, 이 주제에 관심을 갖게 된 동기는 무엇인가요?", "context": "평가요소: 진로탐구역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "공통", "type": "생기부기반", "q": "2학년 자율활동과 3학년 영어 독해와 작문 내용을 보니 미디어 속 혐오에 대해 고민해 본 것 같은데, 이에 대한 해결 방안을 생각해 본 적 있다면 설명해주세요.", "context": "평가요소: 진로탐구역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "공통", "type": "생기부기반", "q": "2학년 영어Ⅰ 과목 세특을 보니 의사소통이 원활히 이루어지도록 협력적인 모습을 자주 보였다는 내용이 기재되어 있는데, 어떤 노력을 했는지 설명해주세요.", "context": "평가요소: 의사소통역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "공통", "type": "인성", "q": "1, 2학년 행특을 보니 공통적으로 친구들을 도와주는 모습을 칭찬해 주신 것 같은데, 힘들어하는 친구를 도와주었던 사례가 있다면 소개해주세요.", "context": "평가요소: 의사소통역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "의예과", "type": "생기부기반", "q": "생명과학Ⅱ 시간에 발표한 ○○○에 대해 설명하세요.", "context": "면접실1, 평가요소: 기초학업역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 선행학습 영향평가 보고서 [참고자료 2] 면접관 교육 자료(의예과)"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "의예과", "type": "생기부기반", "q": "동아리 시간에 수행한 ○○○활동의 동기는 무엇인가요?", "context": "면접실1, 평가요소: 진로탐구역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 선행학습 영향평가 보고서 [참고자료 2] 면접관 교육 자료(의예과)"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "의예과", "type": "생기부기반", "q": "고전과 윤리 시간에 조사한 ○○○에 대한 본인의 생각은?", "context": "면접실2, 평가요소: 진로탐구역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 선행학습 영향평가 보고서 [참고자료 2] 면접관 교육 자료(의예과)"},
+    {"year": 2026, "track": "학생부종합(인하미래인재 면접형)", "unit": "의예과", "type": "인성", "q": "행동특성 및 종합의견 내용 중 친구들에게 조언을 해준 사례는?", "context": "면접실2, 평가요소: 의사소통역량", "follow": [], "intent": "", "source": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "src_title": "2026학년도 인하대학교 선행학습 영향평가 보고서 [참고자료 2] 면접관 교육 자료(의예과)"},
+    {"year": 2025, "track": "학생부종합(인하미래인재)", "unit": "공통", "type": "생기부기반", "q": "A과목 세부능력 및 특기사항을 보면 'OOO'현상에 대해 조사한 내용이 기술되어 있다. 본인이 생각하는 'OOO'현상의 원인이 무엇인가?", "context": "평가요소: 기초학업역량", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2025, "track": "학생부종합(인하미래인재)", "unit": "공통", "type": "생기부기반", "q": "B보고서 작성 시 OO원리를 활용했다고 했는데, 이 원리에 대해 설명해 보시오.", "context": "평가요소: 기초학업역량", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2025, "track": "학생부종합(인하미래인재)", "unit": "공통", "type": "생기부기반", "q": "A활동을 하면서 목표한 바를 이루기 위해 노력하였으나 수많은 실패를 겪었다고 기재되어 있다. 구체적으로 어떤 어려움이 있었는가?", "context": "평가요소: 진로탐구역량", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2025, "track": "학생부종합(인하미래인재)", "unit": "공통", "type": "생기부기반", "q": "B활동의 주제로 'OOOOOO'를 선정했는데, 해당 주제를 선정한 계기가 무엇인가?", "context": "평가요소: 진로탐구역량", "follow": ["주제 선정에 있어 본인은 어떤 역할을 했는가?"], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2025, "track": "학생부종합(인하미래인재)", "unit": "공통", "type": "인성", "q": "1, 2학년 행동특성 및 종합의견을 보면 공통적으로 타인에 대한 배려심이 깊다고 기재되어 있다. 관련된 사례가 있는가?", "context": "평가요소: 의사소통역량", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2025, "track": "학생부종합(인하미래인재)", "unit": "공통", "type": "인성", "q": "임원활동 전과 후를 비교해보았을 때 자신에게 변화된 점이 있다면 무엇인가?", "context": "평가요소: 의사소통역량", "follow": ["그 이유는 무엇이라고 생각하는가?"], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가 보고서 [참고자료 1] 서류기반 면접 질의 예시"},
+    {"year": 2027, "track": "학생부종합(인하미래인재 면접형)", "unit": "기계공학과", "type": "생기부기반", "q": "2학년 물리학Ⅰ세부능력 및 특기사항을 보면 전자기 유도 현상을 직접 관찰하기 위한 실험 과정을 설계했다는 내용이 있습니다. 전자기 유도 현상을 어떻게 이해하고 있는지 설명해주세요.", "context": "물리학Ⅰ 세특에 전자기 유도 관찰 실험 설계·간이 발전기 제작 기록이 있는 경우 (가이드북 평가사례)", "follow": [], "intent": "기초학업역량: 교과 핵심 원리 이해도 확인. 이론적 배경을 논리적으로 설명하고, 탐구 중 스스로 확장한 지식이나 새로 깨달은 점을 구체적으로 답하면 좋음.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2", "src_title": "2027학년도 인하대학교 학생부종합전형 가이드북 (면접평가 평가사례)"},
+    {"year": 2027, "track": "학생부종합(인하미래인재 면접형)", "unit": "경제학과", "type": "생기부기반", "q": "3학년 경제 세부능력 및 특기사항을 보면 자원 배분의 효율성이 시장의 균형점에서 극대화되며, 시장 실패가 일어나는 사례에 대해 탐구했다는 내용이 나와 있습니다. 시장 실패가 일어나는 근본적인 원인에 대해 설명해주세요.", "context": "경제 세특에 시장 실패 사례(허위·과장 광고) 탐구 기록이 있는 경우", "follow": [], "intent": "기초학업역량: 수업에서 다룬 핵심 원리와 개념을 명확히 이해하는지 확인. 핵심 내용을 중심으로 간결하고 명확하게 답변.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2", "src_title": "2027학년도 인하대학교 학생부종합전형 가이드북 (면접평가 평가사례)"},
+    {"year": 2027, "track": "학생부종합(인하미래인재 면접형)", "unit": "전기전자공학부", "type": "생기부기반", "q": "학교생활기록부를 보면 트랜지스터에 대해 관심을 갖고 다양한 활동을 해 온 것 같은데, 트랜지스터에 대해 관심을 갖게 된 계기가 무엇인가요?", "context": "물리학Ⅱ 세특·동아리·진로활동에 트랜지스터 관련 탐구가 이어진 경우", "follow": [], "intent": "진로탐구역량: 교과·비교과 연계 심화 탐구 확인. 탐구 계기와 결과로 진로 고민의 깊이를 보여주되 모든 과정을 장황하게 나열하지 말 것.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2", "src_title": "2027학년도 인하대학교 학생부종합전형 가이드북 (면접평가 평가사례)"},
+    {"year": 2027, "track": "학생부종합(인하미래인재 면접형)", "unit": "미디어커뮤니케이션학과", "type": "생기부기반", "q": "숏폼 콘텐츠의 무한 스크롤 기능을 전자 판옵티콘과 연관지어 탐구하고, 인간 네트워크에 미치는 영향에 대해서도 탐구한 것으로 보입니다. 이러한 탐구 내용을 바탕으로 숏폼 콘텐츠의 부정적 영향을 최소화하고 건강한 미디어 생태계를 구축하기 위해서는 어떤 노력이 필요하다고 생각하십니까?", "context": "생활과 윤리 세특·동아리에 숏폼 콘텐츠 관련 탐구 기록이 있는 경우", "follow": [], "intent": "진로탐구역량: 문제 제기를 넘어 해결방안까지 고민했는지 활동의 깊이 확인. 완벽한 해결책이 아니어도 고교 수준에서 스스로 찾으려 한 노력이면 충분.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2", "src_title": "2027학년도 인하대학교 학생부종합전형 가이드북 (면접평가 평가사례)"},
+    {"year": 2027, "track": "학생부종합(인하미래인재 면접형)", "unit": "스마트모빌리티공학과", "type": "인성", "q": "1, 2학년 행동특성 및 종합의견을 보면 공통적으로 어려운 친구들을 도와주고 봉사 정신을 발휘했다는 내용이 있습니다. 봉사정신을 발휘했던 다양한 사례 중 본인에게 가장 의미 있었던 경험에 대해 이야기해주세요.", "context": "행특에 특수학급 도우미, 또래멘토링 등 배려 기록이 있는 경우", "follow": [], "intent": "의사소통역량: 거창한 성과 나열보다 실제 경험을 진솔하고 간결하게 설명.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2", "src_title": "2027학년도 인하대학교 학생부종합전형 가이드북 (면접평가 평가사례)"},
+    {"year": 2027, "track": "학생부종합(인하미래인재 면접형)", "unit": "의류디자인학과", "type": "생기부기반", "q": "화학Ⅰ시간에 실험 수업 총괄 진행 역할을 맡아 친구들 사이의 역할을 적절하게 조율하고, 적극적인 태도로 실험에 참여할 수 있도록 유도한 내용이 나오는데, 구체적으로 이야기해주세요.", "context": "화학Ⅰ 세특에 실험 수업 총괄 진행·협력 기록이 있는 경우", "follow": [], "intent": "의사소통역량: 당시 상황과 나의 역할을 간단히 설명하고, 협력 중 어려움과 해결 방안을 구체적 사례로 덧붙이기.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2", "src_title": "2027학년도 인하대학교 학생부종합전형 가이드북 (면접평가 평가사례)"}
+  ],
+  "tips": [
+    {"text": "면접은 학교생활기록부 기반으로 질문이 출제되므로 먼저 학생부를 보며 주요 활동과 기억에 남는 수업을 체크하고, 육하원칙(특히 '왜'와 '어떻게')으로 활동의 동기와 나의 역할을 되짚어 본다.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2"},
+    {"text": "예상질문은 쉬운 질문부터 깊이 있는 질문까지 준비하되, 면접은 암기시험이 아니므로 답변을 외우기보다 생각하며 준비한다. 실제로 소리 내어 말해 보고, 친구·선생님과 함께 연습하며 표정·태도·습관도 점검한다.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2"},
+    {"text": "면접 반영비율은 30%지만 실질 영향력이 적지 않으므로 성실한 대비가 필요하다. 면접 기회는 서류평가에서 좋은 평가를 받았다는 뜻이니 자신감 있게 임한다.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2"},
+    {"text": "학생부에 노력을 기울인 활동은 면접에서 진위 여부나 깊이를 질문하는 경우가 많으므로 미리 답변을 준비해 보는 것이 좋다. 질문 의도를 파악해 장황하지 않게 답한다.", "source": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2"}
+  ],
+  "changes_2028": "인하미래인재(면접형) 전형방법은 유지(1단계 서류 100% 3.5배수 → 2단계 1단계 70 + 면접 30). 의예과에 수능최저(국·수·영·탐 중 3개 영역 합 4등급 이내) 신설. 지역의사선발(7명) 운영. 실기/실적 연극영화학과(연출)에 2단계 면접 30% 도입. 학교폭력 조치사항 감점 기준 강화.",
+  "sources": [
+    {"title": "2026학년도 인하대학교 대학별고사 선행학습 영향평가 자체평가보고서 (입학처 공지)", "url": "https://admission.inha.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1294&BOARD_SEQ=1&MENU_ID=90&SEARCH_SEQ=3&SITE_NO=2&pageNo=1&pagePerCnt=15", "year": 2026},
+    {"title": "2026학년도 인하대학교 선행학습 영향평가 보고서 PDF (교육청 진학정보 사본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "year": 2026},
+    {"title": "2025학년도 인하대학교 선행학습 영향평가 보고서 PDF (교육청 진학정보 사본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "year": 2025},
+    {"title": "2027학년도 인하대학교 학생부종합전형 가이드북", "url": "https://admission.inha.ac.kr/ajaxfile/CMN_SVC/FileView.do?BROCHURE_SEQ=62&GBN=X09_1&SITE_NO=2", "year": 2027},
+    {"title": "2028학년도 인하대학교 대학입학전형 시행계획(안) PDF (교육청 진학정보 사본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%B8%ED%95%98%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf", "year": 2028}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2024학년도 이전 선행학습 영향평가 보고서의 면접 예시 문항은 입학처 원본 PDF를 확보하지 못해 넣지 않음(교육청 사본 2024 링크 404). 학생부 기반 문항은 대학이 일반화·익명화한 예시(○○○)임. 2027 가이드북 평가사례 문항은 기출이 아닌 공식 예시. 연극영화학과(연출) 면접 세부 방식, 의예과 면접실별 시간(2028)은 모집요강 미발표로 미확인. 일부 PDF는 입학처 원본 대신 교육청 진학정보 CDN 사본 주소임."
+}

@@ -1,0 +1,79 @@
+{
+  "id": "smu",
+  "name": "상명대학교",
+  "short": "상명대",
+  "campus": "서울캠퍼스(종로구 홍지동) 기준 (천안캠퍼스는 별도 모집)",
+  "region": "서울",
+  "city": "서울 종로구",
+  "address": "서울특별시 종로구 홍지문2길 20",
+  "lat": 37.6025, "lng": 126.9553,
+  "type": "사립",
+  "admission_url": "https://admission.smu.ac.kr/_seoul/main.html",
+  "talent": {
+    "summary": "학생부종합전형은 지원 분야에 대한 목표와 열정을 가지고 자신의 역량을 적극적으로 개발하여 미래 인재로서의 발전가능성을 지닌 학생을 선발한다. 선발인재상: ① 올바른 품성과 성실함을 바탕으로 배우고 실천하는 사람 ② 전문지식과 글로벌 역량을 계발하여 창의적으로 문제를 해결하는 사람 ③ 열린 마음으로 솔선수범하여 자신의 미래와 사회 발전을 위해 노력하는 사람.",
+    "keywords": ["올바른 품성과 성실함", "전문지식과 글로벌 역량", "창의적 문제해결", "솔선수범", "미래사회를 선도하는 혁신형 인재"],
+    "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "35%", "items": ["학업성취도(15%): 고교 교육과정 내 학업적 노력 정도 및 성취 수준", "학업태도(20%): 교과 활동에서 드러나는 학업 의지 및 성장 노력"]},
+      {"name": "진로역량", "weight": "45%", "items": ["진로 탐색 활동과 경험(25%): 관심 분야 탐색 노력과 준비, 관련 활동 내용 및 성취 수준", "자기주도성 및 실천능력(20%): 목표 과정의 자기주도성·문제해결력, 문제 상황 극복 경험"]},
+      {"name": "공동체역량", "weight": "20%", "items": ["성실성 및 협업태도: 규칙과 원칙 준수, 책임감과 끈기, 협동, 타인 이해와 배려, 학교폭력 조치사항 반영"]}
+    ],
+    "note": "학교생활기록부 교과성적을 정량평가하지 않고 교과·비교과를 종합 정성평가(블라인드). 상명인재·기회균형·특성화고졸재직자·특수교육대상자 공통 평가요소(학업·진로·공동체역량).",
+    "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 상명인재전형(예체능: 스포츠건강관리전공, 조형예술전공)",
+      "kind": "학종",
+      "units": "스포츠건강관리전공, 조형예술전공 (인문·자연·애니메이션전공은 서류 100%로 면접 없음)",
+      "stage": "1단계 서류평가 100%(5배수) → 2단계 1단계 성적 60% + 면접평가 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "학업역량", "weight": "20%", "desc": "학업태도 및 탐구력: 학업에 임하는 자세, 탐구 활동의 내용 및 성취 수준, 논리적 사고력, 창의적 문제해결능력"},
+        {"name": "진로역량", "weight": "50%", "desc": "진로 탐색 활동과 경험(지원동기 및 진로계획의 적절성, 관심 분야 탐색 활동), 자기주도성 및 실천능력(목표의식, 계획성, 자기관리, 지속적 실천)"},
+        {"name": "공동체역량", "weight": "30%", "desc": "사회성 및 협업태도: 자아존중·표현능력, 공정함·비판정신·합리적 문제해결, 타인존중·배려·공감·소통·협동"}
+      ],
+      "notes": "학교생활기록부 기반 서류기반 개별면접(블라인드), 면접위원 2인 : 수험생 1인, 10분 내외. 교복 착용 불가, 성명·출신고교·수험번호·부모 직업 등 언급 시 불이익. 면접 과정 녹화·녹음. 수능최저 없음. 평가비율은 2027 입학처 안내 기준.",
+      "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61705",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "예체능(면접 모집단위)", "type": "생기부기반", "q": "이집트 미술을 조사하는 활동을 진행하였는데 종교적/지리적 특징과 연결 지어 소개해 주세요.", "context": "보고서 면접고사 질문 내용(예시) - 학업역량", "follow": [], "intent": "학업역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "스포츠건강관리 계열(예시)", "type": "생기부기반", "q": "운동 접근성이 떨어질 수 있다는 현실적 문제에 대해 탐구하였는데 일상 속 실천 가능한 방법은 무엇이며, 대중성과 현실 가능성을 둘 다 잡을 수 있는 방법에 대해 이야기 해주세요?", "context": "보고서 질문 예시 - 학업역량", "follow": [], "intent": "학업역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "예체능(면접 모집단위)", "type": "생기부기반", "q": "인공지능과 협업하여 무대 구성 능력을 갖추어야 한다고 했는데 인공지능과 어떤방식으로 협업이 가능하다고 생각하나요?", "context": "보고서 질문 예시 - 학업역량", "follow": [], "intent": "학업역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "예체능(면접 모집단위)", "type": "생기부기반", "q": "AI기술이 연극에 도입될 경우 발생할 수 있는 윤리적 문제와 예술성 저하에 대한 우려를 표현했는데 어떤 측면에서 윤리적 문제와 예술성 저하가 발생할지 설명해 줄 수 있나요?", "context": "보고서 질문 예시 - 학업역량", "follow": [], "intent": "학업역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "예체능(면접 모집단위)", "type": "전공", "q": "AI시대에서 예술가의 역할이 어떻게 변화되며, 이를 바탕으로 앞으로의 진로 계획에 대하여 이야기 해주세요?", "context": "보고서 질문 예시 - 진로역량", "follow": [], "intent": "진로역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "예체능(면접 모집단위)", "type": "생기부기반", "q": "동아리에서 미술, 캘리그라프 관련 활동을 했는데 서양화가 아닌 만화/애니메이션으로의 진로를 희망하는 이유는 무엇입니까?", "context": "보고서 질문 예시 - 진로역량", "follow": [], "intent": "진로역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "스포츠 계열(예시)", "type": "전공", "q": "스포츠마케터를 희망한다고 되어 있는데 스포츠마케터가 되기 위해 필요한 역량은 무엇이라고 생각합니까?", "context": "보고서 질문 예시 - 진로역량", "follow": [], "intent": "진로역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "공통", "type": "인성", "q": "학교생활에서 선생님 또는 친구들이 본인을 어떤 사람이라도 이야기하나요?", "context": "보고서 질문 예시 - 공동체역량", "follow": [], "intent": "공동체역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "공통", "type": "인성", "q": "영화제작 동아리 부기장으로 문제해결력과 통솔력을 발휘했다고 하는데, 구체적으로 설명해 줄 수 있을까요?", "context": "보고서 질문 예시 - 공동체역량", "follow": [], "intent": "공동체역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(상명인재)", "unit": "공통", "type": "인성", "q": "봉사활동의 물리적 시간이 높은데 이러한 활동이 본인에게 어떤 부분을 향상시켜 줬는지 궁금합니다.", "context": "보고서 질문 예시 - 공동체역량", "follow": [], "intent": "공동체역량", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "공통", "type": "인성", "q": "우리 학과에 지원한 이유와 지원하기 위해 지금까지 어떤 노력을 하였나요?", "context": "제출서류 기반 확인 면접(전공적합성·발전가능성·인성·의사소통능력)", "follow": [], "intent": "", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "공통", "type": "인성", "q": "학업에 기울인 노력과 학습 경험을 통해 배우고 느낀 점은 무엇인가요?", "context": "제출서류 기반 확인 면접", "follow": [], "intent": "", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "공통", "type": "인성", "q": "본인이 의미를 두고 노력했던 활동이 있나요?", "context": "제출서류 기반 확인 면접", "follow": [], "intent": "", "source": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "src_title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서"},
+    {"year": 2027, "track": "학생부종합(상명인재)", "unit": "스포츠건강관리전공(예시)", "type": "전공", "q": "4차 산업 시대에서 스포츠 분야 종사자로서 가져야 할 바람직한 가치관은 무엇이라고 생각하나요?", "context": "입학처 학생부종합전형 안내 ‘면접질문 예시’(학년도 미표기)", "follow": [], "intent": "학생부 기록 활동에 대한 깊이 있는 질문, 과거 경험이나 지식·생각을 묻는 질문으로 평가역량 확인", "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html", "src_title": "상명대 입학처 2027학년도 학생부종합전형 안내"},
+    {"year": 2027, "track": "학생부종합(상명인재)", "unit": "스포츠건강관리전공(예시)", "type": "생기부기반", "q": "실력향상을 위한 구체적인 방안과 더불어 슬럼프 극복에 관한 자신의 경험담을 발표했는데 발표한 내용을 구체적으로 이야기해주세요.", "context": "입학처 ‘면접질문 예시’", "follow": [], "intent": "", "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html", "src_title": "상명대 입학처 2027학년도 학생부종합전형 안내"},
+    {"year": 2027, "track": "학생부종합(상명인재)", "unit": "조형예술전공(예시)", "type": "생기부기반", "q": "3D분야에 관심이 많은 것으로 보이는데 관심 분야와 관련하여 어떠한 계획을 세우고 노력했나요?", "context": "입학처 ‘면접질문 예시’", "follow": [], "intent": "", "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html", "src_title": "상명대 입학처 2027학년도 학생부종합전형 안내"},
+    {"year": 2027, "track": "학생부종합(상명인재)", "unit": "스포츠건강관리전공(예시)", "type": "생기부기반", "q": "본인의 운동역량 증진을 위해 계획적으로 체력단련을 하였다고 기록되어 있는데, 어떤 운동을 진행하였으며, 결과는 어떻게 되었는지 이야기해주세요.", "context": "입학처 ‘면접질문 예시’", "follow": [], "intent": "", "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html", "src_title": "상명대 입학처 2027학년도 학생부종합전형 안내"}
+  ],
+  "tips": [
+    {"text": "서류기반 개별면접은 1단계에서 우수하다고 평가한 역량과 서류 진위를 확인하는 과정이므로 학생부 내용을 꼼꼼히 확인해 서류와 일치하는 답변을 연습하고, 지원동기와 내실 있는 학습경험을 정리한다.", "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html"},
+    {"text": "외운 정형화된 답변보다 소통 중심이 중요하다. 질문 요지를 파악해 적절한 근거·사례로 논리적으로 말하는 연습을 한다.", "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html"},
+    {"text": "면접은 10분 내외이므로 핵심을 간결하게, 두괄식으로 답하고 말끝을 흐리지 않는다. 예의 바른 모습과 밝은 표정, 자신감 있는 태도가 좋은 인상을 준다.", "source": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html"}
+  ],
+  "changes_2028": "상명인재전형 모집인원(155명)과 방법(인문·자연·애니메이션 서류 100%, 스포츠건강관리·조형예술 1단계 서류 100% 5배수 → 2단계 1단계 60% + 면접 40%)은 2027과 같음. 학생부종합 학교폭력 조치사항은 서류평가 시 정성평가로 반영. 교과 성적 반영방법 변경(고교추천 교과 95% + 출결 5%).",
+  "sources": [
+    {"title": "2028학년도 상명대학교 신입학전형안내(서울캠퍼스) 공지", "url": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61705", "year": 2028},
+    {"title": "상명대 입학처 2027학년도 학생부종합전형 안내", "url": "https://admission.smu.ac.kr/_seoul/iphak/hakjong.html", "year": 2027},
+    {"title": "2026학년도 상명대학교 대학입학전형 선행학습 영향평가 자체평가보고서 공지", "url": "https://admission.smu.ac.kr/_seoul/board/bbs.html?bbsid=seoul_notice&ctg_cd=common&mode=view&bltn_seq=61662", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "서울캠퍼스 면접은 상명인재전형 예체능 2개 전공(스포츠건강관리·조형예술)만 실시해 인문·자연 계열 면접 자료는 없음. 2028 시행계획과 2026 보고서는 첨부 직접 주소를 못 얻어 입학처 공지 주소로 표기(내용은 같은 문서 사본으로 확인). 2025학년도 보고서는 이미지형 PDF라 문항 추출 못 함. 대학 차원 인재상 페이지는 확인 못 해 입학처 ‘선발인재상’으로 대체. 2028 재외국민전형 면접 여부는 확인 안 함."
+}

@@ -1,0 +1,504 @@
+{
+  "id": "kosin",
+  "name": "고신대학교",
+  "short": "고신대",
+  "campus": "영도캠퍼스(부산 영도구)·송도캠퍼스(의과대학·간호대학, 서구)",
+  "region": "부산",
+  "city": "부산 영도구",
+  "address": "부산광역시 영도구 와치로 194",
+  "lat": 35.079,
+  "lng": 129.083,
+  "type": "사립",
+  "admission_url": "https://home.kosin.ac.kr/enter/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "인성 및 공동체역량",
+        "weight": "30%",
+        "items": [
+          "성실성",
+          "적극성",
+          "책임의식",
+          "소통과 협력"
+        ]
+      },
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": [
+          "기초학업역량",
+          "자기주도 학습능력",
+          "지적 호기심"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "40%",
+        "items": [
+          "지원동기의 타당성",
+          "전공수학역량",
+          "전공관심도"
+        ]
+      }
+    ],
+    "note": "자기추천전형 기준(학교생활우수자전형은 30/40/30), 각 평가요소 7등급 구간. 2024학년도 수시모집요강 기준이며 2027·2028 비율은 직접 확인하지 못함. 학교폭력 조치사항은 인성 및 공동체역량에서 1~3단계 하락(2028).",
+    "source": "https://home.kosin.ac.kr/enter/download/application/2024_susi.pdf",
+    "basis_year": 2024
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(자기추천)",
+      "kind": "학종",
+      "units": "전 모집단위(의예과 포함, 일부 학과 제외)",
+      "stage": "1단계 서류 100%(10배수) → 2단계 1단계 80% + 면접 20%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성 및 공동체역량",
+          "weight": "30%",
+          "desc": "성실성과 책임감, 배려성, 의사소통능력, 태도"
+        },
+        {
+          "name": "학업역량",
+          "weight": "30%",
+          "desc": "자기주도학습능력, 학업에 대한 적극성, 열정"
+        },
+        {
+          "name": "진로역량",
+          "weight": "40%",
+          "desc": "진로 관심 및 열정, 진로관련 활동경험, 미래비전과 계획성"
+        }
+      ],
+      "notes": "면접 2주 전 입학 홈페이지에 문항 사전 공개, 당일 공개 문항 중 택하여 질문(필요시 학생부 내용 질문). 입학사정관 2인 개별면접, 블라인드(성명·출신고교 가림, 가번호). 면접시간 10분 내외(2024 요강 기준). 의예과만 수능최저 적용.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254900&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(지역인재종합)",
+      "kind": "학종",
+      "units": "의예과",
+      "stage": "1단계 서류 100%(10배수) → 2단계 1단계 80% + 면접 20%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "수능최저 수학 포함 3개 영역 합 5 이내.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254900&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(디아코니아) [2028 신설]",
+      "kind": "학종",
+      "units": "신학과·기독교교육과 (교역자 자녀)",
+      "stage": "1단계 서류 100% → 2단계 1단계 80% + 면접 20%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "2028 신설.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254900&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(일반고서류면접·일반고성장인재·지역인재서류면접·지역인재기회균형·지역의사선발·농어촌) [2028 신설 다수]",
+      "kind": "교과",
+      "units": "의예과(일반고서류면접은 간호학과 포함)",
+      "stage": "1단계 교과 100%(10배수) → 2단계 1단계 80% + 서류 10% + 면접 10%",
+      "format": "제시문",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성 및 공동체의식, 전공적합성, 의사소통능력",
+          "weight": "10%",
+          "desc": "제시문 기반"
+        }
+      ],
+      "notes": "2025 의예과 면접은 제시문 기반(일반고·지역인재는 비대면 영상 제출, 지역인재기회균형·농어촌은 대면), 면접관 2인. 2028 의예과 수능최저: 서류면접·성장인재 3개 합 4, 지역의사선발·지역인재기회균형·농어촌 3개 합 5. 간호(일반고서류면접)는 2개 합 7.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254900&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(일반고·특성화고 등) 신학과·기독교교육과·유아교육과 / 정시",
+      "kind": "기타",
+      "units": "신학과(교리문답), 기독교교육과·유아교육과(인적성평가)",
+      "stage": "교과 90% + 면접 10% (정시 나군 신학: 교과 36 + 수능 54 + 면접 10, 다군 기교·유교: 수능 90 + 면접 10)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "기초 신앙지식(교리문답)·인성 확인 구술고사. 2024 정시는 ZOOM 비대면.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254900&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2028",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "공동체 생활을 하면서 가장 힘들었던 점과 그것을 극복한 사례를 구체적으로 설명해 보세요.",
+      "context": "인성 및 공동체역량. 면접 2주 전 홈페이지에 문항 사전 공개, 당일 예시 문항 중 택하여 질문",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신은 공동체에서 어떤 존재라고 생각하나요?",
+      "context": "인성 및 공동체역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자기 자랑을 해보세요.",
+      "context": "인성 및 공동체역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "스트레스를 받는 상황과 환경에서 어떤 행동을 했나요? 그때 본인이 후회되는 행동을 했었다면 어떤 행동이었나요?",
+      "context": "인성 및 공동체역량(면접문항 예시)",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고등학교 3년 중 자기가 좋아하는 일 또는 해보고 싶은일(취미, 학업, 여행 등)을 자기주도적으로 실행하여 성취한 경험이 있나요?",
+      "context": "인성 및 공동체역량(면접문항 예시)",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학업을 진행하며 어려운 점은 없었나요? 그것을 극복하기 위해 어떤 노력을 했는지 설명해 보세요.",
+      "context": "학업역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "교내 활동 중(교과,자율,동아리,진로 등)에서 최선을 다한 경험이 있다면 어떤 활동이었나요?",
+      "context": "학업역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인의 인생에서 진로 결정에 가장 영향을 미쳤던 것은 무엇인가요?",
+      "context": "진로역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "지원자를 합격시켜야 하는 이유는 무엇인가요?",
+      "context": "진로역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반고·지역인재, 비대면)",
+      "unit": "의예과",
+      "type": "제시문",
+      "q": "본 사건에 대해 낙태죄가 아닌 살인죄로 수사 의뢰한 이유는?",
+      "context": "[인성] 2024년 6월 인천의 한 산부인과에서 발생한 36주 태아 낙태 사건으로 보건복지부가 산모·병원장·집도의를 살인 혐의로 수사 의뢰했다는 제시문. 비대면 영상 제출, 예상 소요시간 6분.",
+      "follow": [
+        "임신 36주의 태아를 인간으로 볼 수 있는가?",
+        "본 사건에 살인죄가 적용되기 위해서 우선 검토되어야 할 사항은?"
+      ],
+      "intent": "상황판단 능력, 의사소통능력, 전문가 윤리를 평가",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반고·지역인재, 비대면)",
+      "unit": "의예과",
+      "type": "제시문",
+      "q": "학생이 생각하는 ‘필수의료’의 정의는 무엇인가?",
+      "context": "[적성] 2022년 서울아산병원 간호사가 수술할 의사가 없어 사망한 사건 이후 필수의료 문제가 대두되고 정부가 국정과제로 선정했다는 제시문.",
+      "follow": [
+        "필수의료 기피현상을 해결하기 위해 정부는 어떤 노력을 해야할까?",
+        "필수의료 기피현상을 해결하기 위해 의료계는 어떤 노력을 해야할까?"
+      ],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(지역인재기회균형·농어촌, 대면)",
+      "unit": "의예과",
+      "type": "제시문",
+      "q": "이런 소위 ‘필수의료’ 의사들을 다룬 드라마가 시청자들에게 인기를 얻는 이유는 무엇이라 생각하는가?",
+      "context": "[인성] 레지던트 지원율이 낮은 과 의사들이 주인공인 의학드라마(슬기로운 의사생활, 낭만닥터 김사부 등) 제시.",
+      "follow": [
+        "인기있는 의학드라마처럼 언급된 과들의 지원율을 높이기 위해서 어떤 노력이 필요하리라 생각하는가?"
+      ],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반고, 면접 10%)",
+      "unit": "신학과",
+      "type": "전공",
+      "q": "미래 자신은 어떤 사역을 하고 있을 것이라고 기대하십니까?",
+      "context": "신학과 면접 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(일반고, 면접 10%)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학에 입학 후 가장 하고 싶은 활동 3가지를 말해보세요. 그 이유와 어떻게 실행할 것인지를 설명하세요.",
+      "context": "교과전형 면접(일반학과) 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "src_title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(일반고·지역인재, 비대면)",
+      "unit": "의예과",
+      "type": "상황",
+      "q": "당신이라면 어떤 조치들을 취하시겠습니까? 그리고 그 이유는 무엇입니까?",
+      "context": "[인성] 내과 전공의인 친한 친구 A가 잦은 처방 실수 끝에 사용 후 남은 프로포폴을 주머니에 넣는 모습을 목격한 상황.",
+      "follow": [
+        "사정을 알고 보니 A가 불안과 불면으로 6개월 전부터 프로포폴을 몰래 투약해 왔다고 한다. 동료의 사정을 듣고 해 줄 수 있는 조언은 무엇인가?",
+        "의료기관이 A를 업무에서 배제해 나의 업무 부담이 늘었다. A의 해임을 건의하고 새 의사 채용을 요청할 것인지, A의 복귀를 기다릴 것인지 선택하고 그 이유를 말하시오."
+      ],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201759&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2025",
+      "src_title": "2024학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(일반고·지역인재, 비대면)",
+      "unit": "의예과",
+      "type": "제시문",
+      "q": "Figure를 참고하여, 본 임상시험 연구설계에 대해 설명해 보세요",
+      "context": "[적성] 영어로 된 비만 치료제(semaglutide) 임상시험 결과 요약과 그림(Figure), 단어 설명(efficacy, adverse events 등) 제시.",
+      "follow": [
+        "본 약을 투여하기로 결정한 환자에게, 주어진 결과에 근거해서 이 약제에 대해 환자에게 설명해 보세요."
+      ],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201759&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2025",
+      "src_title": "2024학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(농어촌, 대면)",
+      "unit": "의예과",
+      "type": "인성",
+      "q": "자신에게 불이익이 있을 수 있다는 것을 알고도 남을 위해 행동한 경험이 있습니까?",
+      "context": "[인성] 경험 면접. 예상 소요시간 8분.",
+      "follow": [
+        "언제 있었던 일인가요? 어디서 있었던 일인가요? 누구랑 같이 했나요? 구체적으로 말해 보세요",
+        "그렇게 했던 이유가 무엇인가요?",
+        "그 때 무엇을 느꼈나요?",
+        "그러한 본인의 행동에 대해서 어떻게 평가하십니까?"
+      ],
+      "intent": "내재화된 이타성, 상대방의 필요 인식과 공감, 배려 있고 적절한 반응을 평가",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201759&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2025",
+      "src_title": "2024학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2024,
+      "track": "정시·학생부교과(교리문답)",
+      "unit": "신학과",
+      "type": "기타",
+      "q": "삼위일체론에서 삼위는 각각 누구를 가리키는가?",
+      "context": "교리문답(기초 신앙지식) 면접 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201759&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2025",
+      "src_title": "2024학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2024,
+      "track": "정시·학생부교과(인적성평가)",
+      "unit": "기독교교육과·유아교육과",
+      "type": "교직",
+      "q": "본 학과를 지원하게 된 동기와 바람직한 교사상에 대한 생각을 이야기해 보세요",
+      "context": "인적성평가 면접 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201759&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2025",
+      "src_title": "2024학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(일반고, 면접 10%)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교 생활을 통하여 가장 의미 있었던 활동은 무엇인가요? 그 활동을 통하여 자신에게 어떤 변화를 주었나요?",
+      "context": "교과전형 면접(일반학과) 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201759&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2025",
+      "src_title": "2024학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신이 학교 및 가정에서 생활할 때 선행을 했다고 할 만한 행동은 무엇인가?",
+      "context": "인성 및 공동체역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000128179&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2024",
+      "src_title": "2023학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(자기추천)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신은 공동체(학교, 학급, 동아리 등)에서 어떤 존재라고 생각하는가?",
+      "context": "인성 및 공동체역량",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000128179&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2024",
+      "src_title": "2023학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(일반고, 면접 10%)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "친구와 갈등이 발생했을 경우 또는 역경이나 문제 상황에서 어떻게 해결하는지 말해보세요.",
+      "context": "교과전형 면접 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000128179&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2024",
+      "src_title": "2023학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부교과(일반고, 면접 10%)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "지원한 학과에서 특별히 관심 있는 영역은 어떤 영역인지 말해보세요.",
+      "context": "교과전형 면접 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000128179&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2024",
+      "src_title": "2023학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "학생부종합 면접 문항은 면접고사 2주 전 입학 홈페이지에 공개되며 면접 당일 공개 문항 중에서 질문한다. 교과지식과 무관한 인성·학업·진로 확인 면접.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026"
+    },
+    {
+      "text": "블라인드 면접: 수험번호는 가번호로 바꾸고 성명·출신고교를 가리며, 교복·체육복 착용과 지원자 정보를 유추할 수 있는 발언을 금지한다.",
+      "source": "https://home.kosin.ac.kr/enter/download/application/2023_susi.pdf"
+    },
+    {
+      "text": "의예과 면접은 고교 교육과정 범위 안의 제시문(의료윤리·시사, 영어 지문 포함)으로 출제되며 영어 지문은 매년 같은 방식으로 진행된다고 보고서에 적혀 있다.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201759&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2025"
+    }
+  ],
+  "changes_2028": "학생부교과에 일반고 서류면접(의예·간호), 일반고 성장인재(의예, 2027 졸업예정자), 지역인재 서류면접(의예), 지역의사선발(의예, 수시·정시) 신설: 1단계 교과 100%(10배수) → 2단계 1단계 80% + 서류 10% + 면접 10%. 학생부종합 디아코니아전형(신학·기교, 교역자 자녀) 신설. 전형명 변경(일반고→일반고 교과, 지역인재→지역인재 교과, 포용인재→드림인재). 교과 반영방법 변경(의예 전과목, 간호 상위 15, 그 외 상위 10과목).",
+  "sources": [
+    {
+      "title": "2028학년도 고신대학교 대학입학전형 시행계획(안)(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254900&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2028",
+      "year": 2028
+    },
+    {
+      "title": "2024학년도 고신대학교 수시모집요강",
+      "url": "https://home.kosin.ac.kr/enter/download/application/2024_susi.pdf",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 고신대학교 수시모집요강",
+      "url": "https://home.kosin.ac.kr/enter/download/application/2023_susi.pdf",
+      "year": 2023
+    },
+    {
+      "title": "2025학년도 고신대학교 대학별고사 선행학습 영향평가 자체 평가 보고서(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234106&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2026",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201759&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2025",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 고신대학교 입학전형의 선행학습 영향평가 자체평가보고서(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000128179&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000071&searchSyr=2024",
+      "year": 2023
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "대학 공식 인재상 문구를 찾지 못함(talent 비움). 서류평가 비율은 2024 요강 기준이며 2027·2028 확인 못 함. 2026학년도 보고서와 2027 공개 면접문항, 2017~2022 기출은 확인하지 못함. 2028 신설 교과 면접(서류 10% + 면접 10%)의 방식(대면/비대면, 시간)은 모집요강 미발표로 미확인."
+}

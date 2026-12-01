@@ -1,0 +1,295 @@
+{
+  "id": "kau",
+  "name": "한국항공대학교",
+  "short": "한국항공대",
+  "campus": "고양캠퍼스(경기 고양 덕양구)",
+  "region": "경기",
+  "city": "경기 고양시 덕양구",
+  "address": "경기도 고양시 덕양구 항공대학로 76",
+  "lat": 37.6005,
+  "lng": 126.865,
+  "type": "사립",
+  "admission_url": "https://ibhak.kau.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": [
+          "교과 성취 수준 및 학업발전 정도",
+          "학업수행 의지와 노력",
+          "지적 호기심과 구체적 실천 노력"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "50%",
+        "items": [
+          "전공(계열) 관련 교과 이수 노력",
+          "진로(전공) 관련 교과목 학업 성취 수준",
+          "진로탐색 활동과 노력 경험",
+          "진로 분야에 대한 관심과 의지"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "20%",
+        "items": [
+          "공동체 목표 달성을 위한 협업 및 의사소통 능력",
+          "타인 존중, 나눔 실천, 양보 및 배려 경험",
+          "책임감, 성실성 및 규칙 준수",
+          "공동체 목표 달성을 위해 계획과 실행을 주도한 경험"
+        ]
+      }
+    ],
+    "note": "미래인재·고른기회 공통. 1단계 서류종합평가 1,000점(기본점수 800점), 입학사정관 2인 개별 평가, 블라인드.",
+    "source": "https://ibhak.kau.ac.kr/admission/html/rolling/aoadmission08.asp",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 미래인재전형 (고른기회전형 동일 방식)",
+      "kind": "학종",
+      "units": "전 모집단위 (2028 계획 미래인재 142명, 고른기회 44명)",
+      "stage": "1단계 서류종합평가 100%(3배수) → 2단계 1단계 70% + 일반면접 30%. 수능최저 없음",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "학업역량",
+          "weight": "30%",
+          "desc": "학업능력 및 학습태도"
+        },
+        {
+          "name": "진로역량",
+          "weight": "40%",
+          "desc": "지원 분야 관심과 노력, 진로 탐색 경험, 향후 학업 및 진로 계획"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "30%",
+          "desc": "논리적 의사 표현 능력, 공동체 목표를 위한 협업 능력, 타인 존중과 배려 경험"
+        }
+      ],
+      "notes": "수험생 1명에 면접위원 2인(모집단위 교원·입학사정관)의 블라인드 일반면접. 학교생활기록부 기반 교내활동 중심 확인 면접으로 교과 관련 질문은 포함되지 않음(선행학습 보고서). 1단계 합격 후 사전 서류검토로 면접문항 개발. 교복 착용 금지. 면접 300점(기본점수 240점). 항공운항학과는 항공신체검사 합격자 중 선발.",
+      "source": "https://ibhak.kau.ac.kr/admission/html/rolling/aoadmission08.asp",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "로켓 추력 실험에서 겪었던 실패와 이를 극복하기 위한 노력에 관해 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접 문항 공개 양식)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "미인정 결석, 지각, 조퇴가 다수인 이유를 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접 문항 공개 양식)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "스텔스 은신 기술을 탐구하면서 적외선 센서 실험 중 가장 흥미롭거나 어려웠던 점은 무엇인가요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접 문항 공개 양식)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "파이선으로 프로그래밍이나 수학 문제를 풀었던 경험이 있다면 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접 문항 공개 양식)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "리더 경험이 많은데 힘들거나 어려웠던 점이 있다면 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접 문항 공개 양식)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "동아리 및 토론 활동에서 다뤘던 이슈 중 의견이 첨예하게 갈렸던 한 사례를 골라 그때 사용한 갈등 해소 기법과 토론 결과에 대해 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접 문항 공개 양식)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "컴퓨터 공학에 관심이 많았으나, 그와는 다른 모집단위에 지원했습니다. 우리 모집단위에 지원하게 된 계기와 졸업 후 계획에 대해 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접 문항 공개 양식)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "동아리 활동 중 프로그래밍 능력과 하드웨어 이해를 바탕으로 자율주행 자동차제작 프로젝트를 진행하였던 기록이 눈에 띕니다. 이에 대해 자세히 설명해 주세요",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접문항 공개 양식)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "미인정 결석, 지각, 조퇴가 다수인 이유를 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접문항 공개 양식)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "모둠활동에서 발표했던 자동제어 관련 실생활 적용 아이디어에 대해 소개해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접문항 공개 양식)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "학생부에 코딩 경험이 다수 기재되어 있는데 코딩에 대한 공부 방법을 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접문항 공개 양식)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "리더 경험이 많은데 힘들거나 어려웠던 점이 있다면 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접문항 공개 양식)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "항공 관련 모집단위",
+      "type": "전공",
+      "q": "항공전문가로서 갖추어야 할 기본 소양은 무엇이고, 소양과 자질을 갖추기 위해 노력하는 부분이 있는지 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접문항 공개 양식)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(미래인재·고른기회)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "생명과학에 관심이 많았습니다. 본교에 지원하게 된 계기와 졸업 후 계획에 대해 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 부록 (미래인재/고른기회 면접문항 공개 양식)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 학교생활기록부를 기반으로 한 교내활동 중심 면접이며 교과 지식을 묻는 질문은 포함되지 않는다. 학생부의 활동 과정, 실패와 극복, 역할을 구체적으로 설명할 수 있게 준비한다.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "출결(미인정 결석·지각·조퇴), 진로 변경, 학생부 관심 분야와 다른 모집단위 지원처럼 학생부에서 눈에 띄는 부분은 2025·2026 공개 문항에 반복해서 나왔으므로 설명을 준비해 둔다.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    },
+    {
+      "text": "면접은 블라인드로 진행되어 출신고교를 유추할 수 있는 교복 착용이 금지된다.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf"
+    }
+  ],
+  "changes_2028": "미래인재 142명(2027 146명), 고른기회 44명. 전형방법(1단계 서류 100% 3배수 → 2단계 1단계 70 + 일반면접 30)은 유지. 학교장추천은 졸업예정자만 지원 가능, 교과성적우수자는 유형Ⅰ·Ⅱ로 분리(면접 없음).",
+  "sources": [
+    {
+      "title": "2026학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 (교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 한국항공대학교 선행학습 영향평가 자체평가보고서 (교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "한국항공대학교 입학처 미래인재전형 안내 (서류·면접 평가기준)",
+      "url": "https://ibhak.kau.ac.kr/admission/html/rolling/aoadmission08.asp",
+      "year": 2027
+    },
+    {
+      "title": "2028학년도 한국항공대학교 대학입학전형시행계획 안내 (교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "year": 2028
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문구 미확인(talent 비움). 1인당 면접 시간은 모집요강에 명시되지 않음(1단계 발표 공지에 10분으로 안내된 것으로 알려졌으나 원문 직접 확인 못 해 null). 2024학년도 보고서는 사본 링크가 404여서 미수록, 따라서 문항은 2025·2026 각 7개(14개)로 목표 15개에 1개 부족. 보고서 PDF는 입학처 원본 대신 교육청 진학정보 CDN 사본. 공개 문항에 모집단위 표시가 없어 unit은 대부분 공통."
+}

@@ -1,0 +1,245 @@
+{
+  "id": "bufs",
+  "name": "부산외국어대학교",
+  "short": "부산외대",
+  "campus": "남산동캠퍼스(부산 금정구)",
+  "region": "부산",
+  "city": "부산 금정구",
+  "address": "부산광역시 금정구 금샘로485번길 65",
+  "lat": 35.2669,
+  "lng": 129.0855,
+  "type": "사립",
+  "admission_url": "https://enter.bufs.ac.kr/",
+  "talent": {
+    "summary": "대학 인재상: 다언어-다문화 기반 NOMAD 창의인재(핵심역량 N 도전, O 융합, M 혁신, A 나눔, D 확장). 학생부서류전형 인재상은 \"다양한 문화와 언어를 포용하는 소통 전문가\".",
+    "keywords": [
+      "다언어-다문화",
+      "NOMAD 창의인재",
+      "도전·융합·혁신·나눔·확장",
+      "소통 전문가"
+    ],
+    "source": "https://www.bufs.ac.kr/data/file/iculture_curriculum/540811764_0HIJEOPf_226ecd10741c171e7ee0fac1185936fee5057bd9.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "공동체역량",
+        "weight": "50%",
+        "items": [
+          "협업과 소통능력",
+          "나눔과 배려",
+          "성실성과 규칙준수",
+          "리더십"
+        ]
+      },
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": [
+          "학업태도",
+          "탐구력",
+          "학업성취도"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "20%",
+        "items": [
+          "진로 탐색 활동과 경험"
+        ]
+      }
+    ],
+    "note": "학생부종합(학생부서류) 서류 100%, 평가위원 2인 블라인드 정성평가, 6등급 평정. 2026학년도 안내 기준(2028 학생부서류 190명, 면접 없음).",
+    "source": "https://enter.bufs.ac.kr/bbs/board.php?bo_table=student01",
+    "basis_year": 2026
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(교과면접전형)",
+      "kind": "교과",
+      "units": "통합모집(자유전공) 등 315명",
+      "stage": "일괄: 학생부(교과 63 + 출결 7) 70% + 면접 30%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "",
+          "desc": "공통문항 1"
+        },
+        {
+          "name": "전공적합성(성장역량, 지원동기)",
+          "weight": "",
+          "desc": "공통문항 1"
+        }
+      ],
+      "notes": "모집요강 발표 시 면접 공통문항(2개) 사전 공개, 답변 관련 추가질문 가능. 교과 지식·외국어 실력 확인 안 함. 개인정보·출신고교·학부모 인적사항 블라인드. 2026 기준 면접위원 2인 개별 구술평가 10분 내외, 2027은 항공서비스전공만 4인 입실 개별면접. 수능최저 없음. 면접결과 수학능력 부족 시 불합격 가능.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000253184&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적(체육경기실적우수자전형)",
+      "kind": "기타",
+      "units": "체육 종목 특기자",
+      "stage": "학생부(교과 27 + 출석 3) 30% + 면접 20% + 경기실적 50%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성·전공적합성",
+          "weight": "20%",
+          "desc": "공통문항"
+        }
+      ],
+      "notes": "교과면접과 같은 공통문항 사용(2026 기준).",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000253184&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "[정원외] 학생부교과(만학도전형)",
+      "kind": "기타",
+      "units": "만 30세 이상 성인학습자 60명",
+      "stage": "학생부교과 70% + 면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "성인 대상 전형.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000253184&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2028",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과(교과면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 고교생활 중에서 나눔, 배려, 협력, 소통, 봉사, 성실성, 갈등극복, 리더십을 잘 나타낼 수 있는 경험이나 실천한 사례가 있다면 한 가지를 선택하여 이야기해 보세요.",
+      "context": "인성 공통문항(사전 공개). 2023~2027 계속 사용되는 문항.",
+      "follow": [],
+      "intent": "",
+      "source": "https://m.blog.naver.com/bufsblog/224405914134",
+      "src_title": "부산외대 교과면접 전형 A to Z(부산외국어대학교 공식블로그, 2027학년도)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(교과면접전형)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리대학에 지원하게 된 이유나 동기가 된 경험을 이야기해 보세요.",
+      "context": "성장 역량 공통문항(사전 공개). 2026부터 \"우리 학부(과)\" 대신 \"우리대학\"으로 바뀜(통합모집).",
+      "follow": [],
+      "intent": "",
+      "source": "https://m.blog.naver.com/bufsblog/224405914134",
+      "src_title": "부산외대 교과면접 전형 A to Z(부산외국어대학교 공식블로그, 2027학년도)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(교과면접)·체육경기실적우수자",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 고교생활 중에서 나눔, 배려, 협력, 소통, 봉사, 성실성, 갈등극복, 리더십을 잘 나타낼 수 있는 경험이나 실천한 사례가 있다면 한 가지를 선택하여 이야기해 보세요.",
+      "context": "인성 공통문항. 답변 관련 추가질문이 있을 수 있음.",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.bufs.ac.kr/bbs/board.php?bo_table=2026susi_info&device=mobile",
+      "src_title": "2026 면접고사 안내(부산외대 입학처)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(교과면접)·체육경기실적우수자",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리대학에 지원하게 된 이유나 동기가 된 경험을 이야기해 보세요.",
+      "context": "전공적합성(지원동기) 공통문항.",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.bufs.ac.kr/bbs/board.php?bo_table=2026susi_info&device=mobile",
+      "src_title": "2026 면접고사 안내(부산외대 입학처)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(교과면접전형)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리 학부(과)에 지원하게 된 이유나 동기가 된 경험을 이야기 해보세요.",
+      "context": "전공적합성 공통문항(2023~2025 동일).",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233449&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2026",
+      "src_title": "2025학년도 부산외국어대학교 선행학습 영향평가 결과 보고서(어디가 제공)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(교과면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 고교생활 중에서 나눔, 배려, 협력, 소통, 봉사, 성실성, 갈등극복, 리더십을 잘 나타낼 수 있는 경험이나 실천한 사례가 있다면 한 가지를 선택하여 이야기 해보세요.",
+      "context": "인성 공통문항(2023~2025 동일).",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233449&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2026",
+      "src_title": "2025학년도 부산외국어대학교 선행학습 영향평가 결과 보고서(어디가 제공)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 지식을 평가하는 자리가 아니며 영어·제2외국어 실력이나 전공 배경지식을 확인하지 않는다. 사전 공개된 2문항에 자신의 실제 경험으로 답하고, \"그때 구체적으로 어떤 역할을 맡았나요?\" 같은 확인용 추가질문에 대비할 것.",
+      "source": "https://m.blog.naver.com/bufsblog/224405914134"
+    },
+    {
+      "text": "교복을 입어도 되지만 블라인드 평가이므로 학교 마크와 학교명을 가려야 한다(2027 안내).",
+      "source": "https://m.blog.naver.com/bufsblog/224405914134"
+    },
+    {
+      "text": "수험생의 학부/전공에 대한 관심을 바탕으로 기본인성, 전공적합성을 확인하며 개인정보·출신고교·학부모 인적사항은 블라인드 처리한다.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000253184&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2028"
+    }
+  ],
+  "changes_2028": "교과면접전형 315명, 전형방법이 교과 70% + 면접 30%에서 학생부(교과 63 + 출결 7) 70% + 면접 30%로 출결 반영. 일반고교과(성취도)전형 신설(교과 90 + 출결 10). 학생부교과 전형 출결 10% 반영, 반영과목 상위 14과목(면접·체육·특기자 전형은 10과목). 면접 공통문항은 2028 모집요강 발표 때 공개 예정.",
+  "sources": [
+    {
+      "title": "2028학년도 부산외국어대학교 대학입학전형 시행계획(어디가 제공, HWP)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000253184&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2028",
+      "year": 2028
+    },
+    {
+      "title": "부산외대 교과면접 전형 A to Z(공식블로그, 2027)",
+      "url": "https://m.blog.naver.com/bufsblog/224405914134",
+      "year": 2027
+    },
+    {
+      "title": "2026 면접고사 안내(부산외대 입학처)",
+      "url": "https://enter.bufs.ac.kr/bbs/board.php?bo_table=2026susi_info&device=mobile",
+      "year": 2026
+    },
+    {
+      "title": "학생부종합(학생부서류) 전형 안내",
+      "url": "https://enter.bufs.ac.kr/bbs/board.php?bo_table=student01",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 부산외국어대학교 선행학습 영향평가 결과 보고서",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233449&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2026",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 부산외국어대학교 선행학습 영향평가 결과 보고서",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000201422&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2025",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 부산외국어대학교 선행학습 영향평가 결과 보고서",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127712&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000115&searchSyr=2024",
+      "year": 2023
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "전 모집단위 공통문항 2개만 매년 사전 공개되어 기출 다양성이 매우 적음(2023~2027 사실상 같은 2문항). 2026학년도 보고서와 2017~2022 보고서는 직접 확인하지 않음. 2028 면접 시간·면접위원 수는 2026~2027 안내 기준."
+}

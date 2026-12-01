@@ -1,0 +1,301 @@
+{
+  "id": "deu",
+  "name": "동의대학교",
+  "short": "동의대",
+  "campus": "가야캠퍼스(부산진구)·양정캠퍼스(한의과대학)",
+  "region": "부산",
+  "city": "부산 부산진구",
+  "address": "부산광역시 부산진구 엄광로 176",
+  "lat": 35.144,
+  "lng": 129.034,
+  "type": "사립",
+  "admission_url": "https://ipsi.deu.ac.kr/",
+  "talent": {
+    "summary": "인재상: '더불어 숲을 이루는 콜라보 인재'(창의융합적 역량을 갖추고 주변을 함께 돌보며 이끄는 리더). 교육목표는 진리를 공유하는 전문인·정의에 공감하는 세계시민·창의로 공명하는 지도자, 역량은 실용지성(자기경영·글로컬), 협력인성(나눔·소통), 창의실천(융합·도전성취).",
+    "keywords": [
+      "더불어 숲을 이루는 콜라보 인재",
+      "실용지성",
+      "협력인성",
+      "창의실천",
+      "진리·정의·창의"
+    ],
+    "source": "https://www.deu.ac.kr/www/university-philosophy.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "공동체역량",
+        "weight": "20% (200점)",
+        "items": []
+      },
+      {
+        "name": "학업역량",
+        "weight": "40% (400점)",
+        "items": []
+      },
+      {
+        "name": "전공적합성",
+        "weight": "40% (400점)",
+        "items": []
+      }
+    ],
+    "note": "2028 학교생활우수자(면접)·지역인재종합: 입학사정관 2인이 학생부로 공동체역량·학업역량·전공적합성을 정성·종합평가, 5등급 평정(1단계 최고 1,000~최저 700). 학교폭력 조치사항은 공동체역량 등급 감점, 8·9호 불합격. 세부 평가항목은 2026 수시모집요강 Ⅵ장(미수집).",
+    "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254443&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2028",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(학교생활우수자(면접)전형)",
+      "kind": "학종",
+      "units": "전 모집단위 402명 (한의예과 포함)",
+      "stage": "1단계 서류 100%(6배수, 모집인원 10명 초과 모집단위 4배수) → 2단계 1단계 70% + 면접 30%",
+      "format": "혼합",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "학업역량",
+          "weight": "180점(60%)",
+          "desc": "문제해결능력: 학업문제에 대한 원인 탐색과 해결방안 마련 및 노력"
+        },
+        {
+          "name": "전공적합성",
+          "weight": "120점(40%)",
+          "desc": "진로정보 탐색능력: 지원 전공(계열)에 대한 관심과 이해, 진로 탐색 활동을 통한 성장"
+        }
+      ],
+      "notes": "모집요강에 공개되는 공통질문(지원동기·학업계획, 학업역량, 전공적합성)을 발표한 뒤 질의응답 + 서류평가 때 만든 면접질문지로 학생부 기재내용(진위) 확인. 교과지식 질문 없음. 블라인드(수험번호·성명·출신고교·부모직업 노출 금지, 교복 착용 금지). 수능최저 없음. 면접 2027.11 예정.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254443&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(조기취업형계약학과전형) <정원 외>",
+      "kind": "교과",
+      "units": "조기취업형 계약학과 75명",
+      "stage": "1단계 학생부 교과 100%(기업별 최대 선발 인원의 5배수) → 2단계 면접 100%",
+      "format": "혼합",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "학업역량",
+          "weight": "600점",
+          "desc": ""
+        },
+        {
+          "name": "전공적합성",
+          "weight": "400점",
+          "desc": ""
+        }
+      ],
+      "notes": "면접위원 2~3인(채용기업 심층면접 포함), 공통질문 발표 + 학생부 확인. interviewers는 최대 인원.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254443&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적(체육특기자전형)",
+      "kind": "기타",
+      "units": "스포츠 계열 체육특기자",
+      "stage": "학생부 교과 18% + 출결 12% + 서류(경기실적) 50% + 면접 20%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "지원동기·대학생활 계획, 경기실적·발전가능성",
+          "weight": "200점",
+          "desc": ""
+        }
+      ],
+      "notes": "면접평가위원 3인, 1인 10분 이내, 교복·유니폼 착용 금지.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254443&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2028",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(학교생활우수자(면접)전형)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "지원동기와 입학 후 학업 계획을 이야기해 보세요.",
+      "context": "공통문항(지원동기 및 학업계획). 면접 시작 시 발표. 2023~2026 같은 문항.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F",
+      "src_title": "2026학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(학교생활우수자(면접)전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 학업에 대한 어려움과 해결하기 위한 노력에 대해 이야기해 보세요.",
+      "context": "공통문항(학업역량, 평가요소 문제해결능력). 2024~2026 같은 문항.",
+      "follow": [],
+      "intent": "학업문제에 대한 원인 탐색과 해결방안 마련 및 노력",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F",
+      "src_title": "2026학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(학교생활우수자(면접)전형)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "본인이 의미를 두고 노력한 지원 전공(계열)과 관련된 교내활동을 이야기해 보세요.",
+      "context": "공통문항(전공적합성, 평가요소 진로정보 탐색능력). 2023~2026 같은 문항.",
+      "follow": [],
+      "intent": "지원 전공(계열)에 대한 관심과 이해, 진로 탐색 활동을 통한 성장 과정과 결과",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F",
+      "src_title": "2026학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(학교생활우수자(면접)전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 학업에 대한 어려움이 있었던 경험을 이야기 해 보세요.",
+      "context": "2023 공통문항(학업역량). 2024부터 \"해결하기 위한 노력\"이 추가됨.",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=2023%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20230403081859899_2023%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F4155",
+      "src_title": "2023학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "실기/실적(체육특기자전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "지원동기 및 입학 후 선수로서의 계획을 이야기해 보세요.",
+      "context": "체육특기자 면접 예시 [지원동기 및 대학생활계획]",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F",
+      "src_title": "2026학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "실기/실적(체육특기자전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "선수 생활 중 본인이 가장 성장했다고 느꼈던 경험이 있다면 이야기해 보세요.",
+      "context": "체육특기자 [경기실적, 발전가능성]",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F",
+      "src_title": "2026학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "실기/실적(체육특기자전형)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "선수 생활 시합(경기) 중 가장 기억에 남는 위기상황과 그것을 어떻게 극복했는지 이야기해 보세요.",
+      "context": "체육특기자 [경기실적, 발전가능성]",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F",
+      "src_title": "2026학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "실기/실적(체육특기자전형)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "경기 중 어려운 상황을 어떻게 극복하는가요?",
+      "context": "체육특기자 [경기실적, 발전가능성]",
+      "follow": [],
+      "intent": "원인 탐색 및 해결방안 노력 평가",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233941&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2026",
+      "src_title": "2025학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "실기/실적(체육특기자전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "부상 경험이 있다면, 그 경험을 통해 배운 점은 무엇인가요?",
+      "context": "체육특기자 [경기실적, 발전가능성]",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233941&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2026",
+      "src_title": "2025학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2024,
+      "track": "실기/실적(체육특기자전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인의 단점은 무엇이고, 단점을 극복하기 위해 어떠한 노력을 하였는지 이야기해 보세요.",
+      "context": "체육특기자 면접 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=2024%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20240321033600605_2024%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F6029%2F",
+      "src_title": "2024학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2023,
+      "track": "실기/실적(체육특기자전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인이 가장 롤모델로 삼고 싶은 선수는 누구이며, 그 이유와 롤모델처럼 되기 위한 어떠한 노력들을 했는지 사례를 들어 설명 해 주세요.",
+      "context": "체육특기자 면접 예시",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=2023%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20230403081859899_2023%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F4155",
+      "src_title": "2023학년도 동의대학교 대학입학전형 선행학습 영향평가 자체평가보고서"
+    }
+  ],
+  "tips": [
+    {
+      "text": "학교생활우수자(면접) 공통문항은 모집요강에 미리 공개되며 2023~2026년 거의 같다. 면접 순서: 지원동기·학업계획 발표 → 학업역량·전공적합성 공통문항 발표와 질의응답 → 제출서류(학생부) 확인 질문.",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F"
+    },
+    {
+      "text": "면접은 교과지식을 묻지 않고 고교 생활 중 개인의 입장과 경험을 바탕으로 평가영역과 관련된 자기주도적 노력 사례를 묻는다. 학생부 기재내용 확인 문항이 포함된다.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254443&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2028"
+    },
+    {
+      "text": "면접 시 수험번호·성명·출신고교·부모직업 등 개인 신상과 대입 전형자료 기재 금지사항을 말하면 안 되며, 교복을 입을 수 없다.",
+      "source": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F"
+    }
+  ],
+  "changes_2028": "학교생활우수자(면접)전형 402명, 1단계 6배수(모집인원 10명 초과 4배수) → 2단계 서류 70% + 면접 30% 유지. 지역인재종합(433명)은 서류 100%(면접 없음). 2028 주요 변경은 학생부교과 출결 10% 반영, 실기우수자 출결 반영, 교과 반영과목 변경(상위 15과목), 정시 군 변경 등이며 면접 방식 변경은 없음.",
+  "sources": [
+    {
+      "title": "2028학년도 동의대학교 대학입학전형 시행계획(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254443&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2028",
+      "year": 2028
+    },
+    {
+      "title": "동의대학교 대학이념(인재상)",
+      "url": "https://www.deu.ac.kr/www/university-philosophy.do",
+      "year": 2025
+    },
+    {
+      "title": "2026학년도 동의대학교 선행학습 영향평가 자체평가보고서",
+      "url": "https://ipsi.deu.ac.kr/file/download.do?ofn=%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20260318093943773_%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90+2026%ED%95%99%EB%85%84%EB%8F%84+%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5+%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80+%EA%B2%B0%EA%B3%BC+%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F9684%2F",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 동의대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233941&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000107&searchSyr=2026",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 동의대학교 입학전형의 선행학습 영향평가 결과보고서",
+      "url": "https://ipsi.deu.ac.kr/file/download.do?ofn=2024%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20240321033600605_2024%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F6029%2F",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 동의대학교 입학전형의 선행학습 영향평가 결과보고서",
+      "url": "https://ipsi.deu.ac.kr/file/download.do?ofn=2023%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfn=20230403081859899_2023%ED%95%99%EB%85%84%EB%8F%84%20%EB%8F%99%EC%9D%98%EB%8C%80%ED%95%99%EA%B5%90%20%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%9D%98%20%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%20%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%20%EA%B2%B0%EA%B3%BC%20%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf&sfp=board%2F58%2F4155",
+      "year": 2023
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공통문항이 해마다 거의 같아 학종 문항 수가 적음(지원자별 개별 질문은 비공개). 2017~2022 보고서 미확인. 서류평가 세부 항목(평가요소별 정의) 미수집. 면접고사 안내 영상(YouTube JlDzO1eFi6Y) 내용 미확인."
+}

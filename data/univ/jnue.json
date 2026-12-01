@@ -1,0 +1,341 @@
+{
+  "id": "jnue",
+  "name": "전주교육대학교",
+  "short": "전주교대",
+  "campus": "전주 완산구 단일 캠퍼스",
+  "region": "전북",
+  "city": "전북 전주시 완산구",
+  "address": "전북특별자치도 전주시 완산구 서학로 50",
+  "lat": 35.8076,
+  "lng": 127.1519,
+  "type": "국립",
+  "admission_url": "https://enter.jnue.kr/",
+  "talent": {
+    "summary": "교훈 '참·사랑·새로움'과 '전통을 잇고 새로움을 추구하는 미래교육 실현'을 내세우며, 교직관에 입각한 사표로서의 품성을 갖춘 예비 초등교사를 기른다. 학종 서류평가는 지성·인성·창의 3개 영역으로 본다.",
+    "keywords": [
+      "참·사랑·새로움",
+      "미래교육",
+      "사표로서의 품성",
+      "지성·인성·창의"
+    ],
+    "source": "https://www.jnue.kr/portal/enter/main/main.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "지성영역",
+        "weight": "40%",
+        "items": [
+          "학업능력",
+          "학업성취도",
+          "자기주도 학습능력",
+          "탐구능력"
+        ]
+      },
+      {
+        "name": "인성영역",
+        "weight": "40%",
+        "items": [
+          "리더십",
+          "봉사정신",
+          "소통공감력",
+          "책임감 및 성실성",
+          "교직적합성"
+        ]
+      },
+      {
+        "name": "창의영역",
+        "weight": "20%",
+        "items": [
+          "창의적 사고력",
+          "자기주도력",
+          "성장가능성",
+          "도전정신"
+        ]
+      }
+    ],
+    "note": "학교생활기록부 교과·비교과를 복수의 평가위원이 정성·종합평가(서류 700점, 기본 467점). 학교폭력 조치사항은 호수별 서류점수 감점(1호 70점 등). 일부 고른기회 전형은 영역 비율 표기 없음.",
+    "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19e7cd4142396&fileSeq=2&fileStoreDir=bbs",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(교직적성우수자·지역인재선발·국가보훈대상자·다문화가정자녀·농어촌학생·기회균형선발·장애인등 대상자)",
+      "kind": "학종",
+      "units": "초등교육과 수시 195명(2027): 교직적성우수자 48, 지역인재선발 114(전북 소재 고교 3년 이수), 국가보훈 5, 다문화 5, 농어촌 11·기회균형 4·장애인 8(정원외)",
+      "stage": "1단계 서류평가 100%(교직적성우수자·지역인재선발 300%, 나머지 200%) → 2단계 서류평가 70%(700점) + 심층면접 30%(300점, 기본 200점), 수능최저 없음",
+      "format": "서류확인",
+      "time_min": 8,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "교직적성·잠재능력·학생부 신뢰도",
+          "weight": "",
+          "desc": "예비 초등교사로서의 자질을 평가하기 위해 교직적성 확인, 우수 교사로서의 잠재능력, 학생부 기재사항의 신뢰도 등을 종합평가"
+        }
+      ],
+      "notes": "2027 요강: 학생부 기반 면접, 개인별 8분 이내, 면접위원 3인. 면접위원 3인 모두 0점 처리 시 1단계 성적과 관계없이 탈락, 미응시 불합격, 면접장·대기실 휴대전화 소지 불가. 2026까지는 교직적성·인성 문항(제시문형) 2문항 + 학생부 기반 질문(8분 이내, 2025는 구상시간 8분)이었으나, 2026 보고서에서 문제출제 방식 면접을 폐지하고 학생부·진로 관심 확인 면접으로 바꾸겠다고 밝힘. 2028 시행계획(HWP)은 확인 못 해 2027 요강 기준.",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19e7cd4142396&fileSeq=2&fileStoreDir=bbs",
+      "basis_year": 2027
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "미래 사회를 대비하여 초등교사가 교육에 임하는 바람직한 자세로 요구되는 것은 무엇일까요? 구체적으로 준비하고 갖추어야 할 능력으로 무엇이 중요할까요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "학교생활 중, 본인이 주도적인 역할을 담당했던 일이 있다면 무엇인지 간단히 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "학급 회장을 수행한 경험이 초등교사가 되는 길에 어떤 도움이 되었는지 말해 보세요.",
+      "context": "학급 임원 경력이 있는 경우",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "초등교육학과에 지원하기 위하여 가장 중점을 두고 한 학교생활과 프로젝트는 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "초등교사가 되기 위해 어떠한 노력들을 해 왔으며, AI시대에 교사의 역할이 어떠해야 하는지 말씀해주시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "초등교사가 되고자 노력해 온 활동들을 말하고, 좋은 교사가 되는 능력과 자질을 갖추기 위해, 꾸준히 노력해야 할 점이 무엇이라고 생각하나요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "멘토-멘티 활동을 하면서 가장 보람찬 일과 가장 힘들었던 일은 무엇이고, 그 문제를 어떻게 풀었나요?",
+      "context": "멘토링 활동 기록이 있는 경우",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "인성",
+      "q": "새로운 일을 시도해 본 경험이 있다면, 그 결과와 배운 점을 말해보세요. 실패를 경험했을 때, 어떻게 극복했는지 구체적으로 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "장애 인식 개선 교육에 관한 창체 활동을 하였는데, 그 경험이 교사로서 학생을 이해하거나 지도하는 데 어떤 도움이 될 것이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "생기부기반",
+      "q": "핀란드 교육과 한국 교육을 비교하면서, 교사로서 어떤 점을 본받고 어떤 점을 개선해야 한다고 느꼈나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "초등교사에게 가장 중요한 역량은 무엇인가요? 그렇게 생각하는 이유와 그 역량을 키우기 위한 자신만의 방법을 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(수시, 교직적성·인성 2문항 + 학생부기반질문)",
+      "unit": "초등교육과",
+      "type": "인성",
+      "q": "학교생활에서 친구와 의견 차이로 갈등을 겪었던 경험을 소개하고, 친구와의 관계를 회복하기 위해 어떤 노력을 했는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "정시 수능위주(대면면접 5분 이내, 교직적성·인성 2문항)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "교사가 되고 싶다고 생각하게 된 계기는 무엇인가요? 또, 교사가 되기 위해 지금까지 어떤 노력을 해왔는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "정시 수능위주(대면면접 5분 이내, 교직적성·인성 2문항)",
+      "unit": "초등교육과",
+      "type": "교직",
+      "q": "학생들 사이에 서로 다른 의견이 있을 때, 학생들이 공정하고 올바른 결정을 내릴 수 있도록 교사는 어떤 역할을 해야 한다고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(수시 심층면접, 제시문 1문항 + 학생부 질문)",
+      "unit": "초등교육과",
+      "type": "제시문",
+      "q": "[가]에서 제시한 사회 현상의 변화를 요약하고, 이에 근거하여 [나]에서 추론할 수 있는 교육 문제가 무엇인지 말하시오.",
+      "context": "[가] 인류 지식의 총량이 두 배가 되는 주기가 짧아지고(지식 두 배 증가 곡선) 브리태니커 인쇄본이 중단되는 등 한번 배운 지식으로 평생 사는 시대가 끝남. [나] 수능 한 번으로 인생이 좌우되는 '정답 기계' 교육의 위기, 지식을 활용해 새로운 것을 만드는 능력이 경쟁력(『명견만리』 교육편 재구성).",
+      "follow": [],
+      "intent": " [가]의 글을 정확히 파악하는가, [가]·[나]를 참고해 교육 문제를 제시하는가",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=187114874fb0&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2023학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(수시 심층면접, 제시문 1문항 + 학생부 질문)",
+      "unit": "초등교육과",
+      "type": "제시문",
+      "q": "[가]와 [나]의 글을 근거로 미래 교육의 방향을 제시하고, 이에 맞는 교육 방법을 사례를 들어 말하시오.",
+      "context": "위 문항1과 같은 제시문",
+      "follow": [],
+      "intent": "미래 교육 방향이 제시문에 근거하는가, 방향과 교육 방법의 연계성, 적절한 사례",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=187114874fb0&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2023학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(수시 심층면접, 제시문 1문항 + 학생부 질문)",
+      "unit": "초등교육과",
+      "type": "제시문",
+      "q": "[가]에서 제시한 알트스쿨의 문제점을 지적하고, 이를 해결하기 위한 방안을 말하시오.",
+      "context": "[가] 개별 맞춤 학습 플랫폼으로 주목받던 알트스쿨이 비싼 학비, 지나친 개인화로 인한 기초 학력 저하, 실수를 통해 배울 기회 차단 등으로 문을 닫음. [나] 수업 중 자는 학생을 깨우는 문제와 이를 성적 괴롭힘으로 보는 인식 조사 결과.",
+      "follow": [],
+      "intent": "알트스쿨 문제점이 제시문에 근거하는가, 문제점과 해결 방안의 연계",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=187114874fb0&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2023학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(수시 심층면접, 제시문 1문항 + 학생부 질문)",
+      "unit": "초등교육과",
+      "type": "상황",
+      "q": "만약, 자신이 [나]와 같은 상황에 처한 교사라면, 학생 지도를 어떻게 할지 말하시오.",
+      "context": "위 알트스쿨 문항과 같은 제시문의 [나](수업 중 자는 학생 지도)",
+      "follow": [],
+      "intent": "학생 지도 방안의 현실성",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=187114874fb0&fileSeq=1&fileStoreDir=bbs",
+      "src_title": "2023학년도 전주교육대학교 선행학습 영향평가 자체평가보고서"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접 문항은 고교 교육과정을 정상적으로 이수한 학생 수준에서 예비교사로서의 소양과 품성을 피력할 수 있도록 출제하며, 최근 사회 이슈를 다양한 관점에서 자기 주장을 펼 수 있는 주제로 낸다(2026 보고서).",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs"
+    },
+    {
+      "text": "면접고사 일정은 1단계 발표 후 홈페이지에서 직접 확인하고, 수험표와 인정 신분증(주민등록증, 운전면허증, 청소년증, 학생증 등)을 지참한다. 도서관 대출증 등은 인정되지 않는다.",
+      "source": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19e7cd4142396&fileSeq=2&fileStoreDir=bbs"
+    }
+  ],
+  "changes_2028": "2028학년도 입학전형계획은 입학처에 HWP로만 게시되어 내용을 확인하지 못함. 2027부터 문제출제(제시문)형 면접을 폐지하고 학생부 기반 면접(8분 이내)으로 전환.",
+  "sources": [
+    {
+      "title": "2027학년도 전주교육대학교 신입생 수시모집 요강",
+      "url": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19e7cd4142396&fileSeq=2&fileStoreDir=bbs",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 전주교육대학교 선행학습 영향평가 자체평가보고서",
+      "url": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=19fcf7deedb39&fileSeq=1&fileStoreDir=bbs",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 수시모집 면접고사 안내(입학처 공지)",
+      "url": "https://www.jnue.kr/portal/enter/bbs/view.do?menuId=M0007000100000000&boardSeq=13744",
+      "year": 2025
+    },
+    {
+      "title": "2023학년도 전주교육대학교 선행학습 영향평가 자체평가보고서",
+      "url": "https://portal.jnue.kr/ext/html5fileupload/fileDownload.do?fileId=187114874fb0&fileSeq=1&fileStoreDir=bbs",
+      "year": 2023
+    },
+    {
+      "title": "2028학년도 입학전형계획(입학처 공지, HWP)",
+      "url": "https://www.jnue.kr/portal/enter/bbs/view.do?menuId=M0007000100000000&boardSeq=15646",
+      "year": 2028
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 시행계획은 HWP라 미확인(interviews는 2027 요강 기준, basis_year 2027). 2028·2027 정시 면접 실시 여부 미확인(2026 정시는 대면면접 5분 이내 교직적성·인성 2문항). 공식 인재상 페이지를 찾지 못해 교훈·슬로건으로 대신함. 면접 평가요소별 배점 비공개. 2024·2025학년도 선행학습 보고서 문항은 확인하지 못함. 2027 학생부 기반 면접 문항은 아직 공개되지 않음."
+}

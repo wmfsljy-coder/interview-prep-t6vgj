@@ -1,0 +1,150 @@
+{
+  "id": "kyonggi",
+  "name": "경기대학교",
+  "short": "경기대",
+  "campus": "수원캠퍼스(수원 영통구)·서울캠퍼스(서대문구)",
+  "region": "경기",
+  "city": "경기 수원시 영통구",
+  "address": "경기도 수원시 영통구 광교산로 154-42",
+  "lat": 37.3002, "lng": 127.0352,
+  "type": "사립",
+  "admission_url": "https://enter.kyonggi.ac.kr/",
+  "talent": {
+    "summary": "진(眞)·성(誠)·애(愛) 건학이념을 바탕으로 '지성·덕성·감성의 조화를 바탕으로 자율적 인격을 갖추고 국가와 인류사회 발전에 기여하는 인재'를 기르며, 이를 '올바른(ALL BARUN) 참인재'로 제시한다. BARUN 핵심역량은 창의융합역량(B), 자기계발역량(A), 시민의식(R), 소통역량(U), 협업역량(N)이다.",
+    "keywords": ["진·성·애", "ALL BARUN 참인재", "창의융합역량", "자기계발역량", "시민의식", "소통역량", "협업역량"],
+    "source": "https://www.kyonggi.ac.kr/www/contents.do?key=8359"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업성취수준(학업탐구역량)", "weight": "30%", "items": ["학업성취도", "학업탐구과정(융합적 사고)", "학업적 성장 과정"]},
+      {"name": "계열적합성(학업탐구역량)", "weight": "30%", "items": ["계열 관심도", "계열 관련 이수 노력", "계열탐색 노력", "계열 관련 소양"]},
+      {"name": "자기주도성(자기계발역량)", "weight": "20%", "items": ["자기주도적 노력", "능동적 참여"]},
+      {"name": "공동체의식(공동체역량)", "weight": "20%", "items": ["나눔과 배려", "협력적 소통", "책임감", "리더십"]}
+    ],
+    "note": "KGU학생부종합·기회균형선발·사회배려대상자·특수교육대상자전형 기준. SW우수자전형은 학업성취수준 25%, 계열적합성 35%, 자기주도성 20%, 공동체의식 20%. 입학사정관 2~3인이 학교생활기록부를 종합 정성평가(척도 S·A·B·M(C+)·C·D·E). 진로선택과목 성취도는 정량 평가하지 않음.",
+    "source": "https://enter.kyonggi.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=650&CONTENTS_NO=1&TYPE_CODE=C0601",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 KGU학생부종합전형",
+      "kind": "학종",
+      "units": "수원캠퍼스 624명·서울캠퍼스 56명(2028 계획, 디자인비즈학부는 아래 별도 항목)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "잠재역량", "weight": "15%", "desc": "모집단위 인재상의 부합도와 학업수학 가능성 (서류 기반 항목: 학업성취수준·계열적합성·자기주도성)"},
+        {"name": "사회역량", "weight": "10%", "desc": "건전한 인격과 협력을 토대로 공동체 구성원으로서의 역할 수행 정도 (서류 기반 항목: 공동체의식)"},
+        {"name": "소통역량", "weight": "5%", "desc": "질문 의도를 제대로 이해하고 답변하는 능력"}
+      ],
+      "notes": "일대다 개별면접, 학교생활기록부 기반 확인 면접(서류평가 때 개발한 문항 사용). 가이드북은 '면접위원 2인, 10분 내외 질의응답'과 '입학사정관 2-3인'을 함께 표기. 수능최저 없음. 평가요소 비율은 2027 가이드북 기준(2028 계획에는 비율 미기재).",
+      "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=1&SITE_NO=2&BBS_SEQ=4364&FILE_SEQ=14",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 KGU학생부종합전형(디자인비즈학부)",
+      "kind": "학종",
+      "units": "디자인비즈학부",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "혼합",
+      "time_min": 15,
+      "prep_min": 60,
+      "interviewers": 2,
+      "eval": [
+        {"name": "잠재역량", "weight": "15%", "desc": "모집단위 인재상의 부합도와 학업수학 가능성"},
+        {"name": "사회역량", "weight": "10%", "desc": "공동체 구성원으로서의 역할 수행 정도"},
+        {"name": "소통역량", "weight": "5%", "desc": "질문 의도를 이해하고 답변하는 능력"}
+      ],
+      "notes": "A3 용지에 아이디어 스케치 작성(60분) → 입실 후 작성자료 발표(3분 내외) → 면접위원 2인 질의응답(12분 내외). 아이디어 스케치 평가 방향: 이해력·분석력, 구성력·표현력, 논리력·표현력. time_min은 발표 3분+질의 12분 합산.",
+      "source": "https://enter.kyonggi.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=650&CONTENTS_NO=1&TYPE_CODE=C0601",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 SW우수자전형",
+      "kind": "학종",
+      "units": "AI컴퓨터공학부 15명(2028 계획)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "잠재역량", "weight": "15%", "desc": "모집단위 인재상의 부합도와 학업수학 가능성"},
+        {"name": "사회역량", "weight": "10%", "desc": "공동체 구성원으로서의 역할 수행 정도"},
+        {"name": "소통역량", "weight": "5%", "desc": "질문 의도를 이해하고 답변하는 능력"}
+      ],
+      "notes": "지원자격: 소프트웨어 분야에 관심과 활동이 있는 자. 서류평가에서 계열적합성 35% 반영.",
+      "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=1&SITE_NO=2&BBS_SEQ=4364&FILE_SEQ=14",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 특수교육대상자전형(정원외)",
+      "kind": "학종",
+      "units": "수원캠퍼스 4명(2028 계획)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "잠재역량", "weight": "15%", "desc": "모집단위 인재상의 부합도와 학업수학 가능성"},
+        {"name": "사회역량", "weight": "10%", "desc": "공동체 구성원으로서의 역할 수행 정도"},
+        {"name": "소통역량", "weight": "5%", "desc": "질문 의도를 이해하고 답변하는 능력"}
+      ],
+      "notes": "장애인 등록자·특수교육대상자·국가보훈 상이등급자 대상.",
+      "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=1&SITE_NO=2&BBS_SEQ=4364&FILE_SEQ=14",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "인성", "q": "(2학년 동아리) 동아리 활동에서 다른 사람들을 이끌며 코딩을 주도한 경험이 나타나는데 동아리원들과 협력할 때 가장 중요하게 생각한 점과 활동 과정을 구체적으로 말씀해주세요.", "context": "학생부 동아리 기록에 코딩 활동 주도 경험이 있는 경우", "follow": [], "intent": "사회영역(인성, 공동체의식) 관련 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "src_title": "2026학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2026, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "인성", "q": "(3학년 진로활동) 공공 문제를 해결할 때 여러 사람의 의견이 충돌하면, 의견을 조정하고 균형을 맞추기 위해 어떤 접근을 했는지, 그 과정에서 배운 점을 말씀해주세요.", "context": "", "follow": [], "intent": "사회영역(인성, 공동체의식) 관련 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "src_title": "2026학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2026, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "인성", "q": "(3학년 행동특성 및 종합의견) 학급 내 교실지키미 역할을 수행한 경험이 있다면, 이 역할을 맡게 된 이유와 학급 친구들을 위해 수행한 활동, 활동 후 느낀 점을 말씀해주세요.", "context": "", "follow": [], "intent": "사회영역(인성, 공동체의식) 관련 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "src_title": "2026학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2026, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "생기부기반", "q": "(3학년 자율교육과정) 리튬이온 배터리의 특성과 '왜 다른 알칼리 금속이 아닌 리튬을 사용하는지' 조사하고 발표한 과정과 내용을 구체적으로 설명해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "src_title": "2026학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2026, "track": "학생부종합(KGU학생부종합)", "unit": "인문", "type": "생기부기반", "q": "(3학년 사회문제 탐구) '미국 관세 정책에 따른 한국 기업의 영향'을 주제로 질적 연구를 수행하며, 조사 과정과 연구 내용을 구체적으로 설명해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "src_title": "2026학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2026, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "생기부기반", "q": "(3학년 확률과 통계) '실험의 정밀성과 정확성을 판단하기 위한 신뢰도와 타당도 분석'을 주제로 보고서를 작성하며 배운 점을 구체적으로 설명해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "src_title": "2026학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2026, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "생기부기반", "q": "(3학년 동아리) 세균 배양 실험을 응용해 숯의 수질 정화 능력을 실험하며, 실험 설계에서 중요하게 생각한 점과 개선 과정을 구체적으로 설명해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "src_title": "2026학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2026, "track": "학생부종합(KGU학생부종합·디자인비즈학부)", "unit": "디자인비즈학부", "type": "제시문", "q": "이러한 문제를 해결할 방법에 관한 새로운 공공디자인 아이디어를 글로 설명하고 스케치로 표현하시오.", "context": "공공디자인은 공익을 추구하고 대중의 편의를 고려하며 미적으로도 아름다워야 하는, 공공성에 중점을 둔 디자인이라는 제시문. 오늘날 주거지역의 전봇대나 지하철역 입구 주변 쓰레기 무단투기가 심각한 사회문제로 대두되고 있다는 상황 제시(A3 용지, 60분).", "follow": [], "intent": "문제의 핵심 이해·해결 방안 제시(이해력, 분석력), 아이디어의 독특함·스케치의 창의성(구성력, 표현력), 설명의 구체성(논리력, 표현력)", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "src_title": "2026학년도 경기대학교 선행학습 영향평가 보고서 <문항9>, 2027 학생부위주전형 가이드북"},
+    {"year": 2025, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "인성", "q": "3년간 지속적으로 학생회 임원으로 활동한 기록이 있는데, 활동 중 다른 팀원과의 의견 차이가 발생한 경우 문제를 어떻게 해결하였는지 사례 중심으로 말씀해주세요.", "context": "", "follow": [], "intent": "사회영역(인성, 공동체의식) 관련 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3960&FILE_SEQ=1", "src_title": "2025학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2025, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "인성", "q": "(3학년 자율활동) 또래협력학습활동에서 멘토의 역할을 맡은 것으로 나와있는데 멘토로서 멘티 학생에게 기여하기 위해 했던 활동이 무엇이었는지 말씀해 주세요.", "context": "", "follow": [], "intent": "사회영역(인성, 공동체의식) 관련 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3960&FILE_SEQ=1", "src_title": "2025학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2025, "track": "학생부종합(KGU학생부종합)", "unit": "인문", "type": "생기부기반", "q": "(3학년 사회문제탐구) 미중 무역전쟁 관련 내용을 조사한 것으로 나오는데 두 나라 중 무역전쟁에서 더 큰 피해를 입는 국가와 그 이유에 대해 근거를 들어 설명해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3960&FILE_SEQ=1", "src_title": "2025학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2025, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "생기부기반", "q": "(3학년 진로활동) 데이터 분석에서 통계의 역할에 대해 탐구한 내용이 있는데, 본인이 생각하는 통계의 역할은 무엇인지 사례를 들어 설명해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3960&FILE_SEQ=1", "src_title": "2025학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2025, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "생기부기반", "q": "(3학년 화학실험) 뷰렛을 활용한 적정 실험을 수행한 것으로 나와 있는데 뷰렛으로 오차를 줄이기 위해서는 어떻게 실험방법을 수행해야 하는지 말씀해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3960&FILE_SEQ=1", "src_title": "2025학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2025, "track": "학생부종합(KGU학생부종합)", "unit": "인문", "type": "생기부기반", "q": "(3학년 동아리) '탄소중립과 물가안정 중 무엇을 우선해야 하는가'라는 주제로 토론을 하였는데 자료 수집 과정과 주제에 대한 본인의 생각을 말씀해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3960&FILE_SEQ=1", "src_title": "2025학년도 경기대학교 선행학습 영향평가 보고서 <부록2>"},
+    {"year": 2023, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "인성", "q": "3년 동안 학급임원으로 활동하였는데 활동을 하며 어려움은 없었나요? 있다면 어떻게 극복하였고 학급임원으로서 활동을 지속하게 된 이유는 무엇인가요?", "context": "", "follow": [], "intent": "사회영역(인성, 공동체의식) 관련 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3958&FILE_SEQ=1", "src_title": "2023학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2023, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "생기부기반", "q": "미래 로봇 산업의 발전에 대한 보고서를 작성하게 된 계기와 이를 통해 얻은 결론이 무엇인지 내용과 함께 설명해주세요.", "context": "", "follow": [], "intent": "서류 진위 확인을 위한 신뢰성 검증 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3958&FILE_SEQ=1", "src_title": "2023학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2023, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "생기부기반", "q": "선형회귀분석을 사용하여 학습시간과 성적의 상관관계에 대해 분석한 내용에 대해 구체적으로 설명해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3958&FILE_SEQ=1", "src_title": "2023학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2023, "track": "학생부종합(KGU학생부종합)", "unit": "인문", "type": "생기부기반", "q": "문화예술 콘텐츠에서 스토리텔링이 차지하는 비중에 관한 탐구보고서를 작성하였는데 필요한 자료는 어떻게 수집하였는지와 탐구한 내용이 무엇인지에 대해 설명해주세요.", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3958&FILE_SEQ=1", "src_title": "2023학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2023, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "생기부기반", "q": "초고층 건물에 대해 조사해 발표하였는데 조사하는 과정에서 새롭게 알게 된 지식은 무엇이며, 초고층을 구성하는데 특별히 고려해야 할 사항이 있다면 무엇이라고 생각하나요?", "context": "", "follow": [], "intent": "잠재역량(전공 관련 활동 및 경험, 발전가능성) 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3958&FILE_SEQ=1", "src_title": "2023학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2022, "track": "학생부종합(KGU학생부종합)", "unit": "인문", "type": "생기부기반", "q": "심화 국어 진로선택과목을 선택한 이유는 무엇인가요? 이 수업에서 '**'에 대한 연구에 참여했다는 기록이 있는데 그 과정을 구체적으로 설명해주세요.", "context": "", "follow": [], "intent": "서류 진위 확인을 위한 신뢰성 검증 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3957&FILE_SEQ=1", "src_title": "2022학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2022, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "인성", "q": "다문화가정 학습지원 봉사기록이 있는데, 어떤 계기로 이 봉사에 참여하게 되었나요? 본인의 주된 역할은 무엇이었으며 이 활동을 할 때에 가장 염두에 둔 부분이 있다면 무엇인가요?", "context": "", "follow": [], "intent": "인성영역 관련 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3957&FILE_SEQ=1", "src_title": "2022학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2022, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "전공", "q": "신소재에 관심이 생겨 그래핀에 대해 조사해 발표하였는데 자료 수집 방법과 내용에 대해 말씀해주세요.", "context": "", "follow": [], "intent": "전공 관련 활동 및 경험에 관한 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3957&FILE_SEQ=1", "src_title": "2022학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2022, "track": "학생부종합(KGU학생부종합)", "unit": "인문", "type": "전공", "q": "한국사 수업 세특 기록에, 일제강점기에 한국어와 한글을 말살하기 위해 추진한 정책을 자세히 파악하여 발표하였다는 기록이 있는데 어떤 정책이었으며 관련된 자료는 어디서 어떻게 찾았나요?", "context": "", "follow": [], "intent": "전공 관련 활동 및 경험에 관한 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3957&FILE_SEQ=1", "src_title": "2022학년도 선행학습 영향평가 결과보고서(경기대학교) <부록2>"},
+    {"year": 2021, "track": "학생부종합(KGU학생부종합)", "unit": "공통", "type": "인성", "q": "3년 연속 농촌 일손 돕기 봉사활동을 하였는데 본인의 주된 역할은 무엇이었으며 이 활동을 통해 무엇을 배우고 느꼈나요?", "context": "", "follow": [], "intent": "인성영역 관련 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3956&FILE_SEQ=1", "src_title": "2021학년도 선행학습 영향평가 보고서(경기대학교) <부록2>"},
+    {"year": 2021, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "전공", "q": "진로희망이 기계공학자에서 스포츠 웨어러블 공학자로 바뀌었는데 진로희망이 달라진 계기는 무엇인가요? 스포츠 웨어러블 공학자는 어떤 일을 하는 사람인가요?", "context": "", "follow": [], "intent": "전공 관련 활동 및 경험에 관한 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3956&FILE_SEQ=1", "src_title": "2021학년도 선행학습 영향평가 보고서(경기대학교) <부록2>"},
+    {"year": 2021, "track": "학생부종합(KGU학생부종합)", "unit": "자연", "type": "생기부기반", "q": "동아리에서 '사용하는 숟가락 소재에 따른 음식의 세균 증식 정도'에 대해 탐구하였는데, 탐구 내용과 과정, 결과에 대해서 설명해주세요.", "context": "", "follow": [], "intent": "전공 관련 활동 및 경험에 관한 예시 문항", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3956&FILE_SEQ=1", "src_title": "2021학년도 선행학습 영향평가 보고서(경기대학교) <부록2>"}
+  ],
+  "tips": [
+    {"text": "면접은 학교생활기록부 기재 내용의 진위를 확인하면서 잠재역량·사회역량·소통역량을 평가하는 서류 기반 확인 면접이다. 서류평가 때 개발한 문항으로 질문한다.", "source": "https://enter.kyonggi.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=650&CONTENTS_NO=1&TYPE_CODE=C0601"},
+    {"text": "2단계에서도 서류평가 비중(70%)이 높고 면접도 서류 기반이라, 3배수권 학생이 면접으로 1배수권이 되어 합격하는 사례는 많지 않다(대학 FAQ).", "source": "https://enter.kyonggi.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=650&CONTENTS_NO=1&TYPE_CODE=C0601"},
+    {"text": "잦은 미인정 지각·결석 등 출결 특이사항은 자기주도성 평가에 반영되며 서류기반 면접에서 관련 질문을 받을 수 있다.", "source": "https://enter.kyonggi.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=650&CONTENTS_NO=1&TYPE_CODE=C0601"},
+    {"text": "보고서가 밝힌 질문 유형: 서류 진위 확인을 위한 신뢰성 검증 질문을 바탕으로 사회영역(인성, 공동체의식) 질문과 잠재역량(전공(계열) 관련 활동 및 경험, 성장가능성) 질문으로 나뉘며, 교과지식을 묻지 않는다.", "source": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1"}
+  ],
+  "changes_2028": "2028 시행계획: KGU학생부종합전형 680명(수원 624·서울 56), SW우수자 15명, 특수교육대상자 4명. 전형방법은 2027과 같이 1단계 서류 100%(3배수) → 2단계 1단계 70% + 면접 30%, 일대다 면접(디자인비즈학부는 아이디어 스케치 후 면접). 면접 평가요소별 비율은 2028 계획 문서에 따로 적혀 있지 않음.",
+  "sources": [
+    {"title": "2028학년도 경기대학교 대학입학전형 시행계획(PDF)", "url": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=1&SITE_NO=2&BBS_SEQ=4364&FILE_SEQ=14", "year": 2028},
+    {"title": "2027학년도 경기대학교 학생부위주전형 가이드북(PDF)", "url": "https://enter.kyonggi.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=650&CONTENTS_NO=1&TYPE_CODE=C0601", "year": 2027},
+    {"title": "2026학년도 경기대학교 선행학습 영향평가 보고서", "url": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3961&FILE_SEQ=1", "year": 2026},
+    {"title": "2025학년도 경기대학교 선행학습 영향평가 보고서", "url": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3960&FILE_SEQ=1", "year": 2025},
+    {"title": "2023학년도 선행학습 영향평가 결과보고서(경기대학교)", "url": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3958&FILE_SEQ=1", "year": 2023},
+    {"title": "2022학년도 선행학습 영향평가 결과보고서(경기대학교)", "url": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3957&FILE_SEQ=1", "year": 2022},
+    {"title": "2021학년도 선행학습 영향평가 보고서(경기대학교)", "url": "https://enter.kyonggi.ac.kr/ajaxfile/FR_SVC/FileDown.do?GBN=X01&BOARD_SEQ=6&SITE_NO=2&BBS_SEQ=3956&FILE_SEQ=1", "year": 2021},
+    {"title": "경기대학교 입학처 선행학습영향평가 게시판", "url": "https://enter.kyonggi.ac.kr/cms/FR_CON/index.do?MENU_ID=330&CONTENTS_NO=3", "year": 2026},
+    {"title": "경기대학교 BARUN 핵심역량", "url": "https://www.kyonggi.ac.kr/www/contents.do?key=8359", "year": 2023}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2024학년도 보고서 첨부파일이 다운로드되지 않아(0바이트) 2024 문항 없음. 2017~2020 보고서는 확인하지 않음. 2027 수시모집요강 PDF가 이미지형이라 블라인드 면접 세부 규정(교복·실명 언급 금지 등)과 녹화 여부를 직접 확인하지 못함. 면접위원 수는 가이드북에 '2인'과 '2-3인'이 함께 나옴. 재외국민전형·체육특기자전형 면접은 수집 대상에서 제외. 서울캠퍼스 모집단위별 면접 차이 확인 못 함."
+}

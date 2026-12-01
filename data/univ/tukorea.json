@@ -1,0 +1,105 @@
+{
+  "id": "tukorea",
+  "name": "한국공학대학교",
+  "short": "한국공학대",
+  "campus": "시흥캠퍼스(정왕동)",
+  "region": "경기",
+  "city": "경기 시흥시",
+  "address": "경기도 시흥시 산기대학로 237 (정왕동)",
+  "lat": 37.3401, "lng": 126.7335,
+  "type": "사립",
+  "admission_url": "https://iphak.tukorea.ac.kr/",
+  "talent": {
+    "summary": "건학이념 실사구시(實事求是)를 바탕으로 '열린마음과 도전정신을 바탕으로 문제해결 능력을 함양하는 창의형 지식인', '진취적·개방적 마인드에 기초한 비전과 역량을 겸비한 진취적 세계인', '전문지식과 산학협력을 바탕으로 현장중심의 혁신을 주도하는 실천형 전문가'를 기른다. 핵심역량은 융합사고·전공직무·문제해결·자기관리·대인관계·글로벌역량.",
+    "keywords": ["실사구시", "창의형 지식인", "진취적 세계인", "실천형 전문가", "산학협력", "문제해결역량"],
+    "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "30%", "items": ["교과목별 학업성취도(석차등급·성취도·원점수·평균·표준편차·수강자수 등 종합)", "선택과목의 학습위계에 따른 이수", "자기주도적 지식 습득 노력", "수업 참여 태도"]},
+      {"name": "진로역량", "weight": "55%", "items": ["전공(진로) 관련 교과목 학업성취도", "전공 관련 과목 선택·이수 정도", "전공 관련 과목 이수를 위한 추가 노력", "전공 관련 다양한 활동(탐구) 참여와 성과"]},
+      {"name": "공동체역량", "weight": "15%", "items": ["맡은 역할에 최선을 다한 경험", "나눔/배려 실천", "협력을 통한 공동 과제 완성", "아래로부터의 리더십", "학교폭력 관련 기록 여부"]}
+    ],
+    "note": "창의인재·기회균형전형 서류평가 기준(2027 가이드북). 융합인재전형 서류평가는 학업역량 45%, 진로역량 40%, 공동체역량 15%. 학교생활기록부(또는 대체 서식)로 교과 성적과 비교과 활동을 종합 정성평가하며 블라인드 처리.",
+    "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(창의인재)",
+      "kind": "학종",
+      "units": "전 모집단위(자유전공학부 및 단과대학 통합선발 모집단위 제외)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "학업역량", "weight": "30%", "desc": "학업 성실성·자기주도성·문제해결력, 대학에서의 성장 잠재력"},
+        {"name": "진로역량", "weight": "40%", "desc": "전공(진로)에 대한 관심 정도, 준비 및 노력 과정"},
+        {"name": "공동체역량", "weight": "30%", "desc": "성실성·책임감·배려심·협력적 태도·공동체 안에서의 리더십"}
+      ],
+      "notes": "학교생활기록부(또는 대체 서식) 기반 구술 개별면접, 입학사정관 2명, 10분 이내. 공통 문항 + 학생 개별 문항. 블라인드 면접: 임의 수험번호 순서 진행, 교복 등 출신고교 유추 의상 금지(착용 시 환복), 출신고교·수험번호·성명·부모 직업 언급 시 1차 구두 경고 후 반복하면 부정행위 처리. 학교폭력 조치사항(1~9호) 있으면 면접 공동체의식 영역에 H(24점) 부여. 면접 요소 비율은 2027 가이드북 기준.",
+      "source": "https://iphak.tukorea.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2007&save_file_nm=notice_20260430172445_6617.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(조기취업형계약학과)(정원외) 수시",
+      "kind": "학종",
+      "units": "스마트전자공학과, AI소프트웨어학과, IT융합디자인공학과, 스마트그린소재공학과",
+      "stage": "1단계 서류 100%(5배수) → 2단계 면접 100%",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "성실성", "weight": null, "desc": ""},
+        {"name": "직무적합성", "weight": null, "desc": ""},
+        {"name": "공동체의식", "weight": null, "desc": ""}
+      ],
+      "notes": "구술면접, 면접관 2명 개별면접 15분 이내. 2026 영향평가 보고서에 따르면 면접위원은 위촉/전임사정관 1명 + 산업체 1명이며 학교생활기록부를 바탕으로 면접. 국내기업 취업에 결격사유가 없는 자가 지원 가능. 정시(가군)에도 같은 전형이 있으나 1단계 서류는 교과 40%·출석 60% 정량평가.",
+      "source": "https://iphak.tukorea.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2007&save_file_nm=notice_20260430172445_6617.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "자연", "type": "생기부기반", "q": "물리2 과목을 이수했는데, 배운 내용 중에서 가장 기억에 남는 내용은 무엇인가요?", "context": "학생부에 물리학Ⅱ 이수 기록이 있는 경우", "follow": [], "intent": "학업역량: 주도적 학습 참여와 학습 전략, 학업 성실성·자기주도성·문제해결력 확인", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항(2026 가이드북에도 수록)"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "인성", "q": "고교 생활 중 문제해결을 위해 남들과는 다른 자신만의 아이디어를 도출해서 일을 잘 해냈던 경험이 있나요?", "context": "", "follow": [], "intent": "학업역량: 대학 입학 후 성장 잠재력 확인", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "생기부기반", "q": "매일 자투리 시간에 학업을 위해 노력했다는 내용이 있는데, 해당 시간에 주로 어떤 과목을 공부했나요? 실제로 효과가 있었나요?", "context": "", "follow": [], "intent": "학업역량: 자신만의 학습 전략과 실천 확인", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "전공", "q": "졸업 후 어떤 분야로 진출할 계획이며 어떻게 준비할 것인가요?", "context": "", "follow": [], "intent": "학업역량: 대학에서의 구체적 학업 계획, 꿈과 포부", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "생기부기반", "q": "수학 관련 과목의 등급이 지속적으로 하락한 이유는 무엇인가요?", "context": "성적 하락 등 불리한 요소가 학생부에 보이는 경우", "follow": [], "intent": "학업역량: 불리한 상황을 어떻게 인식하고 보완하려 노력했는지 솔직하게 설명하는지", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "전공", "q": "한국공학대학교의 ○○학과에 지원한 이유가 무엇인가요?", "context": "", "follow": [], "intent": "진로역량: 전공(진로)에 대한 관심 정도, 준비 및 노력 과정", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "전공", "q": "○○학과에 진학하여 가장 듣고 싶은 수업은 무엇인가요? 그 이유는 무엇인가요?", "context": "", "follow": [], "intent": "진로역량: 전공(진로)에 대한 관심 정도, 준비 및 노력 과정", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "자연", "type": "생기부기반", "q": "다양한 프로그래밍 언어를 공부했다고 되어 있는데, 학습한 프로그래밍 언어 중에 가장 흥미로운 프로그래밍 언어는 무엇인가요? 그 이유는 무엇인가요?", "context": "", "follow": [], "intent": "진로역량: 전공 관련 관심과 노력 확인", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "자연", "type": "생기부기반", "q": "3학년 때 전자 탐구 동아리 활동을 하며 반도체가 야기하는 환경 문제를 탐구했다는데, 반도체가 야기하는 환경 문제가 무엇이었나요? 이를 해결할 수 있는 방안은 무엇이 있을까요?", "context": "", "follow": [], "intent": "진로역량: 전공 관련 탐구 내용 이해도", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "인문", "type": "생기부기반", "q": "공정 무역에 대해서 학습한 경험이 있는데, 공정 무역의 문제점은 무엇이라고 생각하나요?", "context": "", "follow": [], "intent": "진로역량: 학습 경험에 대한 이해와 생각", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "인성", "q": "학급자치회 회장으로서 학급을 위해 기여한 바가 크다고 학교생활기록부에 나와 있는데, 학급 단합을 위해 어떤 노력을 하였나요?", "context": "", "follow": [], "intent": "공동체역량: 성실성·책임감·배려심·협력적 태도·리더십", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "인성", "q": "학교에서 어려움을 겪는 친구를 도와주고 보람을 느꼈던 경험이 있나요?", "context": "", "follow": [], "intent": "공동체역량: 배려와 공동체 기여", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "인성", "q": "팀을 이루어 진행했던 활동 중에서 가장 기억에 남는 활동은 무엇인가요?", "context": "", "follow": [], "intent": "공동체역량: 맡은 역할 수행, 갈등·어려움 극복, 소통", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2027, "track": "학생부종합(창의인재)", "unit": "공통", "type": "생기부기반", "q": "출결사항에 미인정 결과와 결석이 있는데, 무슨 일로 인해 발생한 것인가요?", "context": "출결에 미인정 결과·결석이 있는 경우", "follow": [], "intent": "공동체역량: 성실성 확인", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "src_title": "2027 한국공학대학교 학생부종합전형 가이드북 면접평가 예시 문항"},
+    {"year": 2024, "track": "학생부종합(창의인재)", "unit": "공통", "type": "인성", "q": "봉사활동 중 가장 의미 있었던 활동은 무엇이며, 본인이 생각하는 봉사의 의미에 대해서 말해보세요.", "context": "", "follow": [], "intent": "인성: 행동의 동기·이유와 그 과정에 담긴 가치관과 태도", "source": "https://iphak.tukorea.ac.kr/img/file/2024_guidebook.pdf", "src_title": "2024 한국공학대학교 학생부종합전형 가이드북 면접 예시 문항"},
+    {"year": 2024, "track": "학생부종합(창의인재)", "unit": "공통", "type": "인성", "q": "학급 활동, 모둠활동에서 임원을 하면서 집단의 목표 달성을 위해 본인이 열심히 참여했던 경험이 있다면 말해보세요.", "context": "", "follow": [], "intent": "인성: 성실성·가치관·성품·리더십", "source": "https://iphak.tukorea.ac.kr/img/file/2024_guidebook.pdf", "src_title": "2024 한국공학대학교 학생부종합전형 가이드북 면접 예시 문항"},
+    {"year": 2024, "track": "학생부종합(창의인재)", "unit": "공통", "type": "전공", "q": "지원한 전공과 관련 있는 창의적 체험활동 중 본인이 가장 만족했던 활동은 무엇이며, 구체적으로 어떤 활동을 했는지 말해주세요.", "context": "", "follow": [], "intent": "전공적합성: 학과에 대한 관심 정도, 준비 및 노력 과정", "source": "https://iphak.tukorea.ac.kr/img/file/2024_guidebook.pdf", "src_title": "2024 한국공학대학교 학생부종합전형 가이드북 면접 예시 문항"},
+    {"year": 2024, "track": "학생부종합(창의인재)", "unit": "자연", "type": "생기부기반", "q": "물리, 화학, 생명과학, 지구과학 심화 학습을 이수하였는데, 본인이 선호하는 과목과 진로에 영향을 준 과목은 무엇이며, 그 이유는?", "context": "", "follow": [], "intent": "전공적합성: 학업 역량과 전공 적합 역량", "source": "https://iphak.tukorea.ac.kr/img/file/2024_guidebook.pdf", "src_title": "2024 한국공학대학교 학생부종합전형 가이드북 면접 예시 문항"},
+    {"year": 2024, "track": "학생부종합(창의인재)", "unit": "공통", "type": "인성", "q": "학업 외에 본인이 대학 생활을 하는 동안 계발하고 싶은 역량과 그 이유, 구체적인 계획에 대해서 말해보세요.", "context": "", "follow": [], "intent": "발전가능성: 대학 입학 후 성장 잠재력", "source": "https://iphak.tukorea.ac.kr/img/file/2024_guidebook.pdf", "src_title": "2024 한국공학대학교 학생부종합전형 가이드북 면접 예시 문항"},
+    {"year": 2024, "track": "학생부종합(창의인재)", "unit": "공통", "type": "인성", "q": "자신의 장단점을 간략하게 말하고, 특히 단점을 극복하기 위해 고교생활 중 가장 노력했던 사례를 말해보세요.", "context": "", "follow": [], "intent": "발전가능성: 창의성·리더십 등 잠재력", "source": "https://iphak.tukorea.ac.kr/img/file/2024_guidebook.pdf", "src_title": "2024 한국공학대학교 학생부종합전형 가이드북 면접 예시 문항"}
+  ],
+  "tips": [
+    {"text": "면접은 학교생활기록부(또는 대체 서식) 기반 개별면접으로, 공통 문항과 학생 개별 문항을 10분 이내로 묻는다. 학생부에 적힌 내용은 무엇이든 개별 문항이 될 수 있으니 자신의 학생부를 잘 숙지해야 한다.", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf"},
+    {"text": "성적 하락 같은 불리한 요소를 물으면 그 상황을 어떻게 인식하고 보완하려 노력했는지를 중심으로 솔직하게 설명하는 것이 좋다.", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf"},
+    {"text": "EH제도·가족회사제도 등 학교 정보를 미리 파악해 답변의 설득력을 높이고 학교에 대한 관심을 보여주면 더 좋은 평가를 받을 수 있다. 학교 관련 기사와 홈페이지를 평소 파악해 두라.", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf"},
+    {"text": "공동체 경험은 맡은 역할을 어떻게 수행했는지, 갈등·어려움을 어떻게 극복했는지, 타인과 어떻게 소통했는지를 구체적으로 설명해야 한다.", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf"},
+    {"text": "면접 당일 교복 등 출신고교를 유추할 수 있는 옷은 금지(환복 후 면접), 출신고교·수험번호·성명·부모 직업 언급 시 1차 경고 후 반복하면 부정행위 처리.", "source": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf"}
+  ],
+  "changes_2028": "2028 시행계획: 학생부종합(창의인재) 1단계 선발 배수가 3배수로 표기됨(2027 가이드북은 4배수). 2단계 서류 60% + 면접 40%, 입학사정관 2명 개별면접 10분 이내는 유지. 조기취업형계약학과는 1단계 5배수 → 2단계 면접 100%(면접관 2명, 15분 이내).",
+  "sources": [
+    {"title": "2028학년도 한국공학대학교 대학입학전형 시행계획(PDF)", "url": "https://iphak.tukorea.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2007&save_file_nm=notice_20260430172445_6617.pdf", "year": 2028},
+    {"title": "2027 한국공학대학교 학생부종합전형 가이드북", "url": "https://iphak.tukorea.ac.kr/img/file/2027_guidebook.pdf", "year": 2027},
+    {"title": "2026 한국공학대학교 학생부종합전형 가이드북", "url": "https://iphak.tukorea.ac.kr/img/file/2026_guidebook.pdf", "year": 2026},
+    {"title": "2024 한국공학대학교 학생부종합전형 가이드북", "url": "https://iphak.tukorea.ac.kr/img/file/2024_guidebook.pdf", "year": 2024},
+    {"title": "(한국공학대학교) 2026학년도 선행학습영향평가 자체평가 보고서", "url": "https://iphak.tukorea.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2003&save_file_nm=notice_20260330150920_2475.pdf", "year": 2026},
+    {"title": "(한국공학대학교) 2025학년도 선행학습영향평가 자체평가 보고서", "url": "https://iphak.tukorea.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=1908&save_file_nm=notice_20250331120047_3399.pdf", "year": 2025}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "선행학습 영향평가 보고서(2025·2026)에는 면접 문항이 없음(학생부 기반 블라인드 면접이라 문항 카드 미작성이라고 명시). 그래서 문항은 학생부종합 가이드북 예시 문항만 사용했고, 2026·2027 가이드북 예시 문항은 같은 내용. 2025·2023 가이드북은 같은 주소 규칙으로 찾지 못함. 조기취업형계약학과 면접 예시 문항과 평가요소별 비율은 찾지 못함. 2028 창의인재 면접 평가요소 비율은 2028 계획에 없어 2027 가이드북 값을 씀."
+}

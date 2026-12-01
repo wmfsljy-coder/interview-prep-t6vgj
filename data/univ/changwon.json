@@ -1,0 +1,110 @@
+{
+  "id": "changwon",
+  "name": "국립창원대학교",
+  "short": "창원대",
+  "campus": "창원캠퍼스(본교, 의창구)·거창캠퍼스·남해캠퍼스",
+  "region": "경남",
+  "city": "경남 창원시 의창구",
+  "address": "경상남도 창원시 의창구 창원대학로 20",
+  "lat": 35.2456, "lng": 128.6922,
+  "type": "국립",
+  "admission_url": "https://ipsi.changwon.ac.kr/",
+  "talent": {
+    "summary": "교육이념 '성실·진리·자유·창조' 아래 인성, 창의성, 전문성을 갖춘 글로컬 인재 양성을 목표로 하며, 인재상은 '자기주도적 지역선도 인재'(주체적 창조인, 실용적 전문인, 소통적 감성인)이다.",
+    "keywords": ["성실·진리·자유·창조", "자기주도적 지역선도 인재", "주체적 창조인", "실용적 전문인", "소통적 감성인", "지역형 리더", "창의적 사고", "실용적 융복합", "의사소통", "글로벌"],
+    "source": "https://www.changwon.ac.kr/kor/cm/cntnts/cntntsView.do?cntntsId=5255&mi=14582"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "30%", "items": []},
+      {"name": "진로역량", "weight": "50%", "items": []},
+      {"name": "공동체역량", "weight": "20%", "items": []}
+    ],
+    "note": "계열적합인재전형 학교생활기록부 정성적 종합평가(2028 시행계획은 요소 이름만 제시). 비율은 경상남도교육청 경남교육소식지(2026.7) 기사 기준이며 대학 원문으로 비율을 직접 확인하지 못함. 지역인재전형[종합]은 같은 요소로 정량·정성 종합평가(면접 없음).",
+    "source": "https://www.gne.go.kr/magazine/user/bbs/BD_selectBbs.do?q_bbsDocNo=20260729130036643&q_bbsSn=1391",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 계열적합인재전형",
+      "kind": "학종",
+      "units": "인문사회·자연계열 179명 (중국학과, 간호학과, 컴퓨터공학과, 기계공학부 스마트제조융합전공, 공학융합학부는 1단계 3배수)",
+      "stage": "1단계 학교생활기록부 100%(4배수) → 2단계 학생부 60% + 면접 40%, 수능최저 없음",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "전공적합성", "weight": "", "desc": "지원 전공에 대한 호기심의 유무 및 호기심을 해결하기 위한 노력 끝에 도달한 이해의 정도"},
+        {"name": "발전가능성", "weight": "", "desc": "지적 호기심을 바탕으로 지식과 경험의 폭을 확장하기 위해 목표의식을 가지고 노력하는 능력"},
+        {"name": "의사소통능력", "weight": "", "desc": "다른 사람이 뜻한 바를 파악하고, 자신의 의사를 정확하고 일관되게 전달할 수 있는 능력"},
+        {"name": "인성", "weight": "", "desc": "학업 및 생활 영역에서 성실하게 의무를 다하며, 타인을 존중하면서 협력적인 방식으로 문제해결에 임할 수 있는 능력"}
+      ],
+      "notes": "학교생활기록부 중 확인이 필요한 사항을 질문하는 서류기반 확인면접(서류 진위와 기본 학업소양 확인), 지원자 1인당 10분 내외. 면접위원은 독립적으로 영역별 5등급 평가. 가번호 부여, 통신기기 수거. 요소별 반영비율은 대학 원문(시행계획·선행학습 보고서)에서 확인하지 못해 비워 둠.",
+      "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=5484b992f0346cbdd072c5cc6346fd4b",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 특수교육대상자전형(정원외)",
+      "kind": "교과",
+      "units": "11명",
+      "stage": "교과성적 60% + 면접 40%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "공통, 전공, 성장잠재력 등", "weight": "", "desc": "대학 면접기준에 근거한 면접평가"}
+      ],
+      "notes": "",
+      "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=5484b992f0346cbdd072c5cc6346fd4b",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적 특기자전형",
+      "kind": "기타",
+      "units": "체육 10명, 무용 7명",
+      "stage": "학생부 30% + 특기실적 50% + 면접 20%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "면접고사", "weight": "200점", "desc": "대학 면접기준에 따라 실시"}
+      ],
+      "notes": "",
+      "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=5484b992f0346cbdd072c5cc6346fd4b",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "공통", "type": "생기부기반", "q": "지원 전공과 관련하여 고교생활 중 가장 의미 있었던 활동에 대해 말해보세요.", "context": "보고서의 '학생부종합전형 질문 문항 예시'(2025 보고서에도 동일 예시 수록)", "follow": [], "intent": "전공적합성: 지원 전공에 대한 호기심과 이를 해결하려는 노력 끝에 도달한 이해의 정도", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "공통", "type": "생기부기반", "q": "고등학교 재학 중 좋은 성적을 유지한 자신만의 공부 방법은 무엇입니까?", "context": "", "follow": [], "intent": "전공적합성", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "간호학과", "type": "생기부기반", "q": "노인요양병원에서 치매어르신을 돌본 경험이 있는데 무엇을 느꼈으며 자신의 직업관에 어떤 영향을 주었나요?", "context": "학생부에 요양병원 봉사 기록이 있는 경우", "follow": [], "intent": "전공적합성", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "공통", "type": "생기부기반", "q": "자신의 약점을 보완하기 위해 스스로 계획을 세워 실천한 경험이 있다면 말씀해 보세요.", "context": "", "follow": [], "intent": "발전가능성: 지적 호기심을 바탕으로 목표의식을 가지고 지식과 경험의 폭을 넓히려는 노력", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "공통", "type": "생기부기반", "q": "꾸준히 전공 관련 독서를 했다고 했는데, 가장 기억에 남는 책과 그 이유에 대해 말해보세요.", "context": "", "follow": [], "intent": "발전가능성", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "공통", "type": "전공", "q": "앞으로 OO분야에서 일하기를 희망한다고 했는데, 구체적으로 어떤 분야에 관심이 있으며 그 분야에서 어떤 역할을 하고 싶나요?", "context": "", "follow": [], "intent": "발전가능성", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "공통", "type": "생기부기반", "q": "고등학교 때 OO동아리 활동을 했다고 나와 있는데요, 동아리의 화합을 위해서 본인이 특별히 노력한 부분이 있다면 무엇인가요?", "context": "", "follow": [], "intent": "인성: 성실하게 의무를 다하고 타인을 존중하며 협력적으로 문제를 해결하는 능력", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "공통", "type": "생기부기반", "q": "무단 지각 기록이 2회 있습니다. 그 사유는 무엇인가요?", "context": "학생부 출결상황에 무단 지각 기록이 있는 경우", "follow": [], "intent": "인성", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(계열적합인재)", "unit": "공통", "type": "생기부기반", "q": "고등학교 2학년 때, OO에서 봉사활동을 했다고 나와 있습니다. 구체적으로 어떤 활동을 했는지 말씀해 주세요.", "context": "", "follow": [], "intent": "인성", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민전형", "unit": "공통", "type": "전공", "q": "우리 학과의 홈페이지를 통해 교육과정을 확인하여 본적이 있나요? 있다면 우리 학과의 교육과정에 대해 간략히 말해보세요.", "context": "재외국민전형 질문 예시(공통: 개념 원리의 이해 및 분석력)", "follow": [], "intent": "", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민전형", "unit": "공통", "type": "전공", "q": "지금까지 수행한 학업, 진로 및 봉사활동을 기반으로 입학 이후 학업계획에 대해 말해보세요.", "context": "재외국민전형 질문 예시(전공: 통합적 전공수행능력)", "follow": [], "intent": "", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민전형", "unit": "공통", "type": "인성", "q": "팀 프로젝트(조별 과제) 수행 경험에서 팀 목표를 달성하기 위해 노력한 경험이 있다면 말해보세요.", "context": "재외국민전형 질문 예시(성장잠재력: 의사소통능력 및 사회성)", "follow": [], "intent": "", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민전형", "unit": "공통", "type": "인성", "q": "학창시절 학업이나 교육관계 등에서 자신의 노력으로 성과를 이룬 사례 한 가지를 말해보세요.", "context": "재외국민전형 질문 예시(성장잠재력)", "follow": [], "intent": "", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민전형", "unit": "공통", "type": "인성", "q": "자신의 강점 및 보완점에 대해 말해보세요.", "context": "재외국민전형 질문 예시(기타)", "follow": [], "intent": "", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "src_title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "계열적합인재전형 면접은 학교생활기록부 내용 중 확인이 필요한 사항을 묻는 서류기반 확인면접으로, 서류의 진위와 기본적인 학업소양을 확인한다. 교과 지식 문항은 출제하지 않는다.", "source": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1"},
+    {"text": "대학이 2027학년도 학생부종합전형 면접가이드 영상을 입학과 공식 유튜브 채널에 공개함.", "source": "https://www.youtube.com/watch?v=4kxFrmtTgj4"}
+  ],
+  "changes_2028": "계열적합인재전형 전형방법(1단계 4배수 → 학생부 60% + 면접 40%)은 유지. 1단계 3배수 모집단위에 기계공학부 스마트제조융합전공·공학융합학부 표기. 2028 시행계획 주요 변경사항은 정시 인원 축소·학생부 반영방법 등으로 면접 관련 큰 변경은 확인되지 않음.",
+  "sources": [
+    {"title": "[창원] 2028학년도 대학입학전형 시행계획", "url": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=5484b992f0346cbdd072c5cc6346fd4b", "year": 2028},
+    {"title": "2026학년도 국립창원대학교 선행학습 영향평가 자체평가보고서", "url": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=ed2268879fa2540daee78ed2a958b3c1", "year": 2026},
+    {"title": "2025학년도 국립창원대학교 선행학습 영향평가 자체평가보고서", "url": "https://www.changwon.ac.kr/common/nttFileDownload.do?fileKey=60c78b98e7923d15d06f90c9db1f324e", "year": 2025},
+    {"title": "국립창원대학교 중장기발전계획(교육목표 및 인재상)", "url": "https://www.changwon.ac.kr/kor/cm/cntnts/cntntsView.do?cntntsId=5255&mi=14582", "year": 2026},
+    {"title": "경남교육소식지(경상남도교육청) 학종 평가요소 기사", "url": "https://www.gne.go.kr/magazine/user/bbs/BD_selectBbs.do?q_bbsDocNo=20260729130036643&q_bbsSn=1391", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "선행학습 보고서는 2025·2026 모두 같은 '질문 예시' 9개만 싣고 실제 기출은 공개하지 않음(학종 확인면접이라 문항카드 미작성). 2024학년도 이전 보고서는 게시판 검색이 안 돼 확인 못 함. 면접위원 수 미공개. 서류평가 비율(30/50/20)은 대학 원문으로 확인 못 함(교육청 소식지 기준). 면접 평가요소별 반영비율은 2차 게시 자료에만 있어(25/25/30/20) 넣지 않음, 2027 모집요강 원문 확인 필요. 특수교육대상자·특기자 면접 문항 미공개."
+}

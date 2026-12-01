@@ -1,0 +1,378 @@
+{
+  "id": "kunsan",
+  "name": "국립군산대학교",
+  "short": "군산대",
+  "campus": "미룡캠퍼스(본교, 군산)·새만금캠퍼스",
+  "region": "전북",
+  "city": "전북 군산시",
+  "address": "전북특별자치도 군산시 대학로 558",
+  "lat": 35.9452,
+  "lng": 126.6826,
+  "type": "국립",
+  "admission_url": "https://www.kunsan.ac.kr/iphak",
+  "talent": {
+    "summary": "4대 인재상으로 시민사회에 기여하는 봉사형 인재(Service), 미래가치를 창조하는 융합형 인재(Convergence), 지역과 세계를 주도하는 글로컬 인재(Glocal), 4차 산업혁명 시대에 적합한 창의형 인재(Creative)를 제시하고, 8대 핵심역량(종합적 사고, 창의적 문제해결, 의사소통, 대인관계, 글로벌, 정보화, 윤리적 실천, 자기관리)을 기른다.",
+    "keywords": [
+      "봉사형 인재",
+      "융합형 인재",
+      "글로컬 인재",
+      "창의형 인재",
+      "8대 핵심역량"
+    ],
+    "source": "https://talent-edu.kunsan.ac.kr/kte/cle/intro/intro_4.acl"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "2028 학생부종합(일반학생 388명, 사회통합, 특수교육대상자)은 서류평가(학생부) 100% 일괄선발. 학교폭력 조치사항은 학종에서 정성평가(8·9호 부적격). 서류평가 요소·비율은 2028 시행계획에서 찾지 못함.",
+    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876920&q_fileId=f2c6db9a-869b-47a8-bd19-51b7c95e5b2c",
+    "basis_year": 2028
+  },
+  "interviews": [],
+  "questions": [
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "인문·사회계열",
+      "type": "인성",
+      "q": "본인의 장점이 무엇인지, 이를 설명할 수 있는 경험이나 사례를 바탕으로 말해주세요.",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "인성(공동체의식, 소통능력, 성실성, 리더십)",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "인문·사회계열",
+      "type": "생기부기반",
+      "q": "학교생활에서 집단의 목표를 달성하기 위해 구성원의 화합과 단결을 이끌어 갔는지 본인의 사례를 말해 보시오.",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "인성",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "인문·사회계열",
+      "type": "생기부기반",
+      "q": "반복적으로 지각을 많이 하였는데, 고치려는 노력을 하였나요?",
+      "context": "출결에 지각 기록이 많은 경우",
+      "follow": [],
+      "intent": "인성(성실성)",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "인문·사회계열",
+      "type": "전공",
+      "q": "지원한 학과(전공)에서 필요한 역량은 무엇이라고 생각하며, 그 역량을 갖추기 위해 노력한 것이 있다면 말해 보시오.",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "전공적합성",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "인문·사회계열",
+      "type": "전공",
+      "q": "현재 우리나라가 직면한 불평등 또는 차별 문제 중에서 본인이 특별히 관심을 가지고 있는 사회문제가 있다면 설명해 보시오.",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "전공적합성",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "인문·사회계열",
+      "type": "생기부기반",
+      "q": "급격한 성적 하락을 극복하기 위해 어떤 노력을 했나요?",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "전공적합성(학업의지)",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "인문·사회계열",
+      "type": "생기부기반",
+      "q": "자신의 자기주도적 학습 경험 중 잘한 점과 부족한 점을 말해 보시오.",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "잠재능력(자기주도성)",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "인문·사회계열",
+      "type": "생기부기반",
+      "q": "관련 서적을 많이 읽었다고 하였는데, 그 외에도 본인의 진로희망을 실현하기 위해서 어떠한 노력을 하였으며, 그 과정에서 얻은 것은 무엇인가요?",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "잠재능력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "자연·공학계열",
+      "type": "생기부기반",
+      "q": "여러 명이 같은 주제를 놓고 토론하여 발표하는 수업에 대한 경험을 말해 보시오.",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "인성",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "자연·공학계열",
+      "type": "인성",
+      "q": "군산대 인재상과 자신은 어떻게 관련이 있나요?",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "인성",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "예·체능계열",
+      "type": "인성",
+      "q": "우리가 살아가는 사회에서 약자를 도와야하는 이유가 무엇이라고 생각하나요?",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "인성",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "예·체능계열",
+      "type": "생기부기반",
+      "q": "학교 수업 외에 자기주도적 학습시간은 얼마나 되며, 주로 어떻게 계획하여 시간을 보내나요?",
+      "context": "2022학년도부터 제시문(공통문항) 면접 폐지, 학교생활기록부 확인면접. 1단계 서류평가위원 3인이 검토한 학생부 기반 질문 예시",
+      "follow": [],
+      "intent": "잠재능력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "src_title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "세계 각국에서 COVID-19 확산을 방지하기 위해 다양한 조치를 취하고 있습니다. 이와 관련하여 공익과 개인의 자유가 충돌하는 사례를 제시하고 이에 대한 의견을 말해 보시오.",
+      "context": "전 모집단위 공통문항(영역별 3문항 중 면접관이 2문항 선택), 대기실에서 10분 내외 답변 구상 (오전반 인성)",
+      "follow": [],
+      "intent": "공동체 의식, 준법성, 의사소통능력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=213713&command=update&fileSid=67848",
+      "src_title": "2021학년도 군산대학교 대학입학 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "학교생활에서 조별 과제가 중요한 활동으로 자리 잡고 있습니다. 조별 과제 수행에 참여하지 않는 친구가 있다면, 어떻게 할지 말해 보시오.",
+      "context": "전 모집단위 공통문항(영역별 3문항 중 면접관이 2문항 선택), 대기실에서 10분 내외 답변 구상 (오전반 인성)",
+      "follow": [],
+      "intent": "사회성, 책임감, 배려, 협력, 공감능력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=213713&command=update&fileSid=67848",
+      "src_title": "2021학년도 군산대학교 대학입학 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "자신이 지원한 전공 학문의 성취를 위해서 필요하다고 생각하는 기초 능력을 제시하고, 그 능력을 키우기 위해 어떻게 할지 말해 보시오.",
+      "context": "전 모집단위 공통문항(영역별 3문항 중 면접관이 2문항 선택), 대기실에서 10분 내외 답변 구상 (오전반 전공적합성)",
+      "follow": [],
+      "intent": "종합적 사고력, 표현력, 자기 발전성",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=213713&command=update&fileSid=67848",
+      "src_title": "2021학년도 군산대학교 대학입학 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "'도전은 청춘의 특권'이라는 말이 있습니다. 앞으로 도전하고 싶은 분야를 제시하고 그 이유를 말해 보시오.",
+      "context": "전 모집단위 공통문항(영역별 3문항 중 면접관이 2문항 선택), 대기실에서 10분 내외 답변 구상 (오전반 잠재능력)",
+      "follow": [],
+      "intent": "긍정적인 사고력, 열정과 도전 정신, 창의적 표현력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=213713&command=update&fileSid=67848",
+      "src_title": "2021학년도 군산대학교 대학입학 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "대화할 때마다 휴대전화를 사용하며 건성으로 대답하는 친구가 있다면, 어떻게 할지 말해 보시오.",
+      "context": "전 모집단위 공통문항(영역별 3문항 중 면접관이 2문항 선택), 대기실에서 10분 내외 답변 구상 (오후반 인성)",
+      "follow": [],
+      "intent": "공감, 배려, 의사소통능력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=213713&command=update&fileSid=67848",
+      "src_title": "2021학년도 군산대학교 대학입학 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "어떤 기준으로 학과(전공)를 선택하였는지 말해 보시오.",
+      "context": "전 모집단위 공통문항(영역별 3문항 중 면접관이 2문항 선택), 대기실에서 10분 내외 답변 구상 (오후반 전공적합성)",
+      "follow": [],
+      "intent": "학과(전공) 지원동기, 학과(전공)에 대한 관심",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=213713&command=update&fileSid=67848",
+      "src_title": "2021학년도 군산대학교 대학입학 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "4차 산업혁명으로 인해 우리 사회는 급격한 변화를 겪을 것으로 예상하고 있습니다. 이에 대처하기 위해 어떤 노력을 할 것인지 말해 보시오.",
+      "context": "전 모집단위 공통문항(영역별 3문항 중 면접관이 2문항 선택), 대기실에서 10분 내외 답변 구상 (오후반 잠재능력)",
+      "follow": [],
+      "intent": "미래설계능력, 자기계발능력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=213713&command=update&fileSid=67848",
+      "src_title": "2021학년도 군산대학교 대학입학 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "최근 '1인 가족시대', '혼자 사는 삶', '혼밥'과 같은 사회적 현상이 급증하고 있는데, 이러한 현상에 대한 본인의 생각을 말해 보시오",
+      "context": "전 모집단위 공통문항(영역별 4문항 중 면접관이 2문항 선택) (오전반 인성적 자질)",
+      "follow": [],
+      "intent": "사회성, 자기정체성 인식, 의사소통능력, 공동체의식",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=88789&command=update&fileSid=54975",
+      "src_title": "2020학년도 군산대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교생활이나 사회생활 중 원칙을 지키면 당장은 손해를 볼 수 있지만 장기적으로는 이익을 볼 수 있다고 흔히 말하는데, 이에 대한 본인의 생각을 말해 보시오",
+      "context": "전 모집단위 공통문항(영역별 4문항 중 면접관이 2문항 선택) (오전반 인성적 자질)",
+      "follow": [],
+      "intent": "지원자의 가치 체계 평가, 공정성",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=88789&command=update&fileSid=54975",
+      "src_title": "2020학년도 군산대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인이 지원한 학과 또는 전공과 관련하여 최근 주목할 만한 이슈를 구체적으로 말해 보시오",
+      "context": "전 모집단위 공통문항(영역별 4문항 중 면접관이 2문항 선택) (오전반 잠재능력 및 발전가능성)",
+      "follow": [],
+      "intent": "논리성, 준비성, 학과 또는 전공에 대한 관심, 정보탐색력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=88789&command=update&fileSid=54975",
+      "src_title": "2020학년도 군산대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "자율동아리에서 능력이 가장 좋은 친구가 경진대회에 참가하지 않겠다고 합니다. 좋은 성적을 받기 위해서는 그 친구의 참가가 필요한데, 동아리 기장으로서 어떻게 할 것인지 말해 보시오",
+      "context": "전 모집단위 공통문항(영역별 4문항 중 면접관이 2문항 선택) (오후반 인성적 자질)",
+      "follow": [],
+      "intent": "리더십, 협력, 타인에 대한 배려, 공동체의식, 의사소통능력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=88789&command=update&fileSid=54975",
+      "src_title": "2020학년도 군산대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "최근 한 조사에 따르면, 신입사원을 채용할 때 기업의 인사담당자는 전공능력보다는 인성을 더 중시한다고 합니다. 이에 대한 본인의 의견을 제시해 보시오",
+      "context": "전 모집단위 공통문항(영역별 4문항 중 면접관이 2문항 선택) (오후반 인성적 자질)",
+      "follow": [],
+      "intent": "공감, 경청, 존중, 배려, 협력, 이해",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=88789&command=update&fileSid=54975",
+      "src_title": "2020학년도 군산대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(일반·새만금인재 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인이 지원한 학과 또는 전공과 관련하여 고교 시절에 비교과활동(창의적 체험활동)을 통해 준비한 것은 무엇이 있는지 구체적으로 말해 보시오",
+      "context": "전 모집단위 공통문항(영역별 4문항 중 면접관이 2문항 선택) (오후반 잠재능력 및 발전가능성)",
+      "follow": [],
+      "intent": "발전가능성, 장래포부, 잠재능력",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=88789&command=update&fileSid=54975",
+      "src_title": "2020학년도 군산대학교 선행학습 영향평가 결과보고서"
+    }
+  ],
+  "tips": [
+    {
+      "text": "2022학년도 면접부터 제시문(공통문항) 면접을 폐지하고, 1단계 서류평가위원이 검토한 학교생활기록부 기재 내용의 사실 여부와 평가영역별 역량을 확인하는 면접으로 운영했다(지원자 1인당 10분 내외).",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834"
+    },
+    {
+      "text": "면접 문항은 인성(공동체의식·배려/나눔, 소통능력, 성실성, 리더십), 전공적합성(학업의지, 전공관심도, 진로계획), 잠재능력(문제해결능력, 발전가능성) 영역으로 구성되었다(2022 기준).",
+      "source": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834"
+    }
+  ],
+  "changes_2028": "2028학년도 수시·정시 모든 전형에서 면접고사를 실시하지 않음(학생부종합 일반학생·사회통합·특수교육대상자 모두 서류 100%, 수능최저 없음). 실기/실적 특기자(체육)는 학생부 30% + 경기실적 70%.",
+  "sources": [
+    {
+      "title": "2028학년도 국립군산대학교 대학입학전형시행계획 (울산진로진학지원센터 대입자료실 게시본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876920&q_fileId=f2c6db9a-869b-47a8-bd19-51b7c95e5b2c",
+      "year": 2028
+    },
+    {
+      "title": "2022학년도 군산대학교 대입전형 선행학습영향평가 결과보고서",
+      "url": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=1267698&command=update&fileSid=89834",
+      "year": 2022
+    },
+    {
+      "title": "2021학년도 군산대학교 대학입학 선행학습 영향평가 결과보고서",
+      "url": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=213713&command=update&fileSid=67848",
+      "year": 2021
+    },
+    {
+      "title": "2020학년도 군산대학교 선행학습 영향평가 결과보고서",
+      "url": "https://www.kunsan.ac.kr/iphak/board/download.kunsan?boardId=BBS_0000041&menuCd=DOM_000001218001000000&paging=ok&startPage=1&dataSid=88789&command=update&fileSid=54975",
+      "year": 2020
+    },
+    {
+      "title": "2025학년도 국립군산대학교 선행학습 영향평가 결과 공개(입학처 공지, HWP)",
+      "url": "https://www.kunsan.ac.kr/iphak/board/view.kunsan?boardId=BBS_0000041&dataSid=1351043&menuCd=DOM_000001218001000000",
+      "year": 2025
+    },
+    {
+      "title": "군산대학교 교육혁신처 인재상 및 핵심역량",
+      "url": "https://talent-edu.kunsan.ac.kr/kte/cle/intro/intro_4.acl",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 면접 전형 없음(시행계획상 학생부종합도 서류 100%). 기출 문항은 2020~2022학년도 보고서에서만 확보: 2024·2025학년도 보고서와 2019학년도 면접 문항은 HWP라 확인 못 함, 2026학년도 선행학습 보고서는 입학처 게시판에서 찾지 못함. 2017~2019 학생부종합 면접고사 문항(입학처 공지) 미확인. 서류평가 요소·비율 미확인. 2028 시행계획 원본은 입학처 게시글 대신 울산진로진학지원센터 게시본 사용."
+}

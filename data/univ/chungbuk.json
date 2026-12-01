@@ -1,0 +1,47 @@
+{
+  "id": "chungbuk",
+  "name": "충북대학교",
+  "short": "충북대",
+  "campus": "개신캠퍼스(청주 서원구)·오송캠퍼스(약대)·오창캠퍼스·세종캠퍼스(수의대)",
+  "region": "충북",
+  "city": "충북 청주시 서원구",
+  "address": "충청북도 청주시 서원구 충대로 1",
+  "lat": 36.6284,
+  "lng": 127.4562,
+  "type": "국립",
+  "admission_url": "https://ipsi.chungbuk.ac.kr/",
+  "talent": {
+    "summary": "인재상은 '직지(直指)의 창의 정신을 품은 개신인(開新人)'으로, 건학이념(진리·정의·개척)에 따라 진리인·정의인·개척인을 지향한다. 6대 핵심역량은 창의성·휴머니즘·능동성·공동체·글로벌·전문성(New-CHANGE).",
+    "keywords": ["직지의 창의 정신을 품은 개신인", "진리인·정의인·개척인", "창의성(Creativity)", "휴머니즘(Humanism)", "능동성(Activeness)", "공동체(Neighbor Minded)", "글로벌(Global)", "전문성(Expertise)"],
+    "source": "https://www.cbnu.ac.kr/www/contents.do?key=615"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업적 역량", "weight": "61점(80점 중)", "items": ["전체 교과의 학업적 노력과 성취도", "전공 관련 교과 이수 노력 및 교과 성취도", "전공 관련 진로 탐색 활동과 경험", "학습 태도 및 학업 의지"]},
+      {"name": "사회적 역량", "weight": "19점(80점 중)", "items": ["나눔과 배려", "성실성과 규칙준수", "협업과 소통능력"]}
+    ],
+    "note": "학생부종합Ⅰ·Ⅱ·농어촌학생전형 모두 서류평가 100% 일괄합산(80점, 기본점수 40점·실질반영 40점). 다수의 입학사정관이 학교생활기록부로 독립적·종합적 평가. 학교폭력 조치사항은 호수에 따라 부적격 또는 최고 20점~최저 4점 감점(2028 시행계획). 평가요소 배점은 2027 기준(세종시교육청 진로진학지원센터 대입 자료집 인용).",
+    "source": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000003230e6UxH&fileSn=0",
+    "basis_year": 2028
+  },
+  "interviews": [],
+  "questions": [
+    {"year": 2025, "track": "재외국민특별전형", "unit": "공통", "type": "전공", "q": "OO학과 지원 동기는?", "context": "재외국민특별전형 면접의 질문 예시(일반 학생 대상 전형 아님). 2022·2024학년도 보고서에도 같은 예시 수록", "follow": [], "intent": "교과 관련 문항 없이 지원자를 정성·종합평가하기 위한 질문", "source": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000002994PLmmj&fileSn=0", "src_title": "2025학년도 충북대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "재외국민특별전형", "unit": "공통", "type": "전공", "q": "OO학과 입학을 위해 준비해 온 것이 있다면?", "context": "재외국민특별전형 면접의 질문 예시", "follow": [], "intent": "교과 관련 문항 없이 지원자를 정성·종합평가하기 위한 질문", "source": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000002994PLmmj&fileSn=0", "src_title": "2025학년도 충북대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "재외국민특별전형", "unit": "공통", "type": "전공", "q": "OO학과 입학 후 주로 공부하고 싶은 세부분야는?", "context": "재외국민특별전형 면접의 질문 예시", "follow": [], "intent": "교과 관련 문항 없이 지원자를 정성·종합평가하기 위한 질문", "source": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000002994PLmmj&fileSn=0", "src_title": "2025학년도 충북대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "재외국민특별전형", "unit": "공통", "type": "전공", "q": "OO학과 졸업 후 계획하고 있는 진로 분야는?", "context": "재외국민특별전형 면접의 질문 예시", "follow": [], "intent": "교과 관련 문항 없이 지원자를 정성·종합평가하기 위한 질문", "source": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000002994PLmmj&fileSn=0", "src_title": "2025학년도 충북대학교 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [],
+  "changes_2028": "2028 시행계획에도 면접 전형 없음: 학생부종합Ⅰ(542명)·Ⅱ(387명)·농어촌학생 모두 서류 100% 일괄합산, 교과전형은 교과 100%. sw우수인재전형 폐지(2027 13명). 지역의사진료권(청주·충주·제천)·지역의사광역권 교과전형 신설. 한국교통대와의 통합은 2026년 9~10월 교육부 통합신청서 미제출로 사실상 무산·유보되어(언론 보도 기준, 대학 공식 입시 공지 아님) 2028 시행계획도 충북대 단독으로 공표됨.",
+  "sources": [
+    {"title": "2028학년도 충북대학교 대학입학전형 시행계획", "url": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000003230e6UxH&fileSn=0", "year": 2028},
+    {"title": "2026학년도 충북대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 대입자료실 게시 사본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=871539&q_fileId=1d53f246-ca07-4977-bb31-3dd96ae9915d", "year": 2026},
+    {"title": "2025학년도 충북대학교 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000002994PLmmj&fileSn=0", "year": 2025},
+    {"title": "2024학년도 충북대학교 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000002694IZgXP&fileSn=0", "year": 2024},
+    {"title": "2020학년도 충북대학교 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000001168gI7wC&fileSn=0", "year": 2020},
+    {"title": "충북대학교 인재상", "url": "https://www.cbnu.ac.kr/www/contents.do?key=615", "year": 2026},
+    {"title": "2027 대입 자료집(세종시교육청 진로진학지원센터) 충북대 학생부종합 서류 채점 기준", "url": "https://jinro.sje.go.kr/imagefile/download.do?file_cd=6A55054EF6A04C9098E9210468504DE9&site_cd=1000", "year": 2027}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 면접 전형 없음(2024~2026학년도 보고서 기준 학생부종합·교과 모두 면접 미실시, 재외국민특별전형만 면접). 2020학년도에는 학생부종합Ⅰ·교과(사범·의학계열) 등에 확인 면접이 있었으나 그 보고서에 구체 문항은 없음. 실린 문항 4개는 재외국민특별전형 예시라 일반 수험생 면접 준비용으로는 참고만. 2027 수시모집요강 원문은 열어보지 않았고 서류평가 배점(61/19점)은 교육청 자료집·2028 계획 총점으로 확인. 교통대 통합 진행 상황은 언론 보도로만 확인(대학 공식 입시 공지 없음)."
+}

@@ -1,0 +1,102 @@
+{
+  "id": "jejunu",
+  "name": "제주대학교",
+  "short": "제주대",
+  "campus": "아라캠퍼스(본교, 제주시)·사라캠퍼스(교육대학)",
+  "region": "제주",
+  "city": "제주 제주시",
+  "address": "제주특별자치도 제주시 제주대학로 102",
+  "lat": 33.4560, "lng": 126.5620,
+  "type": "국립",
+  "admission_url": "https://ibsi.jejunu.ac.kr/",
+  "talent": {
+    "summary": "JNU 인재상은 '소통하고 도전하며 포용하는 글로컬 리더'(소통하는 인재 바람인, 도전하는 인재 오름인, 포용하는 인재 바다인). 핵심역량은 C.H.A.N.G.E: 의사소통(Communication), 더불어같이(Harmony), 문제탐구(Ask&Answer), 도전성취(Navigation), 글로벌다문화(Glocalization), 창의융복합(Envision Convergence). 학종에서는 모집단위별 인재상·요구역량·관련 교과를 따로 공개.",
+    "keywords": ["소통·도전·포용", "글로컬 리더", "바람인·오름인·바다인", "CHANGE 핵심역량"],
+    "source": "https://cms.jejunu.ac.kr/schoolinfo/univinfo/vission/3.htm"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "40%", "items": ["학업성취도·학업태도(30%)", "탐구력(10%)"]},
+      {"name": "진로역량", "weight": "30%", "items": ["진로 선택 동기 및 탐색 노력·목표지향과 도전정신(20%)", "진로(계열) 관련 활동 및 교과 이수 노력(10%)"]},
+      {"name": "인성·공동체역량", "weight": "30%", "items": ["인성(15%)", "공동체 기여(15%)"]}
+    ],
+    "note": "2028 시행계획 서류평가 배점: 학업역량 400·진로역량 300·인성·공동체역량 300(1,000점). 세부 요소 비율은 2027 수시요강 표 기준. 서류평가 500점 미만 불합격. 평가자료는 학교생활기록부(출결, 창체, 세특, 행동특성 등). 블라인드(성명·수험번호·출신고교·인적사항) 평가.",
+    "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202604/b4b03050ad5cb3c162492e94147179c5.pdf",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 일반학생전형 (면접 모집단위)",
+      "kind": "학종",
+      "units": "사범대학, 초등교육학부, 수의예과, 간호학과, 약학과 (그 밖의 모집단위는 서류 100%)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 70%(700점) + 면접 30%(300점)",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "학업역량", "weight": "30%", "desc": "면접 300점 중 최고 90점. 교과 학습 경험·학업태도·탐구력"},
+        {"name": "진로역량", "weight": "30%", "desc": "최고 90점. 진로 선택 동기·탐색 노력, 목표지향과 도전정신, 관련 활동·교과 이수 노력"},
+        {"name": "인성·공동체역량", "weight": "40%", "desc": "최고 120점. 도덕성·책임감, 공동체 기여(헌신·배려·협력·소통)"}
+      ],
+      "notes": "학교생활기록부(1단계 평가자료) 확인 질문으로 진행하는 개별 블라인드 면접, 1인 15분 내외, 반구조화 방식으로 사전 설정 문항 없음(2026 보고서: 평가위원 2명). 면접 300점 중 150점 미만이면 불합격. 교복·명찰 착용 금지, 면접 전 과정 녹화 가능. 수능최저 없음.",
+      "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202604/b4b03050ad5cb3c162492e94147179c5.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 지역인재전형 (면접 모집단위)",
+      "kind": "학종",
+      "units": "사범대학, 의예과, 초등교육학부, 수의예과, 간호학과, 약학과 (글로벌자율학부는 서류 100%). 제주 소재 고교 전 과정 이수자(의·약·간호는 비수도권 중학교 요건 추가)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "학업역량", "weight": "30%", "desc": ""},
+        {"name": "진로역량", "weight": "30%", "desc": ""},
+        {"name": "인성·공동체역량", "weight": "40%", "desc": ""}
+      ],
+      "notes": "일반학생전형 면접과 같은 방식. 면접 150점(300점 만점) 미만 불합격.",
+      "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202604/b4b03050ad5cb3c162492e94147179c5.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(일반학생2·지역인재)", "unit": "공통", "type": "생기부기반", "q": "00과목의 성적이 다른 과목 대비 낮은 이유와 보완 계획을 말해보세요", "context": "학업역량 면접활용 문항 예시", "follow": [], "intent": "교과 지식과 관계없이 학교생활기록부를 확인하며 학생이 평소 생각을 자유롭게 표현하게 함", "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202603/35a92645e765e87b35d4c73b65d40b9a.pdf", "src_title": "2026학년도 제주대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반학생2·지역인재)", "unit": "공통", "type": "생기부기반", "q": "고등학교 활동 중 해당 진로 관련 역량을 높이기 위해 기울인 노력을 말해보세요.", "context": "진로역량 면접활용 문항 예시", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202603/35a92645e765e87b35d4c73b65d40b9a.pdf", "src_title": "2026학년도 제주대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반학생2·지역인재)", "unit": "공통", "type": "인성", "q": "고교 활동 중 협동 또는 어려움에 처한 친구를 도운 경험에 대해 말해보세요", "context": "인성·공동체 역량 면접활용 문항 예시", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202603/35a92645e765e87b35d4c73b65d40b9a.pdf", "src_title": "2026학년도 제주대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "전공", "q": "본 학과에 지원하게 된 동기와 본인의 장래 희망이 일치하나요? 혹시 불일치한다면 나중에 정체성의 혼란을 어떻게 극복할 수 있을까요?", "context": "입학처 공개 '학생부종합전형 면접평가 질문 예시'(학년도 표기 없음, 2027학년도 면접 대상 안내와 함께 게시)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "진로희망이 변경된 이유(계기)와 이후 진로를 위한 노력은 무엇이 있나요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "2학년 진로활동 중 ○○○ 활동에 대해서 구체적으로 설명하고, 본인의 견해는 어떠했는지 말해보세요.", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "전공", "q": "입학 후 과대표가 된다면, 학급의 분위기를 어떻게 이끌어갈지, 어떻게 리더십을 발휘할지 얘기해 보세요.", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "수업과 관련하여 본인이 읽은 OO책을 통해 어떤 점이 성장했다고 생각하는지 말해보세요.", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "성적추이가 상승(또는 하락)하고 있는데, 그 이유는 무엇인가요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "전공", "q": "대학 진학 후 기초수학능력이 부족하다고 느낀다면 어떻게 대처할 생각인가요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "1학년 ○○○ 동아리 활동에서 본인의 역할은 무엇이었으며, 무엇을 배우고 느꼈는지를 말해보세요.", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "출결 상황에서 미인정으로 인한 결석, 지각, 조퇴 등이 다수 있는데 왜 그러했는지, 그리고 지금은 극복되었나요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "인성", "q": "○○○활동 중 갈등 관리에 대한 내용이 나오는데 구체적으로 어떻게 해결했나요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "인성", "q": "고교 활동 중 다른 사람과 협동을 통해 문제를 해결한 활동 또는 경험을 이야기하고 그러한 경험이 자신에게 어떠한 영향을 미쳤는지 말해보세요.", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "인성", "q": "자신의 장·단점은 무엇이고 단점을 보완하고자 기울인 노력이 있다면 얘기해주세요.", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "전공", "q": "(관련 분야에서) 공부함으로 사회에 기여할 수 있는 방법은 무엇일까요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "전공", "q": "○○○가 갖추어야 할 가장 중요한 자질이 무엇이라고 생각하나요? 그리고 본인은 그것을 갖추었나요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "지원자의 학교생활기록부 내용 중 아쉽다고 생각하는 한 가지가 있다면 무엇인가요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "선생님이 ‘○○○’한 학생이라고 평가했는데, 왜 그런 평가를 받았다고 생각하나요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"},
+    {"year": null, "track": "학생부종합", "unit": "공통", "type": "인성", "q": "현실적으로 불가능하지만 다시 고등학교 생활을 할 수 있는 기회가 있다면 꼭 해보고 싶은 일이 있나요?", "context": "입학처 공개 질문 예시(학년도 표기 없음)", "follow": [], "intent": "", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "src_title": "제주대학교 학생부종합전형 면접평가 질문 예시"}
+  ],
+  "tips": [
+    {"text": "면접 질문은 지원자의 학교생활기록부 내용에 따라 달라지며, 답변할 때 고교명·성명 등 신원을 알 수 있는 말을 하면 안 된다.", "source": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf"},
+    {"text": "면접은 사전 설정 문항 없이 1단계 서류평가 자료를 확인하는 반구조화 면접이며, 고교 교육과정 밖의 질문이나 과도한 전공 지식은 묻지 않는다. 평소 생각을 자유롭게 표현하는 방식이다.", "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202603/35a92645e765e87b35d4c73b65d40b9a.pdf"},
+    {"text": "면접 성적이 300점 만점에 150점 미만이면 총점과 관계없이 불합격이고, 면접 결시자도 불합격 처리된다. 모집단위별 인재상·권장도서가 입학처 홈페이지에 공개되어 있다.", "source": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202604/b4b03050ad5cb3c162492e94147179c5.pdf"}
+  ],
+  "changes_2028": "2028 시행계획: 학종 일반학생(237명 중 사범대·초등교육학부·수의예·간호·약학만 면접)과 지역인재(사범대·의예·초등교육학부·수의예·간호·약학 면접)는 1단계 3배수 → 면접 30%, 면접 15분 내외 유지. 면접 배점 학업 90·진로 90·인성·공동체 120점. 지역의사 전형은 2028에 학생부교과(교과 100%, 진료권 제주시·서귀포시·광역권)로 운영되어 면접 없음(2027은 학종 지역의사 광역권 면접 있음).",
+  "sources": [
+    {"title": "제주대학교 2028학년도 대학입학전형 시행계획", "url": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202604/b4b03050ad5cb3c162492e94147179c5.pdf", "year": 2028},
+    {"title": "제주대학교 2027학년도 수시 신입생 모집요강", "url": "https://ibsi.jejunu.ac.kr/files/ibsi/menu/202607/95bac2f4a3f390e4c30142f82b73f870.pdf", "year": 2027},
+    {"title": "2026학년도 제주대학교 선행학습 영향평가 자체평가보고서", "url": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202603/35a92645e765e87b35d4c73b65d40b9a.pdf", "year": 2026},
+    {"title": "제주대학교 학생부종합전형 면접평가 질문 예시 (입학처 통합자료실)", "url": "https://ibsi.jejunu.ac.kr/files/attach/20250610/202506101749517003702.pdf", "year": 2025},
+    {"title": "제주대학교 인재상", "url": "https://cms.jejunu.ac.kr/schoolinfo/univinfo/vission/3.htm", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "입학처 '면접평가 질문 예시' PDF에는 학년도 표기가 없어 year를 null로 둠(2025.6.10 첨부 파일, 2027학년도 면접 안내와 함께 게시). 실제 학년도별 기출은 공개되지 않음(보고서에는 영역별 예시 3개뿐). 2025 이전 보고서는 열어보지 않음. 2028 면접위원 수는 '다수'로만 표기(2026 보고서 기준 2명)."
+}

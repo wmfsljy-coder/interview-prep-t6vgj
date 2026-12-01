@@ -1,0 +1,353 @@
+{
+  "id": "khu",
+  "name": "경희대학교",
+  "short": "경희대",
+  "campus": "서울캠퍼스(동대문구)·국제캠퍼스(용인)",
+  "region": "서울",
+  "city": "서울 동대문구",
+  "address": "서울특별시 동대문구 경희대로 26",
+  "lat": 37.5967,
+  "lng": 127.0524,
+  "type": "사립",
+  "admission_url": "https://iphak.khu.ac.kr/",
+  "talent": {
+    "summary": "창학이념 ‘문화 세계의 창조’를 구현할 ‘지성인’, ‘미래인’, ‘세계인’으로 성장할 잠재력을 갖춘 학생. 성찰하는 지성인(진취적 기상을 통해 지식의 가치를 성찰적으로 탐구), 창조하는 미래인(창의적 노력을 통해 전환의 미래 시대를 선도하는 도전적 인재), 공존하는 세계인(건설적 협동을 통해 차이의 공존을 실현하는 사회가치 추구 인재).",
+    "keywords": [
+      "문화 세계의 창조",
+      "성찰하는 지성인",
+      "창조하는 미래인",
+      "공존하는 세계인",
+      "창의적인 노력·진취적인 기상·건설적인 협동"
+    ],
+    "source": "https://iphak.khu.ac.kr/file/download.do?sfn=20260601021626456_2028%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95%ea%b3%84%ed%9a%8d(%ec%95%88)_20260601_fv_%ea%b3%b5%ec%a7%80.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95%ea%b3%84%ed%9a%8d(%ec%95%88)_20260601_fv_%ea%b3%b5%ec%a7%80.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "40%",
+        "items": [
+          "학업성취도(25%)",
+          "학업태도 및 탐구력(15%)"
+        ]
+      },
+      {
+        "name": "진로역량 (자율·자유전공학부는 자기주도역량)",
+        "weight": "40%",
+        "items": [
+          "전공(계열) 관련 교과 이수 노력 및 성취도(25%)",
+          "진로 탐색 활동과 경험(15%)"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "20%",
+        "items": [
+          "협업과 소통, 리더십(10%)",
+          "나눔과 배려, 성실성과 규칙준수(10%)"
+        ]
+      }
+    ],
+    "note": "2027학년도 기준 6개 평가항목(입학사정관 2인 정성평가, S~F 척도). 2028학년도에는 자연계열에 교과이수 권장과목(핵심·권장과목) 이수 여부를 정성평가에 반영하고, 신설 서류형은 상대평가 석차등급 없이 성취도만 활용한다고 예고. 2028 항목별 비율은 확인하지 못함.",
+    "source": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260429043102836_2027%20%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 네오르네상스전형(면접형)",
+      "kind": "학종",
+      "units": "전 모집단위(의예·한의예·치의예·약학 포함), 754명",
+      "stage": "1단계 서류 100%(일반학과 4배수, 의학계열·약학과 5배수) → 2단계 1단계 70% + 면접 30%, 수능최저 없음",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성",
+          "weight": "50%",
+          "desc": "가치관 및 태도(창학이념 적합도: 창의적인 노력, 진취적인 기상, 건설적인 협동), 의사소통능력(공감능력, 표현력)"
+        },
+        {
+          "name": "전공적합성",
+          "weight": "50%",
+          "desc": "전공 기초소양(전공적성, 학업역량), 논리적 사고력(논리력, 사고력)"
+        }
+      ],
+      "notes": "공통질문(지원동기, 가치관 및 인성 등) + 개인 서류확인 면접, 모든 모집단위(의학계열 포함) 출제문항 없음. 면접관 2인 대 지원자 1인, 10분 내외. 평가요소·시간은 2027 모집요강 기준이며 2028 시행계획(안)은 단계별 비율·배수만 확인. 네오르네상스 서류형(345명)은 면접 없음.",
+      "source": "https://iphak.khu.ac.kr/file/download.do?sfn=20260601021626456_2028%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95%ea%b3%84%ed%9a%8d(%ec%95%88)_20260601_fv_%ea%b3%b5%ec%a7%80.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95%ea%b3%84%ed%9a%8d(%ec%95%88)_20260601_fv_%ea%b3%b5%ec%a7%80.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "고등학교 재학 중 가장 흥미를 가졌던 과목은? 관심 분야와 관련해 주도적으로 이수한 과목이 있는가?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "관심을 갖고 깊게 탐구했던 활동을 하나만 소개해보자.",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○과목의 세부능력 및 특기사항에 독서활동이 기록되어 있는데, 어떤 부분이 가장 인상적이었는가?",
+      "context": "세특에 독서활동이 기록된 경우",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "이 개념이 쓰이는 실제 사례나 상황을 말해 볼 수 있을까?",
+      "context": "학생부 속 탐구 개념에 대한 확장 질문",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "자신의 생각을 뒷받침할 수 있는 근거는 뭐고, 반대되는 사례나 예시는 없을까?",
+      "context": "답변에 대한 논리 확인 질문",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "이 문제를 해결하기 위해 어떤 방법을 떠올렸나요? 팀의 아이디어가 실패했다면 그 원인은 무엇이라고 생각하나요?",
+      "context": "팀 탐구·프로젝트 기록이 있는 경우",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "조별 과제나 팀별 활동에서 협업해서 이룬 성과, 본인의 역할은?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "미인정 지각이 수회 있는데, 특별한 이유가 있는가?",
+      "context": "출결상황에 미인정 지각이 있는 경우",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "최근 맡았던 일 중 끝까지 책임지고 해낸 경험이 있나요?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "팀 내 의견 충돌(갈등)이 있었을 때 어떻게 해결했나요?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "주변에서 이타심을 인정받거나 칭찬받은 경험이 있다면?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "리더십을 발휘하면서 느낀 가장 큰 보람과 어려움은?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "src_title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "고등학교 재학 중 가장 흥미를 가졌던 과목은? 그 과목 수업에서 가장 의미 있거나 기억에 남는 활동은?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf&sfn=20250331031933920_2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf",
+      "src_title": "2025학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "관심을 갖고 깊게 탐구한 활동이 있는가?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf&sfn=20250331031933920_2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf",
+      "src_title": "2025학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교에서 나눔과 배려를 실천한 활동은?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf&sfn=20250331031933920_2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf",
+      "src_title": "2025학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교에서 리더쉽을 발휘한 경험과 배운 점은?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf&sfn=20250331031933920_2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf",
+      "src_title": "2025학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "진로를 탐색하기 위해 이수한 과목이 있는가?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 전공적합성(전공 기초소양·논리적 사고력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=1.+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%b5%9c%ec%a2%85.pdf&sfn=20240329060128363_1.+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%b5%9c%ec%a2%85.pdf",
+      "src_title": "2024학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(네오르네상스)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교에서 리더십을 발휘한 경험과 배운 점은?",
+      "context": "",
+      "follow": [],
+      "intent": "평가요소: 인성(가치관 및 태도·의사소통능력)",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=1.+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%b5%9c%ec%a2%85.pdf&sfn=20240329060128363_1.+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%b5%9c%ec%a2%85.pdf",
+      "src_title": "2024학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서 (학생부종합전형 면접 문제 예시)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "서류확인 면접은 정답이 있는 면접이 아니므로 크게 부담을 가질 필요가 없다. 면접 전 학교생활기록부에 작성된 활동의 과정과 의미를 차분히 정리하고, 예상 질문에 대한 답변을 연습해 볼 것. 진솔하고 명확하게, 당황하지 말고 자신의 생각을 솔직하게 답하면 된다.",
+      "source": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260429043102836_2027%20%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"
+    },
+    {
+      "text": "면접의 주요 목적은 대학에서 필요로 하는 인재로서 갖춰야 할 의사소통 능력, 통찰력, 논리적 표현력 등을 평가하는 것.",
+      "source": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260429043102836_2027%20%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"
+    },
+    {
+      "text": "면접 질문은 학교생활기록부 내용 중 확인이 필요한 사항에 대해 면접대상자별로 다르게 이루어진다(교과 지식 확인 문항 없음).",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf"
+    },
+    {
+      "text": "2단계 동점자 처리 시 면접평가 요소별 성적은 인성 > 전공적합성 순으로 우선한다.",
+      "source": "https://iphak.khu.ac.kr/file/download.do?ofn=susi.pdf&sfn=20260826010106889_2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90+%EC%88%98%EC%8B%9C+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EC%B5%9C%EC%A2%85_20260826.pdf"
+    }
+  ],
+  "changes_2028": "네오르네상스전형을 면접형(754명)과 서류형(345명, 신설)으로 이원화. 면접형은 수능최저를 전 모집단위에서 폐지하고 1단계 배수를 일반학과 3→4배수, 의학계열·약학과 4→5배수로 확대(2단계 1단계 70%+면접 30% 유지). 서류형은 면접 없이 서류 100%, 수능최저 적용. 자연계열은 교과이수 권장과목 이수를 정성평가에 반영.",
+  "sources": [
+    {
+      "title": "2028학년도 경희대학교 대학입학전형계획(안) (2026.6.1. 수정)",
+      "url": "https://iphak.khu.ac.kr/file/download.do?sfn=20260601021626456_2028%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95%ea%b3%84%ed%9a%8d(%ec%95%88)_20260601_fv_%ea%b3%b5%ec%a7%80.pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95%ea%b3%84%ed%9a%8d(%ec%95%88)_20260601_fv_%ea%b3%b5%ec%a7%80.pdf",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 경희대학교 학생부종합전형 가이드북",
+      "url": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20260429043102836_2027%20%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 경희대학교 수시 모집요강",
+      "url": "https://iphak.khu.ac.kr/file/download.do?ofn=susi.pdf&sfn=20260826010106889_2027%ED%95%99%EB%85%84%EB%8F%84+%EA%B2%BD%ED%9D%AC%EB%8C%80%ED%95%99%EA%B5%90+%EC%88%98%EC%8B%9C+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EC%B5%9C%EC%A2%85_20260826.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서",
+      "url": "https://iphak.khu.ac.kr/file/download.do?ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf&sfn=20260428031428660_2026%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%88%98%ec%a0%95.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서",
+      "url": "https://iphak.khu.ac.kr/file/download.do?ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf&sfn=20250331031933920_2025%ed%95%99%eb%85%84%eb%8f%84+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%eb%b3%84%ea%b3%a0%ec%82%ac+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c.pdf",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 경희대학교 대학별고사 선행학습영향평가 자체평가보고서",
+      "url": "https://iphak.khu.ac.kr/file/download.do?ofn=1.+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%b5%9c%ec%a2%85.pdf&sfn=20240329060128363_1.+%ea%b2%bd%ed%9d%ac%eb%8c%80%ed%95%99%ea%b5%90+2024%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80%eb%b3%b4%ea%b3%a0%ec%84%9c+%eb%b0%8f+%eb%ac%b8%ed%95%ad%ec%b9%b4%eb%93%9c_%ec%b5%9c%ec%a2%85.pdf",
+      "year": 2024
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "선행보고서의 학종 면접 예시는 공통형 예시 질문만 있고 모집단위별 실제 기출(학생부 기반 구체 질문)은 공개되지 않음. 2023학년도 이전 보고서(2022 의학계열 면접 기출 수록 보도 있음)는 확인하지 못함. 2028 시행계획(안) PDF의 면접 세부(시간·평가요소)는 이미지라 일부만 확인, 2027 모집요강 기준으로 적음. 2028 서류평가 항목별 비율 미확인."
+}

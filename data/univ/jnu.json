@@ -1,0 +1,580 @@
+{
+  "id": "jnu",
+  "name": "전남대학교",
+  "short": "전남대",
+  "campus": "광주캠퍼스(광주 북구, 본교)·여수캠퍼스(전남 여수)",
+  "region": "광주",
+  "city": "광주 북구",
+  "address": "광주광역시 북구 용봉로 77",
+  "lat": 35.1757,
+  "lng": 126.907,
+  "type": "국립",
+  "admission_url": "https://admission.jnu.ac.kr/",
+  "talent": {
+    "summary": "비전 '지역과 함께 세계로 미래로, 전남대', 건학이념 진리·창조·봉사를 바탕으로 '지역과 미래를 선도하는 창의 융합 인재'를 인재상으로 제시한다. 인재상 역량은 창의융합역량, 문제해결역량, 인문문화역량, 자기주도역량, 소통협력역량, 공동체역량이며 이를 진로역량·학업역량·공동체역량으로 평가한다.",
+    "keywords": [
+      "지역과 미래를 선도하는 창의 융합 인재",
+      "진리·창조·봉사",
+      "창의융합역량",
+      "문제해결역량",
+      "인문문화역량",
+      "자기주도역량",
+      "소통협력역량",
+      "공동체역량"
+    ],
+    "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "진로역량",
+        "weight": "40%",
+        "items": [
+          "진로에 대한 관심과 이해",
+          "진로 탐색 활동과 경험",
+          "계열·전공 관련 교과 이수 노력",
+          "계열·전공 관련 학업성취"
+        ]
+      },
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": [
+          "학습태도",
+          "자기주도적 학습경험",
+          "지적 호기심 해결방식",
+          "전반적 학업성취"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "30%",
+        "items": [
+          "성실성과 규칙 준수",
+          "소통과 협업능력",
+          "리더십 발휘 경험",
+          "나눔과 배려 경험"
+        ]
+      }
+    ],
+    "note": "고교생활우수자Ⅰ·지역의사·후계농업경영인 서류 반영점수 350/700(진로 140/280, 학업 105/210, 공동체 105/210), 고교생활우수자Ⅱ는 500/1,000(진로 200/400, 학업·공동체 각 150/300). 입학사정관 2인 개별 평가 후 일정 점수 이상 차이 나면 제3의 사정관이 재평가. 활동의 동기-과정-노력-결과와 이후 변화를 바탕으로 종합·정성평가. 평가척도 A+/A~E 5단계. 2028 시행계획도 진로·학업·공동체역량 3요소 유지.",
+    "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(고교생활우수자Ⅰ)",
+      "kind": "학종",
+      "units": "전 모집단위 1,037명 (수의대·약대·의대·치전원 포함)",
+      "stage": "1단계 서류평가 100%(3배수, 수의·약·의·치의학 6배수) → 2단계 1단계 70% + 면접 30%. 의약계열은 수능최저 적용",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "진로·학업역량",
+          "weight": "60%",
+          "desc": "모집단위에 대한 관심 및 이해, 학업 관련 활동 참여 및 노력 등 (기본 90/만점 180)"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": "공동체에 대한 관심 및 이해, 나눔과 배려 경험 등 (기본 60/만점 120)"
+        }
+      ],
+      "notes": "지원자 1인당 다수의 면접관이 학교생활기록부(졸업자는 3학년 2학기 포함) 기재 내용을 토대로 면접하는 블라인드 면접, 15분 이내. 면접관 점수 평균 환산. 명찰·교복 착용 금지, 본인·부모 이름·직업 등 언급 금지(반복·고의 위반 시 평가 반영), 통신기기 소지 입실 불가. 면접 결시자 및 2인 이상의 면접관에게 평가요소 중 하나라도 매우 미흡(F)을 받은 자는 불합격(2026 수시모집요강). 면접위원 수는 '다수'로만 공개.",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/doc/2028/2028plan-260618.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(지역의사-권역)",
+      "kind": "학종",
+      "units": "의과대학 의학과 26명",
+      "stage": "1단계 서류평가 100% → 2단계 1단계 70% + 면접 30%. 수능최저: 수학과 탐구 2과목 평균 포함 3개 영역 합 6등급 이내",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "진로·학업역량",
+          "weight": "60%",
+          "desc": "고교생활우수자Ⅰ과 동일(150/300 중 90/180)"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": "60/120"
+        }
+      ],
+      "notes": "2027 신설(2027 워크북은 '지역의사_진료권' 표기, 1단계 6배수). 2028은 권역선발은 수시 학생부종합, 광역선발은 정시. 면접 방식·시간은 고교생활우수자Ⅰ과 같은 학종 면접(2027 워크북 기준).",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/doc/2028/2028plan-260618.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(후계농업경영인)",
+      "kind": "학종",
+      "units": "농생계열 5명",
+      "stage": "1단계 서류평가 100%(3배수) → 2단계 1단계 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "진로·학업역량",
+          "weight": "60%",
+          "desc": "90/180"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": "60/120"
+        }
+      ],
+      "notes": "고교생활우수자Ⅰ과 같은 학생부 기반 블라인드 면접.",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/doc/2028/2028plan-260618.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(특수교육대상자)",
+      "kind": "교과",
+      "units": "예술·의학계열 제외 31명(정원외)",
+      "stage": "1단계 학생부 100%(5배수) → 2단계 1단계 80% + 면접 20%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "진로·학업역량",
+          "weight": "60%",
+          "desc": "60/120"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "40%",
+          "desc": "40/80"
+        }
+      ],
+      "notes": "학교생활기록부(검정고시·국외고는 성적증명서) 기반, 10분 이내, 다수 면접관 평가.",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/doc/2028/2028plan-260618.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(조기취업형계약학과)",
+      "kind": "교과",
+      "units": "조기취업형계약학과(공학계열) 90명(정원외)",
+      "stage": "일괄선발 학생부 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "진로·학업역량, 공동체역량",
+          "weight": "",
+          "desc": "면접 반영 300/400"
+        }
+      ],
+      "notes": "2027 워크북에는 학생부종합(조기취업형계약학과, 서류 60%+면접 40%)으로, 2028 시행계획에는 학생부교과로 표기. 참여기업 연계 학과라 면접 세부사항은 별도 공고.",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/doc/2028/2028plan-260618.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "전공",
+      "q": "○○분야에 많은 관심을 갖고 있는데, ○○학과(부)로 지원을 결심하게 된 계기는 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "전공",
+      "q": "◯◯학과(부)의 교육과정에 대해 알고 있나요? 가장 관심 있는 분야는 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○수업에서 ○○문제와 관련하여 ○○이 원인이라는 결론을 도출하였는데, 결론 도출에 근거가 된 자료는 어떻게 탐구하였으며, 고민해 본 방안은 무엇이 있나요?",
+      "context": "학생부 교과 세특에 탐구 결론이 기록된 경우",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○활동을 통해 ○○의 다양한 학문분야에 대한 지식을 확장한 경험이 있는데, 가장 흥미롭게 탐구한 분야 또는 주제가 있다면 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "지원자가 학습에 활용한 ○○전략은 무엇인지 설명하고, 그러한 노력으로 체득한 지식과 경험이 ○○학과(부) 전공학습에 어떠한 도움이 될 것이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "◯◯활동에서 자신의 주장을 뒷받침하기 위해 제시한 근거는 무엇이며, 근거 제시를 위해 어떠한 학습과정과 노력이 있었는지 말씀해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "전공",
+      "q": "관심을 갖고 있는 진로목표는 무엇이며, 해당 진로목표는 어떠한 자질과 윤리 의식을 가져야 한다고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○책을 읽고 자신의 진로관을 정립했다고 기록되어 있는데, 책의 내용과 본인의 진로관을 소개해 보시오.",
+      "context": "학생부에 독서 관련 기록이 있는 경우",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "다른 과목에 비해 ○○교과 성적이 다소 부족한 편인데 이유가 무엇이라고 생각하나요? 성적을 향상시키기 위해 어떤 노력을 하였나요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "전공 학습에 기초가 되는 교과목을 고교에서 배우지 않았는데, 부족한 부분을 채우기 위해 어떠한 노력을 하였나요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○주제에 대한 독서토론 활동에서 작가의 주장을 비판하였는데, 이를 뒷받침할 수 있는 근거로 무엇을 들 수 있나요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "인성",
+      "q": "○○활동을 통해 살펴본 본인 성격의 장점과 약점은 어떠한 특징이 있나요? 본인의 장점이 ○○학과(부) 학생이 되었을 때 어떠한 강점으로 작용될 것이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○역할을 수행하며 학급/학교의 변화를 이끌어 내기 위해 ○○활동을 주도하였는데, 활동 전과 후를 비교하여 어떠한 변화가 나타났다고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○역할에 선출되기 전 친구들에게 약속했던 공약 중 가장 잘 수행한 것과, 아쉬움이 남는 것을 소개해 보세요.",
+      "context": "학급·학생회 임원 경력이 있는 경우",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "인성",
+      "q": "여러 갈등상황에서 의견을 조율하는 리더십 역량을 발휘한 경험이 있는데, 기억에 남는 경험 한 가지를 소개하고 어떠한 의사소통역량을 발휘하였는지 말씀해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○선생님께서 지원자를 ○○학생이라고 평가하셨는데, 이러한 평가를 받을 수 있는 지원자의 모습을 소개해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "다양한 교내봉사활동에 참여한 경험이 있는데, 가장 의미가 있었던 활동은 무엇인가요? 또한 다양한 봉사활동에 참여한 특별한 이유가 있다면 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "src_title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인의 자질 중 ○○학과(부) 학업 수행에 장점이 되는 점과 그 이유는 무엇인가요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기, 2026학년도 이전 면접)",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○동아리활동 중 실험(토론)에서 본인의 역할과 활동 후 느낀 점은 무엇인가요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○동아리 활동을 통해 지원자가 ○○진로에 자질이 있다고 판단한 이유와 ○○진로에 필요한 직업윤리나 직업관은 무엇이라고 생각하나요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○학년 ○○수업에서 발표했던 ○○에 대해 설명해 보고, 자료 조사 과정 중 새롭게 알게 된 내용은 무엇인가요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○교과에서 ○○ 주제로 실험하면서 가장 힘들었던 점은 무엇이고, 어떻게 해결하고자 노력하였나요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "교과서에서 배운 내용에 대해 지적 호기심을 가지고 해결해 본 경험이 있나요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "교내에서 다양한 역할을 수행하면서도 학업에 소홀하지 않고 향상될 수 있었던 노력에 대해서 소개해 보세요.",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "진로·학업역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "미인정 결석이 있었던 이유는 무엇인가요?",
+      "context": "출결에 미인정 결석이 있는 경우. 2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "행동특성 및 종합의견에서 선생님이 학생을 ○○라고 표현하고 있는데 그 이유는 무엇인가요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교생활 중 리더십 발휘 경험을 소개하고, 그 활동이 리더십 발휘 경험이라고 할 수 있는 이유는 무엇인가요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "교내 ○○으로서 다양한 학생 자치 활동을 주도하였는데, 본인이 학교(학급) 발전을 위해 새롭게 시도한 것이나, 개선하였던 부분이 있다면 소개해 보세요.",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(고교생활우수자Ⅰ) 등",
+      "unit": "공통",
+      "type": "인성",
+      "q": "지원자의 장점과 단점은 무엇인가요? 단점을 극복하기 위하여 어떤 노력을 하였나요?",
+      "context": "2027학년도 워크북 '실제 면접에서는' 수록 문항(실시 학년도 미표기)",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "src_title": "2027학년도 전남대학교 학생부위주전형 워크북"
+    }
+  ],
+  "tips": [
+    {
+      "text": "전남대 면접은 학생부 기재 사항을 확인하는 블라인드 면접이므로, 학생부를 체계적으로 점검하고 진로·학업역량/공동체역량별로 관련 활동을 정리한 뒤 예상 질문과 답변을 만들어 친구들과 연습하라고 안내한다.",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf"
+    },
+    {
+      "text": "명찰·교복 착용 금지, 본인·부모·친인척 이름, 직업명, 직장명 등 추정 가능한 언급 금지. 반복 실수나 고의 위반은 평가에 반영된다. 수험표와 신분증 지참, 휴대전화·스마트워치 등 통신기기 소지 입실 불가.",
+      "source": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf"
+    },
+    {
+      "text": "면접 질문은 교과지식을 묻지 않고 학교생활기록부를 토대로 진로·학업역량과 공동체역량을 확인하며, 고교 교육과정을 이수했다면 답할 수 있는 수준이다(선행학습 영향평가위원회 점검).",
+      "source": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2542317"
+    }
+  ],
+  "changes_2028": "학생부교과(농어촌학생)이 학생부종합(농어촌학생, 서류 100% 일괄, 면접 없음)으로 바뀜. 의과대학 지역의사전형은 권역선발을 수시 학생부종합(1단계 서류 100% → 2단계 1단계 70% + 면접 30%)으로, 광역선발을 정시로 운영. 고교생활우수자Ⅰ 면접(1단계 3배수, 의약계열 6배수, 2단계 면접 30%)과 면접 평가요소(진로·학업역량, 공동체역량)는 유지. 조기취업형계약학과는 2028 시행계획에서 학생부교과(학생부 60% + 면접 40%)로 표기.",
+  "sources": [
+    {
+      "title": "2028학년도 전남대학교 입학전형 시행계획(안)",
+      "url": "https://admission.jnu.ac.kr/Data/tmfiles/admission/doc/2028/2028plan-260618.pdf",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 전남대학교 학생부위주전형 워크북",
+      "url": "https://admission.jnu.ac.kr/Data/tmfiles/admission/ebook/pdf/2027/2027-ebook.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 전남대학교 수시모집요강",
+      "url": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2455310",
+      "year": 2026
+    },
+    {
+      "title": "2026학년도 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서 (입학처 공지)",
+      "url": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2542317",
+      "year": 2026
+    },
+    {
+      "title": "2025 전남대학교 대학별고사 선행학습 영향평가 자체평가보고서 (입학처 공지)",
+      "url": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2430563",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접위원 수는 '다수'로만 공개되어 null. 2026학년도 선행학습 보고서에는 질의 예시가 없어, 2026 이후 문항은 2027 워크북 '실제 면접에서는' 수록 문항으로 대체(실시 학년도 미표기라 year=2026으로 적고 context에 표시). 2024학년도 이전 선행학습 보고서는 입학처 게시판에서 찾지 못해 확인 못 함. 조기취업형계약학과 면접 시간·방식 세부는 확인 못 함. 2028 지역의사-권역 1단계 배수는 시행계획 본문에서 명시 확인 못 함(2027은 6배수). 국립순천대 2028 시행계획 개정 공고(2026.8)에 광주광역시·전라남도가 전남광주통합특별시로 명칭 변경되었다고 나오나, 주소·region은 스키마 선택지에 맞춰 기존 광주 표기 유지."
+}

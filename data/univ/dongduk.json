@@ -1,0 +1,97 @@
+{
+  "id": "dongduk",
+  "name": "동덕여자대학교",
+  "short": "동덕여대",
+  "campus": "본교(성북구 하월곡동)",
+  "region": "서울",
+  "city": "서울 성북구",
+  "address": "서울특별시 성북구 화랑로13길 60",
+  "lat": 37.6066, "lng": 127.0420,
+  "type": "사립",
+  "admission_url": "https://ipsi.dongduk.ac.kr/",
+  "talent": {
+    "summary": "교육목표이자 인재상은 'ARETE형 인재'로, ARETE는 '보편적 德'(누구나 갖춰야 할 핵심역량)과 '탁월성'(전공 전문가로 성장하는 전공역량)을 함께 뜻한다. 교육목적은 '지성과 덕성을 갖춘 전문인의 양성'. 동덕창의리더전형은 전공(계열) 관련 잠재력을 갖춘 창의적 인재를 선발하는 학생부종합전형이다.",
+    "keywords": ["ARETE형 인재", "보편적 덕(핵심역량)", "탁월성(전공역량)", "배려하는 지성인", "창조하는 감성인", "융복합형 전문인", "참여하는 사회인", "소통하는 세계인"],
+    "source": "https://www.dongduk.ac.kr/www/contents/kor-eduidea.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "35%", "items": ["학업성취도", "학업태도", "탐구력"]},
+      {"name": "진로역량", "weight": "40%", "items": ["전공(계열) 관련 교과 이수 노력", "전공(계열) 관련 교과 성취도", "진로 탐색 활동과 경험"]},
+      {"name": "공동체역량", "weight": "25%", "items": ["협업과 소통능력", "나눔과 배려", "성실성과 규칙준수", "리더십"]}
+    ],
+    "note": "동덕창의리더·기회균형 서류평가 공통. 학교생활기록부 전체(교과·비교과)만 평가. 서류평가 평균 40점(100점 만점) 미만이면 불합격.",
+    "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Dxrmn",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 동덕창의리더전형",
+      "kind": "학종",
+      "units": "전 모집단위(2028 시행계획 기준 208명, 약학과 8명 포함)",
+      "stage": "1단계 서류(학교생활기록부 전체) 100%(3배수) → 2단계 1단계 성적 40% + 면접 60%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "학업역량", "weight": "35%", "desc": "탐구력"},
+        {"name": "진로역량", "weight": "40%", "desc": "전공(계열) 관련 교과 이수 노력, 진로 탐색 활동과 경험"},
+        {"name": "공동체역량", "weight": "25%", "desc": "협업과 소통능력, 나눔과 배려"}
+      ],
+      "notes": "지원자가 제출한 서류 전체에 대한 사실 여부 및 지원 모집단위에 대한 적성·소양을 확인하는 개별 면접(면접위원 2명, 10분 내외). 2028 시행계획: '개별 질의응답을 통하여 지원전공에 대한 적성 및 소양, 인성 등을 평가함'. 면접 결시 또는 면접 성적 평균 40점(100점 만점) 미만이면 불합격. 면접 비중 60%로 매우 높음. 약학과만 수능최저(2028: 국어·수학·탐구(과학) 3개 합 5등급 이내). 평가요소 세부는 2027 모집요강 기준.",
+      "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/ZJrmn",
+      "basis_year": 2028
+    },
+    {
+      "track": "재외국민과 외국인 특별전형(정원외) 약학과 서류/면접평가 유형",
+      "kind": "기타",
+      "units": "약학과(4명)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 40% + 면접 60%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "2028학년도 신설. 세부 면접 방식은 2028 모집요강에서 확인 필요.",
+      "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/ZJrmn",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "생기부기반", "q": "○○○활동을 계획하면서 가장 중점을 두고 준비한 부분은 무엇인가요? 예상된 어려움은 무엇이었으며, 그것을 해결하기 위해 어떤 준비를 했나요?", "context": "학생부에 기록된 활동을 지정해 묻는 질문", "follow": [], "intent": "학업역량(탐구력) 예시. 2024~2026 보고서와 2027 학종 가이드에 같은 예시 게시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/B1rmn", "src_title": "2026학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "생기부기반", "q": "○학년 ○학기 ○○시간에 ○○발표 했다고 되어 있는데 발표한 내용에 대해서 간략하게 말씀해 주세요.", "context": "세특의 발표 기록 확인", "follow": [], "intent": "학업역량(탐구력) 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/B1rmn", "src_title": "2026학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "전공", "q": "○○○전공을 위해 고등학교에서 어떤 과목을 학습(선택)했습니까? 그 과목 중 기억에 남는 학습 내용이 있다면 말씀해 주세요.", "context": "", "follow": [], "intent": "진로역량(전공(계열) 관련 교과 이수 노력) 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/B1rmn", "src_title": "2026학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "생기부기반", "q": "○학년 ○학기에 실시했던 교내 ○○활동의 과정을 구체적으로 말하고 그 활동이 지원 전공과 관련하여 어떤 의미를 가지는지 설명해 보세요.", "context": "", "follow": [], "intent": "진로역량(진로 탐색 활동과 경험) 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/B1rmn", "src_title": "2026학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "인성", "q": "학교생활을 하면서 친구들과 불화를 겪은 적이 있습니까? 불화를 해결하기 위해 어떠한 노력을 했습니까?", "context": "", "follow": ["친구가 지원자와 반대 의견을 계속 내세운다면 어떻게 하겠습니까?"], "intent": "공동체역량(협업과 소통능력) 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/B1rmn", "src_title": "2026학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "인성", "q": "고교생활 중 타인을 위하여 자신의 것을 나누고자 한 경험이 있나요?", "context": "", "follow": [], "intent": "공동체역량(나눔과 배려) 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/B1rmn", "src_title": "2026학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "전공", "q": "본 학과에 지원한 이유는 무엇인가요? 본인의 학업 계획은 무엇인가요?", "context": "", "follow": [], "intent": "전공적합성 예시(2023 평가영역 기준)", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "src_title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "전공", "q": "본인이 지원한 학과는 무엇을 배우는 곳인지 소개하고 이를 본인 적성과 연결해 보세요.", "context": "", "follow": [], "intent": "전공적합성 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "src_title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "인성", "q": "고등학교 생활 중 리더십을 발휘한 경험이 있다면 소개해 주세요.", "context": "", "follow": [], "intent": "발전가능성 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "src_title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "생기부기반", "q": "가장 기억에 남는 봉사활동을 소개하고 그 활동으로부터 본인이 무엇을 배웠는지 말해 주세요.", "context": "", "follow": [], "intent": "발전가능성 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "src_title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "인성", "q": "고등학교 시절 중 가장 힘들었던 일은 무엇이었으며 그것을 어떻게 극복하였는지 소개해 주세요.", "context": "", "follow": [], "intent": "인성 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "src_title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(동덕창의리더)", "unit": "공통", "type": "인성", "q": "최근 1년 동안 읽었던 책 중에서 가장 기억나는 책을 소개하고 그 이유를 밝혀주세요.", "context": "", "follow": [], "intent": "인성 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "src_title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "재외국민과외국인", "unit": "공통", "type": "인성", "q": "인생의 장기목표를 말해보세요.", "context": "재외국민과외국인전형 면접(면접위원 3인, 10분 내외)", "follow": [], "intent": "인성 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "src_title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "재외국민과외국인", "unit": "공통", "type": "인성", "q": "본인의 장점과 단점을 앞으로의 생활 설계와 연관하여 말해보세요.", "context": "재외국민과외국인전형 면접", "follow": [], "intent": "인성 예시", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "src_title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "면접은 학교생활기록부를 바탕으로 지원자의 경험을 확인하고 기본적인 학업 능력을 평가하는 과정이므로 별도의 준비가 필요하지 않지만, 학교생활기록부에 담긴 본인의 경험을 되새기고 그 의미를 고민해보는 것이 도움이 된다.", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Dxrmn"},
+    {"text": "서류평가와 면접평가의 평가 요소는 같지만, 면접 평가의 세부 항목은 학업 탐구력과 전공(계열) 관련 노력에 중점을 둔다.", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Vjmmn"},
+    {"text": "면접 결시 또는 면접 성적 평균 40점(100점 만점) 미만이면 불합격. 동점자는 면접 성적 → 면접 진로역량 → 면접 학업역량 → 서류 공동체역량 순으로 처리.", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Uyrmn"},
+    {"text": "고사일·고사 시간은 개인 사유로 변경할 수 없고, 수험표와 신분증을 반드시 지참해야 한다.", "source": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Uyrmn"}
+  ],
+  "changes_2028": "2028 시행계획 기준 동덕창의리더 전형방법(1단계 3배수, 2단계 1단계 40+면접 60)은 2027과 같음. 모집인원은 208명(2027 요강 255명). 약학과 수능최저가 국어·수학·탐구(과학) 3개 합 5등급 이내로 강화(2027: 6등급). 재외국민과 외국인 특별전형에 약학과 서류/면접평가 유형(면접 60%) 신설. 학교폭력 조치사항 감점 확대.",
+  "sources": [
+    {"title": "2028학년도 동덕여자대학교 신입학 대학입학전형 시행계획", "url": "https://ipsi.dongduk.ac.kr/afile/fileDownload/ZJrmn", "year": 2028},
+    {"title": "2027학년도 동덕여자대학교 신입학 수시모집요강", "url": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Uyrmn", "year": 2027},
+    {"title": "2027학년도 동덕여자대학교 학생부종합전형 가이드", "url": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Dxrmn", "year": 2027},
+    {"title": "2026학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.dongduk.ac.kr/afile/fileDownload/B1rmn", "year": 2026},
+    {"title": "2025학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.dongduk.ac.kr/afile/fileDownload/PfPmn", "year": 2025},
+    {"title": "2024학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Oimmn", "year": 2024},
+    {"title": "2023학년도 동덕여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.dongduk.ac.kr/afile/fileDownload/C7mmn", "year": 2023},
+    {"title": "2025학년도 동덕여대 학생부위주전형 안내", "url": "https://ipsi.dongduk.ac.kr/afile/fileDownload/Vjmmn", "year": 2025},
+    {"title": "동덕여자대학교 교육이념의 체계도", "url": "https://www.dongduk.ac.kr/www/contents/kor-eduidea.do", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 면접 예시 문항이 적음(14개): 2024~2026 보고서와 2027 학종 가이드는 같은 예시 6개를 반복 게시하고, 2023 보고서에 별도 6개(+재외국민 예시)가 있음. 2020~2022 보고서의 면접 문항은 입학처 자료실에서 찾지 못함(2020 게시물은 첨부 확인 불가). 2028 수시 모집요강 미발표라 면접 평가요소 세부는 2027 요강 기준. 재외국민 약학과 면접 세부 방식 미확인."
+}

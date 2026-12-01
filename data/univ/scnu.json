@@ -1,0 +1,501 @@
+{
+  "id": "scnu",
+  "name": "국립순천대학교",
+  "short": "순천대",
+  "campus": "순천 본교(단일 캠퍼스)",
+  "region": "전남",
+  "city": "전남 순천시",
+  "address": "전남 순천시 중앙로 255",
+  "lat": 34.9692,
+  "lng": 127.4796,
+  "type": "국립",
+  "admission_url": "https://www.scnu.ac.kr/iphak/main.do",
+  "talent": {
+    "summary": "인재상은 'S-LIFE 창의 인재'로, 생각을 실제로 구현하는 전문인(Specialty), 생생한 꿈을 키워가는 도전인(Lively), 지성과 감성이 조화된 지성인(Integrative), 신뢰감 있고 성실한 모범인(Faithful), 지역사회와 상생하는 소통인(Ecological)을 뜻한다. 핵심역량은 소통, 자기주도, 융복합, 문제해결, 도전이다.",
+    "keywords": [
+      "S-LIFE 창의 인재",
+      "전문인",
+      "도전인",
+      "지성인",
+      "모범인",
+      "소통인",
+      "진리·창조"
+    ],
+    "source": "https://www.scnu.ac.kr/SCNU/cm/cntnts/cntntsView.do?cntntsId=1030&mi=1158"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "35%",
+        "items": [
+          "학업성취도",
+          "학업태도와 학업의지"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "30%",
+        "items": [
+          "진로 관련 탐색과 노력의 정도",
+          "진로탐색 활동과 경험",
+          "경험의 자기주도성",
+          "창의적 문제해결"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "35%",
+        "items": [
+          "협업능력",
+          "나눔과 배려",
+          "소통능력",
+          "성실성",
+          "리더십"
+        ]
+      }
+    ],
+    "note": "학교생활기록부 교과·비교과를 블라인드 처리 후 평가위원 2인 1조가 7등급(A~G)으로 정성 종합평가, 2인 평균(통합모집 단위는 4인 중 최고·최저 제외 2인 평균). 일정 점수 이상 차이 나면 재평가. 비율은 2027 수시모집요강 기준(2028 시행계획은 평가요소·영역만 제시).",
+    "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ce38876227ca6acff1dff0ae38e4cd26",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(종합면접전형)",
+      "kind": "학종",
+      "units": "면접 실시 모집단위 163명 (약학과는 수능최저 적용)",
+      "stage": "1단계 학생부(서류) 100%(5배수) → 2단계 1단계 성적 70%(210점) + 면접 30%(90점)",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "학업역량",
+          "weight": "35%",
+          "desc": "학업성취도, 학업태도와 학업의지"
+        },
+        {
+          "name": "진로역량",
+          "weight": "30%",
+          "desc": "진로 관련 탐색과 노력의 정도, 진로탐색 활동과 경험, 경험의 자기주도성, 창의적 문제해결 등"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "35%",
+          "desc": "협업능력, 나눔과 배려, 소통능력, 성실성, 리더십 등"
+        }
+      ],
+      "notes": "면접위원 2인이 수험생 1인을 개별 면접. 수험번호·성명·출신고교 등을 블라인드 처리한 학교생활기록부(교과·비교과)를 기초 자료로 1인당 10~15분 내외 심층 면접(time_min은 상한 15분). 제시문 없음. 교복·명찰 금지, 스마트기기 반입 금지, 부모 성명·직업을 말하거나 암시하면 해당 평가 최하위 점수. 결시·지각, 수험표·신분증 미지참 시 불합격. 면접 비율은 2027 수시모집요강 기준.",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=00da11bed821dc254ee3977a932c4f62",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "생명산업과학분야",
+      "type": "생기부기반",
+      "q": "교과성적이 상향(또는 하향)되는 추세를 보이는데, 어떤 이유가 있나요?",
+      "context": "그린스마트팜스쿨",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "생명산업과학분야",
+      "type": "생기부기반",
+      "q": "미인정 결과, 결석, 지각 등이 있는데 특별한 이유가 있나요?",
+      "context": "출결에 미인정 기록이 있는 경우",
+      "follow": [],
+      "intent": "학업역량·공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "생명산업과학분야",
+      "type": "인성",
+      "q": "단체생활에 있어 구성원 간 의견이 맞지 않을 때, 의견을 취합하거나 조율하는 본인만의 노하우나 경험이 있나요?",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "간호학과",
+      "type": "생기부기반",
+      "q": "고등학교 재학 중 경험한 교과 활동 중 가장 흥미 있는 교과목과 관련 학습사례를 이야기해 주십시오.",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "간호학과",
+      "type": "인성",
+      "q": "팀 활동에서 갈등상황이 발생할 때 어떻게 해결하는지, 리더십 및 공동체 역량을 발휘한 경험에 대해 이야기해 주십시오.",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "건축학부",
+      "type": "생기부기반",
+      "q": "학교생활기록부에서 건축과 관련한 책을 읽고 인상 깊었던 내용에 대해서 기재되어 있는데 간단히 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "사회과학분야",
+      "type": "생기부기반",
+      "q": "생활기록부상에는 다양한 자율활동과 진로활동을 한 것으로 기록이 되어 있습니다. 본인이 한 활동 중에서 모집단위와 가장 관련성이 깊었던 활동에 대해서 설명해주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "사회과학분야",
+      "type": "생기부기반",
+      "q": "학생은 고등학교 재학중에 학업과 관련하여 목표를 세우고 이를 위하여 특별하게 노력하여 무언가 이루어내거나 실패한 경험이 있다면 그 사례와 이유를 설명해 주기 바랍니다.",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "사회과학분야",
+      "type": "전공",
+      "q": "최근 뉴스나 일상생활에서 접한 사회 현상 중 가장 관심이 갔던 내용은 무엇이며 관심을 가지게 된 이유를 말해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "인문분야",
+      "type": "전공",
+      "q": "고등학교 재학 중 가장 흥미를 느꼈던 인문 분야 학습 경험과, 그 경험이 전공선택에 어떤 영향을 미쳤는가?",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "인문분야",
+      "type": "전공",
+      "q": "인문학은 어학 능력이 중요한데 영어 이외에 제2외국어로 관심이 있는 언어가 있는지? 있다면 관심을 갖게 된 동기나 계기는 무엇인가요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "예체능분야",
+      "type": "생기부기반",
+      "q": "싫어했던 교과목에 대해 자기주도적으로 학습하려고 노력했던 경험이 있는지에 대해 설명해주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "공학분야",
+      "type": "전공",
+      "q": "공학분야 지원동기는 무엇이며, 진학 후 학업계획은 무엇인가요?",
+      "context": "우주항공·첨단소재스쿨",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "공학분야",
+      "type": "인성",
+      "q": "공동체 활동에서 어떤 역할을 하였는지, 공동체에 기여할 수 있는 본인의 장점은 무엇인지 알려주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "국어교육과",
+      "type": "교직",
+      "q": "국어 교사가 되고 싶었던 계기는 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "영어교육과",
+      "type": "상황",
+      "q": "대학 2학년까지 매우 가까웠던 두 학우가 특정 사건을 계기로 관계가 소홀해져 학우들 간 분위기가 좋지 않고 팀 프로젝트 수행에도 어려움이 있습니다. 본인이 그들의 친구라면, 어떤 방식으로 문제를 바라보고, 어떻게 개입하거나 도움을 줄 수 있을지 말씀해 주십시오.",
+      "context": "상황 제시 부분 요약",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "수학교육과",
+      "type": "교직",
+      "q": "훌륭한 수학교사가 갖춰야 할 자질 두가지를 말하고 그것을 기준으로 자신의 장점을 설명하세요.",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량·공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "컴퓨터교육과",
+      "type": "전공",
+      "q": "지금까지 살아오면서 느꼈던 컴퓨터의 중요한 역할은 무엇이라 생각합니까? 그렇다면, 인공지능에 의해서 이러한 역할이 모두 대체가 될까요? 아니면 그렇지 않을까요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "환경교육과",
+      "type": "교직",
+      "q": "환경교사로서 환경문제 해결에 어떤 역할을 할 수 있다고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "약학과",
+      "type": "전공",
+      "q": "화학/생물 교과 중에서 약학과 관련해서 가장 관심 있고 깊게 공부해 보고 싶은 주제가 있다면 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "약학과",
+      "type": "인성",
+      "q": "돌봄이 필요한 상대에게 봉사를 한 경험이 있다면 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "src_title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "생명산업과학분야",
+      "type": "상황",
+      "q": "1학년에는 단일 스쿨로 입학하지만, 2학년 때 전공 선택에 기회가 주어진다. 그러나 만약, 지원 전공에 떨어져서 다른 학과로 가게 됐을 때 어떻게 대처할 것인가?",
+      "context": "그린스마트팜스쿨",
+      "follow": [],
+      "intent": "진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=26efef7a6d351e0408abf589b50a244f",
+      "src_title": "2025학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "사회과학분야",
+      "type": "생기부기반",
+      "q": "사회과학분야에 지원을 하였는데, 전체적으로 사회과목 성적이 좋지 않습니다. 그 이유는 무엇인지요? 그리고 입학을 한다면 어떻게 극복할 것인지요?",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=26efef7a6d351e0408abf589b50a244f",
+      "src_title": "2025학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "사회과학분야",
+      "type": "생기부기반",
+      "q": "토론동아리 활동을 하였다고 되어 있는데, 본인이 생각하기에 사회과학적으로 봤을 때 우리나라의 가장 큰 문제가 무엇이라고 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "학업역량·진로역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=26efef7a6d351e0408abf589b50a244f",
+      "src_title": "2025학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "인문분야",
+      "type": "인성",
+      "q": "본인의 장점과 단점은? 학교 공동체 생활을 할 때 장점은 어떻게 활용하고 단점은 어떻게 보완할 수 있는지?",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량·공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=26efef7a6d351e0408abf589b50a244f",
+      "src_title": "2025학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "건축학부",
+      "type": "생기부기반",
+      "q": "그룹 프로젝트나 팀 활동에서 본인의 역할은 무엇이었나요? 그 역할을 어떻게 수행했나요?",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량·공동체역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=26efef7a6d351e0408abf589b50a244f",
+      "src_title": "2025학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "3년 간 학업 성적의 추이를 보면 (유지, 상승, 하강)하고 있는데 이러한 부분에 대한 본인의 생각은 어떠한지?",
+      "context": "예시 문항",
+      "follow": [],
+      "intent": "학업역량",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=d6af3b8312e631aeb0f5555ea58faa78",
+      "src_title": "순천대학교 2023학년도 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "우리 학과와 관련 있는 □□라는 책을 읽었다는 기록이 있는데, 독서 후 느낀 점은?",
+      "context": "예시 문항",
+      "follow": [],
+      "intent": "전공적합성",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=d6af3b8312e631aeb0f5555ea58faa78",
+      "src_title": "순천대학교 2023학년도 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리 학과에서 주로 배우게 되는 분야가 어떤 내용인지 알고 있는지?",
+      "context": "예시 문항",
+      "follow": [],
+      "intent": "전공적합성",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=d6af3b8312e631aeb0f5555ea58faa78",
+      "src_title": "순천대학교 2023학년도 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(일반학생전형, 현 종합면접전형)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "도전정신과 창의적 사고를 발휘해 문제를 해결하였던 경험",
+      "context": "예시 문항",
+      "follow": [],
+      "intent": "발전가능성(자기주도성, 창의적 문제해결력)",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=d6af3b8312e631aeb0f5555ea58faa78",
+      "src_title": "순천대학교 2023학년도 선행학습 영향평가 자체평가 보고서"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 별도 제시문 없이 학교생활기록부 기재 사항 확인과 핵심 역량 검증을 위한 개별 면접이며 교과 지식을 묻지 않는다. 모집단위별 실제 문항이 선행학습 영향평가 보고서 붙임에 공개되어 있다.",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d"
+    },
+    {
+      "text": "면접 시작 20분 전까지 대기실에 입실해 진행요원 안내를 받을 것을 권고. 수험표(원서접수 사이트 출력)와 신분증을 모두 지참하고 평상복을 입는다.",
+      "source": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ce38876227ca6acff1dff0ae38e4cd26"
+    }
+  ],
+  "changes_2028": "종합면접전형 163명, 1단계 5배수 → 2단계 1단계 70% + 면접 30% 구조 유지. 2028 시행계획(2026.8.12 개정)은 지역인재전형 비중 확대(721명)와 행정구역 명칭 변경(전남광주통합특별시) 반영. 신설학과(글로벌인재학부 등)는 일부 정원외 전형에서 면접 미실시.",
+  "sources": [
+    {
+      "title": "2028학년도 국립순천대학교 대학입학전형 시행계획(2026.8.12 개정)",
+      "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=00da11bed821dc254ee3977a932c4f62",
+      "year": 2028
+    },
+    {
+      "title": "(국립순천대) 2027학년도 신입생 수시모집요강",
+      "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=ce38876227ca6acff1dff0ae38e4cd26",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서",
+      "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=8330145a2614bfe7fd8a311669c0a59d",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 국립순천대학교 대학별고사 선행학습 영향평가 자체평가보고서",
+      "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=26efef7a6d351e0408abf589b50a244f",
+      "year": 2025
+    },
+    {
+      "title": "순천대학교 2023학년도 선행학습 영향평가 자체평가 보고서",
+      "url": "https://www.scnu.ac.kr/common/nttFileDownload.do?fileKey=d6af3b8312e631aeb0f5555ea58faa78",
+      "year": 2023
+    },
+    {
+      "title": "국립순천대학교 인재상",
+      "url": "https://www.scnu.ac.kr/SCNU/cm/cntnts/cntntsView.do?cntntsId=1030&mi=1158",
+      "year": 2025
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 시행계획에는 면접 평가요소별 비율이 없어 2027 요강 비율(35/30/35) 사용. 2024·2022·2021학년도 보고서는 HWP라 확인 못 함, 2019·2020 보고서에는 면접 문항 미수록. 문항 대부분이 2025~2026학년도에 몰려 있음. 2028 면접 실시 모집단위 목록은 확인하지 않음(2026은 자유전공학부·식품영양학과·융합바이오시스템기계공학과 미실시). 2026.8 시행계획 개정으로 소재지 행정구역 명칭이 전남광주통합특별시로 바뀌었다고 공고됨(region은 스키마 선택지에 맞춰 전남으로 둠)."
+}

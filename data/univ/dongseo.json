@@ -1,0 +1,530 @@
+{
+  "id": "dongseo",
+  "name": "동서대학교",
+  "short": "동서대",
+  "campus": "주례캠퍼스(부산 사상구)·센텀캠퍼스(해운대구)",
+  "region": "부산",
+  "city": "부산 사상구",
+  "address": "부산광역시 사상구 주례로 47",
+  "lat": 35.1452,
+  "lng": 128.9996,
+  "type": "사립",
+  "admission_url": "https://ipsi.dongseo.ac.kr/",
+  "talent": {
+    "summary": "인재상: The Only One 가치를 구현하는 글로벌 창의인재(학생 개개인의 달란트를 발굴해 자기 가치를 극대화). 핵심역량 ICEG: 인성(섬김 리더십·공감소통), 창의(독창성·유연성), 전문(지식탐구·문제해결력), 글로벌(글로벌마인드·아시아 문화 이해).",
+    "keywords": [
+      "The Only One",
+      "글로벌 창의인재",
+      "인성",
+      "창의",
+      "전문",
+      "글로벌"
+    ],
+    "source": "https://www.dongseo.ac.kr/kr/index.php?pCode=ideology"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "인성 및 공동체역량",
+        "weight": "20%",
+        "items": [
+          "학교생활 충실성(성실성·적극성)",
+          "협업능력과 리더십, 의사소통능력",
+          "나눔과 배려"
+        ]
+      },
+      {
+        "name": "학업역량",
+        "weight": "30%",
+        "items": [
+          "학업성취도(10%)",
+          "학업태도와 탐구력(20%)"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "50%",
+        "items": [
+          "전공(계열) 관련 교과 이수 노력(10%)",
+          "진로탐색 활동과 경험 및 자기계발(40%)"
+        ]
+      }
+    ],
+    "note": "학생부종합 전형 서류 100%(A~E 등급), 평가위원 2인 이상 정성·종합평가. 2027 수시모집 안내 기준(2025부터 같은 틀). 2028 학생부종합 180명.",
+    "source": "https://ipsi.dongseo.ac.kr/_Data/PDFData/3d4a3df6c4cada2ad3cd978d94f48e15.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(학생부면접 전형)",
+      "kind": "교과",
+      "units": "전 모집단위 234명",
+      "stage": "일괄: 학생부교과 70% + 면접 30% (실질 62.5 : 37.5)",
+      "format": "기타",
+      "time_min": 4,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "인성/기초소양",
+          "weight": "",
+          "desc": "A~D 4단계"
+        },
+        {
+          "name": "자기표현/발전가능성",
+          "weight": "",
+          "desc": "A~D 4단계"
+        }
+      ],
+      "notes": "2028 시행계획: 인성교양 및 기초소양, 고교생활, 학업계획, 의사소통능력 종합평가, 다수의 면접위원이 1~3명씩 10분 내외 구술 평가, 비대면 시행 가능(영상 업로드). 2025~2027 실제 운영: 8월에 4문항 사전 공개 → 2문항 골라 4분 이내 녹화 업로드, 교수 면접관 2인이 평가(time_min은 녹화 분량). 교복·학교 배경 노출, 부모 실명·직업 언급 시 0점.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254287&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000103&searchSyr=2028",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "앞으로 10년 뒤 나의 모습은 어떠할지 생각해 보고, 대학 생활 중 그 모습을 이루기 위해 어떤 활동을 하고 싶은지 설명하시오.",
+      "context": "사전 공개 4문항 중 2문항 선택, 4분 이내 녹화",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=inotice&mode=fdn&idx=1657&num=1",
+      "src_title": "2027학년도 수시모집 학생부면접 전형 면접문제(동서대 입학처)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "우리 대학에 지원하게 된 계기와 우리 대학에서 본인이 어떠한 학생으로 커 나가고 싶은지 설명하시오.",
+      "context": "4문항 중 2 선택",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=inotice&mode=fdn&idx=1657&num=1",
+      "src_title": "2027학년도 수시모집 학생부면접 전형 면접문제(동서대 입학처)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인이 지원한 분야에서 향후 AI (인공지능)의 발전이 어떠한 영향을 줄 수 있을 것인지 설명해 보세요.",
+      "context": "4문항 중 2 선택",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=inotice&mode=fdn&idx=1657&num=1",
+      "src_title": "2027학년도 수시모집 학생부면접 전형 면접문제(동서대 입학처)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "3년간의 고등학교 생활 중, \"이것만큼은 최선을 다했다.\"라고 자부할 수 있는 한 가지는 무엇인가요?",
+      "context": "4문항 중 2 선택",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=inotice&mode=fdn&idx=1657&num=1",
+      "src_title": "2027학년도 수시모집 학생부면접 전형 면접문제(동서대 입학처)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "오늘 하루 동안 스마트폰을 사용할 수 없다면, 무엇을 하면서 시간을 보내고 싶은지 설명하세요.",
+      "context": "4문항 중 2 선택, 4분 이내 녹화",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1658&num=1",
+      "src_title": "2026학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고등학교 생활 중 어떤 일을 끝까지 책임지고 해낸 경험이 있는지 알려주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1658&num=1",
+      "src_title": "2026학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "자신이 선택한 진로 또는 전공에서 가장 중요하게 생각하는 윤리적 소양 또는 윤리적 가치관은 어떤 것이 있는지 알려주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1658&num=1",
+      "src_title": "2026학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "우리 사회는 다양한 사람들이 존재한다. 장애인, 노인 등 사회적 약자에 대한 본인의 태도는 어떠한지, 본인의 경험을 바탕으로 서술해주세요",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1658&num=1",
+      "src_title": "2026학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "인생에서 가치 있다고 생각하는 것을 우선 순위에 따라 3가지를 말하고 그 이유를 설명하시오.",
+      "context": "4문항 중 2 선택",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1605&num=1",
+      "src_title": "2025학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인의 인생 목표는 무엇이며, 이를 이루기 위해 어떠한 노력을 했는지 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1605&num=1",
+      "src_title": "2025학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "한국 사람들의 핸드폰(스마트폰), 인터넷, SNS 등 사용기간은 점차 늘어나고 있으며, 지나칠 경우 중독에 이를 수 있다. 본인이 스마트 기기 중독에 이르지 않게 하기 위해 실천한 노력들이 있으면 알려주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1605&num=1",
+      "src_title": "2025학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2025,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "지구온난화와 기후변화로 지구가 몸살을 앓고 있다. 기후위기를 막기 위한 일상 속 자신의 노력에 대해서 알려주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1605&num=1",
+      "src_title": "2025학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학업 이외에 자신이 도전했던 여러 가지 경험 중에서 가장 의미가 있다고 생각하는 경험에 대해 알려주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1528&num=1",
+      "src_title": "2024학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "현재 어떠한 사회 이슈에 관심이 있으며, 그 문제에 대해 어떻게 생각하나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1528&num=1",
+      "src_title": "2024학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "어려움이나 실패를 경험했을 때, 그것을 어떻게 극복하고 자신의 성장으로 이끌었나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1528&num=1",
+      "src_title": "2024학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2024,
+      "track": "학생부교과(학생부면접전형, 비대면)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인을 한 가지 단어로 표현해 보고 그 단어를 왜 선택했는지 이유를 설명하세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1528&num=1",
+      "src_title": "2024학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부면접·학생부종합·SW융합인재(인성/기초소양)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교생활 중 친구들과 함께하여 목표를 달성한 경험이 있으면 알려주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1233&num=1",
+      "src_title": "2023학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부면접·학생부종합·SW융합인재(인성/기초소양)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인의 장단점을 지원학과와 관련하여 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1233&num=1",
+      "src_title": "2023학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부면접·학생부종합·SW융합인재(인성/기초소양)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "친구는 삶에 있어서 소중한 존재이지만, 때로는 친구와 갈등을 경험하기도 합니다. 친구와 갈등을 겪을 때 이를 해결하기위해 자신이 발휘하는 의사소통 방식을 설명해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1233&num=1",
+      "src_title": "2023학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부면접·학생부종합·SW융합인재(인성/기초소양)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교활동 중 하지 못해서 후회되거나 아쉬운 활동들이 있는지 알려주시고, 앞으로 어떻게 대학 생활에 반영할 것인지 알려주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1233&num=1",
+      "src_title": "2023학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2023,
+      "track": "학생부면접·학생부종합·SW융합인재(인성/기초소양)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "자신의 미래의 꿈을 위해 동서대학교는 다른 대학교에 비해 어떤 부분에서 차별화된 도움이 되리라 생각하는지 말해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1233&num=1",
+      "src_title": "2023학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2022,
+      "track": "일반계고교·교사추천자·자기추천자·SW융합인재(인성/기초소양)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "부모님 이외에 자신의 성장에 가장 큰 도움을 준 사람들을 떠올리고, 그중에 한 사람을 선정하여 어떤 면에서 긍정적인 영향을 주었는지 구체적으로 설명하세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1192&num=1",
+      "src_title": "2022학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2022,
+      "track": "일반계고교·교사추천자·자기추천자·SW융합인재(인성/기초소양)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "인스타, 페이스북, 유튜브 등 SNS가 우리 사회에 미친 영향에 대해 장점과 단점을 각각 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1192&num=1",
+      "src_title": "2022학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2022,
+      "track": "일반계고교·교사추천자·자기추천자·SW융합인재(인성/기초소양)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "본인을 꼭 뽑아야 하는 이유를 2가지만 들어서 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1192&num=1",
+      "src_title": "2022학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2021,
+      "track": "일반계고교·교사추천자·자기추천자(인성/기초소양)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "평소 자신의 생활에 긍정적인 영향을 주는 속담이나 사자성어를 한 가지 제시하고, 그 속담이나 사자성어의 의미를 본인의 생활에서 어떻게 실천하고 있는지 설명해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1191&num=1",
+      "src_title": "2021학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2021,
+      "track": "일반계고교·교사추천자·자기추천자(인성/기초소양)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고등학교 시절의 선생님 중에서 자신에게 가장 큰 영향을 준 선생님을 떠올리고, 어떤 면에서 영향을 주었는지 구체적으로 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1191&num=1",
+      "src_title": "2021학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(자기추천자·SW융합인재) 개인맞춤형",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "1학년 때 봉사부장을 맡았는데 그 역할을 하면서 어려웠던 점과 그를 통해 배운 점이 무엇인지 말해 보십시오.",
+      "context": "학생부에 봉사부장 기록이 있는 경우",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1190&num=2",
+      "src_title": "2022학년도 학생부종합전형 면접고사 기출문제(개인맞춤형)(동서대 입학처)"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(자기추천자·SW융합인재) 개인맞춤형",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "동아리 활동에서 다양한 과학실험을 많이 하셨는데, 그중 마스크 관련 실험도 하셨습니다. COVID-19 감염 유행 상태에서 일상생활 시 착용해야할 마스크의 종류를 말해보시고, 그 이유를 설명해 주세요.",
+      "context": "학생부 동아리 활동에 마스크 관련 실험이 기록된 경우",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1190&num=2",
+      "src_title": "2022학년도 학생부종합전형 면접고사 기출문제(개인맞춤형)(동서대 입학처)"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(자기추천자·SW융합인재) 개인맞춤형",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "학급반장을 한 경험이 있는데 가장 어려웠던 점은 무엇이었고 어떻게 극복해냈는지 말씀해 주세요.",
+      "context": "학생부에 학급반장 기록이 있는 경우",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1189&num=2",
+      "src_title": "2021학년도 학생부종합 전형 면접고사 기출문제(개인맞춤형)(동서대 입학처)"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(자기추천자·SW융합인재) 개인맞춤형",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "자신의 어떠한 성향이 경찰행정학과를 진학하는데 많은 영향을 주었고, 본 학과와 어떤 관련이 있다고 생각합니까?",
+      "context": "경찰행정학과 지원자",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1189&num=2",
+      "src_title": "2021학년도 학생부종합 전형 면접고사 기출문제(개인맞춤형)(동서대 입학처)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "비대면 영상면접 유의: 수험번호·성명만 말하고 바로 답변, 4분 초과분은 반영 안 함, 교복 착용·학교 배경 촬영·부모 실명/직업 노출 시 0점, 문제와 무관한 답변은 최저점, 화면 절반 이상에 상반신이 정면으로 나오게 녹화.",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1658&num=1"
+    },
+    {
+      "text": "입학처 홈페이지 \"면접고사 기출문제\" 게시판에 2021~2026 인성·기초소양 문항과 2021~2022 학생부종합 개인맞춤형 문항이 공개되어 있다.",
+      "source": "https://ipsi.dongseo.ac.kr/ipsi/index.php?mode=list&pCode=1661738280"
+    },
+    {
+      "text": "면접 문항은 고교 교과지식이 아닌 인성 및 기초소양 위주로 출제하며 고교 교육과정 내 내용으로 답할 수 있는 난이도를 유지한다.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233301&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000103&searchSyr=2026"
+    }
+  ],
+  "changes_2028": "학생부면접 전형 234명, 교과 70% + 면접 30%(실질 62.5 : 37.5) 유지. 시행계획상 면접은 \"다수의 면접위원이 1~3명씩 10분 내외 구술 평가, 비대면 시행 가능\"으로 적혀 있어 2025~2027의 비대면 영상 방식 유지 여부는 2028 모집요강 확인 필요. 고교생활우수자 전형 교과 80 + 출결 20, 학생부종합 서류 100%(면접 없음).",
+  "sources": [
+    {
+      "title": "2028학년도 동서대학교 대학입학전형 시행계획(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000254287&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000103&searchSyr=2028",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 동서대학교 수시모집 안내",
+      "url": "https://ipsi.dongseo.ac.kr/_Data/PDFData/3d4a3df6c4cada2ad3cd978d94f48e15.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2027학년도 수시모집 학생부면접 전형 면접문제(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=inotice&mode=fdn&idx=1657&num=1",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1658&num=1",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1605&num=1",
+      "year": 2025
+    },
+    {
+      "title": "2025학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000233301&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000103&searchSyr=2026",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1528&num=1",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1233&num=1",
+      "year": 2023
+    },
+    {
+      "title": "2022학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1192&num=1",
+      "year": 2022
+    },
+    {
+      "title": "2021학년도 면접고사 기출문제(인성 및 기초소양)(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1191&num=1",
+      "year": 2021
+    },
+    {
+      "title": "2022학년도 학생부종합전형 면접고사 기출문제(개인맞춤형)(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1190&num=2",
+      "year": 2022
+    },
+    {
+      "title": "2021학년도 학생부종합 전형 면접고사 기출문제(개인맞춤형)(동서대 입학처)",
+      "url": "https://ipsi.dongseo.ac.kr/ipsi/index.php?pCode=1661738280&mode=fdn&idx=1189&num=2",
+      "year": 2021
+    },
+    {
+      "title": "동서대학교 인재상 및 핵심역량",
+      "url": "https://www.dongseo.ac.kr/kr/index.php?pCode=ideology",
+      "year": 2022
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 면접 방식(대면/비대면)·면접위원 수는 모집요강 미발표로 확정 못 함(interviewers는 2025 보고서의 영상평가 교수 2인 기준). 2017~2020 기출 미확인. 2024학년도 선행학습 보고서는 이미지 PDF라 미확인(기출은 입학처 기출 게시판으로 대체)."
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.tile.openstreetmap.org; connect-src 'self' https://generativelanguage.googleapis.com https://api.anthropic.com https://api.openai.com; worker-src 'self' blob:; media-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>면접 준비 도우미</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">면접</span>
+    <div>
+      <b>면접 준비 도우미</b>
+      <small>교사용 · 생기부 기반 대학 면접 문항 · 2028학년도 기준</small>
+    </div>
+  </div>
+  <nav id="tabs" role="tablist">
+    <button data-tab="students" role="tab">① 학생·생기부</button>
+    <button data-tab="questions" role="tab">② 면접 문항</button>
+    <button data-tab="mock" role="tab">③ 모의면접</button>
+    <button data-tab="univ" role="tab">④ 대학 정보</button>
+    <button data-tab="guide" role="tab">⑤ 도움 자료</button>
+    <button data-tab="settings" role="tab">⚙ 설정</button>
+  </nav>
+  <div class="lockline">학생 자료는 이 PC에 암호로 잠가 저장 <button id="lockBtn" class="btn sm" hidden>잠그기</button></div>
+</header>
+<main id="view"></main>
+<div id="modal" class="modal" hidden><div class="modal-box"><button class="modal-x" aria-label="닫기">✕</button><div id="modal-body"></div></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="data/univ-data.js"></script>
+<script src="guide.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

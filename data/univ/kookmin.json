@@ -1,0 +1,157 @@
+{
+  "id": "kookmin",
+  "name": "국민대학교",
+  "short": "국민대",
+  "campus": "서울캠퍼스(성북구 정릉동)",
+  "region": "서울",
+  "city": "서울 성북구",
+  "address": "서울특별시 성북구 정릉로 77",
+  "lat": 37.6106, "lng": 126.9970,
+  "type": "사립",
+  "admission_url": "https://admission.kookmin.ac.kr/",
+  "talent": {
+    "summary": "인재상은 ‘도전하는 국민인, 세상을 바꾸는 공동체적 실용융합인재’이며, ‘실천하는 교양인’, ‘소통하는 협력인’, ‘앞서가는 미래인’, ‘창의적인 전문인’의 소양을 두루 갖춘 인재 양성을 교육목적으로 한다. 교육철학은 공동체정신과 실용주의.",
+    "keywords": ["도전하는 국민인", "공동체적 실용융합인재", "실천하는 교양인", "소통하는 협력인", "앞서가는 미래인", "창의적인 전문인", "공동체정신", "실용주의", "기업가 정신"],
+    "source": "https://www.kookmin.ac.kr/comm/menu/user/f4bf28bb9ab0519299e17737ade33d63/content/index.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "30점", "items": ["학교 수업·수행평가 참여", "스스로 노력한 역량강화와 성취"]},
+      {"name": "진로역량", "weight": "40점", "items": ["진로 관련 교과 학습과 활동", "희망 학과·분야와의 관련성", "전공(계열) 관련 교과 성취도 및 이수 노력"]},
+      {"name": "공동체역량", "weight": "30점", "items": ["협업과 소통능력", "나눔·배려", "리더십", "성실성"]}
+    ],
+    "note": "학생부종합전형(국민프런티어 등) 서류평가·면접평가 모두 학업역량 30 / 진로역량 40 / 공동체역량 30. 학교폭력 조치사항은 공동체역량에서 정성평가. 제출서류는 학교생활기록부만(성인학습자 등 일부 전형은 별도 서류).",
+    "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 국민프런티어전형",
+      "kind": "학종",
+      "units": "전 모집단위(예체능 일부 제외, 모집인원 723명)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "학업역량", "weight": "30점", "desc": "학교생활기록부 기반 질의응답으로 학업역량 확인"},
+        {"name": "진로역량", "weight": "40점", "desc": "지원 전공 관련 탐구·활동의 이해 수준과 진정성"},
+        {"name": "공동체역량", "weight": "30점", "desc": "협업·소통·배려 등"}
+      ],
+      "notes": "수험생 개인별 10분 이내 개별 블라인드 면접(입학사정관 2인 : 수험생 1인). 학생부 기재 내용만 질문하는 수험생별 맞춤형 서류확인 면접. 교복·교표 착용 불가, 가번호 순 진행. 면접 평가항목·배점은 2027 가이드북 기준.",
+      "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2170",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 국제인재전형 · 알고리즘우수자전형",
+      "kind": "학종",
+      "units": "국제인재 29명, 알고리즘우수자 10명(해당 모집단위)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "2단계 학교생활기록부 기반 면접. 세부 면접 방식은 국민프런티어와 같은 학생부종합 면접으로 안내됨(2027 가이드북).",
+      "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2170",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 기회균형Ⅰ전형 · 성인학습자전형",
+      "kind": "학종",
+      "units": "기회균형Ⅰ 122명, 성인학습자 20명",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "2단계 학교생활기록부 기반 면접. 성인학습자는 자기소개서·지원자격 증명서류 추가 제출.",
+      "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2170",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적 어학 특기자전형",
+      "kind": "기타",
+      "units": "KMU International Business School 20명",
+      "stage": "1단계 어학성적 100%(4배수) → 2단계 면접 30% + 1단계 성적 70%",
+      "format": "제시문",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "기본소양Ⅰ(한국어 구술)", "weight": "150점", "desc": "일반적인 사회 현상이나 이슈에 대한 의견, 기본 자질·품성 평가"},
+        {"name": "기본소양Ⅱ(영어 구술)", "weight": "150점", "desc": "일반적인 사회 현상이나 이슈에 대한 의견"}
+      ],
+      "notes": "출제된 문제 열람 후 질의응답 형식의 개별 구술 면접. 답변이 부족하면 보조질문 1·2를 이어서 제시. 교과지식과 무관한 기본소양 문제.",
+      "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2170",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적 기능·미술조형·체육 특기자전형",
+      "kind": "기타",
+      "units": "기능 1명(자동차모빌리티대학), 미술·조형 10명(조형대학), 체육 15명(체육대학)",
+      "stage": "기능: 1단계 입상성적 100%(4배수) → 2단계 면접 30% + 1단계 70% / 미술·조형: 1단계 입상성적 100%(6배수) → 2단계 면접 30% + 1단계 70% / 체육: 일괄합산 특기 70% + 면접 20% + 학생부교과 10%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "기본소양", "weight": "", "desc": "일반적인 사회 현상이나 이슈에 대한 의견을 묻는 문제, 기본 자질 및 품성 평가"}
+      ],
+      "notes": "출제 문제 열람 후 개별 구술 면접. 미술·조형은 작품집(A3 단면 10점 이내) 기반 구술면접 병행.",
+      "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2170",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "공통", "type": "생기부기반", "q": "○○전공과 관련하여, 자신의 가장 우수한(뛰어난) 역량은 무엇이라고 생각하는지, 어떠한 활동들을 통해서 그 역량을 키워왔는지 말해보세요.", "context": "학생부종합 공통 예시문항(전공적합성 영역)", "follow": [], "intent": "지원전공에 대한 이해도, 지원전공과 관련한 학업능력 및 태도", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2168", "src_title": "2026학년도 국민대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "공통", "type": "인성", "q": "주위 친구들과 협력하여 좋은 결과를 얻어낸 적이 있다면 본인이 한 역할에 대해 말해보세요.", "context": "학생부종합 공통 예시문항(인성 영역)", "follow": [], "intent": "면접 태도 및 의사소통능력", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2168", "src_title": "2026학년도 국민대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "국어국문학전공", "type": "전공", "q": "디지털 소통에서는 비언어적인 요소가 제한되는데 언어적 요소만으로 이를 보완할 수 있다고 생각하나요?", "context": "", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "영어영문학부", "type": "생기부기반", "q": "장래희망이 영어교사라고 했는데, 영어교사에게 필요한 자질은 무엇이라고 생각하나요?", "context": "학생부 진로희망이 영어교사인 경우", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "행정학과", "type": "생기부기반", "q": "장애 학우의 이동권 보장을 위해 학생자치회에 직접 건의했다고 했는데, 이러한 행동을 하게 된 계기와 문제를 인식하게 된 과정에 대해 설명해 주세요.", "context": "학생자치 활동 기록이 있는 경우", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "정치외교학과", "type": "생기부기반", "q": "자율활동에서 건강한 민주주의를 위해 다수결의 위험성을 경계해야 한다고 했는데, 다수결의 위험성에 대한 경계가 민주주의와 양립할 수 있다고 생각하나요? 그 이유를 설명해 주세요.", "context": "자율활동 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "사회학과", "type": "생기부기반", "q": "‘사회문제 탐구 보고서 작성하기’ 활동에서 청소년의 차별 및 혐오 경험을 주제로 가설을 설정하고 설문조사를 진행했다고 했는데, 분석 결과를 설명해 주세요.", "context": "설문조사 탐구 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "교육학과", "type": "생기부기반", "q": "동아리활동에서 다문화 아동 대상 멘토링 봉사를 기획, 운영했다고 했는데, 활동 이후 가장 필요하다고 느낀 교육적 지원은 무엇인가요?", "context": "동아리 봉사 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "법학부", "type": "전공", "q": "‘법 없이도 살 사람’이라는 표현은 칭찬이라고 생각하나요? 그 이유를 설명해 주세요.", "context": "", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "경제학과", "type": "전공", "q": "소비자물가지수와 생산자물가지수의 차이를 설명해 주세요.", "context": "", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "경영학부 경영학전공", "type": "생기부기반", "q": "짐바브웨와 터키 사례를 통해 지원금 정책의 장기적 문제점을 분석했다고 했는데, 그 내용과 느낀 점을 설명해 주세요.", "context": "탐구 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "건설시스템공학부", "type": "생기부기반", "q": "수학 과제 연구에서 구조물의 공진 현상을 어떻게 확인했는지 설명해 주세요.", "context": "수학 과제 연구 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "응용화학부 나노소재전공", "type": "생기부기반", "q": "카페인 추출 실험을 수행했다고 했는데, 카페인이 실제로 추출되었는지 어떤 방법으로 확인했는지 설명해 주세요.", "context": "실험 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "응용화학부 바이오의약전공", "type": "생기부기반", "q": "진로 활동에서 DNA 전기영동을 이용해 미지의 가족 관계를 판별하는 탐구를 수행했다고 했는데, 실험의 원리와 과정, 그리고 판별 방법을 설명해 주세요.", "context": "진로활동 탐구 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "소프트웨어학부", "type": "생기부기반", "q": "수학과 인공지능 교과목에서 학습한 역전파 알고리즘의 수학적 구조에 대해 설명해 주세요.", "context": "교과 세특 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "인공지능학부", "type": "전공", "q": "인공지능 기술이 사회에 미치는 긍정적·부정적 영향을 각각 설명하고, 이에 대한 본인의 생각을 말해보세요.", "context": "", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "식품영양학과", "type": "생기부기반", "q": "환원당 검출 실험을 진행했다고 했는데, 환원당의 개념과 실험 방법을 설명해 주세요.", "context": "실험 기록 기반", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2026, "track": "학생부종합(국민프런티어)", "unit": "건축학부", "type": "전공", "q": "한옥의 과학적 설계 특징을 설명하고, 이러한 요소가 현대 건축에 미친 영향을 말해보세요.", "context": "", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(26학년도 모집단위별 면접질문 사례)"},
+    {"year": 2027, "track": "학생부종합(공통)", "unit": "기계공학부", "type": "생기부기반", "q": "화학Ⅱ와 생명과학Ⅱ 중 생명과학Ⅱ를 선택했는데 그 이유는 무엇인가요?", "context": "가이드북 ‘면접 질문 유형 분석’ 중 선택 이유 확인형 예시(학년도 미표기, 2027 가이드북 수록)", "follow": [], "intent": "해당 과목을 선택한 이유 확인", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(입학사정관의 면접 질문 유형 분석)"},
+    {"year": 2027, "track": "학생부종합(공통)", "unit": "공통", "type": "생기부기반", "q": "설문지 제작 시 질문지에는 어떤 질문이 있었고 응답 결과는 어떻게 나왔나요? 200명을 대상으로 하였는데 200명이라는 표본 집단 설정은 어떤 기준으로 하였나요?", "context": "연구 방법 이해도 확인형 예시: 설문조사 탐구 기록이 있는 경우", "follow": [], "intent": "탐구활동에서 활용한 연구 방법에 대한 이해도 확인", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(입학사정관의 면접 질문 유형 분석)"},
+    {"year": 2027, "track": "학생부종합(공통)", "unit": "공통", "type": "인성", "q": "공감력과 논리력을 발휘하여 친구 사이의 갈등을 조정했다고 하는데 그 사례를 얘기해 보세요.", "context": "생활 속 사례 확인형 예시: 행동특성 및 종합의견 기록 기반", "follow": [], "intent": "학교생활 속에서 발견된 공동체 의식 및 협동 능력 확인", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(입학사정관의 면접 질문 유형 분석)"},
+    {"year": 2027, "track": "학생부종합(공통)", "unit": "공통", "type": "생기부기반", "q": "악성 댓글에 대한 문제 의식을 가지고 있고 이를 규제하는 방법이나 당위성에 대해 공부를 많이 한 것 같은데, 언론의 자유라는 가치도 중요한 가치인 것을 생각한다면 이 두 가치를 어떻게 조화시킬 수 있을까요?", "context": "탐구력 확인형 예시: 악성 댓글 규제 탐구 기록이 있는 경우", "follow": [], "intent": "활동을 통해 습득한 지식을 기반으로 사고의 깊이를 측정", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "src_title": "2027학년도 국민대학교 학생부위주전형 가이드북(입학사정관의 면접 질문 유형 분석)"},
+    {"year": 2026, "track": "어학 특기자", "unit": "어학 특기자(인문계)", "type": "제시문", "q": "녹색전환의 비용 분담(Green Transition cost sharing)은 사회 전체가 공동으로 부담해야 하는지, 아니면 특정 주체(기업, 정부, 개인 등)가 더 큰 책임을 져야 하는지에 대해 본인의 견해를 제시하시오.", "context": "환경 위기 대응을 위한 녹색전환 비용을 사회 구성원 모두가 분담해야 한다는 주장과 탄소 배출 주체가 더 큰 책임을 져야 한다는 주장이 대립한다는 상황 제시.", "follow": ["녹색전환(Green Transition)을 추진하는 과정에서, 비용 부담(cost burden)의 형평성(fairness)을 확보하기 위해 고려해야 할 기준(criteria)은 무엇이라고 생각하는가?", "녹색전환(Green Transition)을 효과적으로 추진하기 위해, 정부(government)는 어떤 정책적 역할을 수행해야 한다고 생각하는가?"], "intent": "경제적 효율성과 사회적 형평성 사이의 관계를 균형 있게 이해하고, 비용 부담 주체의 역할과 책임 범위를 정책적·경제적 근거로 논리적으로 제시할 수 있는지 평가", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2168", "src_title": "2026학년도 국민대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "소프트웨어 특기자", "unit": "소프트웨어학부", "type": "제시문", "q": "이러한 소버린 AI전략이 가져올 수 있는 긍정적인 영향과 극복해야 할 기술적 및 경제적 한계는 무엇이 있겠는가? 그리고 소프트웨어 전공자로서 이러한 변화 속에서 어떤 마음가짐과 역할을 준비해야 할지 함께 설명하시오.", "context": "AI 서비스 발전으로 데이터 주권 우려가 커지며 국가 주도로 AI 인프라·데이터·기술을 자체 개발·통제하는 ‘소버린 AI’를 추진한다는 상황 제시.", "follow": ["소버린 AI 추진 과정에서 이러한 고립 위험을 줄이고 글로벌 경쟁력을 동시에 유지하기 위한 소프트웨어 개발 전략은 무엇이라고 생각하는가?", "소프트웨어 개발자로서 이러한 윤리적 위험을 최소화하고 AI의 투명성과 공정성을 확보할 수 있는 기술적 방안에는 무엇이 있다고 생각하는가?"], "intent": "최신 기술 트렌드의 개념과 다각적 시각(장단점)을 갖추었는지, 전공자로서의 주체적 역할과 사회적 책임감을 기술과 연결하는 통합적 사고능력 확인", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2168", "src_title": "2026학년도 국민대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "기능 특기자", "unit": "자동차모빌리티대학", "type": "전공", "q": "자동차는 단순한 이동 수단을 넘어서 다양한 기술이 집약된 제품입니다. 지원자가 생각하는 ‘좋은 자동차’란 어떤 자동차 인가요?", "context": "", "follow": ["좋은 자동차를 만들기 위해 가장 중요한 기술적, 사회적 요소는 무엇이라고 생각합니까?", "앞으로 자동차가 어떻게 변화할 것으로 생각하는지 그 예를 들어 제시해 주시기 바랍니다."], "intent": "자기 생각을 논리적으로 표현할 수 있는지, 지원분야에 대한 관심과 진로 동기를 간접적으로 파악", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2168", "src_title": "2026학년도 국민대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2026, "track": "미술·조형 특기자", "unit": "조형대학", "type": "전공", "q": "당신의 생각으로 괄호를 채우고, 그 이유를 구체적인 예를 들어 설명하시오. “Good design is ( ).” - “좋은 디자인은 ( ).”", "context": "디터 람스의 ‘Good design is honest(좋은 디자인은 정직하다)’라는 말을 제시.", "follow": ["자신이 좋아하는 디자인의 예를 하나 들어보고 그 이유를 설명하시오.", "자신이 생각하는 가장 심각한 사회 문제는 무엇이고 디자인이 그것을 어떻게 해결할 수 있다고 생각하나요?"], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2168", "src_title": "2026학년도 국민대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2025, "track": "어학 특기자", "unit": "어학 특기자(인문계)", "type": "제시문", "q": "초연결 사회가 가져오는 긍정적 영향과 부정적 영향을 각각 설명하고, 우리가 직면할 수 있는 위험과 그에 대한 대비책을 논의해 보시오", "context": "마이크로소프트 클라우드 장애로 전 세계 비행기 이륙 중단, 통신·금융 마비 등 사이버대란이 일어난 사례를 들어 초연결 사회의 편리함과 의존 위험을 제시.", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2089", "src_title": "2025학년도 국민대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "어학 특기자", "unit": "KIBS(경영대학)", "type": "제시문", "q": "기업의 사회적 책임과 이윤 추구 사이의 균형(balance)에 대한 본인의 의견을 제시하시오", "context": "기업의 주된 목표는 이윤 극대화이고 사회적 책임은 부차적이라는 주장과, 사회·환경 영향을 고려한 책임 경영을 강조하는 주장이 대립한다는 상황 제시.", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2089", "src_title": "2025학년도 국민대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "소프트웨어 특기자", "unit": "소프트웨어학부", "type": "전공", "q": "최근 급격하게 발전하고 있는 인공지능 기술이 지구 환경에 부정적인 영향을 미칠 수 있다는 우려가 제기되고 있다. 이에 대해 본인의 견해를 설명하시오.", "context": "", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2089", "src_title": "2025학년도 국민대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "체육 특기자", "unit": "체육대학", "type": "인성", "q": "승패와 공정 중 어떤 것이 더 중요하다고 생각하는지 본인의 의견을 제시하시오.", "context": "엘리트 스포츠는 승패가 중요한 가치로 인식되지만 스포츠의 본질은 공정을 강조한다는 상황 제시.", "follow": [], "intent": "", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2089", "src_title": "2025학년도 국민대학교 선행학습 영향평가 결과 보고서"}
+  ],
+  "tips": [
+    {"text": "많은 학생들이 무엇을 했는지는 잘 대답하지만 구체적인 내용을 설명하지 못한다(예: 양자역학을 공부했다면서 내용을 설명하지 못함). 무엇을 했는지뿐 아니라 공부한 내용을 잘 알고 있는 것이 중요하다.", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178"},
+    {"text": "학생부에 기록된 이론 탐구·실험 활동은 면접 소재가 된다. 단순한 정의가 아니라 그 원리로 무엇을 배우고 어떻게 활용했는지 구체적으로 준비한다.", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178"},
+    {"text": "자신의 학생부를 지원 모집단위 관련 활동과 그렇지 않은 활동으로 분류하는 등 본인 기준으로 정리해 두면 심도 있게 파악할 수 있다.", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178"},
+    {"text": "전공 기초지식을 아는 범위에서 과장 없이 사실적으로 답하고, 질문 의도를 파악해 간단명료하되 구체적으로 답하는 연습을 한다. 면접에서는 꼬리 질문으로 활동의 동기·과정·고민·결과를 확인한다.", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178"},
+    {"text": "블라인드 면접: 교복·교표 등 고등학교를 추측할 수 있는 복장 착용 불가, 가번호 순으로 참여.", "source": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178"}
+  ],
+  "changes_2028": "학생부종합전형(국민프런티어·국제인재·알고리즘우수자·기회균형Ⅰ·성인학습자 등 면접형) 면접 비율 상향: 2027 1단계 70%+면접 30% → 2028 1단계 60%+면접 40%(1단계 3배수 유지). 미술·조형특기자 2단계가 면접 45%+학생부교과 15%+1단계 40% → 면접 30%+1단계 70%로 변경. 체육특기자는 특기 70%+면접 20%+학생부교과 10%로 변경(면접 20% 유지).",
+  "sources": [
+    {"title": "2028학년도 국민대학교 대학입학전형계획 주요사항", "url": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2170", "year": 2028},
+    {"title": "2027학년도 국민대학교 학생부위주전형 가이드북", "url": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2178", "year": 2027},
+    {"title": "2026학년도 국민대학교 선행학습 영향평가 자체평가 보고서", "url": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2168", "year": 2026},
+    {"title": "2025학년도 국민대학교 선행학습 영향평가 결과 보고서", "url": "https://admission.kookmin.ac.kr/common/file_download.php?id=notice&no=2089", "year": 2025},
+    {"title": "국민대학교 인재상 및 교육목표", "url": "https://www.kookmin.ac.kr/comm/menu/user/f4bf28bb9ab0519299e17737ade33d63/content/index.do", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학종 서류확인 면접 기출은 2027 가이드북의 ‘26학년도 모집단위별 면접질문 사례’와 2026 보고서 공통 예시문항만 확인(선행학습 보고서에는 학종 개별 문항 미수록). 2024학년도 이전 보고서는 확인하지 않음. 특기자 면접 시간·면접위원 수, 국제인재·알고리즘우수자 전형별 면접 세부 평가항목은 공식 자료에서 못 찾음. 2026 보고서의 학종 면접 평가영역(자기주도성 및 도전정신 30/전공적합성 40/인성 30)과 2027 가이드북(학업역량 30/진로역량 40/공동체역량 30)이 달라 2027 가이드북 기준으로 기재."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kumoh",
+  "name": "국립금오공과대학교",
+  "short": "금오공대",
+  "campus": "양호동캠퍼스(본교)·신평동캠퍼스 (구미)",
+  "region": "경북",
+  "city": "경북 구미시",
+  "address": "경상북도 구미시 대학로 61",
+  "lat": 36.1458, "lng": 128.3934,
+  "type": "국립",
+  "admission_url": "https://iphak.kumoh.ac.kr/",
+  "talent": {
+    "summary": "입학 평가에 쓰는 대학 인재상은 'Global ICON': 포괄적·총체적으로 사고하는 통섭형(Global), 상대를 배려하고 소통하는 소통형(Interactive), 복잡한 문제해결능력과 전문성을 겸비한 창의형(Creative), 변화에 유연히 대응하며 난관을 극복하는 도전형(Overcoming), 지역사회·국가·세계와 함께 성장하고 봉사하는 협업형(Networking) 인재. 학생부종합전형 안내에는 금오인재상 참사람·든사람·큰사람·난사람도 제시.",
+    "keywords": ["Global ICON", "통섭형", "소통형", "창의형", "도전형", "협업형", "참사람·든사람·큰사람·난사람", "창조적인 글로벌 공학인재"],
+    "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "20%", "items": ["학업성취도(성적추이)", "학습노력", "교육이수 충실도"]},
+      {"name": "진로역량", "weight": "60%", "items": ["전공관련 교과 이수노력 및 성취도", "진로탐색 활동과 경험", "탐구능력"]},
+      {"name": "공동체역량", "weight": "20%", "items": ["협업과 소통능력", "성실성", "공동체의식"]}
+    ],
+    "note": "2027 학생부종합(KIT인재전형) 서류평가. 평가위원 3인(전임·위촉 입학사정관) 종합 정성평가, 위원 간 점수 차가 크면 별도 위원 재평가. 2028 시행계획에는 '서류평가 활용지표: 석차등급 및 성취도'(자율인재전형은 성취도)만 명시되고 요소별 비율은 없음.",
+    "source": "https://iphak.kumoh.ac.kr/cms/fileOpen.do?path=%2F_res%2Fipsi%2Fetc%2F2027susi_mozip.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [],
+  "questions": [
+    {"year": 2024, "track": "학생부종합(소프트웨어창의인재전형)", "unit": "컴퓨터공학과·컴퓨터소프트웨어공학과", "type": "생기부기반", "q": "고교 시절 참여한 활동(지원 분야를 위한 노력) 중 가장 의미 있었던 활동?", "context": "공통 문항 출제 없이 학생부 기반으로 묻는 대표 질문 예시", "follow": [], "intent": "적성·인성·종합적 소통능력을 인재상(Global ICON)에 따라 확인", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "src_title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합(소프트웨어창의인재전형)", "unit": "컴퓨터공학과·컴퓨터소프트웨어공학과", "type": "전공", "q": "해당 학과에 대해 관심을 가지게 된 계기 및 지원동기?", "context": "대표 질문 예시", "follow": [], "intent": "", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "src_title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합(소프트웨어창의인재전형)", "unit": "컴퓨터공학과·컴퓨터소프트웨어공학과", "type": "인성", "q": "주어진 일을 완수하기 위해 노력한 경험은?", "context": "대표 질문 예시", "follow": [], "intent": "", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "src_title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합(소프트웨어창의인재전형)", "unit": "컴퓨터공학과·컴퓨터소프트웨어공학과", "type": "인성", "q": "봉사활동 등을 통해 다른 사람들을 위해 헌신한 경험은?", "context": "대표 질문 예시", "follow": [], "intent": "", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "src_title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합(소프트웨어창의인재전형)", "unit": "컴퓨터공학과·컴퓨터소프트웨어공학과", "type": "인성", "q": "학교생활을 하면서 가장 힘들었던 점?", "context": "대표 질문 예시", "follow": [], "intent": "", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "src_title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합(소프트웨어창의인재전형)", "unit": "컴퓨터공학과·컴퓨터소프트웨어공학과", "type": "생기부기반", "q": "지원학과 관련 독서 또는 최근에 읽었던 독서 경험?", "context": "대표 질문 예시", "follow": [], "intent": "", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "src_title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합(소프트웨어창의인재전형)", "unit": "컴퓨터공학과·컴퓨터소프트웨어공학과", "type": "인성", "q": "성격의 장단점 및 극복 의지?", "context": "대표 질문 예시", "follow": [], "intent": "", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "src_title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서"},
+    {"year": 2024, "track": "학생부종합(소프트웨어창의인재전형)", "unit": "컴퓨터공학과·컴퓨터소프트웨어공학과", "type": "전공", "q": "대학 입학 후 본인의 향후 학업 계획은?", "context": "대표 질문 예시", "follow": [], "intent": "", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "src_title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서"}
+  ],
+  "tips": [
+    {"text": "(과거 소프트웨어창의인재전형 기준) 면접은 학생부 기재 내용을 바탕으로 한 서류확인·인성 면접으로, 문제풀이식 질문이나 대학 전공 심화 내용은 묻지 않는다. 학생부 기재 내용의 진위 확인이 기본이다.", "source": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669"}
+  ],
+  "changes_2028": "2028 시행계획 기준 수시·정시 모든 내국인 전형에 면접 없음(학생부교과 100%, 학생부종합 KIT인재 서류 100%, 자율인재 서류 90%+교과 10%, 정시 수능 100%). 면접은 외국인 특별전형(정원외)의 서류 통과자 면접심사뿐. 2028부터 교과 반영은 교과별 상위 4과목, 5등급 환산점수 적용.",
+  "sources": [
+    {"title": "국립금오공과대학교 2028학년도 대학입학전형 기본계획(시행계획)", "url": "https://iphak.kumoh.ac.kr/cms/fileDownload.do?path=%2F_res%2Fipsi%2Fetc%2F2028basic_plan.pdf", "year": 2028},
+    {"title": "국립금오공과대학교 2027학년도 수시모집요강", "url": "https://iphak.kumoh.ac.kr/cms/fileOpen.do?path=%2F_res%2Fipsi%2Fetc%2F2027susi_mozip.pdf", "year": 2027},
+    {"title": "2024학년도 국립금오공과대학교 선행학습 영향평가 자체평가 보고서", "url": "https://iphak.kumoh.ac.kr/ipsi/sub0601.do?mode=download&articleNo=477461&attachNo=132669", "year": 2024},
+    {"title": "국립금오공과대학교 입학안내 학생부종합전형 전형안내(인재상)", "url": "https://www.kumoh.ac.kr/ipsi/sub0301.do", "year": 2023}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 면접 전형 없음(2027도 없음, 외국인 특별전형만 면접심사). 기출 문항은 마지막 면접 전형이던 2024학년도 소프트웨어창의인재전형 보고서의 대표 질문 예시 8개만 있음. 2025~2026학년도 보고서는 입학처 공지에 없음(대학별고사 미실시로 추정, 확인 못 함). 2017~2023 보고서는 열어보지 않음."
+}

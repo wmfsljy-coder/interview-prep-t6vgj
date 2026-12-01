@@ -1,0 +1,235 @@
+{
+  "id": "hanyang-erica",
+  "name": "한양대학교 ERICA",
+  "short": "한양대 ERICA",
+  "campus": "ERICA캠퍼스(경기 안산 상록구)",
+  "region": "경기",
+  "city": "경기 안산시 상록구",
+  "address": "경기도 안산시 상록구 한양대학로 55",
+  "lat": 37.297,
+  "lng": 126.8357,
+  "type": "사립",
+  "admission_url": "https://goerica.hanyang.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "40% (서류형) / 70% (면접형)",
+        "items": [
+          "학업성취도: 기본 교과(국·영·수·사/과) 성적, 수강자 수·원점수·평균·석차등급·성취도 종합",
+          "학업태도: 자기주도적 지식 획득 노력, 교과 탐구활동 참여"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "40% (서류형) / 면접형은 미반영",
+        "items": [
+          "전공 관련 교과 이수 노력(과목 선택, 학습 위계)",
+          "전공 관련 교과 성취도",
+          "진로 탐색 활동 경험"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "20% (서류형) / 30% (면접형)",
+        "items": [
+          "성실성",
+          "소통능력",
+          "학교폭력 사실 등 확인"
+        ]
+      }
+    ],
+    "note": "학생부종합(면접형)은 무전공 선발 취지에 따라 진로역량을 평가하지 않고 학업역량 70%·공동체역량 30%로 1단계 평가(2027 가이드북). 교과 성적을 정량 산출하지 않고 정성평가.",
+    "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2027%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(면접형)",
+      "kind": "학종",
+      "units": "2028 계획 102명: LIONS자율전공학부(전계열) 60, 컴퓨터학부 10, 차세대반도체융합공학부 12, 바이오신약융합학부 20 (2027은 LIONS 60명만)",
+      "stage": "1단계 학생부종합 100%(3배수) → 2단계 1단계 70% + 면접 30%. 수능최저 없음",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "통합적 사고역량",
+          "weight": "70%",
+          "desc": "재학 기간 내 교과활동 확인, 자기주도적 탐구역량"
+        },
+        {
+          "name": "의사소통역량",
+          "weight": "30%",
+          "desc": "재학 기간 내 협업활동, 면접 태도"
+        }
+      ],
+      "notes": "수험생 1인당 2인 이상 평가위원(interviewers는 최소 인원), 제출서류 활용 일반면접 10분 내외, 제시문 없음, 블라인드(고교명·성명·수험번호). 면접 중 학생부 기재 금지사항(부모 직업, 고교명 등)을 말하면 심의위원회 검토 후 평가에 반영. 면접위원은 40시간 이상 학종 교육을 이수한 위촉사정관.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2027%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(국방전략기술공학)(정원외)",
+      "kind": "학종",
+      "units": "국방전략기술공학과 (2028 계획 40명)",
+      "stage": "1단계 학생부종합 100%(3배수) → 2단계 1단계 70% + 면접 15% + 체력검정 15% + 신체검사·인성검사(합·불) + 신원조사",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "학교생활기록부 기반 확인 면접, 모집단위 관련 교원과 전임사정관 참여(2026 보고서).",
+      "source": "https://goerica.hanyang.ac.kr/upload/BBS0004/202608250953389WKAUX.PDF",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(조기취업형 계약학과)(정원외)",
+      "kind": "기타",
+      "units": "계약학과 (150명)",
+      "stage": "1단계 학생부종합 100%(2028 3배수) → 2단계 면접 90% + 1단계 성적 10%",
+      "format": "기타",
+      "time_min": 12,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {
+          "name": "업무해결능력, 적응력, 인성 등",
+          "weight": "",
+          "desc": ""
+        }
+      ],
+      "notes": "기업 면접 평가위원과 대학 면접 평가위원이 함께 면접, 수험생별 12분 내외(2027 요강).",
+      "source": "https://goerica.hanyang.ac.kr/upload/BBS0061/202610071301429KPHA9.PDF",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형)",
+      "unit": "LIONS자율전공학부(전계열)",
+      "type": "생기부기반",
+      "q": "◯◯ 과목에서 ◯◯을 주제로 토론에 참가한 경험이 있는데, 본인과 반대 입장의 근거는 무엇이었는지 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한양대학교 ERICA 선행학습 영향평가 결과 자체보고서 (면접위원 교육자료의 학교생활기록부 면접 질문 예시, 2025 보고서에도 동일)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형)",
+      "unit": "LIONS자율전공학부(전계열)",
+      "type": "생기부기반",
+      "q": "◯◯ 과목의 세부능력 및 특기사항을 보면 ◯◯에 대해 관심이 많다고 했는데, ◯◯의 원리에 대해 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한양대학교 ERICA 선행학습 영향평가 결과 자체보고서 (면접위원 교육자료의 학교생활기록부 면접 질문 예시, 2025 보고서에도 동일)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형)",
+      "unit": "LIONS자율전공학부(전계열)",
+      "type": "인성",
+      "q": "◯◯ 과정에서 이견 또는 갈등을 겪었을 때 이를 효과적으로 극복한 경험이 있다면 구체적으로 설명하시오.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2026학년도 한양대학교 ERICA 선행학습 영향평가 결과 자체보고서 (면접위원 교육자료의 학교생활기록부 면접 질문 예시, 2025 보고서에도 동일)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형)",
+      "unit": "LIONS자율전공학부(전계열)",
+      "type": "생기부기반",
+      "q": "ㅇㅇ수업에서 토론활동을 했는데 본인의 주장과 근거에 대해 설명해주세요",
+      "context": "2027 가이드북에 \"전년도(2026학년도) 실제 사례\"로 실림",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2027%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf",
+      "src_title": "한양대학교 ERICA 2027학년도 학생부종합전형 가이드북 (면접 질문 전년도 실제 사례)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형)",
+      "unit": "LIONS자율전공학부(전계열)",
+      "type": "인성",
+      "q": "2학년 자율활동 시간에 ㅇㅇ 활동을 했는데 활동 중 친구들과 협업한 사례에 대해 말해주세요",
+      "context": "2027 가이드북에 \"전년도(2026학년도) 실제 사례\"로 실림",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2027%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf",
+      "src_title": "한양대학교 ERICA 2027학년도 학생부종합전형 가이드북 (면접 질문 전년도 실제 사례)"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(면접형)",
+      "unit": "LIONS자율전공학부(전계열)",
+      "type": "인성",
+      "q": "3학년 1학기때 ㅇㅇ역할을 했는데 역할을 하면서 친구들에게 도움을 준 경험에 대해 말해주세요",
+      "context": "2027 가이드북에 \"전년도(2026학년도) 실제 사례\"로 실림",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2027%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf",
+      "src_title": "한양대학교 ERICA 2027학년도 학생부종합전형 가이드북 (면접 질문 전년도 실제 사례)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 서류평가를 보완하는 확인 절차로, 학생부 내용을 바탕으로 실제 경험 여부와 이해 수준을 확인한다. 화려한 말솜씨보다 자신의 활동을 스스로 이해하고 설명할 수 있는지가 중요하다.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2027%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"
+    },
+    {
+      "text": "면접 준비: 학교생활기록부를 반드시 숙지하고, 면접 시간(10분 내외)을 잘 설계하며, 평소 충분히 연습하고 지원동기를 준비한다.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2027%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"
+    },
+    {
+      "text": "면접위원은 지식이나 정답이 있는 질문보다 지원자의 평소 사고와 가치관이 드러나는 질문을 하도록 교육받으며, 제시문은 쓰지 않는다.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+    }
+  ],
+  "changes_2028": "학생부종합(면접형) 모집인원 60명→102명, 선발 모집단위가 LIONS자율전공학부(전계열) 외에 컴퓨터학부, 차세대반도체융합공학부, 바이오신약융합학부로 확대(1단계 3배수 → 1단계 70+면접 30 유지, 수능최저 없음). 학생부종합(서류형)에 수능최저 신설. 국방전략기술공학 40명. 조기취업형 계약학과 1단계 3배수.",
+  "sources": [
+    {
+      "title": "한양대학교 ERICA 2027학년도 학생부종합전형 가이드북 (교육청 진학정보 사본, 원본 공지: 입학처 수시 공지 2026.04.16)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2027%ED%95%99%EB%85%84%EB%8F%84_%ED%95%99%EC%83%9D%EB%B6%80%EC%A0%84%ED%98%95%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf",
+      "year": 2027
+    },
+    {
+      "title": "입학처 공지: 2027학년도 학생부종합전형 가이드북",
+      "url": "https://goerica.hanyang.ac.kr/admission/html/rolling/notice_view.asp?idx=1869",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 한양대학교 ERICA 선행학습 영향평가 자체보고서 (교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 한양대학교 ERICA 선행학습 영향평가 자체보고서 (교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)/%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90(ERICA)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "한양대학교 ERICA 2028학년도 신입학 전형계획 주요사항",
+      "url": "https://goerica.hanyang.ac.kr/upload/BBS0004/202608250953389WKAUX.PDF",
+      "year": 2028
+    },
+    {
+      "title": "한양대학교 ERICA 2027학년도 수시 모집요강",
+      "url": "https://goerica.hanyang.ac.kr/upload/BBS0061/202610071301429KPHA9.PDF",
+      "year": 2027
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문구 미확인(talent 비움). 공개된 면접 문항이 매우 적음: 선행학습 보고서(2025·2026)는 면접위원 교육용 일반 예시 3개(두 해 동일)만, 2027 가이드북은 전년도 실제 사례 3개만 공개해 총 6개(목표 15~30 미달). 2024 이전 자료와 2025·2026 가이드북의 추가 문항은 찾지 못함. 면접형은 2027까지 LIONS자율전공학부만 선발했으므로 문항 unit을 LIONS로 표기. 일부 PDF는 교육청 진학정보 CDN 사본."
+}

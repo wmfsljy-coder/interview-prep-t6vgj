@@ -1,0 +1,148 @@
+{
+  "id": "pusan",
+  "name": "부산대학교",
+  "short": "부산대",
+  "campus": "부산캠퍼스(금정구)·양산캠퍼스·밀양캠퍼스 (2027.3.1. 부산교육대학교와 통합, 연제캠퍼스=교육대학)",
+  "region": "부산",
+  "city": "부산 금정구",
+  "address": "부산광역시 금정구 부산대학로63번길 2",
+  "lat": 35.2333, "lng": 129.0794,
+  "type": "국립",
+  "admission_url": "https://go.pusan.ac.kr/",
+  "talent": {
+    "summary": "학생부종합전형 인재상: 충실한 학교생활을 바탕으로 학업역량을 갖추며, 관심 분야에 대해 주도적으로 탐구하는 열정을 지닌 학생. 학업역량(대학 교육을 이수하는데 필요한 수학 능력), 탐구역량(자신의 관심 분야에 대한 준비 정도 및 탐색 노력), 사회역량(사회 구성원으로서 갖추어야 할 바람직한 사고와 행동)을 본다.",
+    "keywords": ["충실한 학교생활", "학업역량", "주도적 탐구 열정", "탐구역량", "사회역량"],
+    "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4404"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "30%", "items": ["학업준비도(이수 교과의 학업성취도: 국어·수학·영어·사회·과학·한국사)", "학업주도성(교과 선택 및 이수 노력, 학업 태도 및 탐구 능력)"]},
+      {"name": "탐구역량", "weight": "50%", "items": ["자기주도성(관심 분야 관련 교과 이수 노력 및 학업성취도, 관심 분야 관련 학업 태도 및 탐구 능력)", "성장가능성(자기계발 노력: 자율·동아리·진로활동)"]},
+      {"name": "사회역량", "weight": "20%", "items": ["사회성 및 인성(협업 능력과 리더십, 의사소통능력, 공동체의식, 성실성과 규칙 준수)"]}
+    ],
+    "note": "2028 비율: 학생부종합(면접전형·면접지역전형·지역의사선발전형) 학업 30%·탐구 50%·사회 20%, 학생부종합(서류전형) 학업 40%·탐구 40%·사회 20%. 평가요소·평가기준 세부 항목은 2027 수시모집요강 기준(2027은 40/40/20). 입학사정관 2인 독립 평가, 점수 차가 크면 전임사정관 3인 조정평가. '모집단위별 인재상, 관련 교과군, (핵심)권장과목'을 서류평가에 활용.",
+    "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4304",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(면접전형) (2027 명칭: 학생부종합전형)",
+      "kind": "학종",
+      "units": "전 모집단위 569명 (서류전형 신설로 별도 운영)",
+      "stage": "1단계 서류평가 100%(3배수, 경영대학·생명자원과학대학·치의예과 4배수) → 2단계 1단계 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "탐구역량", "weight": "", "desc": "관심 분야 관련 교과 이수 노력 및 자기주도적 학업역량, 관심 분야 관련 학업태도 및 탐구 능력, 자기계발 노력"},
+        {"name": "사회역량", "weight": "", "desc": "협업능력과 리더십, 의사소통능력, 공동체의식, 성실성과 규칙준수"}
+      ],
+      "notes": "학생부 기반 면접(10분 내외), 다수의 평가자가 1인을 대면 면접(면접위원 수는 공개 자료에 없음). 교복 착용 불가, 성명·출신고교·부모직업·지역 등 발언 금지. 수능최저 미적용(치의예과만 적용). 면접 시간·평가요소는 2027 수시모집요강 기준.",
+      "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4304",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(면접지역전형) (2027 명칭: 지역인재전형Ⅰ)",
+      "kind": "학종",
+      "units": "부산·울산·경남 고교 이수자, 131명 (의예·치의예·약학·간호·한의학전문대학원 학석사통합 포함)",
+      "stage": "1단계 서류평가 100%(3배수, 약학부·의예과·치의예과·한의학전문대학원 4배수) → 2단계 1단계 70% + 면접 30%",
+      "format": "혼합",
+      "time_min": 10,
+      "prep_min": 10,
+      "interviewers": null,
+      "eval": [
+        {"name": "탐구역량", "weight": "", "desc": "관심 분야 관련 교과 이수 노력 및 자기주도적 학업역량, 학업태도 및 탐구 능력, 자기계발 노력"},
+        {"name": "사회역량", "weight": "", "desc": "협업능력과 리더십, 의사소통능력, 공동체의식, 성실성과 규칙준수"},
+        {"name": "잠재역량(의예과)", "weight": "", "desc": "종합적 사고력, 지식활용능력, 논리적 의사표현능력 (공통문제 답변)"}
+      ],
+      "notes": "일반 모집단위는 학생부 기반 면접 10분 내외. 의예과는 2027 기준 공통문제 준비 10분 → 공통문제 답변 면접 10분 → 학생부 기반 면접 10분(고사실 2곳). 2028에도 의예과 공통문제가 유지되는지는 2028 모집요강에서 확인 필요.",
+      "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4404",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(지역의사선발전형)",
+      "kind": "학종",
+      "units": "의예과 38명 (광역권 12, 진료권 26)",
+      "stage": "1단계 서류평가 100%(4배수) → 2단계 1단계 70% + 면접 30%",
+      "format": "혼합",
+      "time_min": 10,
+      "prep_min": 10,
+      "interviewers": null,
+      "eval": [
+        {"name": "탐구역량", "weight": "", "desc": "관심 분야 관련 교과 이수 노력 및 자기주도적 학업역량 등"},
+        {"name": "사회역량", "weight": "", "desc": "협업능력과 리더십, 의사소통능력, 공동체의식 등"},
+        {"name": "잠재역량", "weight": "", "desc": "종합적 사고력, 지식활용능력, 논리적 의사표현능력"}
+      ],
+      "notes": "2027 면접은 의과대학 지역인재전형Ⅰ과 함께 양산캠퍼스에서 실시(공통문제 + 학생부 기반). 수능최저 수학 포함 3개 영역 합 4 이내.",
+      "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4304",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(탐구전형) [2028 신설]",
+      "kind": "교과",
+      "units": "인문·사회, 상경, 자연계열 해당 모집단위 308명",
+      "stage": "1단계 학생부 교과 100%(7~10배수) → 2단계 1단계 60% + 교과역량면접 40%",
+      "format": "제시문",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "교과역량(기본적 사고력)", "weight": "40%", "desc": "고등학교 교과서 내 지문에서 출제한 문제를 통해 대학 수학(修學)에 필요한 기본적인 사고력 평가"}
+      ],
+      "notes": "면접 당일 현장 녹화 면접, 녹화 영상을 근거로 평가. 교과서 내 지문 활용 출제. 수능최저 미적용. 계열별 예시 문항(인문·상경·수학·물리학·화학·생명과학) 2026.9.14. 공개. 준비시간·답변시간은 2028 모집요강에서 확인 필요.",
+      "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4424",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○에 대한 탐구를 수행했다고 했던데, 탐구를 통해 새롭게 알게 된 점을 말해주세요", "context": "평가영역: 탐구역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○책을 읽었다고 되어 있는데 어떤 내용이었으며 가장 인상 깊은 대목에 대해서 말해주세요", "context": "평가영역: 탐구역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○주제를 선정하여 조원들과 협력하여 프로젝트를 수행했다던데, ○○주제를 선정한 배경은 무엇인가요?", "context": "평가영역: 탐구역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○기법을 활용하여 ○○주제에 대해 탐구했다고 하는데 ○○기법을 활용한 이유는 무엇인가요?", "context": "평가영역: 탐구역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○주제를 논제로 선정하여 반대측 입장에서 토론하였다는데 반대 근거는 무엇인가요?", "context": "평가영역: 탐구역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "동아리 부장과 차장을 했던데, 동아리 부장과 차장으로 활동할 때의 역할의 차이점은 무엇이라고 생각하나요?", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "3년 동안 서로 다른 동아리 활동을 했던데 이유가 있나요?", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "○○도우미는 어떤 활동이었고, 본인에게 어떠한 도움이 되었는지 말해주세요", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "출결사항을 보니 미인정 지각과 결석이 있던데, 어떠한 사유 때문이었나요?", "context": "평가영역: 사회역량. 출결에 미인정 기록이 있는 경우", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부종합(지역인재전형)", "unit": "의예과", "type": "제시문", "q": "<자료 A>를 참고하여 '가' 지역 인구구조의 변화를 설명하고, 이러한 변화의 원인을 설명하시오.", "context": "의예과 공통문제(잠재역량). <자료 A>는 국내 '가' 지역의 연도별 연령계층별 인구현황 및 예측치, <자료 B, C>는 보건의료 관련 자료(polypharmacy: 하루 5종 이상 약물 복용 등).", "follow": ["<자료 B, C>를 참고하여 '가' 지역에서 향후 예상되는 보건의료 현상을 기술하시오.", "문제 2에서 예상되는 보건의료 현상을 해결하기 위한 대처방안을 제시하시오."], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "src_title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○수업에서 ○○을 주제로 발표했던데 그 주제에 관심을 가졌던 이유는 무엇인가요?", "context": "평가영역: 진로역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "src_title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○실험을 했던데 실험과정에서 어려웠던 점이 있었나요?", "context": "평가영역: 진로역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "src_title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○에 대해 보고서를 제출했던데, 어떤 내용인지 짧게 요약해서 말해주세요", "context": "평가영역: 진로역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "src_title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○수업에서 모둠토의에 참여했던데, 토의에서 가졌던 주장은 무엇인가요?", "context": "평가영역: 진로역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "src_title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "3년간 지속적으로 학급 부반장을 했던데 그 이유가 있나요?", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "src_title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "○○멘토링 활동을 2년간 했는데, 멘토링을 통해 깨닫게 된 점은 무엇인가요?", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "src_title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "○○동아리 활동을 하면서 어려웠던 점과 그것을 극복한 방법에 대해 말해주세요.", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "src_title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2025, "track": "학생부종합(지역인재전형)", "unit": "의예과", "type": "제시문", "q": "[가]와 [나]에 제시된 그래프를 각각 설명하고, 비만, 신체 활동 및 식생활의 연관성을 유추하여 설명하시오. 단, 남녀를 구분하지 않고 전체에 대해 설명하시오.", "context": "의예과 공통문제(잠재역량). [가]·[나]는 비만·신체활동·식생활 관련 그래프, [다]는 키 168cm·102kg의 27세 재택근무 프리랜서 남성(야식·패스트푸드·탄산음료·음주, 운동 공간 없음) 사례.", "follow": ["[다]의 사례에서 이 환자에게 비만을 일으킬 수 있는 여러 가지 요인들을 설명하시오.", "면접위원을 [다]에 제시된 환자로 가정하고 비만을 개선하기 위한 교육을 시행하시오."], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "src_title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2024, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○에 관심이 많은 것 같은데, 그러한 관심과 본 학과에 지원한 동기와는 어떤 관련이 있나요?", "context": "평가영역: 진로역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3565", "src_title": "2024학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2024, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○에 대해 관심을 가지고 수업 시간에 다양한 활동들을 했던데, 본인이 수행했던 탐구 활동 중 가장 기억에 남는 주제와 내용은 무엇인가요?", "context": "평가영역: 진로역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3565", "src_title": "2024학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2024, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "생기부기반", "q": "○○수업에서 ○○에 대해 발표했던데, 발표를 준비하는 과정에서 새롭게 알게 된 내용은 무엇인가요?", "context": "평가영역: 진로역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3565", "src_title": "2024학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2024, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "학급자치회 부회장으로 지원할 때 본인의 공약은 무엇이었나요?", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3565", "src_title": "2024학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2024, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "○○동아리 활동 중 부원들과 갈등이 있고 이를 해결했다고 되어있는데, 어떤 갈등 문제가 있었고 또 어떻게 해결했나요?", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3565", "src_title": "2024학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2024, "track": "학생부종합(학생부종합전형·지역인재전형)", "unit": "공통", "type": "인성", "q": "봉사활동 시간이 상대적으로 많은 편인데, 가장 기억에 남는 봉사활동과 그 이유는 무엇인가요?", "context": "평가영역: 사회역량", "follow": [], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3565", "src_title": "2024학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2024, "track": "학생부종합(지역인재전형)", "unit": "의예과", "type": "제시문", "q": "[가]의 사례에서 백신 접종 거부와 홍역의 대규모 전염과의 인과관계 여부와 이유를 설명하시오.", "context": "의예과 공통문제(잠재역량). [가] 홍역 백신-자폐증 논문(데이터 조작으로 철회) 이후 A국가의 백신 접종 거부 증가와 2015년 이후 홍역 대규모 전염. [나] 장기 안전성이 불확실한 채 시작된 코로나19 백신 접종 의무화.", "follow": ["[나]의 사례와 같이 법정감염병에서 장기적인 안전성이 확보되지 않은 백신을 집단면역을 이루고자 하는 목적으로 의무화하는 것에 대한 찬성과 반대의 이유를 모두 설명하시오.", "[가], [나] 사례를 모두 고려하여 볼 때 공중보건을 위해 개인의 의료선택권을 제한할 수 있는가? 그 이유는 무엇인지 설명하시오."], "intent": "공중보건 위기상황에서 공공의료 특히 감염병의 관리와 연관된 정책에 있어 국가의 역할이 중요하며, 이러한 조건에서 개인의 의료선택권의 자유가 제한될 수 있음을 지문을 통해 이해함.", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3565", "src_title": "2024학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2023, "track": "학생부종합(지역인재전형)", "unit": "의예과", "type": "제시문", "q": "그림에서 나타난 인구조절 정책 이후 인구분포의 특징을 설명하시오. (2가지 이상)", "context": "A국가의 2020년 연령별 성별 인구분포 그림과, 1967~1989년 독재자가 시행한 출산 강제 인구정책(자녀 4명 의무, 피임·낙태 금지, 금욕세 등) 제시문.", "follow": ["제시문과 같은 인구정책의 문제점을 설명하시오. (2가지 이상)"], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3335", "src_title": "2023학년도 부산대학교 선행학습 영향평가 결과 보고서"},
+    {"year": 2028, "track": "학생부교과(탐구전형) 교과역량면접 [예시 문항]", "unit": "인문", "type": "제시문", "q": "제시문 (나)를 참고하여 제시문 (가)의 권 씨의 삶에 빈곤이 미친 영향을 세 가지 이상 제시하시오.", "context": "(가) 아내 수술비를 빌리러 온 권 씨와 '나'의 대화가 담긴 소설 발췌, (나) 빈곤의 개인적·사회적 영향 설명문, (다) 양적 연구 방법(가설 설정, 조작적 정의, 통계 분석) 설명문.", "follow": ["제시문 (가)를 읽고 권 씨가 '도전적 기색'으로 나에게 도움을 요청했던 이유를 권 씨의 마지막 발화 ㉡을 바탕으로 설명하시오.", "어느 연구자가 제시문 (가)를 읽고 '빈곤 경험과 사회적 신뢰'의 상관관계에 대해 양적 연구 방법을 활용하여 탐구하려고 한다. 이 연구 과정을 제시문 (다)를 참고하여 순서대로 설명하시오."], "intent": "고등학교 교과서 내 지문에서 출제한 문제를 통해 대학 수학에 필요한 기본적인 사고력 평가", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4424", "src_title": "2028학년도 학생부교과(탐구전형) 교과역량면접 예시 문항"},
+    {"year": 2028, "track": "학생부교과(탐구전형) 교과역량면접 [예시 문항]", "unit": "상경", "type": "제시문", "q": "유럽과 미국의 근로자가 의류의 재단과 봉제에서도 방글라데시 근로자보다 더 높은 생산성을 가진다고 가정하자. 그럼에도 유럽과 미국이 방글라데시에서 의류를 수입할 수 있는 이유를 제시문 (가)를 바탕으로 설명하시오.", "context": "(가) 국가 간 분업으로 생산되는 셔츠(비교우위), (나) 1940~2015년 미국 제조업 고용 규모·비중 그래프, (다) 수입경쟁 피해 근로자 지원 방법(관세 vs 재취업 지원).", "follow": ["어떤 사람은 국제무역의 확대가 제시문 (나)에서 2000년대 초반 이후 나타난 변화의 주요 원인이며 따라서 국제무역은 미국 경제에 손해가 된다고 주장하였다. 제시문 (가)와 (나)를 모두 활용하여 이 주장에서 타당한 부분과 한계를 각각 설명하시오.", "수입경쟁으로 피해를 본 근로자를 보호하기 위한 제시문 (다)의 두 정책을 제시문 (가)~(다)를 모두 활용하여 비교하시오."], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4424", "src_title": "2028학년도 학생부교과(탐구전형) 교과역량면접 예시 문항"},
+    {"year": 2028, "track": "학생부교과(탐구전형) 교과역량면접 [예시 문항]", "unit": "자연(생명과학)", "type": "제시문", "q": "제시문 (가)를 참고하여, 하나의 신경세포에서 신경자극이 축삭돌기 말단까지 전도되는 과정을 세포막의 이온 분포와 관련지어 설명하시오.", "context": "(가) Na+-K+ 펌프와 막전위 변화 그래프, (나) 시냅스에서의 신경전달물질 방출, (다) 카페인이 피로 물질 X의 수용체 결합을 막는 원리.", "follow": ["제시문 (가)의 그래프에서 활동전위 발생 후 막전위가 휴지전위보다 일시적으로 낮아지는 구간이 나타나는 이유를 설명하시오.", "신경전달물질 X가 시냅스 후 신경세포에서 활동전위의 발생을 억제하는 구체적인 과정을 모두 설명하시오."], "intent": "", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4424", "src_title": "2028학년도 학생부교과(탐구전형) 교과역량면접 예시 문항"}
+  ],
+  "tips": [
+    {"text": "학생부종합 면접은 학교생활기록부 기반 확인 면접이며 교과 지식을 묻지 않는다(선행학습 영향평가 대상 아님).", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213"},
+    {"text": "면접고사에서 공정성 확보를 위해 교복을 착용할 수 없으며, 학생부 기재 금지사항(성명, 수험번호, 출신고교, 부모직업, 지역 등)에 대한 발언을 금지한다. 수험표와 신분증 지참 필수, 결시·중도 포기 시 불합격.", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4404"},
+    {"text": "면접평가 결과 대학수학능력이 부족하다고 판단될 경우 불합격 처리될 수 있다. 동점자는 면접평가 점수 → 학업역량 → 탐구역량 순.", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4404"},
+    {"text": "2028 탐구전형 교과역량면접은 교과서 내 지문을 활용해 출제하여 수험생의 면접 준비 부담을 완화한다(현장 녹화 면접). 계열별 예시 문항이 입학처 공지사항에 공개되어 있다.", "source": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4304"}
+  ],
+  "changes_2028": "논술전형 폐지. 학생부교과(탐구전형, 308명) 신설: 1단계 교과 100%(7~10배수) → 2단계 교과 60% + 교과역량면접 40%(교과서 지문 기반 현장 녹화 면접, 수능최저 미적용). 학생부종합(서류전형, 463명, 면접 없음) 신설. 학생부종합(면접전형/면접지역전형) 면접 비율 20%→30%(서류 70% + 면접 30%), 서류평가 비율 학업30·탐구50·사회20. 전형명 변경: 학생부종합전형→면접전형, 지역인재전형→면접지역전형. 지역의사선발전형(의예 38명, 서류 70% + 면접 30%) 운영. 재외국민 특별전형 폐지. 2027.3.1. 부산교육대학교와 통합(교육대학).",
+  "sources": [
+    {"title": "2028학년도 부산대학교 대학입학전형 기본계획", "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4304", "year": 2028},
+    {"title": "2028학년도 학생부교과(탐구전형) 교과역량면접 예시 문항", "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4424", "year": 2028},
+    {"title": "2027학년도 부산대학교 수시모집요강(부산·양산·밀양캠퍼스)", "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4404", "year": 2027},
+    {"title": "2027학년도 수시모집 학생부종합 면접고사 사전공지", "url": "https://go.pusan.ac.kr/college_2016/pages/index.asp?p=50&b=B_1_1&bn=49880&m=read", "year": 2027},
+    {"title": "2026학년도 부산대학교 선행학습 영향평가 결과 보고서", "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4213", "year": 2026},
+    {"title": "2025학년도 부산대학교 선행학습 영향평가 결과 보고서", "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3808", "year": 2025},
+    {"title": "2024학년도 부산대학교 선행학습 영향평가 결과 보고서", "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3565", "year": 2024},
+    {"title": "2023학년도 부산대학교 선행학습 영향평가 결과 보고서", "url": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=3335", "year": 2023}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 수시모집요강 미발표(2027.5월 예정)라 면접 시간·면접위원 수·평가요소 세부는 2027 요강 기준. 면접위원 수는 '다수의 평가자'로만 공개. 탐구전형 교과역량면접 준비/답변 시간 미공개. 2017~2022학년도 보고서 면접 문항은 확인하지 못함(입학처 공지 검색에 2023~2026만 노출). 2027학년도 보고서는 2027.3월 공개 예정. 모집단위별 인재상은 별도 공지 파일(미수집)."
+}

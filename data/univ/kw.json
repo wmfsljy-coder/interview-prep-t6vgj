@@ -1,0 +1,120 @@
+{
+  "id": "kw",
+  "name": "광운대학교",
+  "short": "광운대",
+  "campus": "서울캠퍼스(노원구 월계동)",
+  "region": "서울",
+  "city": "서울 노원구",
+  "address": "서울특별시 노원구 광운로 20",
+  "lat": 37.6194, "lng": 127.0597,
+  "type": "사립",
+  "admission_url": "https://iphak.kw.ac.kr/",
+  "talent": {
+    "summary": "인재상은 ‘미래를 열어가는 참빛인재’로, 교양과 인성을 널리 연마하고 전공지식을 깊게 탐구하며 글로벌 소양을 계발하여 기술·사회·사람을 아우르는 융합적 소통과 혁신적 창의성 발휘를 통해 지속가능한 미래사회를 구현하는 실사구시형 인재. 교육이념은 참(Veritas)과 빛(Lux).",
+    "keywords": ["미래를 열어가는 참빛인재", "참(Veritas)·빛(Lux)", "융합적 소통", "혁신적 창의성", "실사구시형 인재", "창의·소통·혁신"],
+    "source": "https://www.kw.ac.kr/ko/life/ideology02.jsp"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "25%(면접형) / 35%(서류형)", "items": ["학업성취도 및 학업발전성", "학업성실성"]},
+      {"name": "진로역량", "weight": "50%(면접형) / 45%(서류형)", "items": ["진로 관련 분야 자기주도성", "진로 관련 분야 발전가능성", "전공(계열) 관련 교과 이수 노력", "전공(계열) 관련 교과 성취도"]},
+      {"name": "공동체역량", "weight": "25%(면접형) / 20%(서류형)", "items": ["협업과 소통능력", "학교생활 충실도와 규칙준수"]}
+    ],
+    "note": "면접형 비율은 광운참빛인재Ⅰ(면접형)·소프트웨어우수인재, 서류형 비율은 광운참빛인재Ⅱ(서류형)·농어촌·특성화고·재직자·서해5도. 2027부터 ‘인성’ 항목이 ‘공동체역량’(협업과 소통능력, 학교생활 충실도와 규칙준수)으로 바뀜. 평가조별 2~3인 입학사정관 독립 평가, 블라인드.",
+    "source": "https://iphak.jcoresystem.kr/upload_data/mojib/20260611171008_25.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 광운참빛인재전형Ⅰ-면접형",
+      "kind": "학종",
+      "units": "전 모집단위(250명)",
+      "stage": "1단계 서류종합평가 100%(3.5배수) → 2단계 1단계 성적 60% + 면접평가 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "발전가능성", "weight": "45%", "desc": "전공(계열) 분야의 관심과 이해도, 전공(계열) 분야의 지적탐구 노력"},
+        {"name": "종합적사고력", "weight": "30%", "desc": "의사소통능력, 질문의 수용능력 및 답변의 적절성"},
+        {"name": "인성", "weight": "25%", "desc": "공동체적 가치관, 면접 태도"}
+      ],
+      "notes": "입학사정관 2인 평가조의 개별 대면 블라인드 면접(10분 이내). 평가서류 사전 검토로 구성한 개인 적합 질문으로 종합평가하며 문제 제시형 평가 없음, 서류 내용 진위 확인. 교복·체육복 착용 불가, 성명·수험번호·출신고교·부모직업 언급 시 불이익. 수능최저 없음.",
+      "source": "https://iphak.kw.ac.kr/upload_data/mojib/20261002100405_39.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 소프트웨어우수인재전형",
+      "kind": "학종",
+      "units": "인공지능융합대학 모집단위(컴퓨터정보공학부, 소프트웨어학부, 데이터사이언스학부(구 정보융합학부), 로봇학부 AI로봇전공 등, 72명)",
+      "stage": "1단계 서류종합평가 100%(3.5배수) → 2단계 1단계 성적 60% + 면접평가 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "발전가능성", "weight": "45%", "desc": "전공(계열) 분야의 관심과 이해도, 지적탐구 노력, 소프트웨어 분야 경험의 진정성 및 다양성"},
+        {"name": "종합적사고력", "weight": "30%", "desc": "의사소통능력, 질문의 수용능력 및 답변의 적절성"},
+        {"name": "인성", "weight": "25%", "desc": "공동체적 가치관, 면접 태도"}
+      ],
+      "notes": "진행 방식은 광운참빛인재Ⅰ과 같음. 프로그래밍 활동의 설계·구현 과정을 묻는 질문이 예시에 포함됨.",
+      "source": "https://iphak.kw.ac.kr/upload_data/mojib/20261002100405_39.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "재외국민전형",
+      "kind": "기타",
+      "units": "전 모집단위(정원외 33명)",
+      "stage": "면접고사 100%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "전공적합성", "weight": "40%", "desc": "전공에 대한 관심과 노력, 전공수행을 위한 기본역량"},
+        {"name": "학업계획 및 포부", "weight": "30%", "desc": "학업계획의 구체성, 졸업 후 진로계획의 구체성"},
+        {"name": "의사소통능력", "weight": "30%", "desc": "의사전달능력 및 한국어소통능력, 면접태도 및 답변충실성"}
+      ],
+      "notes": "면접위원 2인 개별 블라인드 면접. 평가요소는 2026학년도 보고서 기준.",
+      "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "생기부기반", "q": "O학년 O학기 OO교과 세부능력 및 특기사항을 살펴보면 OO에 관한 내용에 대하여 조사분석하여 발표한 적이 있습니다. 이때 OO주제 선정이유와 준비과정을 구체적으로 설명해주세요.", "context": "세특에 조사·분석 발표 기록이 있는 경우(2025·2026학년도 보고서 같은 예시)", "follow": [], "intent": "발전가능성(45): 전공(계열) 분야의 관심과 이해도, 지적탐구 노력", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "생기부기반", "q": "O학년 이후 세부능력 및 특기사항을 살펴보면, 전반적으로 OO 관련 분야의 독서 내용이 많은데 책을 선정한 기준에 대하여 말씀해주세요.", "context": "세특에 특정 분야 독서 기록이 많은 경우", "follow": ["관련 내용 중 기억에 남는 이론은 무엇이 있는지 구체적으로 설명해주세요."], "intent": "발전가능성(45)", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "생기부기반", "q": "O학년 동아리활동에서 OO결과가 우리 사회에 미칠 영향에 따른 대처 방안을 발표하였다고 하였는데 그 내용과 관련근거를 구체적으로 말씀해주세요.", "context": "동아리활동 발표 기록이 있는 경우", "follow": [], "intent": "발전가능성(45)", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "전공", "q": "창체활동을 살펴보면 OO분야의 진로를 지속적으로 희망하고 있는데, 이 분야를 전공하기 위해서 필요한 역량은 무엇이라고 생각하는지와 그 이유를 말씀해주세요.", "context": "창체에 일관된 진로희망이 드러나는 경우", "follow": [], "intent": "종합적 사고력(30): 의사소통능력, 질문의 수용능력 및 답변적절성", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "인성", "q": "2, 3학년 OO부 부장으로 활동하게 된 계기는 무엇인가요? 동아리를 운영하면서 특별히 어려웠던 점과 어떻게 해결하려고 노력하였는지 답변해주세요.", "context": "동아리 부장 경험이 있는 경우", "follow": [], "intent": "인성(25): 공동체적 가치관, 면접태도", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "인성", "q": "매학년 학기마다 학급 주변 정화활동을 꾸준히 해서 총 OO시간 봉사활동을 해왔는데 지속적으로 수행해온 이유를 말씀해주세요.", "context": "꾸준한 봉사활동 기록이 있는 경우", "follow": [], "intent": "인성(25)", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "인성", "q": "출결상황 중 미인정 결석이 O회 확인되는데 사유를 말씀해주세요.", "context": "출결상황에 미인정 결석이 있는 경우", "follow": [], "intent": "인성(25)", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(소프트웨어우수인재)", "unit": "소프트웨어 계열", "type": "생기부기반", "q": "O학년 O학기 OO교과에서 수행한 OO 프로그래밍 활동 중 설계하는 과정과 내용에 대해 설명해보세요.", "context": "교과 세특에 프로그래밍 활동 기록이 있는 경우", "follow": ["OO 프로그래밍 활동 중 실제 구현하는 과정에서 사용한 방법과 어려웠던 점을 구체적으로 설명해주세요."], "intent": "발전가능성(45): 소프트웨어 분야 경험의 진정성 및 다양성", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민전형", "unit": "공통", "type": "전공", "q": "대학 입학 후 본 전공에서 가장 배우고 싶은 분야나 과목은 무엇인가요", "context": "재외국민전형 면접 질문 가이드 시작질문 예시(학업계획의 구체성)", "follow": [], "intent": "학업계획 및 포부(30%)", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민전형", "unit": "공통", "type": "인성", "q": "본인의 진로희망(희망하는 직업)을 이루기 위해 본인이 부족한 점이 뭐라고 생각하며, 대학생활에서 어떻게 보완할 계획인가요", "context": "재외국민전형 시작질문 예시", "follow": [], "intent": "학업계획 및 포부(30%)", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "재외국민전형", "unit": "공통", "type": "전공", "q": "전공 관련 분야에 대한 활동 중, 깊이있는 독서로 확장된 사례가 있었나요", "context": "재외국민전형 시작질문 예시(전공수행을 위한 기본역량)", "follow": [], "intent": "전공적합성(40%)", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "src_title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "생기부기반", "q": "00 활동에 친구들과 공동으로 참여했는데 본인의 구체적인 역할은?", "context": "가이드북 ‘면접문항 예시’", "follow": [], "intent": "", "source": "https://iphak.kw.ac.kr/upload_data/enter/20250626100052_25.pdf", "src_title": "광운대학교 2026학년도 학생부종합전형 가이드북"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "생기부기반", "q": "세부능력 및 특기사항에서 00교과의 활동(발표 등) 과정을 구체적으로 설명하세요.", "context": "가이드북 ‘면접문항 예시’", "follow": [], "intent": "", "source": "https://iphak.kw.ac.kr/upload_data/enter/20250626100052_25.pdf", "src_title": "광운대학교 2026학년도 학생부종합전형 가이드북"},
+    {"year": 2026, "track": "학생부종합(광운참빛인재Ⅰ-면접형)", "unit": "공통", "type": "전공", "q": "졸업 후 00분야의 진로를 희망하는데, 이 분야의 전문가가 되기 위해 가장 중요하다고 생각하는 조건은?", "context": "가이드북 ‘면접문항 예시’", "follow": [], "intent": "", "source": "https://iphak.kw.ac.kr/upload_data/enter/20250626100052_25.pdf", "src_title": "광운대학교 2026학년도 학생부종합전형 가이드북"},
+    {"year": 2024, "track": "재외국민전형", "unit": "공통", "type": "인성", "q": "학교생활 중 거창하지 않고 작더라도 실패한 경험이 있었다면, 그에 대한 극복 노력을 말해보세요", "context": "재외국민전형 면접 질문 가이드 시작질문 예시(자기주도성)", "follow": [], "intent": "발전가능성(30%): 자신 스스로 발전하려는 노력, 의지, 진정성", "source": "https://iphak.kw.ac.kr/help/resources_view.php?bn=43149&f&m_type&nPage=1&s", "src_title": "광운대학교 2024학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "재외국민전형", "unit": "공통", "type": "인성", "q": "우리학교가 지원자 본인을 꼭 선발해야 하는 이유가 무엇일까요", "context": "재외국민전형 시작질문 예시(전공에 대한 관심 및 흥미)", "follow": [], "intent": "전공적합성(40%)", "source": "https://iphak.kw.ac.kr/help/resources_view.php?bn=43149&f&m_type&nPage=1&s", "src_title": "광운대학교 2024학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "재외국민전형", "unit": "공통", "type": "인성", "q": "팀 구성원들의 인정과 신뢰를 바탕으로 참여를 이끌어내고 조율한 경험이 있었나요", "context": "재외국민전형 시작질문 예시(리더십)", "follow": [], "intent": "인성적자질(30%): 리더십", "source": "https://iphak.kw.ac.kr/help/resources_view.php?bn=43149&f&m_type&nPage=1&s", "src_title": "광운대학교 2024학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "재외국민전형", "unit": "공통", "type": "전공", "q": "학교에서 탐구나 실험했던 것 중 우리 학과와 연관된 학습활동은 무엇이 있나요", "context": "재외국민전형 시작질문 예시(학습에 필요한 기본 소양)", "follow": [], "intent": "전공적합성(40%)", "source": "https://iphak.kw.ac.kr/help/resources_view.php?bn=43149&f&m_type&nPage=1&s", "src_title": "광운대학교 2024학년도 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "재외국민전형", "unit": "공통", "type": "인성", "q": "팀(모둠)활동 중 팀원들과 좋은 관계를 유지하기 위해 노력했던 경험이 있나요", "context": "재외국민전형 시작질문 예시(봉사정신 및 공동체의식)", "follow": [], "intent": "인성적자질(30%)", "source": "https://iphak.kw.ac.kr/help/resources_view.php?bn=43149&f&m_type&nPage=1&s", "src_title": "광운대학교 2024학년도 대학별고사 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "면접은 학교생활기록부 기반 확인 면접(약 10분)이다. 입실부터 퇴실까지 최대 2시간 걸리며, 면접 시간·장소는 1단계 합격자 안내문에서 확인한다.", "source": "https://iphak.jcoresystem.kr/upload_data/mojib/20260611171008_25.pdf"},
+    {"text": "블라인드 면접: 출신고교를 알 수 있는 교복·체육복 착용 불가, 성명·수험번호·출신고교·부모직업 언급 시 평가에 불이익.", "source": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile"},
+    {"text": "합격생 수기(대학 가이드북 수록): 학생부에 짧게 기록된 활동까지 계기부터 결론까지 질문받을 수 있으니 모든 활동을 ‘계기→활동 내용→느낀 점’으로 정리하고, 수행·발표 때 쓴 자료를 보며 준비하면 도움이 된다.", "source": "https://iphak.jcoresystem.kr/upload_data/mojib/20260611171008_25.pdf"}
+  ],
+  "changes_2028": "광운참빛인재Ⅰ(면접형)·소프트웨어우수인재의 전형방법(1단계 3.5배수 → 2단계 1단계 60% + 면접 40%)과 모집인원(250명, 72명)은 2027과 같음. 학생부종합 학교폭력 조치사항 반영이 1~5호 정성평가, 6~9호 부적격으로 바뀜. 참빛인재대학→산업융합대학, 정보융합학부→데이터사이언스학부, 동북아문화산업학부→문화산업학부 명칭 변경.",
+  "sources": [
+    {"title": "광운대학교 2028학년도 신입학 전형 주요사항", "url": "https://iphak.kw.ac.kr/upload_data/mojib/20261002100405_39.pdf", "year": 2028},
+    {"title": "2027학년도 광운대학교 학생부종합전형 가이드북", "url": "https://iphak.jcoresystem.kr/upload_data/mojib/20260611171008_25.pdf", "year": 2027},
+    {"title": "광운대학교 2026학년도 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://iphak.kw.ac.kr/_common/new_download_file.php?file_no=736&menu=boardfile", "year": 2026},
+    {"title": "광운대학교 2026학년도 학생부종합전형 가이드북", "url": "https://iphak.kw.ac.kr/upload_data/enter/20250626100052_25.pdf", "year": 2026},
+    {"title": "광운대학교 2024학년도 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://iphak.kw.ac.kr/help/resources_view.php?bn=43149&f&m_type&nPage=1&s", "year": 2024},
+    {"title": "광운대학교 교육이념·인재상", "url": "https://www.kw.ac.kr/ko/life/ideology02.jsp", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학종 면접 예시는 보고서에 일반 템플릿(‘OO’)만 실려 있고 모집단위별 실제 기출은 공식 자료에서 못 찾음. 2024학년도 보고서의 학종 면접 예시표는 이미지라 텍스트 추출이 안 돼 넣지 못함(재외국민 예시만 수록). 2026 가이드북 예시 3개는 해당 PDF 검색 발췌로 확인(원문 페이지 직접 대조 못 함). 2025학년도 보고서는 2026과 같은 예시라 별도 수록하지 않음. 체육특기자·스포츠융합과학과 면접 여부는 확인 안 함."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "duksung",
+  "name": "덕성여자대학교",
+  "short": "덕성여대",
+  "campus": "쌍문동 캠퍼스(도봉구)",
+  "region": "서울",
+  "city": "서울 도봉구",
+  "address": "서울특별시 도봉구 삼양로144길 33",
+  "lat": 37.6511, "lng": 127.0163,
+  "type": "사립",
+  "admission_url": "https://enter.duksung.ac.kr/",
+  "talent": {
+    "summary": "학생부종합전형 인재상: 융합적 사고와 창의적 능력을 가지고 올바른 가치관을 실현할 수 있는 자기주도적인 덕성인재.",
+    "keywords": ["융합적 사고", "창의적 능력", "올바른 가치관", "자기주도적인 덕성인재"],
+    "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "20%", "items": ["다양한 영역의 지식과 정보를 이해하는 기초학습역량"]},
+      {"name": "자기주도역량", "weight": "30%", "items": ["스스로 목표를 실행하고 문제를 해결하는 역량"]},
+      {"name": "공동체역량", "weight": "25%", "items": ["개방적·포용적 태도와 기본 윤리에 따른 책임감", "효과적 표현과 상호협력으로 공동의 목적 구현"]},
+      {"name": "탐구역량", "weight": "25%", "items": ["지식과 정보를 비판적으로 탐구하고 융합적으로 활용하는 역량(모집단위별 평가 방안 별도)"]}
+    ],
+    "note": "학생부종합전형 공통 서류평가(학교생활기록부 종합 정성평가, A+~D 7단계). 탐구역량은 모집단위별(인문사회, 유아교육과, 과학기술대학, 약학과, 자유전공학부, 가상현실융합·데이터사이언스·AI신약) 평가 방안이 따로 있음. 블라인드 평가.",
+    "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부위주(종합) 덕성인재전형Ⅱ(서류 및 면접형)",
+      "kind": "학종",
+      "units": "글로벌융합대학(인문사회·유아교육과), 과학기술대학, 약학대학(약학과), 미래인재대학(자유전공학부·가상현실융합·데이터사이언스·AI신약)",
+      "stage": "1단계 서류 100%(인문사회·과학기술대학·자유전공학부 4배수, 유아교육과·약학과·가상현실융합·데이터사이언스·AI신약 3배수) → 2단계 1단계 성적 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {"name": "서류 신뢰성", "weight": "50점", "desc": "제출서류에 기재된 내용의 진실성과 서류평가항목 근거의 타당성, 제출서류에 기반한 다면적 활동 및 경험 확인"},
+        {"name": "종합적 사고력", "weight": "30점", "desc": "면접과정에서 파악할 수 있는 다양한 시각 및 관점, 여러 교과에서 배운 것과 다양한 활동에서 종합적 의미를 찾는 능력"},
+        {"name": "공동체역량", "weight": "20점", "desc": "공동체 일원으로 필요한 바람직한 사고와 행동, 협업 및 소통능력·성실성 관련 경험 확인"}
+      ],
+      "notes": "블라인드 개별면접(면접평가위원 2인, 10분 내외), 가번호 부여. 교복 등 출신고교를 유추할 수 있는 복장 금지, 부모 실명·직업 등 노출 금지(위반 시 부정행위로 간주 가능). 학교생활기록부 기반 종합 정성평가, 단순 교과지식 질문 없음. 약학과만 수능최저(국·수·영·탐(2과목 평균) 중 수학 포함 3개 영역 합 6 이내). 면접 평가항목은 2027 모집요강 기준.",
+      "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=959",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2027, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "○○주제와 관련된 독서와 탐구활동이 많은데, 가장 흥미로웠던 주제가 있다면 소개해 보세요.", "context": "", "follow": [], "intent": "서류 신뢰성 면접질문 예시", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971", "src_title": "2027학년도 덕성여자대학교 수시모집요강(면접질문 예시)"},
+    {"year": 2027, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "2학년 해당 과목에서 했던 수행평가의 자료조사 방법은 무엇인가요?", "context": "", "follow": [], "intent": "서류 신뢰성 면접질문 예시", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971", "src_title": "2027학년도 덕성여자대학교 수시모집요강(면접질문 예시)"},
+    {"year": 2027, "track": "학생부종합(덕성인재Ⅱ)", "unit": "자연", "type": "생기부기반", "q": "‘비타민별 항산화 메커니즘’을 주제로 작성한 보고서에 대해 구체적으로 설명해 주세요.", "context": "탐구 보고서 기록이 있는 경우", "follow": [], "intent": "서류 신뢰성 면접질문 예시", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971", "src_title": "2027학년도 덕성여자대학교 수시모집요강(면접질문 예시)"},
+    {"year": 2027, "track": "학생부종합(덕성인재Ⅱ)", "unit": "인문", "type": "생기부기반", "q": "극예술분야 및 주제에 관심이 많은데, 다양한 탐구는 본인에게 어떠한 영향을 주었나요?", "context": "", "follow": [], "intent": "종합적 사고력 면접질문 예시", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971", "src_title": "2027학년도 덕성여자대학교 수시모집요강(면접질문 예시)"},
+    {"year": 2027, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "인성", "q": "교사관찰 의견에 따르면 배려와 추진력이 장점으로 보이는데, 구체적인 일화가 있나요?", "context": "행동특성 및 종합의견 기록 확인", "follow": [], "intent": "공동체역량 면접질문 예시", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971", "src_title": "2027학년도 덕성여자대학교 수시모집요강(면접질문 예시)"},
+    {"year": 2026, "track": "학생부종합(덕성인재Ⅱ)", "unit": "인문", "type": "생기부기반", "q": "사회문제탐구(3학년) 수업에서 ‘우리나라의 외교정책 현안 분석’에 대한 탐구를 했는데, 해당 주제를 선정한 이유와 주요내용을 설명해주세요.", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=955", "src_title": "2026학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "수업활동, 세부능력 및 특기사항 내용을 통해 다양한 독서활동 상황을 확인할 수 있는데, 지원자에게 독서의 의미는 무엇인가요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=955", "src_title": "2026학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "인성", "q": "교내 학급회장 및 학생회 활동 등 다수의 임원 활동을 했음이 확인되고 있습니다. 본인이 뛰어난 리더십을 발휘했다고 생각하는 사례를 구체적으로 말해보세요.", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=955", "src_title": "2026학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "인성", "q": "축제에서 사회를 본 경험이 어떠한 측면에서 본인의 배려, 나눔, 협력, 갈등관리역량 증진에 기여했다고 평가하나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=955", "src_title": "2026학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "‘판의 미로’의 줄거리와 확률과 통계의 기본개념인 조합과 순열을 결합시키는 아이디어를 어떻게 적용시켰나요?", "context": "융합 탐구 기록이 있는 경우", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=955", "src_title": "2026학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(덕성인재Ⅱ)", "unit": "인문", "type": "생기부기반", "q": "영어 동아리 활동 중 읽었던 사설 중, 빌 게이츠 등 미국 상위 부자들의 자선을 위한 행동에 대한 내용을 소개해 주세요.", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=955", "src_title": "2026학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "보도제작부 활동에서 가장 의미 있었던 주제는 무엇이었나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례(2027 요강 예시에도 수록)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=834", "src_title": "2025학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(덕성인재Ⅱ)", "unit": "인문", "type": "생기부기반", "q": "[사회과제연구] 장기 프로젝트를 수행했는데 수행기간은?, 해당 과제에서 설문조사 진행과 분석 방법은 어떤 방식을 활용했나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=834", "src_title": "2025학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(덕성인재Ⅱ)", "unit": "유아교육과", "type": "생기부기반", "q": "3년간 동아리활동을 보면 아동/교육 분야에 관심이 보이는데, 3학년 자율적 교육과정에서 다룬 주제와 어떻게 연결했나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례(종합적 사고력)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=834", "src_title": "2025학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(덕성인재Ⅱ)", "unit": "자연", "type": "생기부기반", "q": "2학년과 3학년 과학탐구로 항균에 관한 실험을 다르게 진행했는데, 두 실험의 차이는 무엇이라 생각하나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례(종합적 사고력)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=834", "src_title": "2025학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "인성", "q": "학급 영어부장은 어떤 활동을 하며, 그 과정 속에서 배운 점은 무엇인가요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례(공동체역량)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=834", "src_title": "2025학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(덕성인재Ⅱ)", "unit": "자연", "type": "생기부기반", "q": "2학년 과학 과제 연구 수업 시간에 해당 주제를 선정한 이유는 무엇인가요?", "context": "", "follow": ["보고서 작성을 위한 이론적 배경과 결론을 요약하여 설명해주세요."], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=701", "src_title": "2024학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(덕성인재Ⅱ)", "unit": "자연", "type": "생기부기반", "q": "동아리활동에서 유의미한 이론적 배경을 확인하고 실험을 설계했다고 했는데, 해당 실험의 변인통제는 무엇이었나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=701", "src_title": "2024학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(덕성인재Ⅱ)", "unit": "약학과", "type": "생기부기반", "q": "진로활동으로 약의 기능을 살펴보며, 약물 남용에 대한 비판적인 시각을 갖고 있는데, 구체적인 해결방안을 생각해보았는지?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=701", "src_title": "2024학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "인성", "q": "학급반장으로 다양한 공약을 세우고 모두 실행하는 책임감을 보였다고 기록되어있는데, 어떤 공약이었나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례(2027 요강에는 '공약의 내용과 지키기 위한 본인의 노하우'로 수록)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=701", "src_title": "2024학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2024, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "00분야 도서를 꾸준히 읽었는데, 책을 통해 배운 점이 있다면?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례(2022·2023에도 비슷한 문항)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=701", "src_title": "2024학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "○○활동에서 맡은 역할에 대해 구체적인 사례를 설명해주세요.", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례(2022·2027에도 수록)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=570", "src_title": "2023학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(덕성인재Ⅱ)", "unit": "자연", "type": "생기부기반", "q": "실험 결과가 가설과 다르게 나온 이유는 무엇이었나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=570", "src_title": "2023학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "○○경험이 진로에 관심갖는 계기였다면, 이후 어떤 계획을 세웠나요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=570", "src_title": "2023학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "인성", "q": "학급 회장을 하며 학급운영에 어떤 변화를 주었는지 구체적인 사례를 소개해주세요.", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=570", "src_title": "2023학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2022, "track": "학생부종합(덕성인재Ⅱ)", "unit": "공통", "type": "생기부기반", "q": "수행평가 결과가 아쉬웠다는 것은 어떤 의미인가요? 이후 보완노력은 무엇인지요?", "context": "", "follow": [], "intent": "덕성인재전형Ⅱ 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=361", "src_title": "2022학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2021, "track": "학생부종합(덕성인재)", "unit": "공통", "type": "생기부기반", "q": "덕성여자대학교에 지원하기 위해 가장 노력한 교내활동은 무엇인가요?", "context": "", "follow": [], "intent": "덕성인재전형 면접 문항 사례(2020 보고서에도 수록)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=469", "src_title": "2021학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2021, "track": "학생부종합(덕성인재)", "unit": "공통", "type": "인성", "q": "봉사를 통해 어떤 점을 배우게 되었나요?", "context": "", "follow": [], "intent": "덕성인재전형 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=469", "src_title": "2021학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2021, "track": "학생부종합(덕성인재)", "unit": "공통", "type": "인성", "q": "지원자의 장점을 발휘했던 교내활동이 있다면? 지원자의 장점이 대학생활을 하는 데 어떤 도움이 된다고 생각하나요?", "context": "", "follow": [], "intent": "덕성인재전형 면접 문항 사례(2020·2025 보고서에도 수록)", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=469", "src_title": "2021학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2019, "track": "재외국민과 외국인 특별전형", "unit": "공통", "type": "인성", "q": "외국생활을 하면서 본인의 가치관에 가장 많은 영향을 끼친 일이 있다면 말해 보세요.", "context": "재외국민과 외국인 특별전형 면접(학업성적·전공적합성·언어구사능력·인성 각 25점)", "follow": ["그 후에 어떻게 달라졌나요?"], "intent": "재외국민 면접 문항 사례", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=141", "src_title": "2019학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "블라인드 면접: 성명·수험번호·출신고교명은 제공되지 않고 가번호가 부여된다. 교복 등 출신고교를 유추할 수 있는 복장과 부모(친인척 포함)의 실명·직업·직장·직위 언급은 금지되며, 위반 시 부정행위로 간주될 수 있다.", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971"},
+    {"text": "종합적 사고력은 '자신만의 동기와 자신감이 긍정적으로 드러나는가', '다양한 경험을 바탕으로 반성적 사고를 거쳐 자신만의 관점을 전달하는가', '면접위원의 질문이나 관심을 명료하게 이해하고 답변하는가'로 본다.", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971"},
+    {"text": "서류 신뢰성(50점)은 학교활동 경험을 바탕으로 구체적인 과정과 성취 정도가 확인되는지, 자기주도역량·학업역량 서류평가의 타당성을 판단할 수 있는지를 본다.", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971"},
+    {"text": "단순 교과지식을 묻는 면접 질문은 하지 않고, 제출서류에 기재된 경험 및 관찰기록을 중심으로 질문한다.", "source": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=955"}
+  ],
+  "changes_2028": "2028 전형계획 주요사항 기준 덕성인재전형Ⅱ(서류 및 면접형) 전형방법(1단계 4배수/3배수, 2단계 1단계 60+면접 40)과 약학과 수능최저는 2027과 같음. 2027에 면접을 보던 기회균형전형Ⅰ_장애인 등 대상자(정원외)는 2028 계획표에 서류 100% 일괄합산으로 표기됨. 학생부교과 기회균형전형은 폐지되고 학생부종합으로 선발, 진로선택과목 이수학점 가산점 신설.",
+  "sources": [
+    {"title": "덕성여자대학교 2028학년도 신입학 전형계획 주요사항", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=959", "year": 2028},
+    {"title": "2027학년도 덕성여자대학교 수시모집요강", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=971", "year": 2027},
+    {"title": "2026학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=955", "year": 2026},
+    {"title": "2025학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=834", "year": 2025},
+    {"title": "2024학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=701", "year": 2024},
+    {"title": "2023학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=570", "year": 2023},
+    {"title": "2022학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=361", "year": 2022},
+    {"title": "2021학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=469", "year": 2021},
+    {"title": "2019학년도 덕성여자대학교 선행학습 영향평가 자체평가보고서", "url": "https://enter.duksung.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=141", "year": 2019}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 수시 모집요강 미발표(면접 평가항목·질문 예시는 2027 요강 기준). 대학 차원 인재상 대신 학생부종합전형 인재상 사용. 2018 이전 보고서 문항은 확인하지 않음. 2027 학생부위주전형 가이드북은 링크를 찾지 못함(2026 가이드북은 있음, 내용 미확인)."
+}

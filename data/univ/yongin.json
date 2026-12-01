@@ -1,0 +1,98 @@
+{
+  "id": "yongin",
+  "name": "용인대학교",
+  "short": "용인대",
+  "campus": "용인캠퍼스(처인구)",
+  "region": "경기",
+  "city": "경기 용인시 처인구",
+  "address": "경기도 용인시 처인구 용인대학로 134",
+  "lat": 37.2253, "lng": 127.1683,
+  "type": "사립",
+  "admission_url": "https://ipsi.yongin.ac.kr/",
+  "talent": {
+    "summary": "건학이념 '도의상마 욕이위인(道義相磨 欲而爲人, 도의를 갈고 닦아 사회에 이바지할 수 있는 인간이 되자)'과 교육이념 인성·창의·공헌을 바탕으로, '智德體(지덕체)를 함양하여 국가와 인류복지발전에 공헌할 창의 융합적 인재'를 기른다(VISION 2030).",
+    "keywords": ["도의상마 욕이위인", "인성", "창의", "공헌", "지덕체", "창의 융합적 인재"],
+    "source": "https://www.yongin.ac.kr/cmn/sym/mnu/mpm/101030500/htmlMenuView.do"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "2028 대학입학전형 주요사항 기준 학생부종합전형이 없음(학생부위주 전형은 학생부 100% 등 정량 반영, 예체능은 실기·실적 위주). 서류평가 요소 해당 없음.",
+    "source": "https://ipsi.yongin.ac.kr/ipsi/guidance/issue/issue_20260609_16541.pdf",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "수시 재외국민 특별전형(국외근무자의 자녀, 2% 이내, 정원외)",
+      "kind": "기타",
+      "units": "전 계열(2028 25명 이내)",
+      "stage": "서류심사(적·부) + 면접 100%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "기본 소양", "weight": "50%", "desc": "인성 및 태도·사고력·표현력: 분명한 가치관, 진지한 태도, 균형 잡힌 사고, 적절한 어휘와 논리적 표현 (1문항, 20~50점)"},
+        {"name": "전공 적성", "weight": "50%", "desc": "이해력·논리성·표현력: 질문 이해와 정보, 적절하고 논리적인 주장 전개, 적절한 용어 선택과 창의적 의사 표현 (1문항, 20~50점)"}
+      ],
+      "notes": "2026학년도는 온라인 화상 면접, 당일 즉문즉답. 평가위원 3명이 수험생별 2문항(기본소양 1, 전공적성 1)을 질문. 출제위원(모집단위 학과장)이 기본소양 5문항·전공적성 5문항을 이전 기출과 중복되지 않게 출제. weight는 문항별 배점(각 50점 만점)을 비율로 환산.",
+      "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "정시 수능위주 장애인 등 대상자 특별전형(정원외)",
+      "kind": "기타",
+      "units": "특수체육교육과(사범계열) 2명(2028)",
+      "stage": "학생부 30% + 수능 40% + 입상실적 30% + 면접(적·부)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "적·부 판단", "weight": null, "desc": "이동능력 및 학습능력 평가를 위한 면접"}
+      ],
+      "notes": "점수 반영 없이 적격 여부만 판단. 수시 미충원 시 모집.",
+      "source": "https://ipsi.yongin.ac.kr/ipsi/guidance/issue/issue_20260609_16541.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "무전공학부", "type": "인성", "q": "자신이 읽은 책이나 보았던 영화 혹은 예술 작품 중 가장 인상적인 작품은 무엇이며 그 이유에 대해 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "무전공학부", "type": "전공", "q": "무전공학부를 선택한 이유와 2학년 진급 시 어떤 학과(전공)를 선택하고 싶은지 그 이유는 무엇인지 말해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "태권도학과", "type": "전공", "q": "유소년들이 태권도를 배워야 하는 이유를 설명해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "경호학과", "type": "인성", "q": "본인이 용인대 경호학과를 지원하게 된 동기를 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "경호학과", "type": "전공", "q": "경호 임무 수행 시 위해요인이 발생하면 경호원이 가장 먼저 해야 될 대응 방법은 무엇인지 설명해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "체육계열전공학부", "type": "전공", "q": "AI(인공지능)와 스포츠의 관계에 대해 설명해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "스포츠레저학과", "type": "전공", "q": "현대사회에서 생활체육의 중요성에 대해 설명해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "체육학과", "type": "전공", "q": "비만관리를 위한 운동요법의 효과를 설명해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "실용음악과", "type": "전공", "q": "본인이 추구하는 음악을 한마디로 표현하면 무엇인지 말해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "관광경영학과", "type": "인성", "q": "본인의 진로와 관련하여 대학교육이 왜 필요한지 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "경찰행정학과", "type": "인성", "q": "자신이 생각하는 법과 질서란 무엇인지 왜 준수해야 하는지 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "경찰행정학과", "type": "전공", "q": "청소년 범죄를 해결하기 위한 경찰의 역할은 무엇이라고 생각하는지 말해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "식품조리학과", "type": "인성", "q": "Chat GPT, OTT 등을 통해 무엇을 배우고자 하면 쉽게 배우고 정보를 얻을 수 있는데 대학교에서는 무엇을 배우고 얻고 싶은 것이 있는지 설명해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "물리치료학과", "type": "인성", "q": "본인이 생각하는 '책임감'이란 무엇이며, 이를 발휘했던 경험을 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "물리치료학과", "type": "전공", "q": "환자의 재활을 지원하는 과정에서 물리치료사가 갖춰야 할 가장 중요한 자질은 무엇이라고 생각하는지 설명해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2026, "track": "재외국민 특별전형", "unit": "골프학부", "type": "인성", "q": "골프를 통해 배우게 된 가장 중요한 가치는 무엇인지 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "src_title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "무도계열전공학부", "type": "전공", "q": "무도를 수련하는 사람이 갖추어야 할 소양은 무엇이라고 생각하는지 말해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "경호학과", "type": "전공", "q": "경호에 대한 개념을 설명해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "스포츠레저학과", "type": "인성", "q": "해외에서 가장 크게 배운 점을 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "체육학과", "type": "인성", "q": "인성과 스포츠맨쉽의 관계에 설명해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "영화영상학과", "type": "인성", "q": "지난 3년간 리더쉽이나 협동심을 발휘하여 타인과 함께 성취한 바가 있다면 무엇인지 그 과정을 간략하게 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "영화영상학과", "type": "전공", "q": "지금까지 감상한 영화 중 등장인물들이 가장 매력적인 영화는 무엇이며 왜 그 인물이 매력적이었는지 이유를 구체적으로 설명해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "관광경영학과", "type": "인성", "q": "중·고교 시절 경험한 대외활동 또는 동아리 활동 중에서 대표적인 활동과 그곳에서의 본인의 역할에 대하여 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "식품조리학부", "type": "인성", "q": "대학은 학문을 배우는 공간인지 사회생활을 위해 필요한 기술을 익히는 공간인지 본인의 의견과 그 이유를 말해 보세요.", "context": "", "follow": [], "intent": "기본소양(인성 및 태도, 사고력, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"},
+    {"year": 2025, "track": "재외국민 특별전형", "unit": "물리치료학과", "type": "전공", "q": "물리치료사는 환자와의 상호작용을 위해 탁월한 소통 능력을 요하는 직업입니다. 소통 능력 향상을 위해서 어떠한 노력이 필요한지 말해 보세요.", "context": "", "follow": [], "intent": "전공적성(이해력, 논리성, 표현력)", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2025학년도 용인대학교 대학별고사 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)"}
+  ],
+  "tips": [
+    {"text": "재외국민 면접은 고교 교육과정 범위 안의 기본소양(인성·태도·사고력·표현력)과 전공적성(이해력·논리성·표현력) 문항을 각 1개씩 묻고 즉답을 평가한다. 분명한 가치관, 균형 잡힌 사고, 논리적인 주장 전개와 적절한 어휘가 평가 기준이다.", "source": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf"}
+  ],
+  "changes_2028": "2028 대학입학전형 주요사항: 면접이 있던 채용조건형 계약학과 특별전형(골프산업학과, 2단계 학생부 30% + 면접 70%)은 학과 폐지로 없어짐. 남는 면접은 재외국민 특별전형(국외근무자 자녀, 서류 적·부 + 면접 100%)과 정시 장애인 등 대상자 특별전형(특수체육교육과, 면접 적·부)뿐이며, 일반 고교생 대상 학생부위주 전형에는 면접이 없음.",
+  "sources": [
+    {"title": "2028학년도 용인대학교 대학입학전형 주요사항(PDF)", "url": "https://ipsi.yongin.ac.kr/ipsi/guidance/issue/issue_20260609_16541.pdf", "year": 2028},
+    {"title": "용인대학교 2026학년도 선행학습 영향평가 결과보고서(PDF)", "url": "https://ipsi.yongin.ac.kr/ipsi/notice/common/notice_common_20260331_1502_4623b9810fe830a18dcd4e4fd4249fd4.pdf", "year": 2026},
+    {"title": "2026학년도 선행학습 영향평가 자체평가보고서 공지", "url": "https://ipsi.yongin.ac.kr/guidance/notice_view.do?id=6630", "year": 2026},
+    {"title": "2025학년도 용인대학교 선행학습 영향평가 자체평가보고서(서울진로진학정보센터 게시본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90/%EC%9A%A9%EC%9D%B8%EB%8C%80%ED%95%99%EA%B5%90_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "year": 2025},
+    {"title": "용인대학교 VISION 2030", "url": "https://www.yongin.ac.kr/cmn/sym/mnu/mpm/101030500/htmlMenuView.do", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "용인대는 2028학년도에 일반 고교생 대상 면접 전형(학종·교과면접)이 없음. 수집한 기출은 모두 재외국민 특별전형(국외근무자 자녀) 면접 문항이라 일반 수험생 지도에는 참고용. 2025 보고서는 대학 홈페이지 게시판에서 찾지 못해 서울진로진학정보센터 게시본(대학 원본 PDF)을 사용했고, 2024 이전 보고서와 채용조건형 계약학과(골프산업학과) 면접 문항은 확인 못 함. 면접 시간 미공개. 장애인 등 대상자 전형 면접위원 수 미확인."
+}

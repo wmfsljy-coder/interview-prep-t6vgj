@@ -1,0 +1,107 @@
+{
+  "id": "dnue",
+  "name": "대구교육대학교",
+  "short": "대구교대",
+  "campus": "대구 남구 대명동 단일 캠퍼스",
+  "region": "대구",
+  "city": "대구 남구",
+  "address": "대구광역시 남구 중앙대로 219",
+  "lat": 35.8530, "lng": 128.5880,
+  "type": "국립",
+  "admission_url": "https://admission.dnue.ac.kr/",
+  "talent": {
+    "summary": "교시 '참된 스승의 길을 간다'를 인재상으로 내세우며, 신입생 선발은 참된 초등교사를 육성하기 위한 첫걸음이라고 밝힌다. 모집요강의 인재상은 자기주도적인 인재, 창의·융합형 인재, 교직 역량을 갖춘 인재, 더불어 살 수 있는 인재. 교육이념은 슬기·보람·사랑을 바탕으로 초등교육 발전과 인류복지에 이바지할 참된 스승 양성.",
+    "keywords": ["참된 스승의 길을 간다", "자기주도적인 인재", "창의·융합형 인재", "교직 역량을 갖춘 인재", "더불어 살 수 있는 인재", "슬기·보람·사랑"],
+    "source": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "개인·사회적 역량(P)", "weight": null, "items": ["자기통제", "타인배려 및 공감능력", "협업능력", "시민성 및 책임성"]},
+      {"name": "교직소양(R)", "weight": null, "items": ["교직관", "사명감", "교육에 대한 이해", "교직에 대한 열정"]},
+      {"name": "창의적 지식활용 역량(I)", "weight": null, "items": ["기초학습능력", "자기주도학습능력", "환경변화 적응력", "지식처리·융합능력"]},
+      {"name": "교직수행 역량(M)", "weight": null, "items": ["리더십", "매체활용능력", "학습과 발달에 대한 이해", "예체능 능력"]}
+    ],
+    "note": "예비 초등교사(prospective PRIMARY teacher)의 기본 역량을 보는 'PRIMARY' 평가지표. 서류는 P·R·I·M 4영역, 면접은 A(의사소통능력)·R(문제해결능력)·Y(교직소양 및 인성) 3영역. 영역별 비율은 공개되지 않음. 출결(자기통제), 예체능 능력도 평가 요소에 포함. 다단계(2~3인 1조, 조정·재평가) 정성평가. 학교폭력 1·2호도 감점과 함께 '개인·사회적 역량' 최하점 부여.",
+    "source": "https://webbook.dnue.ac.kr/api/v1/download/cb028dab-3574-4fa0-85b4-de40a7fd1370/PDF",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 참스승전형·대구지역인재·경북지역인재·다문화가족·국가보훈대상자·농어촌학생·장애인 등 대상자 특별전형",
+      "kind": "학종",
+      "units": "초등교육과(단일 모집) 수시 312명(정원내 281, 정원외 31)",
+      "stage": "1단계 서류 100%(참스승 5배수, 지역인재·다문화·보훈·장애인 2배수, 농어촌 3배수) → 2단계 1단계 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "의사소통능력(A)", "weight": null, "desc": "질문 및 상황에 대한 이해력과 논리적인 표현력(언어적 표현능력, 타인의 언어 이해능력, 의견 경청 및 존중)"},
+        {"name": "문제해결능력(R)", "weight": null, "desc": "질문 및 상황의 체계적 분석을 통한 창의적 문제해결능력(논리성, 비판력, 지식정보 수집·분석·활용, 창의·융합적 사고)"},
+        {"name": "교직소양 및 인성(Y)", "weight": null, "desc": "교직에 대한 기본적 이해와 인성(교육에 대한 이해, 타인배려·공감, 협업, 시민성·책임성)"}
+      ],
+      "notes": "학교생활기록부 기반 대면 개별 심층면접(1인 10분 내외). 서류평가 때 검토한 기재 내용의 사실 여부를 먼저 확인한 뒤 꼬리질문으로 깊이를 더함. 면접에 응시하지 않으면 불합격, 면접에서 예비초등교사로 부적합하다고 판단되면 모집인원과 관계없이 불합격. 수능최저 없음. 면접 시간 10분은 선행학습영향평가 보고서 기준.",
+      "source": "https://webbook.dnue.ac.kr/api/v1/download/b2a9d8dd-5558-4eb8-813e-7f04c6e0a11e/PDF",
+      "basis_year": 2028
+    },
+    {
+      "track": "정시 수능위주 일반전형·사회배려자 특별전형 (나군)",
+      "kind": "기타",
+      "units": "초등교육과 정시 62명",
+      "stage": "일괄합산: 수능 80% + 면접 20% (수능최저 없음)",
+      "format": "교직적성",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "의사소통능력", "weight": null, "desc": ""},
+        {"name": "문제해결능력", "weight": null, "desc": ""},
+        {"name": "교직소양 및 인성", "weight": null, "desc": ""}
+      ],
+      "notes": "대학 자체 문항(교직 상황질문·교육 경험 질문)을 제시하는 집단면접. 면접 미응시 불합격, 예비초등교사 부적합 판정 시 불합격. 미인정 결석 1일당 수능 성적 1점 감점.",
+      "source": "https://webbook.dnue.ac.kr/api/v1/download/b2a9d8dd-5558-4eb8-813e-7f04c6e0a11e/PDF",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2027, "track": "학생부종합", "unit": "초등교육과", "type": "생기부기반", "q": "교과성적 상위권을 유지한 자신만의 공부 방법은 무엇입니까?", "context": "문제해결능력 영역 Case 1(탐구학습능력 관련) 예시", "follow": ["학습부진아에 대한 이해 정도는 어떠한 편입니까?", "가장 자신 있는 과목은 무엇이며 초등학생을 대상으로 그 과목 수업을 한다면 어떠한 방식으로 지도해보고 싶습니까?"], "intent": "서류평가의 창의적 지식활용 역량·교직수행 역량에서 검토한 내용을 확인", "source": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF", "src_title": "2027학년도 대구교육대학교 학생부종합전형 안내서"},
+    {"year": 2027, "track": "학생부종합", "unit": "초등교육과", "type": "생기부기반", "q": "○○ 활동을 하게 된 계기는 무엇입니까?", "context": "문제해결능력 영역 Case 2(학교생활 관련) 예시", "follow": ["학생 자신이 아이디어를 제시하거나 주도가 되어 활동했던 경험은 무엇입니까?", "활동간 시행착오를 통해 배운 경험은 무엇입니까?"], "intent": "", "source": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF", "src_title": "2027학년도 대구교육대학교 학생부종합전형 안내서"},
+    {"year": 2027, "track": "학생부종합", "unit": "초등교육과", "type": "교직", "q": "초등교사가 되고자 한 계기는 무엇이었습니까?", "context": "교직소양 및 인성 영역 Case 1(교직소양 관련) 예시", "follow": ["○○ 활동이 초등교사로서 직무를 수행하는 데 어떤 도움이 된다고 생각하십니까?"], "intent": "서류평가의 교직소양·개인·사회적 역량에서 검토한 내용을 확인", "source": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF", "src_title": "2027학년도 대구교육대학교 학생부종합전형 안내서"},
+    {"year": 2027, "track": "학생부종합", "unit": "초등교육과", "type": "인성", "q": "○○ 활동 중 학생 개인이 수행한 내용은 무엇입니까?", "context": "교직소양 및 인성 영역 Case 2(인성 관련) 예시", "follow": ["활동간 어려움은 무엇이었습니까?", "그 어려움 극복을 위해 어떤 노력을 하였습니까?"], "intent": "", "source": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF", "src_title": "2027학년도 대구교육대학교 학생부종합전형 안내서"},
+    {"year": 2026, "track": "학생부종합", "unit": "초등교육과", "type": "생기부기반", "q": "2학년 1학기 수학성적 향상된 이유는 무엇인가? 어떤 방법으로 공부하였는가?", "context": "수시 개별면접 질문 예시(학교생활기록부). 2018~2026 보고서에 같은 예시가 반복 수록", "follow": [], "intent": "교과지식과 무관하게 학교생활 경험에서 교사로서의 자질 평가", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjE4MjYsWQ%3D%3D", "src_title": "2026학년도 대구교육대학교 입학전형 선행학습 영향평가 요약"},
+    {"year": 2026, "track": "학생부종합", "unit": "초등교육과", "type": "교직", "q": "A 독서활동을 통해 교사로서 어떤 자질이 필요하다고 생각했는가?", "context": "수시 개별면접 질문 예시(학교생활기록부)", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjE4MjYsWQ%3D%3D", "src_title": "2026학년도 대구교육대학교 입학전형 선행학습 영향평가 요약"},
+    {"year": 2026, "track": "학생부종합", "unit": "초등교육과", "type": "교직", "q": "B 동아리 활동 중 갈등관리의 경험이 교직에서 어떻게 활용할 수 있다고 생각하는가?", "context": "수시 개별면접 질문 예시(학교생활기록부)", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjE4MjYsWQ%3D%3D", "src_title": "2026학년도 대구교육대학교 입학전형 선행학습 영향평가 요약"},
+    {"year": 2026, "track": "학생부종합", "unit": "초등교육과", "type": "교직", "q": "본인은 어떤 강점을 가진 교사가 될 수 있다고 생각하는가?", "context": "수시 개별면접 기타 질문 예시", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjE4MjYsWQ%3D%3D", "src_title": "2026학년도 대구교육대학교 입학전형 선행학습 영향평가 요약"},
+    {"year": 2026, "track": "학생부종합", "unit": "초등교육과", "type": "교직", "q": "자신의 공부법 중 초등학생에게 도움이 될 수 있다고 생각하는 방법과 그 이유는 무엇인가?", "context": "수시 개별면접 기타 질문 예시", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjE4MjYsWQ%3D%3D", "src_title": "2026학년도 대구교육대학교 입학전형 선행학습 영향평가 요약"},
+    {"year": 2026, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "교직", "q": "그중 하나의 수업 경험을 선택하여, 1) 그 수업에서 교사는 어떤 방식으로 학생들을 지도했는지, 2) 그 방식이 여러분의 학습 태도, 이해, 또는 성장에 어떤 영향을 주었는지를 설명해 주세요. 또한 3) 그 경험을 바탕으로, 지원자가 생각하는 ‘잘 가르친다는 것’은 무엇인지 이야기해 주세요.", "context": "초·중·고 학교생활에서 '정말 좋은 수업이었다고 느낀 선생님의 수업'과 '전혀 만족하지 못한 선생님의 수업'을 모두 경험해 보았을 것이라는 전제.", "follow": [], "intent": "지원자의 경험을 바탕으로 의사소통 능력·문제해결 능력·교직 소양 및 인성 파악", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjE4MjYsWQ%3D%3D", "src_title": "2026학년도 대구교육대학교 입학전형 선행학습 영향평가 요약"},
+    {"year": 2025, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "교직", "q": "다음 두 유형의 교사 중 하나를 선택하여, 과거에 이와 비슷한 방식으로 수업을 진행한 교사와의 경험을 이야기해 주세요. 그 경험이 여러분의 학업성취와 개인적 성장에 어떻게 영향을 주었는지 설명해주세요.", "context": "김교사: 수업 내용을 체계적으로 정리하고 명확하게 설명하며 진도를 확인하고 피드백하는 교사. 박교사: 학생 주도 학습 환경을 만들고 협력과 토론으로 깊이 있는 이해를 지원하는 교사.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTg5MTgsWQ%3D%3D", "src_title": "2025학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2024, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "교직", "q": "다음 글을 읽고, 지원자가 생각하는 초등학교 교사에게 가장 중요한 역량은 무엇인지 설명하고, 그 역량을 발전시키기 위해 어떤 노력을 할 것인지 구체적인 계획을 말하시오.", "context": "시민 대상 연구에서 교사에게 필요한 역량은 학습지도, 생활지도, 진로·진학 지도, 학생·학부모 소통, 학급경영 순이었고, 학교급별로 차이가 있었으며 초등교사에게는 생활지도·소통·학급경영 중 하나가 가장 필요하다고 응답했다는 내용.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTYxOTksWQ==", "src_title": "2024학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2024, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "교직", "q": "지원자가 생각하는 초등학교 저학년 단계(1-2학년)에서 기초학력이 중요한 까닭을 설명하고, 기초학력이 부진한 학생(하나의 역량 선택)의 지도 계획을 말하시오.", "context": "학력 격차 심화로 「기초학력 보장법」이 제정되었고, 기초학력에는 문해력·수리력·구술력·심리·사회적 역량이 포함된다는 제시문.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTYxOTksWQ==", "src_title": "2024학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2023, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "상황", "q": "아래 글을 읽고 왜 장래희망이 없다고 대답하는 학생 비율이 높아지는지 유추하여 설명하고, 만약 여러분이 학생 A의 담임 선생님이라면 1년간 학생 A를 어떻게 지도할 것인지 여러분의 직·간접 경험을 토대로 이야기해보세요.", "context": "교육부 설문에서 장래희망이 '없다'는 초6 비율이 약 19%로 코로나19 이전보다 높아졌고, 성적·교우관계가 좋은 학생 A도 희망 직업이 없다고 하며 학부모는 크게 걱정하지 않는 상황.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTM3MTAsWQ==", "src_title": "2023학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2022, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "상황", "q": "다음 교실 상황에 대한 글을 읽고, 여러분이 ‘동아리 담당 선생님’이라면 학생 A를 어떻게 지도할 것인지 이야기해 보고, 그렇게 지도하는 이유를 설명하시오.", "context": "6학년 동아리 시 쓰기 시간, 교사가 시를 다 쓴 학생은 그림을 그리라고 하자 먼저 끝내고 장난치던 학생 A가 '그림을 꼭 그려야 하나요? 안 그리면 안 돼요?'라고 묻는 상황.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTExMDQsWQ==", "src_title": "2022학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2021, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "상황", "q": "다음 교실 상황에 대한 내용을 읽고, 여러분이 ‘담임 선생님’이라면 학생 A를 어떻게 지도할 것인지 학교생활에서의 직접 또는 간접 경험을 토대로 이야기해 보고, 그렇게 지도하는 이유를 설명하시오.", "context": "아침 독서를 강조하는 5학년 학급에서 과학책을 즐겨 읽는 학생 A가 쉬는 시간에도 혼자 책을 읽고, 국어 수업이 시작됐는데도 수업 준비를 하지 않고 책을 계속 읽는 상황.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNjkxNCxZ", "src_title": "2021학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2020, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "상황", "q": "아래의 교실 상황에 대한 내용을 읽고 여러분이 ‘담임 선생님’이라면 학생 A를 어떻게 지도할 것인지 자신의 학교생활에서 겪었던 직접 또는 간접 경험을 토대로 이야기해 보고, 그렇게 지도하는 이유를 설명하시오.", "context": "다문화 학생이 많은 6학년 학급의 도덕 시간 역할놀이 준비에서 모둠 의견이 맞지 않자, 학생 A가 모둠에 다문화 학생이 2명이나 있어 연습이 안 된다고 담임에게 불만을 말하는 상황.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNjM4NixZ", "src_title": "2020학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2020, "track": "수시 집단면접", "unit": "초등교육과", "type": "상황", "q": "다음 상황을 읽고, 여러분이 아래의 ‘담임 선생님’ 이라면 학생들을 어떻게 지도할 것인지 학교생활에서 직접 또는 간접 경험을 토대로 이야기해보고, 그렇게 지도하는 이유를 설명하시오.", "context": "상품이 걸린 교내 합창대회를 앞두고 음감이 아주 없는 학생 A의 참여를 두고 '꼴찌를 하더라도 참여시켜야 한다'와 '1등을 하려면 빼야 한다'는 학급 의견이 팽팽히 맞선 상황.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNjM4NixZ", "src_title": "2020학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2019, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "상황", "q": "다음 상황을 읽고, 여러분이 ‘담임교사’라면 ‘영수’를 어떻게 지도할 것인지 말해보고, 그렇게 지도하는 이유를 설명해 보시오.", "context": "3학년 체육 100미터 달리기에서 영수만 출발선에서 뛰지 않고, 친구가 순서를 마음대로 바꾸고 꼴찌를 할 거라고 놀렸다며 달리기 싫다고 하는 상황(다음 수업에 지장).", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNjM4MSxZ", "src_title": "2019학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2019, "track": "수시 집단면접", "unit": "초등교육과", "type": "상황", "q": "다음 상황을 읽고, 여러분이 이 이야기 속의 담임선생님이라면 어떻게 대처할지 말해 보세요.", "context": "인문 교양 도서 읽기를 장려하는 고교에서 독서 참여율이 떨어지자 학급회의에서 다수결로 대출하지 않으면 벌금(천 원·이천 원)을 내기로 결정했다는 반장의 보고를 담임이 듣는 상황.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNjM4MSxZ", "src_title": "2019학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2018, "track": "정시 수능위주(집단면접)", "unit": "초등교육과", "type": "상황", "q": "여러분이 이 학급의 담임선생님이라면 어떻게 하시겠습니까? 보기 가운데 하나를 골라 그것이 다른 보기와 비교하여 더 적절한 이유를 설명해보세요.", "context": "6학년 졸업 요리 활동에서 현수가 감자칼 사용에 애를 먹어 20분째 껍질도 못 벗기고 있는 상황. 보기: ① 다른 친구들의 도움을 독려 ② 직접 가서 시범을 보이며 함께 만들기 ③ '잘하고 있어'라며 안심시키기 ④ 그 밖의 새로운 방안.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNjI5OCxZ", "src_title": "2018학년도 대구교육대학교 입학전형 선행학습 영향평가"},
+    {"year": 2018, "track": "수시 집단면접", "unit": "초등교육과", "type": "상황", "q": "다음 상황을 읽고, 여러분이 고3인 나라면 어떻게 대답할지 이야기 해보고, 왜 그렇게 대답하는 게 적절한 대답인지 설명해보세요.", "context": "중2 동생 철수가 프로야구 선수가 되겠다며 운동에 빠져 있고, 아버지는 열정만으로는 안 된다며 만류하는 언쟁 중에 어머니가 고3인 '나'에게 동생 문제를 어떻게 하면 좋겠냐고 묻는 상황.", "follow": [], "intent": "", "source": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNjI5OCxZ", "src_title": "2018학년도 대구교육대학교 입학전형 선행학습 영향평가"}
+  ],
+  "tips": [
+    {"text": "면접은 학생부 기반 서류 확인 면접이다. 서류평가 때 검토한 내용의 사실 여부를 먼저 확인하고 꼬리에 꼬리를 무는 질문으로 진정성과 사고의 깊이를 본다. 학생부 내용을 꼼꼼히 확인하고 예비 초등교사가 되기 위해 걸어온 길을 정리해 둘 것.", "source": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF"},
+    {"text": "예상 답변은 완벽한 문장보다 키워드 중심으로 정리해 연습하고, 질문 의도를 파악해 핵심만 간결하게 답한다. '네/아니오' 같은 단답이나 장황한 답변은 긍정적 평가를 받기 어렵다.", "source": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF"},
+    {"text": "몸가짐을 바르게 하고 과도한 동작을 피하며 차분히 답하는 태도를 기르고, 친구·교사·부모와 모의면접이나 셀프 촬영으로 실전처럼 연습해 볼 것. 입학처 홈페이지에 면접안내 영상이 있다.", "source": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF"}
+  ],
+  "changes_2028": "2028 시행계획: 수시 학종 전 전형 1단계 서류 100% → 2단계 1단계 70% + 면접 30% 유지(참스승 50명 5배수, 대구지역인재 90명·경북지역인재 130명 2배수, 다문화가족 특별전형 6명 포함). 정시 나군은 수능 80% + 면접 20% 집단면접, 미인정 결석 1일당 1점 감점. 수능최저 없음.",
+  "sources": [
+    {"title": "대구교육대학교 2028학년도 대학입학전형 시행계획", "url": "https://webbook.dnue.ac.kr/api/v1/download/b2a9d8dd-5558-4eb8-813e-7f04c6e0a11e/PDF", "year": 2028},
+    {"title": "2027학년도 대구교육대학교 학생부종합전형 안내서", "url": "https://webbook.dnue.ac.kr/api/v1/download/0a2e0f1b-21dd-421e-802e-1e72c04463ff/PDF", "year": 2027},
+    {"title": "2026학년도 대구교육대학교 수시모집요강", "url": "https://webbook.dnue.ac.kr/api/v1/download/cb028dab-3574-4fa0-85b4-de40a7fd1370/PDF", "year": 2026},
+    {"title": "2026학년도 대구교육대학교 입학전형 선행학습 영향평가 요약", "url": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMjE4MjYsWQ%3D%3D", "year": 2026},
+    {"title": "2025학년도 대구교육대학교 입학전형 선행학습 영향평가", "url": "https://admission.dnue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMTg5MTgsWQ%3D%3D", "year": 2025},
+    {"title": "2018~2024학년도 대구교육대학교 입학전형 선행학습 영향평가 (입학 공지사항 게시 PDF)", "url": "https://admission.dnue.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN029&mgr_seq=273", "year": 2024},
+    {"title": "대구교육대학교 교육비전", "url": "https://www.dnue.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN047", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "수시 개별면접의 실제 기출은 공개되지 않고 같은 예시 질문만 매년 반복 수록됨. 서류·면접 영역별 반영 비율 비공개. 수시 면접위원 수, 정시 집단면접 인원·시간은 공식 자료에서 확인 못 함. 2017학년도 보고서는 열어보지 않음. 2027학년도 정시 문항은 2027년 3월 보고서 공개 전이라 없음."
+}

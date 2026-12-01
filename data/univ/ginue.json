@@ -1,0 +1,110 @@
+{
+  "id": "ginue",
+  "name": "경인교육대학교",
+  "short": "경인교대",
+  "campus": "인천캠퍼스(인천 계양구)·경기캠퍼스(경기 안양)",
+  "region": "인천",
+  "city": "인천 계양구",
+  "address": "인천광역시 계양구 계산로 62",
+  "lat": 37.5435, "lng": 126.7317,
+  "type": "국립",
+  "admission_url": "https://ipsi.ginue.ac.kr/ipsi/Main.do",
+  "talent": {
+    "summary": "예비 초등교사로서 자질을 갖춘 학생, 즉 전 교과목에 대한 학업적 이해와 함께 교직에 대한 적성과 인성을 두루 갖춘 인재를 선발한다(대학 보도자료 표현). 별도의 인재상 문구는 입학본부에서 확인하지 못함.",
+    "keywords": ["예비 초등교사", "학업적 이해", "교직 적성", "교직 인성", "공감과 소통", "나눔과 배려"],
+    "source": "https://www.ginue.ac.kr/kor/CMS/Board/Board.do?board_seq=47425&mCode=MN127&mgr_seq=91&mode=view"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "25%", "items": ["교과 성적 변화 추이", "성취도"]},
+      {"name": "교직 적합성", "weight": "25%", "items": ["교직에 대한 흥미와 관심"]},
+      {"name": "리더십 및 자기주도성", "weight": "15%", "items": ["다양한 활동에서 협력하며 책임감 있게 역할을 수행한 경험"]},
+      {"name": "공감 및 소통능력", "weight": "20%", "items": ["타인의 의견 경청", "공감을 바탕으로 문제해결 방안을 제시한 경험"]},
+      {"name": "나눔과 배려", "weight": "15%", "items": ["타인에 대한 배려를 보여준 사례"]}
+    ],
+    "note": "학생부종합 전 전형(교직적성, 국가보훈대상자, 저소득층학생, 농어촌학생, 장애인학생, 서해5도학생) 학교생활기록부 기반 정성·종합평가.",
+    "source": "https://www.ginue.ac.kr/kor/CMS/Board/Board.do?board_seq=47425&mCode=MN127&mgr_seq=91&mode=view",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 교직적성전형 (국가보훈대상자·저소득층학생·농어촌학생·장애인학생·서해5도학생 전형 동일)",
+      "kind": "학종",
+      "units": "초등교육과 (2027 교직적성 226명)",
+      "stage": "서류평가 70% + 면접 30%(Pass/Fail). 수능최저 없음 (2027 기준)",
+      "format": "교직적성",
+      "time_min": 2,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "교직인성", "weight": "Pass(300점)/Fail(0점)", "desc": "공개 문항에 성실히 답하면 Pass. 개인정보 언급·공정성 위반 답변 시 Fail."}
+      ],
+      "notes": "비대면 답변녹화 동영상 면접: 원서접수 후 입학 홈페이지에 문항 공개 → 답변을 녹화해 업로드. 문항은 교육·사회 쟁점(교사 간 갈등 상황 등)에 대한 의견을 발표식으로 답하는 교직인성 문항. 보고서상 예상 소요 시간 문항당 2분, 문항 A형·B형 2개.",
+      "source": "https://www.ginue.ac.kr/kor/CMS/Board/Board.do?board_seq=47425&mCode=MN127&mgr_seq=91&mode=view",
+      "basis_year": 2027
+    },
+    {
+      "track": "학생부교과 학교장추천전형",
+      "kind": "교과",
+      "units": "초등교육과 (110명)",
+      "stage": "학생부교과 70% + 면접 30%(Pass/Fail), 수능최저 4개 영역 합 14등급 이내 (2027 기준)",
+      "format": "교직적성",
+      "time_min": 2,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "교직적성·교직인성", "weight": "Pass/Fail", "desc": "발표 내용을 토대로 교직 인성·적성 평가"}
+      ],
+      "notes": "비대면 답변녹화 동영상 면접(사전 공개 제시문·문항). 2028학년도 시행계획에서 이 전형의 면접 존폐는 원문(HWP)으로 확인하지 못함(gaps 참고).",
+      "source": "https://www.ginue.ac.kr/kor/CMS/Board/Board.do?board_seq=47425&mCode=MN127&mgr_seq=91&mode=view",
+      "basis_year": 2027
+    },
+    {
+      "track": "정시 기타(탈북학생전형)",
+      "kind": "기타",
+      "units": "초등교육과",
+      "stage": "대면 개인면접 포함",
+      "format": "제시문",
+      "time_min": 25,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [],
+      "notes": "대학 자체 개발 면접 문항(국어·수학 등)으로 개인별 25분 내외 대면 면접. 교육과정 이수능력, 논리적 표현력, 이해분석력, 교사로서 품성과 자질 평가(2026 보고서).",
+      "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D",
+      "basis_year": 2026
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부교과(학교장추천)", "unit": "초등교육과", "type": "제시문", "q": "위의 내용을 바탕으로 2040년 학교의 모습(예: 교실의 구조, 수업 방식, 교사의 역할 등)을 상상하여 설명한 후, 미래 학교에서 발생할 수 있는 문제점 한 가지를 들고 그에 대한 해결 방안을 제시하시오.", "context": "AI 튜터, VR·AR, 지능형 로봇 등으로 교실 소통 구조와 수업 공간이 바뀌고 있다는 제시문. 교육의 효율성은 높아지지만 인간관계 약화 같은 우려도 있다는 내용.", "follow": [], "intent": "과학 기술 발달에 따른 미래 학교·교실의 변화를 상상하게 하여 창의적 사고력을 평가하고, 문제점과 해결책을 타당한 근거로 논리적으로 설명하는 능력을 파악.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D", "src_title": "2026학년도 경인교육대학교 대학별고사 선행학습 영향평가 자체평가보고서 (학생부교과 A형)"},
+    {"year": 2026, "track": "학생부교과(학교장추천)", "unit": "초등교육과", "type": "제시문", "q": "생성형 인공지능에 입력할 수 있는 프롬프트 질문 2개를 제시하고, 각 질문을 작성한 이유를 설명하시오. 그리고 개발 과정에서 교사가 유의해야 할 사항 3가지를 제시하시오.", "context": "MOOC·마이크로 크레덴셜 등 대안 교육 경로가 확산되는 가운데, 교사가 생성형 AI로 학생 흥미·적성에 맞춘 수업·활동 자료를 개발하려는 상황. AI 산출물의 품질·정확성·윤리성은 교사가 검증해야 한다는 제시문.", "follow": [], "intent": "목적에 맞는 프롬프트 구성 능력(대상의 정확성, 교육 목표의 명확성, 산출물 형태의 구체성)과 생성형 AI 활용의 이점·한계를 균형 있게 파악하고 결과물을 검증할 수 있는지 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D", "src_title": "2026학년도 경인교육대학교 대학별고사 선행학습 영향평가 자체평가보고서 (학생부교과 B형)"},
+    {"year": 2026, "track": "학생부종합(교직적성 등)", "unit": "초등교육과", "type": "교직", "q": "이러한 상황에서 교사로서 교육 도구 활용에 대한 합리적인 기준을 어떻게 마련해야 할지, 그리고 생성형 인공지능 활용과 학습 윤리 및 창의성 사이의 균형을 어떤 방식으로 조화시킬 수 있을지에 대한 자신의 의견을 제시하기 바랍니다.", "context": "팀 프로젝트 결과물 작성에 생성형 AI 활용을 허용하자는 박 교사(AI 활용 역량은 필수)와, 학습 윤리 훼손·창의성 저해를 이유로 반대하는 김 교사 사이의 갈등 상황.", "follow": [], "intent": "새 교육 도구의 장점과 한계를 균형 있게 분석하는 비판적 사고, 교사로서의 전문적 판단과 교육철학, 갈등을 해결하는 균형적·문제해결적 사고 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D", "src_title": "2026학년도 경인교육대학교 대학별고사 선행학습 영향평가 자체평가보고서 (학생부종합 A형)"},
+    {"year": 2026, "track": "학생부종합(교직적성 등)", "unit": "초등교육과", "type": "교직", "q": "이러한 상황에서 동학년 교사들은 학생들의 교과 학습권과 건강권을 동시에 보장하기 위해 두 교사 간의 갈등을 어떻게 조율하면서 문제를 해결해 나가는 것이 바람직할까요?", "context": "동학년 협의회에서 김 교사는 학업성취도를 위해 교과 수업 시간 확보를, 박 교사는 전인적 발달을 위해 틈새 신체활동을 강조하며 대립해 교사들 사이에 긴장이 생긴 상황.", "follow": [], "intent": "교사 간 갈등 조율 과정을 탐색하고, 학생의 교과 학습권과 건강권을 함께 보장하기 위한 원칙과 태도를 제시하는지 평가. 단순한 찬반 선택이 아니라 상호 존중·공감으로 해결 방안을 구체적으로 논의하도록 요구.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D", "src_title": "2026학년도 경인교육대학교 대학별고사 선행학습 영향평가 자체평가보고서 (학생부종합 B형)"},
+    {"year": 2026, "track": "정시 기타(탈북학생)", "unit": "초등교육과", "type": "제시문", "q": "디지털 격차 문제에 관한 글을 읽고, 글쓴이의 주장과 이유를 설명하시오. (문항 원문은 보고서 문항카드 참조)", "context": "키오스크 주문 등에서 디지털 취약계층이 겪는 장벽, AI 발달로 커지는 디지털 격차(AI 서비스 이용 경험률 일반 국민 51.0%, 취약계층 30.7%)와 교육·접근성 보장의 필요성을 다룬 글.", "follow": [], "intent": "디지털 격차에 관한 글을 읽고 글쓴이의 주장과 이유를 논리적으로 설명할 수 있는지 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D", "src_title": "2026학년도 경인교육대학교 선행학습 영향평가 자체평가보고서 (탈북학생전형 국어)"},
+    {"year": 2025, "track": "학생부교과(학교장추천)", "unit": "초등교육과", "type": "제시문", "q": "AI 시대에 필요한 교사의 역할 두 가지를 제시하고, AI를 교과 수업에 긍정적으로 활용할 수 있는 아이디어 두 가지와 활용 시 주의해야 할 점을 제시하시오.", "context": "AI가 반복 업무 자동화·학습 결과 분석 등으로 교사를 도울 수 있지만, 교사의 역할이 축소·대체될 것이라는 우려와 오히려 교사의 역할이 더 중요해진다는 주장이 맞서는 제시문.", "follow": [], "intent": "AI 기술 발달에 따른 교사 역할 변화와 AI 활용 교육에 대한 다양한 관점을 이해하고, 자신의 의견을 타당한 근거로 논리적으로 설명하는 능력 파악.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzMyNzcsWQ%3D%3D", "src_title": "2025학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (학생부교과 A형)"},
+    {"year": 2025, "track": "학생부교과(학교장추천)", "unit": "초등교육과", "type": "제시문", "q": "기초학력 부진 학생들을 지원하기 위한 정책 및 방안 실행 과정에서 학교 현장에서 예상되는 어려움과 그 해결 방안을 각각 두 가지씩 제시하시오.", "context": "기초학력 미달·학습 부진 학생에 대한 우려, 맞춤형 프로그램과 기초학력지원센터 등 정책 추진, 그러나 공간·인력 부족 등 현실적 제약과 효과성 논란이 있다는 제시문.", "follow": [], "intent": "기초학력 부진 학생 지원 정책의 현장 적용 어려움을 예상하고 해결 방안을 타당한 근거로 논리적으로 설명하는 능력 파악.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzMyNzcsWQ%3D%3D", "src_title": "2025학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (학생부교과 B형)"},
+    {"year": 2025, "track": "학생부종합(교직적성 등)", "unit": "초등교육과", "type": "교직", "q": "이러한 상황에서 개인의 필요와 동료들에게 미치는 영향을 조화롭게 해결하기 위해 어떤 접근이 필요할지 의견을 제시해 주시기 바랍니다.", "context": "박 교사가 파견근무, 대학원 진학, 법적으로 보장된 육아휴직 3년을 사용하면서 장기 부재로 업무가 늘어난 동료들의 불만이 생기고, 대체 교사와의 갈등도 이어지는 상황.", "follow": [], "intent": "개인의 권리와 공동체에서의 책임 사이에서 생기는 갈등 상황을 고려해 본인의 의견을 제시할 수 있는지 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzMyNzcsWQ%3D%3D", "src_title": "2025학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (학생부종합 A형)"},
+    {"year": 2025, "track": "학생부종합(교직적성 등)", "unit": "초등교육과", "type": "교직", "q": "이러한 상황에서 교사는 개인 SNS 활동을 어떻게 해나가는 것이 바람직할까요? 개인 사생활과 공공의 책임 간의 균형을 어떻게 맞춰야 하는지에 대한 본인의 의견을 제시해 주시기 바랍니다.", "context": "박 교사가 개인 SNS에 술집 사진을 올렸다가 학부모 요청으로 삭제했지만 사생활 침해감을 느끼는 상황. 교사의 SNS는 사적 공간이면서 학생·학부모가 접근할 수 있는 공간이기도 함.", "follow": [], "intent": "개인 사생활 존중과 공공의 책임 간 균형을 찾고, 교사로서 어떤 입장으로 행동해야 하는지 논리적으로 말할 수 있는지 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzMyNzcsWQ%3D%3D", "src_title": "2025학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (학생부종합 B형)"},
+    {"year": 2025, "track": "정시 기타(탈북학생)", "unit": "초등교육과", "type": "제시문", "q": "세대 간 언어 차이에 관한 글을 읽고 글쓴이의 관점을 설명하시오. (문항 원문은 보고서 문항카드 참조)", "context": "'스카(스터디 카페)'처럼 젊은 세대의 줄임말과 '동지', '윤달' 같은 노년층의 말을 예로 들어 세대 간 언어 차이로 인한 소통 문제와 서로의 언어문화를 존중하는 해결 방법을 다룬 글.", "follow": [], "intent": "세대 간 언어 차이에 관한 글의 내용과 글쓴이의 관점을 이해해 논리적으로 설명할 수 있는지 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzMyNzcsWQ%3D%3D", "src_title": "2025학년도 경인교육대학교 선행학습 영향평가 결과보고서 (탈북학생전형 A형)"},
+    {"year": 2024, "track": "학생부교과(학교장추천)", "unit": "초등교육과", "type": "제시문", "q": "수학여행의 시행과 관련하여 교육 공동체의 의견이 나뉘고 있는데, 여러분이 생각하는 수학여행의 장점과 단점 각각 두 가지를 그 이유와 함께 제시하시오.", "context": "팬데믹 이후 운동회·현장학습은 재개됐지만 수학여행 시행 비율은 낮고, 가족 여행 증가로 수학여행이 불필요하다는 의견도 있다는 제시문.", "follow": [], "intent": "교육 활동 관련 쟁점을 바라보는 다양한 관점을 이해하고 자신의 의견을 타당한 근거로 논리적으로 설명하는 능력 파악.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzAwNzUsWQ%3D%3D", "src_title": "2024학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (학생부교과 A형)"},
+    {"year": 2024, "track": "학생부교과(학교장추천)", "unit": "초등교육과", "type": "제시문", "q": "위와 같이 교육적 지식과 경험을 공유하기 위한 교사의 유튜브 활동이 갖는 장점과 단점 각각 두 가지를 그 이유와 함께 제시하시오.", "context": "전문가들이 강연·집필·유튜브로 전문성을 공유하듯, 교사들도 수업·상담·업무 노하우를 동영상 콘텐츠로 만들어 유튜브 활동을 하는 경우가 늘고 있다는 제시문.", "follow": [], "intent": "교사의 전문적 지식 공유 활동을 바라보는 다양한 관점을 이해하고 자신의 의견을 타당한 근거로 논리적으로 설명하는 능력 파악.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzAwNzUsWQ%3D%3D", "src_title": "2024학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (학생부교과 B형)"},
+    {"year": 2024, "track": "학생부종합(교직적성 등)", "unit": "초등교육과", "type": "교직", "q": "학교운영위원회, 재능 기부, 학부모 모니터링, 교원 평가 등과 같은 학부모(보호자)의 학교 교육 활동 참여에서 기대할 수 있는 효과와 발생할 수 있는 문제점을 각각 2가지 제시하고, 교사와 학부모(보호자)의 이상적인 관계에 관한 자신의 생각을 제시하시오.", "context": "최 교사가 사회과 모둠 프로젝트 수업을 시작했는데 일부 학부모가 모둠 활동 중단을 요청해, 수업을 계속할지 개인 프로젝트로 바꿀지 고민하는 상황.", "follow": [], "intent": "학부모(보호자)의 학교 교육 활동 참여의 효과와 문제점을 이해하고 교사와 학부모의 이상적 관계에 대한 생각을 논리적으로 말할 수 있는지 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzAwNzUsWQ%3D%3D", "src_title": "2024학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (학생부종합 A형)"},
+    {"year": 2024, "track": "학생부종합(교직적성 등)", "unit": "초등교육과", "type": "교직", "q": "시인이 되겠다는 A를 응원하는 것이 잘 하는 걸까? 축구 선수가 되겠다는 B에게는 어떤 말을 해 주어야 할까?", "context": "초등 6학년 담임의 고민: 시 쓰기에 재능이 있지만 직업 안정성이 낮아 부모가 반대하는 A, 축구를 좋아하지만 재능이 뛰어나지 않아 축구부에 들어가지 못한 B에게 어떤 진로 지도를 할지.", "follow": [], "intent": "좋아하는 일이 직업 안정성이 낮거나, 좋아하는 일과 잘하는 일이 다를 때 학생의 입장을 고려해 바람직한 진로 지도를 말할 수 있는지 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzAwNzUsWQ%3D%3D", "src_title": "2024학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (학생부종합 B형)"},
+    {"year": 2024, "track": "정시(일반학생·만학도·저소득층학생)", "unit": "초등교육과", "type": "제시문", "q": "디지털 격차가 초등학생 개인에게 미칠 수 있는 영향과 이 문제를 해결하기 위한 학교 교육 방안을 말하시오. (문항 원문은 보고서 문항카드 참조)", "context": "디지털 격차가 교육·문화·경제적 격차와 사회적 불평등으로 이어질 수 있으며, '디지털 네이티브'로 불리는 초등학생 사이에서도 가정 소득·지역·장애 등에 따라 격차가 있다는 제시문.", "follow": [], "intent": "디지털 격차가 초등학생 개인에게 미칠 영향과 학교 교육의 해결 방안, 디지털 전환 시대 학교 교육의 역할을 근거를 들어 타당하게 말할 수 있는지 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzAwNzUsWQ%3D%3D", "src_title": "2024학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (정시 A형)"},
+    {"year": 2024, "track": "정시(일반학생·만학도·저소득층학생)", "unit": "초등교육과", "type": "제시문", "q": "이민청 신설을 둘러싼 논의에 대한 자신의 의견을 말하시오. (문항 원문은 보고서 문항카드 참조)", "context": "외국인 정착 증가로 이민청 신설 논의가 탄력을 받고 있지만, 권력기관화 우려와 최저임금 미적용 해외 가사도우미 도입 같은 차별 논란이 함께 있다는 제시문.", "follow": [], "intent": "인구·산업구조 변화, 이주 노동, 인권 보호 등 우리 사회의 거시적 문제를 인식·이해하는 정도와 이에 대한 자신의 의견을 풀어내는 능력 평가.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzAwNzUsWQ%3D%3D", "src_title": "2024학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서 (정시 B형)"}
+  ],
+  "tips": [
+    {"text": "학생부종합전형 면접은 Pass/Fail이며, 개인정보 언급이나 공정성 위반 답변을 하면 Fail(0점)이다. 그 외에는 공개된 문항에 성실하게 답하면 Pass를 받을 수 있다. 면접 문항은 교직인성에 관한 것으로, 평소 교육에 관심이 있는 학생이라면 무난하게 답할 수 있다.", "source": "https://www.ginue.ac.kr/kor/CMS/Board/Board.do?board_seq=47425&mCode=MN127&mgr_seq=91&mode=view"},
+    {"text": "면접은 원서접수 이후 입학 홈페이지에 문항이 공개되고, 답변을 녹화해 업로드하는 비대면 방식이다. 채점 기준은 지문을 정확히 이해해 문제의 핵심을 파악했는지, 자신의 의견을 뒷받침하는 이유가 적절한지, 블라인드 면접 원칙을 지켰는지다.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D"},
+    {"text": "면접 문항은 별도 도서를 활용하지 않고 수험생 수준에서 답할 수 있는 일반적인 교육 관련 시사 문제로 출제된다. 단순 찬반 선택보다 교사로서 상호 존중·공감을 바탕으로 한 구체적 해결 방안이 요구된다.", "source": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D"}
+  ],
+  "changes_2028": "2028학년도 대학입학전형 시행계획은 입학본부에 HWP로 공지되었으나 원문을 직접 확인하지 못함. 2027학년도 기준: 학생부종합 서류 70% + 면접 30%(Pass/Fail, 비대면 녹화), 학생부교과 학교장추천 교과 70% + 면접 30%(Pass/Fail).",
+  "sources": [
+    {"title": "2026학년도 경인교육대학교 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzY3NjQsWQ%3D%3D", "year": 2026},
+    {"title": "2025학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서", "url": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzMyNzcsWQ%3D%3D", "year": 2025},
+    {"title": "2024학년도 경인교육대학교 대학별고사 선행학습 영향평가 결과보고서", "url": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzAwNzUsWQ%3D%3D", "year": 2024},
+    {"title": "경인교대 학교뉴스: 2027학년도 수시모집 주요 사항", "url": "https://www.ginue.ac.kr/kor/CMS/Board/Board.do?board_seq=47425&mCode=MN127&mgr_seq=91&mode=view", "year": 2027},
+    {"title": "2028학년도 대학입학전형 시행계획 공지 (입학본부, HWP)", "url": "https://www.ginue.ac.kr/ipsi/CMS/Board/Board.do?board_seq=46178&mCode=MN030&mgr_seq=143&mode=view", "year": 2028}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "2028 시행계획 원문(HWP)을 읽지 못해 2028 면접 전형 구성(특히 학교장추천전형 면접 유지 여부, 학종 1단계 배수, Pass/Fail 유지 여부)은 미확인이며 interviews는 2027 기준. 탈북학생·정시 문항 일부는 제시문이 길어 보고서 원문 문장 대신 요지로 적음(q에 '보고서 문항카드 참조' 표기). 탈북학생전형 수학 문항(2025·2026)은 수식이 PDF 텍스트에서 깨져 제외. 2023학년도 이전 보고서 미확인. 입학본부 공식 '인재상' 문구 미확인. 면접위원 수 미공개."
+}

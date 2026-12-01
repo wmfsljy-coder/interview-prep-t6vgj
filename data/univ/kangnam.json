@@ -1,0 +1,115 @@
+{
+  "id": "kangnam",
+  "name": "강남대학교",
+  "short": "강남대",
+  "campus": "용인캠퍼스(기흥구)",
+  "region": "경기",
+  "city": "경기 용인시 기흥구",
+  "address": "경기도 용인시 기흥구 강남로 40 (구갈동)",
+  "lat": 37.2756, "lng": 127.1335,
+  "type": "사립",
+  "admission_url": "https://admission.kangnam.ac.kr/",
+  "talent": {
+    "summary": "'경천애인(敬天愛人)' 창학이념을 바탕으로 'KNU 참인재'를 인재상으로 삼는다. 6대 핵심역량을 갖춘 자주적 인재(자기주도·창의융합), 포용적 인재(소통·협력·글로벌시민), 실천적 인재(종합적 사고·정보·자원·기술활용)를 기른다.",
+    "keywords": ["경천애인", "KNU 참인재", "자주적 인재", "포용적 인재", "실천적 인재", "복지·ICT 융합"],
+    "source": "https://web.kangnam.ac.kr/menu/0d08bd918845d14933090d8ab91ca86f.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "인성역량", "weight": "25%", "items": ["성실성(규칙 준수, 책임감과 끈기)", "공동체의식(소통·협력, 이해와 배려, 리더십)"]},
+      {"name": "학업역량", "weight": "45%", "items": ["기초학업능력(고교 교육과정 내 학업 노력과 성취수준)", "학업태도 및 의지(수업 참여, 학업 활동 계획·실천 의지)"]},
+      {"name": "진로역량", "weight": "30%", "items": ["진로탐색노력(진로·전공 탐색 노력과 경험)", "자기주도성(교내 활동 스스로 계획·추진, 다양한 관점, 실패·새로운 시도에 대한 긍정적 마음가짐)"]}
+    ],
+    "note": "학생부종합(학교생활우수자전형1·2) 공통 서류평가. 학교생활기록부(또는 대체 서식)만으로 다수의 입학사정관이 정성평가하며 블라인드 처리. 교외활동·공인어학·수상실적 등 기타 서류 제출 불가.",
+    "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4166",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(학교생활우수자전형2)",
+      "kind": "학종",
+      "units": "인문사회계 69명(2028 계획). 2027년에는 교육학과·유아교육과·초등특수교육과·중등특수교육과·디자인학과",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "전형의 적합성", "weight": "30%", "desc": "지원자에 대한 종합평가"},
+        {"name": "전공적합성", "weight": "30%", "desc": "모집단위 지원동기 및 앞으로의 계획 확인, 전공에 대한 탐구역량과 학습·활동을 통한 발전가능성"},
+        {"name": "인성적 자질", "weight": "20%", "desc": "정직과 도덕적 예민성 및 판단력, 열린 마음과 배려, 공동체 의식"},
+        {"name": "종합적 사고력 및 의사소통능력", "weight": "20%", "desc": "질문에 대한 이해와 분석을 통한 타당한 대답, 종합적 사고능력을 바탕으로 한 의사소통능력"}
+      ],
+      "notes": "학교생활기록부를 바탕으로 고교 재학기간 전반을 확인하는 구술면접, 면접관 3인 대 지원자 1인, 15분 이내. 블라인드 면접(학생부의 학교·지역 단서 ### 처리, 임의 가번호 순서, 교복 등 출신고교 유추 의상 금지, 출신고교·수험번호·성명·부모 직업 언급 시 1차 구두 경고 후 반복하면 부정행위). 면접 결시자는 선발 제외. 동점 시 면접점수 → 인성적 자질 > 전공적합성 > 전형의 적합성 순. 평가요소 비율은 2027 모집요강 기준.",
+      "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4154",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(장애인 등 대상자전형)(정원외)",
+      "kind": "학종",
+      "units": "인문사회계·예체능계 14명(2028 계획)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "전형의 적합성", "weight": null, "desc": "지원자에 대한 종합평가"},
+        {"name": "전공적합성", "weight": null, "desc": "지원동기·계획, 전공 탐구역량과 발전가능성"},
+        {"name": "인성적 자질", "weight": null, "desc": "정직·도덕적 예민성·판단력, 열린 마음과 배려, 공동체 의식"},
+        {"name": "종합적 사고력 및 의사소통능력", "weight": null, "desc": "질문 이해·분석과 타당한 대답, 의사소통능력"}
+      ],
+      "notes": "장애인복지법 제32조에 따라 장애인 등록을 한 자. 면접 방식·평가요소는 학교생활우수자전형2와 같이 안내됨(요소별 비율은 이 전형 기준으로 따로 확인하지 못함).",
+      "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4154",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(학교생활우수자2·장애인 등 대상자)", "unit": "공통", "type": "생기부기반", "q": "경제수학 과목을 선택하여 이수했네요. 다른 과목보다 이수자 수가 적은데 이 과목을 선택한 이유가 있을까요? 학습을 위해 노력한 게 있다면 무엇인가요?", "context": "", "follow": [], "intent": "평가요소: 전형의 적합성 (2021~2026 보고서에 반복 수록)", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "src_title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(학교생활우수자2·장애인 등 대상자)", "unit": "공통", "type": "인성", "q": "고등학교 생활을 하면서 본인이 가장 노력했던 경험이 있다면 어떤 것인가요? 그 활동을 통해 배우고 느낀 점을 이야기 해보세요.", "context": "", "follow": [], "intent": "평가요소: 전형의 적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "src_title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(학교생활우수자2·장애인 등 대상자)", "unit": "공통", "type": "전공", "q": "○○학과에 지원하였네요. ○○학과에 지원하게 된 동기가 된 고교 재학 기간 중 활동이 있다면 무엇인가요?", "context": "", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "src_title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(학교생활우수자2·장애인 등 대상자)", "unit": "인문", "type": "생기부기반", "q": "'저출산 지원 정책의 문제점과 해결 방안'을 주제로 조사해서 발표한 경험이 있네요. 발표 내용 중 기억에 남는 내용이 있으면 소개해 볼까요?", "context": "사회 교과 시간 조사·발표 기록이 있는 경우", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "src_title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(학교생활우수자2·장애인 등 대상자)", "unit": "공통", "type": "생기부기반", "q": "진로 선택 과목 선택할 때 고려했던 것과 과목 이수 후 도움이 되었던 점은 무엇인가요?", "context": "", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "src_title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(학교생활우수자2)", "unit": "사범", "type": "교직", "q": "장애인 인식 개선 교육에 참여한 내용이 있는데, 자신이 특수교사가 되어 장애인 인식 개선 교육을 기획한다면 어떻게 운영하고 싶은가요?", "context": "특수교육과 지원자의 학생부에 장애인 인식 개선 교육 참여 기록이 있는 경우", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "src_title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(학교생활우수자2·장애인 등 대상자)", "unit": "공통", "type": "인성", "q": "학생회에서 축제를 기획한 경험이 있는데, 어떤 역할을 맡아서 수행하였나요?", "context": "", "follow": ["역할 수행을 하다가 어려운 점은 어떻게 해결하였나요?"], "intent": "평가요소: 인성적 자질", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "src_title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(학교생활우수자2·장애인 등 대상자)", "unit": "공통", "type": "인성", "q": "분리수거 도우미로 봉사를 해왔는데, 이 활동에 참여한 계기는 무엇인가요? 힘들었던 점을 어떻게 극복했나요?", "context": "", "follow": [], "intent": "평가요소: 인성적 자질", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "src_title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(서류면접)", "unit": "공통", "type": "생기부기반", "q": "지원하는 전공과 관련한 독서를 많이 했네요. 책을 선정하는 자신만의 기준이 있다면 무엇인가요? 전공 선택에 긍정적인 영향을 끼친 책과 그 이유는 무엇인가요?", "context": "", "follow": [], "intent": "평가요소: 전형의 적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=3161", "src_title": "2023학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(서류면접)", "unit": "공통", "type": "인성", "q": "선행, 봉사 관련 표창장을 수상했네요. 어떤 노력을 통해서 수상하게 된 것인지 구체적으로 이야기해 볼 수 있을까요?", "context": "", "follow": [], "intent": "평가요소: 전형의 적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=3161", "src_title": "2023학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(서류면접)", "unit": "사범", "type": "교직", "q": "1학년 때부터 꾸준히 특수교사를 희망하였네요. 특수교사를 희망하게 된 계기는 무엇이었나요?", "context": "", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=3161", "src_title": "2023학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합(서류면접)", "unit": "공통", "type": "인성", "q": "학생회에서 축제를 기획한 경험이 있는데, 어떤 역할을 맡아서 수행하였나요? 코로나19로 축제 진행에 어려움이 있었을 텐데 어떻게 해결하였나요?", "context": "", "follow": [], "intent": "평가요소: 인성적 자질", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=3161", "src_title": "2023학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2021, "track": "학생부종합(서류면접)", "unit": "공통", "type": "생기부기반", "q": "다양한 분야에서 수상을 하였네요. 어떤 수상이 학생에게 가장 의미가 있나요? 수상을 위해 어떤 노력을 했는지 구체적으로 이야기해 볼까요?", "context": "", "follow": [], "intent": "평가요소: 전형의 적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2668", "src_title": "2021학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2021, "track": "학생부종합(서류면접)", "unit": "사회복지학부", "type": "전공", "q": "1학년 때부터 꾸준히 사회복지사를 희망하였네요. 사회복지사를 희망하게 된 계기는 무엇이었나요?", "context": "", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2668", "src_title": "2021학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2021, "track": "학생부종합(서류면접)", "unit": "인문", "type": "생기부기반", "q": "사회 교과 시간에 '장애인 복지제도의 문제점과 해결방안'을 주제로 조사해서 발표한 경험이 있네요. 발표 내용 중 기억에 남는 내용이 있으면 소개해 볼까요?", "context": "", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2668", "src_title": "2021학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2021, "track": "학생부종합(서류면접)", "unit": "공통", "type": "인성", "q": "○○아동센터에서 교육봉사활동을 했네요. 어떤 계기로 봉사활동을 하게 되었나요? 무엇을 배우고 느꼈나요?", "context": "", "follow": [], "intent": "평가요소: 인성적 자질", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2668", "src_title": "2021학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2020, "track": "학생부종합(서류면접)", "unit": "공통", "type": "생기부기반", "q": "○○ 교과의 성적이 향상하고 있네요. 성적을 향상시키기 위해 어떤 노력을 하였나요?", "context": "", "follow": [], "intent": "평가요소: 전형의 적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2369", "src_title": "2020학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2020, "track": "학생부종합(서류면접)", "unit": "유아교육과", "type": "교직", "q": "1학년 때부터 꾸준히 유치원 교사를 희망하였네요. 유치원 교사를 희망하게 된 계기는 무엇이었나요?", "context": "", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2369", "src_title": "2020학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2020, "track": "학생부종합(서류면접)", "unit": "유아교육과", "type": "생기부기반", "q": "국어 교과 시간에 '유아 행동으로 보는 심리'라는 주제로 조사해서 발표한 경험이 있네요. 발표 내용 중 기억에 남는 내용이 있으면 소개해 볼까요?", "context": "", "follow": [], "intent": "평가요소: 전공적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2369", "src_title": "2020학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서"},
+    {"year": 2018, "track": "학생부교과(면접형)·학생부종합(잠재역량우수자)", "unit": "인문", "type": "전공", "q": "1학년 때부터 꾸준히 세무사라는 진로를 희망하였네요. 이 진로를 꾸준히 희망한 이유가 있을까요?", "context": "", "follow": ["세무사가 되기 위해서 어떠한 자질이 필요하다고 생각하시나요?"], "intent": "평가요소: 전공 적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=1877", "src_title": "2018학년도 강남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2018, "track": "학생부교과(면접형)·학생부종합(잠재역량우수자)", "unit": "공통", "type": "인성", "q": "1학년 2학기 때 부반장으로 학급 문제를 해결한 경험이 있는데, 어떤 문제를 해결하였나요?", "context": "", "follow": ["문제를 해결하기 위해 친구들과 어떻게 협력하였나요?", "그 과정에서 어려움은 없었나요?"], "intent": "평가요소: 인성적 자질", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=1877", "src_title": "2018학년도 강남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2018, "track": "학생부교과(면접형)·학생부종합(잠재역량우수자)", "unit": "자연", "type": "생기부기반", "q": "과학교과에서 물리를 선택하여 수강한 경험이 있네요. 물리를 선택한 학생이 다른 교과를 선택한 학생에 비해 적어 성적 받기 어려웠을 텐데 이 교과를 선택하여 공부한 이유가 있을까요?", "context": "", "follow": [], "intent": "평가요소: 전형의 적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=1877", "src_title": "2018학년도 강남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2018, "track": "학생부교과(면접형)·학생부종합(잠재역량우수자)", "unit": "공통", "type": "생기부기반", "q": "음악교과에서 1학기에는 A를 받고 2학기에는 C를 받았는데, 그 이유가 무엇일까요?", "context": "성취도가 학기 사이에 크게 떨어진 경우", "follow": [], "intent": "평가요소: 전형의 적합성", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=1877", "src_title": "2018학년도 강남대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2018, "track": "학생부교과(면접형)·학생부종합(잠재역량우수자)", "unit": "공통", "type": "인성", "q": "2학년 때 OO시 자원봉사센터에서 꾸준히 봉사하였네요. 어떤 봉사를 주로 수행하였나요? 기억에 남는 것이 있을까요? 봉사하면서 어떤 점을 느꼈나요?", "context": "", "follow": [], "intent": "평가요소: 인성적 자질", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=1877", "src_title": "2018학년도 강남대학교 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "면접은 학교생활기록부(및 대체 서식)에 기재된 내용을 중심으로 평가하며, 교과 지식을 확인하는 제시문이나 문제 해결 과정 측정은 하지 않는다.", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135"},
+    {"text": "2025학년도 면접 응시자 설문에서 '가장 큰 비중의 질문'으로 80.4%가 '제출서류(학교생활기록부)에 기재된 내용 확인', 17.7%가 '지원동기 및 진로 계획'을 꼽았다(교과 성적 관련 1.1%).", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=3822"},
+    {"text": "종합적 사고력 및 의사소통능력은 별도 질문 없이 각 평가요소 질문에 대한 답변을 바탕으로 평가한다.", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135"},
+    {"text": "면접 당일 교복 등 출신고교를 유추할 수 있는 의상 금지, 면접 중 출신고교·수험번호·성명·부모 직업 언급 금지(1차 경고 후 반복 시 부정행위). 면접일시는 변경 불가.", "source": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4166"}
+  ],
+  "changes_2028": "2028 대학입학전형계획 주요사항: 면접 전형은 학생부종합(학교생활우수자전형2, 인문사회계 69명)과 학생부종합(장애인 등 대상자전형, 정원외 14명)이며 둘 다 1단계 서류 100%(3배수) → 2단계 1단계 70% + 면접 30%. 2027년 학교생활우수자전형2(55명)에 있던 예체능계(디자인학과)는 2028 계획 표에서 인문사회계로만 표기됨. 학교생활우수자전형1은 서류 100%(면접 없음).",
+  "sources": [
+    {"title": "2028학년도 강남대학교 대학입학전형계획 주요사항(PDF)", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4154", "year": 2028},
+    {"title": "[강남대학교] 2027학년도 수시 신입생 모집요강(PDF)", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4166", "year": 2027},
+    {"title": "2026학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=4135", "year": 2026},
+    {"title": "2025학년도 강남대학교 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=3822", "year": 2025},
+    {"title": "2024학년도 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=3515", "year": 2024},
+    {"title": "2023학년도 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=3161", "year": 2023},
+    {"title": "2022학년도 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2919", "year": 2022},
+    {"title": "2021학년도 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2668", "year": 2021},
+    {"title": "2020학년도 대학별고사 선행학습 영향평가 자체평가보고서", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2369", "year": 2020},
+    {"title": "2018학년도 강남대학교 선행학습 영향평가 자체평가보고서", "url": "https://admission.kangnam.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=1877", "year": 2018},
+    {"title": "강남대학교 인재상(KNU 참인재)", "url": "https://web.kangnam.ac.kr/menu/0d08bd918845d14933090d8ab91ca86f.do", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "보고서의 면접 질문 예시는 해마다 상당 부분 같은 문항이 반복되어(경제수학, 저출산 정책, 축제 기획 등) 고유 문항이 많지 않음. 2019·2017 보고서 문항은 확인하지 않음. 장애인 등 대상자전형의 면접 평가요소별 비율, 2028 학교생활우수자전형2의 구체적 모집단위는 2028 주요사항에 없어 확인 못 함. 학종 가이드북(학교교육 중심전형 안내서) 최신판은 확인하지 않음. 실기전형 면접은 제외."
+}

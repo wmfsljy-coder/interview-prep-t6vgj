@@ -1,0 +1,537 @@
+{
+  "id": "kmou",
+  "name": "국립한국해양대학교",
+  "short": "한국해양대",
+  "campus": "영도캠퍼스(부산 영도구 조도)",
+  "region": "부산",
+  "city": "부산 영도구",
+  "address": "부산광역시 영도구 태종로 727",
+  "lat": 35.0756,
+  "lng": 129.087,
+  "type": "국립",
+  "admission_url": "https://www.kmou.ac.kr/ipsi/main.do",
+  "talent": {
+    "summary": "인재상: 실천하는 해양 인재, 도전하는 창의형 인재, 선도하는 글로벌 인재, 소통하는 공익 인재. 역량군은 해양전문·창의융합·글로벌·섬김의 리더십이며, 비전은 '해양의 미래를 선도하는 플랫폼대학'.",
+    "keywords": [
+      "실천하는 해양 인재",
+      "도전하는 창의형 인재",
+      "선도하는 글로벌 인재",
+      "소통하는 공익 인재",
+      "섬김의 리더십"
+    ],
+    "source": "https://www.kmou.ac.kr/kmou/cm/cntnts/cntntsView.do?mi=23&cntntsId=311"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "공동체역량",
+        "weight": "",
+        "items": []
+      },
+      {
+        "name": "진로역량",
+        "weight": "",
+        "items": []
+      },
+      {
+        "name": "학업역량",
+        "weight": "",
+        "items": []
+      }
+    ],
+    "note": "2028 학생부종합(아치해양인재Ⅰ: 교과 60% + 서류 40%, 아치해양인재Ⅱ·특수교육대상자: 서류 100%)은 학생부로 공동체역량·진로역량·학업역량을 종합평가. 역량별 비율·세부 항목은 시행계획에 없고, 2027 수시모집요강 PDF는 이미지라 텍스트 확인 못 함. 면접이 있는 지역인재전형은 학생부교과(서류평가 없음).",
+    "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252649&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000033&searchSyr=2028",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(지역인재전형)",
+      "kind": "교과",
+      "units": "해사대학·해양과학기술융합대학·해양인문사회과학대학 해당 모집단위 116명 (부산·울산·경남 고교 이수자)",
+      "stage": "1단계 학생부 교과 100%(5배수) → 2단계 1단계 80% + 면접 20%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "기본소양",
+          "weight": "20%",
+          "desc": "지원동기, 고교생활, 학업계획"
+        }
+      ],
+      "notes": "교과지식과 무관한 개별 인성면접(지원동기·고교생활·학업계획). 2024~2026 보고서 기준 지원자 1인을 면접위원 2인이 10분 이내 평가. 수능최저(상위 2개 영역 합 9 이내) 적용. 면접 시간·면접위원 수는 2026 보고서 기준.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252649&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000033&searchSyr=2028",
+      "basis_year": 2028
+    },
+    {
+      "track": "실기/실적(체육특기자전형)",
+      "kind": "기타",
+      "units": "요트 2명",
+      "stage": "일괄: 입상실적 50% + 학생부 교과 10% + 출석 10% + 면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": 4,
+      "eval": [
+        {
+          "name": "기본자질·수학계획·잠재력",
+          "weight": "30%",
+          "desc": "학생으로서의 기본자질, 수학계획 및 잠재력"
+        }
+      ],
+      "notes": "인성면접, 2026 보고서 기준 면접위원 4인.",
+      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252649&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000033&searchSyr=2028",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "간단한 자기소개와 본 학과를 지원하게 된 동기에 대해 말씀해 주세요.",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=185b3df9feac67ddc0d7ed22e18045b2",
+      "src_title": "2026학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "지원학과와 관련된 책(방송, 인터넷 등)을 읽은 적이 있나요?",
+      "context": "평가영역: 지원동기",
+      "follow": [
+        "어떤 내용이었는지 지원학과와 관련해 설명해 주세요."
+      ],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=185b3df9feac67ddc0d7ed22e18045b2",
+      "src_title": "2026학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고등학교 생활 중에서 어떤 점이 가장 힘들었나요?",
+      "context": "평가영역: 고교생활",
+      "follow": [
+        "힘든 상황을 극복하는 과정에서 언제 자신이 가장 자랑스럽다고 생각했습니까?"
+      ],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=185b3df9feac67ddc0d7ed22e18045b2",
+      "src_title": "2026학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "만약 지원학과에 입학하게 된다면 대학생활 동안 학업과 관련해서 가장 하고 싶은 일은 무엇인가요?",
+      "context": "평가영역: 학업계획",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=185b3df9feac67ddc0d7ed22e18045b2",
+      "src_title": "2026학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학생활을 통해서 얻고자 하는 것은 무엇입니까?",
+      "context": "평가영역: 학업계획",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=185b3df9feac67ddc0d7ed22e18045b2",
+      "src_title": "2026학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본 학과를 알게 된 경로와 계기는 무엇입니까?",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=062f802c6a168704f45394b82f3b5330",
+      "src_title": "2025학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "지원 전공 중 어떤 분야의 공부에 관심을 가지고 있습니까?",
+      "context": "평가영역: 지원동기",
+      "follow": [
+        "그 분야가 왜 중요하다고 생각합니까?"
+      ],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=062f802c6a168704f45394b82f3b5330",
+      "src_title": "2025학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 가장 성취감을 느꼈을 때는 언제입니까?",
+      "context": "평가영역: 고교생활",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=062f802c6a168704f45394b82f3b5330",
+      "src_title": "2025학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학생이 되어서 본인이 가장 우선적으로 갖추어야 할 부분은 무엇이라고 생각합니까?",
+      "context": "평가영역: 학업계획",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=062f802c6a168704f45394b82f3b5330",
+      "src_title": "2025학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 최종 목표는 무엇인가요?",
+      "context": "평가영역: 학업계획",
+      "follow": [
+        "그 목표를 이루기 위해 본인은 어떠한 노력을 했으며 앞으로 어떠한 노력을 할 것인가요?"
+      ],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=062f802c6a168704f45394b82f3b5330",
+      "src_title": "2025학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본 학과를 선택하기까지의 과정을 말씀해 주세요.",
+      "context": "평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=f763c7462eaec7df6b9319b1936d5c6d",
+      "src_title": "2024학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "좋아하는 교과목과 싫어하는 교과목을 이야기하고, 그 이유를 간략히 설명하세요.",
+      "context": "평가영역: 고교생활",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=f763c7462eaec7df6b9319b1936d5c6d",
+      "src_title": "2024학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고등학교 생활 중에서 어떤 점이 가장 힘들었나요?",
+      "context": "평가영역: 고교생활",
+      "follow": [
+        "어려운 환경 속에서 길러진 자신만의 강점(능력)이 있으면 말씀해 주세요."
+      ],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=f763c7462eaec7df6b9319b1936d5c6d",
+      "src_title": "2024학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "지역인재전형(학생부교과)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "대학생활 동안 자신의 학업계획을 구체적으로 밝히고 어떻게 실행할지를 말씀해 주세요.",
+      "context": "평가영역: 학업계획",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=f763c7462eaec7df6b9319b1936d5c6d",
+      "src_title": "2024학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2023,
+      "track": "지역인재전형(학생부종합, 녹화면접)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인이 이 학과에 꼭 합격해야 하는 이유를 자신의 재능과 연계하여 말씀해주세요.",
+      "context": "3분30초 이내 녹화 영상 업로드, 문항당 1분 이내 구술(문항 사전 공지). 평가영역: 지원동기",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=dc4357d28da52634bc5b1cf8a35fe1ab",
+      "src_title": "2023학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2023,
+      "track": "지역인재전형(학생부종합, 녹화면접)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교생활 중 가장 성취감을 느꼈을 때는 언제입니까?",
+      "context": "녹화면접. 평가영역: 고교생활",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=dc4357d28da52634bc5b1cf8a35fe1ab",
+      "src_title": "2023학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2020,
+      "track": "지역인재전형(학생부종합)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "고교 생활 중 자신이 자랑스럽다고 느낀 순간이 언제인가요?",
+      "context": "입학사정관 3인 개별면접(출신고교 블라인드)",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=b90123f54f442c8a2e077b2209c7e043",
+      "src_title": "2020학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2020,
+      "track": "지역인재전형(학생부종합)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "대학생이 된다면 가장 우선적으로 갖추어야 할 부분이 무엇이라고 생각하나요?",
+      "context": "입학사정관 3인 개별면접",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=b90123f54f442c8a2e077b2209c7e043",
+      "src_title": "2020학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합(아치해양인재·지역인재 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "다른 사람들에게 자랑할 만한 자신의 장점과 숨기고 싶은 자신의 단점에 대해 이야기 해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=64e47f503107f0dc175384f75dfd664c",
+      "src_title": "2019학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합(아치해양인재·지역인재 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "지원 전공학과에서 어떤 부분에 대해 지적 관심 혹은 호기심을 가지고 있으며, 그것이 왜 중요하다고 생각합니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=64e47f503107f0dc175384f75dfd664c",
+      "src_title": "2019학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합(아치해양인재·지역인재 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교생활(학업/생활면) 중 슬럼프가 오게 되는데 어떤 방법으로 극복해왔습니까?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=64e47f503107f0dc175384f75dfd664c",
+      "src_title": "2019학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2018,
+      "track": "학생부종합(아치해양인재·지역인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 리더십을 발휘하여 주어진 상황을 변화시킨 사례가 있으면 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=48144bcc20437bbd0195e11df66ebcbc",
+      "src_title": "2018학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2018,
+      "track": "학생부종합(아치해양인재·지역인재)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "고교시절 가장 고민해 본 수학(전공기초과목 관련)문제가 무엇입니까?",
+      "context": "",
+      "follow": [
+        "그 문제를 풀기 위하여 필요한 기본 공식은 무엇입니까?"
+      ],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=48144bcc20437bbd0195e11df66ebcbc",
+      "src_title": "2018학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2018,
+      "track": "학생부종합(아치해양인재·지역인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 공동체 의식(봉사활동, 리더십) 등을 발휘하여 주어진 상황을 변화시킨 사례가 있으면 말씀해 주세요.",
+      "context": "",
+      "follow": [
+        "학생들을 위해 실질적으로 어떤 노력을 했습니까?",
+        "의견차이가 있을 때 어떻게 갈등을 해결했습니까?",
+        "갈등조정을 통해 목표를 달성했습니까?"
+      ],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=48144bcc20437bbd0195e11df66ebcbc",
+      "src_title": "2018학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2018,
+      "track": "학생부종합(아치해양인재·지역인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "합격한 후 4년 동안 하고 싶은 일 2가지와 그 까닭을 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=48144bcc20437bbd0195e11df66ebcbc",
+      "src_title": "2018학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2017,
+      "track": "학생부종합(아치해양인재·지역인재)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "OOO학과에 지원했는데 학과 관련 현재 가장 이슈가 되는 사회적 내용은 무엇인가요?",
+      "context": "",
+      "follow": [
+        "이 이슈에 대한 본인의 생각은 어떠한가요?",
+        "이 이슈를 해결하기 위한 방안은 무엇인가요?"
+      ],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=32c80d5d271e1d0828a87fd2322863e0",
+      "src_title": "2017학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2017,
+      "track": "학생부종합(아치해양인재·지역인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "학교에서 진행한 봉사활동 외에 본인에게 기억에 남는 봉사활동이 있었나요?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=32c80d5d271e1d0828a87fd2322863e0",
+      "src_title": "2017학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2017,
+      "track": "학생부종합(아치해양인재·지역인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "졸업 후 10년 뒤의 자신의 모습에 대해서 이야기해보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=32c80d5d271e1d0828a87fd2322863e0",
+      "src_title": "2017학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    },
+    {
+      "year": 2017,
+      "track": "학생부종합(아치해양인재·지역인재)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "지원한 전공과 관련해서 구체적인 탐구 활동(체험활동, 동아리활동 등)을 한 사례가 있다면 말씀해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=32c80d5d271e1d0828a87fd2322863e0",
+      "src_title": "2017학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 교과지식과 무관한 인성면접이며, 고등학교 교육과정 내에서 수험생이 직접 활동하고 경험한 사례를 확인하는 내용으로 운영한다. 지원동기·고교생활·학업계획 세 영역을 자기 경험으로 준비할 것.",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=185b3df9feac67ddc0d7ed22e18045b2"
+    },
+    {
+      "text": "선행학습 유발 요소를 원천 배제하고 인성 평가 중심의 면접 가이드라인을 적용한다(2027학년도에도 인성 면접 유지 예정).",
+      "source": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=185b3df9feac67ddc0d7ed22e18045b2"
+    }
+  ],
+  "changes_2028": "2028 시행계획 기준 면접 전형은 학생부교과(지역인재전형, 116명, 1단계 교과 100% 5배수 → 2단계 1단계 80% + 면접 20%)와 체육특기자전형(요트 2명)뿐. 학생부종합 아치해양인재Ⅰ(교과 60% + 서류 40%)·Ⅱ(서류 100%)는 면접 없음. 2027 대비 면접 방식 변경 사항은 시행계획에 따로 적혀 있지 않음.",
+  "sources": [
+    {
+      "title": "2028학년도 국립한국해양대학교 대학입학전형 주요사항(시행계획) (어디가 제공 PDF)",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252649&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000033&searchSyr=2028",
+      "year": 2028
+    },
+    {
+      "title": "2028학년도 대학입학전형 주요사항(시행계획) 공고 (입학본부, HWP)",
+      "url": "https://www.kmou.ac.kr/ipsi/na/ntt/selectNttInfo.do?nttSn=10374147",
+      "year": 2028
+    },
+    {
+      "title": "국립한국해양대학교 교육 목적·목표 및 인재상",
+      "url": "https://www.kmou.ac.kr/kmou/cm/cntnts/cntntsView.do?mi=23&cntntsId=311",
+      "year": 2026
+    },
+    {
+      "title": "2026학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=185b3df9feac67ddc0d7ed22e18045b2",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=062f802c6a168704f45394b82f3b5330",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=f763c7462eaec7df6b9319b1936d5c6d",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=dc4357d28da52634bc5b1cf8a35fe1ab",
+      "year": 2023
+    },
+    {
+      "title": "2022학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=30a1c2719b2a410bc08ca15674e8ca2e",
+      "year": 2022
+    },
+    {
+      "title": "2021학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=f7b06f875c5044ad387f16c9bd7f9217",
+      "year": 2021
+    },
+    {
+      "title": "2020학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=b90123f54f442c8a2e077b2209c7e043",
+      "year": 2020
+    },
+    {
+      "title": "2019학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=64e47f503107f0dc175384f75dfd664c",
+      "year": 2019
+    },
+    {
+      "title": "2018학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=48144bcc20437bbd0195e11df66ebcbc",
+      "year": 2018
+    },
+    {
+      "title": "2017학년도 국립한국해양대학교 대학입학전형 선행학습 영향평가 결과 보고서",
+      "url": "https://www.kmou.ac.kr/common/nttFileDownload.do?fileKey=32c80d5d271e1d0828a87fd2322863e0",
+      "year": 2017
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학종 서류평가 역량별 비율·세부 평가항목 미확인(2027 수시모집요강 PDF가 이미지라 텍스트 추출 불가). 2028 면접 시간·면접위원 수는 2028 모집요강 미발표로 2026 보고서 기준. 2017~2018 보고서는 아치해양인재·지역인재 문항을 구분하지 않음. 2021~2022 지역인재 녹화면접 문항은 2023과 같아 중복 제외."
+}

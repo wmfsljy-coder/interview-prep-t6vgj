@@ -1,0 +1,586 @@
+{
+  "id": "jbnu",
+  "name": "전북대학교",
+  "short": "전북대",
+  "campus": "전주캠퍼스(본교, 전주 덕진구)·익산캠퍼스(특성화캠퍼스)",
+  "region": "전북",
+  "city": "전북 전주시 덕진구",
+  "address": "전북특별자치도 전주시 덕진구 백제대로 567",
+  "lat": 35.8468,
+  "lng": 127.1294,
+  "type": "국립",
+  "admission_url": "https://enter.jbnu.ac.kr/",
+  "talent": {
+    "summary": "전북대학교는 '민주시민의 덕목을 갖춘 교양인', '자유정의를 구현하는 지성인', '진리를 탐구하는 창조적 전문인', '전통의 계승과 지역의 세계화를 추구하는 문화인', '국가번영과 인류공영에 기여하는 세계인'을 인재상으로 설정하고 있다. 학생 역량은 도전·실무·창의·문화·인성·소통의 6대 핵심역량으로 제시하며, 입학처 슬로건은 '큰사람'이다.",
+    "keywords": [
+      "큰사람",
+      "교양인",
+      "지성인",
+      "창조적 전문인",
+      "문화인",
+      "세계인",
+      "6대 핵심역량(도전·실무·창의·문화·인성·소통)"
+    ],
+    "source": "https://business.jbnu.ac.kr/business/10544/subview.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "40%",
+        "items": [
+          "학업성취도",
+          "학업태도",
+          "탐구력 및 자기주도적 경험"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "40%",
+        "items": [
+          "계열(전공) 관련 교과 이수 노력",
+          "계열(전공) 관련 교과 성취도",
+          "진로탐색 활동과 경험"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "20%",
+        "items": [
+          "협업과 소통능력",
+          "나눔과 배려",
+          "성실성 및 규칙준수(출결·학교폭력 조치사항 등)",
+          "리더십"
+        ]
+      }
+    ],
+    "note": "학생부만으로 평가(자기소개서 없음). 다단계 전형은 1단계 서류 400점(평가반영점수)으로 3배수 선발 후 2단계에서 면접 100점 합산. 학교폭력 조치사항은 감점과 함께 공동체역량 영역에서 정성평가. 특성화고졸재직자 전형은 평가항목 별도.",
+    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876929&q_fileId=740ae2d8-a30d-4180-857b-22402636dc6e",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(큰사람)",
+      "kind": "학종",
+      "units": "전 모집단위 613명 (간호·수의예·약학·의예·치의예는 수능최저 적용)",
+      "stage": "1단계 서류(학생부)평가 100%(3배수) → 2단계 1단계 성적 80% + 면접 20% (총점 1,000 = 기본 500 + 평가 500, 면접 평가반영 100점)",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "진로역량 및 발전가능성",
+          "weight": "70%",
+          "desc": "융합적 사고력 및 문제해결 능력, 지원계열에 대한 이해도, 진학 후 학업 계획(구체성·실현 가능성)"
+        },
+        {
+          "name": "공동체역량 및 소통능력",
+          "weight": "30%",
+          "desc": "공동체 의식 및 협업 능력, 의사소통 및 논리력(질문 의도 파악·논리적 표현), 면접 과정의 자세 및 태도"
+        }
+      ],
+      "notes": "지원자 1인에 면접위원 3인, 1단계 서류 내용을 바탕으로 약 10분 내외 블라인드 평가(2027 수시모집요강). 제시문 없음, 교과지식 질문 없음. 교복 착용 금지, 인적사항·부모 사회경제적 지위 언급 금지, 통신기기 소지 시 부정행위로 불합격, 면접 미응시자 불합격. 국제학부·국제이공학부는 영어 질문을 추가로 실시할 수 있음.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876929&q_fileId=740ae2d8-a30d-4180-857b-22402636dc6e",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(지역인재1유형·지역인재2유형)",
+      "kind": "학종",
+      "units": "지역인재1유형(호남권) 166명, 지역인재2유형(전북권) 15명 (간호·약학·의예 등 일부 수능최저)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 80% + 면접 20%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "진로역량 및 발전가능성",
+          "weight": "70%",
+          "desc": "융합적 사고력 및 문제해결 능력, 지원계열에 대한 이해도, 진학 후 학업 계획(구체성·실현 가능성)"
+        },
+        {
+          "name": "공동체역량 및 소통능력",
+          "weight": "30%",
+          "desc": "공동체 의식 및 협업 능력, 의사소통 및 논리력(질문 의도 파악·논리적 표현), 면접 과정의 자세 및 태도"
+        }
+      ],
+      "notes": "지원자 1인에 면접위원 3인, 1단계 서류 내용을 바탕으로 약 10분 내외 블라인드 평가(2027 수시모집요강). 제시문 없음, 교과지식 질문 없음. 교복 착용 금지, 인적사항·부모 사회경제적 지위 언급 금지, 통신기기 소지 시 부정행위로 불합격, 면접 미응시자 불합격. 2027은 큰사람 등과 다른 날(2일차) 면접.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876929&q_fileId=740ae2d8-a30d-4180-857b-22402636dc6e",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(SW인재·사회통합·특성화고교졸업자)",
+      "kind": "학종",
+      "units": "SW인재 5명, 사회통합 11명, 특성화고교졸업자 16명(정원외)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 80% + 면접 20%, 수능최저 미적용",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {
+          "name": "진로역량 및 발전가능성",
+          "weight": "70%",
+          "desc": "융합적 사고력 및 문제해결 능력, 지원계열에 대한 이해도, 진학 후 학업 계획(구체성·실현 가능성)"
+        },
+        {
+          "name": "공동체역량 및 소통능력",
+          "weight": "30%",
+          "desc": "공동체 의식 및 협업 능력, 의사소통 및 논리력(질문 의도 파악·논리적 표현), 면접 과정의 자세 및 태도"
+        }
+      ],
+      "notes": "지원자 1인에 면접위원 3인, 1단계 서류 내용을 바탕으로 약 10분 내외 블라인드 평가(2027 수시모집요강). 제시문 없음, 교과지식 질문 없음. 교복 착용 금지, 인적사항·부모 사회경제적 지위 언급 금지, 통신기기 소지 시 부정행위로 불합격, 면접 미응시자 불합격. 사회통합전형은 면접 진행 시 녹화·녹음이 이루어질 수 있음.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876929&q_fileId=740ae2d8-a30d-4180-857b-22402636dc6e",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2026,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "본인이 지원한 계열(학과)에 관심을 갖게 된 시기는 언제이고, 그 계기는 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량 및 발전가능성",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2026학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "본인의 진로를 결정한 후, 노력한 경험이나 활동이 있다면 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "진로역량 및 발전가능성",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2026학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 때 어떤 선택 과목을 수강했으며, 그 과목을 선택하여 수강한 이유는 무엇인가?",
+      "context": "",
+      "follow": [
+        "그 과목을 이수한 것이 지원자의 진로와 모집단위 선택에 어떤 영향을 미쳤다고 생각하는가?"
+      ],
+      "intent": "진로역량 및 발전가능성",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2026학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "00과목의 세부능력 및 특기사항에 00활동을 수행했다고 기록되어 있는데, 구체적으로 어떤 내용이었는지 설명하시오.",
+      "context": "교과 세특에 활동 기록이 있는 경우",
+      "follow": [],
+      "intent": "진로역량 및 발전가능성",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2026학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "다른 사람들과 함께 생활하거나 활동을 수행할 때, 본인만의 장점이나 특징이 있다면?",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량 및 소통능력",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2026학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "타인과 소통이 잘 이루어졌던 경험이 있다면 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량 및 소통능력",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2026학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2026,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고교 생활 중 기억나는 조별 과제나 팀 활동 경험이 무엇이며, 본인은 어떤 역할을 수행했는지 말해보시오.",
+      "context": "",
+      "follow": [],
+      "intent": "공동체역량 및 소통능력",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2026학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고교 생활 중 팀 프로젝트를 수행한 경험이 있다면 어떤 활동이었으며, 본인은 어떠한 역할을 했는지 말해보라. (동아리 활동, 수행평가, 봉사활동 등)",
+      "context": "2022~2025학년도 보고서에 반복 수록",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20250325104022588_2025%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2025학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "타인이 본인의 지원학과에 대해 질문한다면 어떻게 설명할 것인가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20240325013019711_2024%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2024학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "◯◯학과에서 성공적인 대학생활을 위해 가장 필요한 역량은 무엇이라고 생각하는가? 본인은 필요한 역량을 가지고 있다고 생각하는지, 만약 가지고 있지 않다고 생각한다면 향후에 어떤 노력을 기울일 계획인지 말해보라.",
+      "context": "2023학년도 보고서에도 수록",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20240325013019711_2024%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2024학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2024,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 때 선택하여 수강한 과목 중 본인에게 도움이 되었던 과목은 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20240325013019711_2024%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2024학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "00학과의 지원동기와 지원학과에 입학하기 위해 노력한 점이 있다면 무엇인지 말해보라.",
+      "context": "2022학년도 보고서에도 수록",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20230517094528806_2023%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2023%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2023학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 때 가장 좋아했던 과목은 무엇이며, 그 이유에 대해 말해보라.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20230517094528806_2023%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2023%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2023학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2023,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "본인이 가장 열심히 수행했던 고등학교 활동이 하나 있다면 무엇인가?",
+      "context": "2022학년도 보고서에도 수록",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20230517094528806_2023%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2023%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2023학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "고등학교 때 가장 어려워했던 과목은 무엇이며, 이를 극복하기 위해 어떤 노력을 기울였는가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20230517094424211_2022%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2022%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2022학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "00학과에 입학하게 되면, 가장 공부하고 싶은 분야 혹은 하고 싶은 활동은 무엇인가?",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20230517094424211_2022%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2022%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2022학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2022,
+      "track": "학생부종합(큰사람 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "전북대학교가 지원자를 최종 합격시켜야 한다면 그 이유는 무엇인지 설명하라.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20230517094424211_2022%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2022%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2022학년도 전북대학교 선행학습 영향평가 자체평가 보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "코로나19와 같은 바이러스 감염병 예방을 위한 생활방역 중 하나로 비누를 사용한 손 씻기가 있다. 비누를 사용한 손 씻기가 어떻게 바이러스 감염을 예방할 수 있는지 그 원리를 설명하시오.",
+      "context": "잠재능력 및 발전가능성(자연) 영역 문항. 2021학년도까지는 영역별 공통 문항을 제시했고 2022학년도부터 제시문항 폐지",
+      "follow": [],
+      "intent": "비누, 세제 같은 계면활성제의 특징과 이를 이용하여 바이러스를 비활성화시키는 원리를 설명할 수 있는지",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813767_ReMov63y_de4669aaf769393632f77a8f75d75ee15915d842.pdf&ofn=2021%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2021학년도 전북대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "태양에너지가 생성되는 원리와 이 에너지가 지구 및 생명체에 미치는 영향에 대해서 설명하시오.",
+      "context": "잠재능력 및 발전가능성(자연) 영역 문항",
+      "follow": [],
+      "intent": "생명체가 생명 활동을 유지하는 근원을 제공하는 태양에너지에 대한 이해도",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813767_ReMov63y_de4669aaf769393632f77a8f75d75ee15915d842.pdf&ofn=2021%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2021학년도 전북대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2021,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "지구 중력에 의해 사과는 땅으로 떨어지는 반면, 달은 떨어지지 않는 이유를 설명하시오.",
+      "context": "잠재능력 및 발전가능성(자연) 영역 문항",
+      "follow": [],
+      "intent": "사과가 떨어지는 것과 달이 지구를 도는 것이 모두 지구 중력에 의한 현상임을 이해하는지",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813767_ReMov63y_de4669aaf769393632f77a8f75d75ee15915d842.pdf&ofn=2021%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2021학년도 전북대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "경제 침체가 오랜 기간 이어질 경우 지속적 물가 하락 현상인 디플레이션이 우려된다. 디플레이션의 원인과 그 영향에 대하여 설명하시오.",
+      "context": "잠재능력 및 발전가능성(인문) 영역 문항",
+      "follow": [],
+      "intent": "디플레이션에 대한 전반적인 이해",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813767_MQq2eKcp_18529913ff001b43906c245dc9b3f434ef9781fa.pdf&ofn=%ec%a0%9c%ec%b6%9c+2020%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2020학년도 전북대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "현재 세계 각국은 친환경 에너지의 중요성을 인식하고 있으며, 그 중 하나로 수소에너지에 주목하고 있다. 수소에너지의 장점과 단점을 설명하시오.",
+      "context": "잠재능력 및 발전가능성(자연) 영역 문항",
+      "follow": [],
+      "intent": "수소에너지에 대한 이해도",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813767_MQq2eKcp_18529913ff001b43906c245dc9b3f434ef9781fa.pdf&ofn=%ec%a0%9c%ec%b6%9c+2020%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2020학년도 전북대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2020,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "최근 전 세계적으로 물부족 현상이 나타나고 있다. 이에 대한 원인과 해결 방안을 설명하시오.",
+      "context": "잠재능력 및 발전가능성(자연) 영역 문항",
+      "follow": [],
+      "intent": "물부족 원인과 수자원 개발·보전 방법 이해",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813767_MQq2eKcp_18529913ff001b43906c245dc9b3f434ef9781fa.pdf&ofn=%ec%a0%9c%ec%b6%9c+2020%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "src_title": "2020학년도 전북대학교 선행학습 영향평가 결과보고서"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "사람이 살아가는 과정에서 「선천적 재능」과 「후천적 노력」 중에서 어떤 것이 더 중요하다고 생각하는가? 그 이유를 자신의 직·간접 경험을 통해 말해 보시오.",
+      "context": "인성 및 가치관(공통) 영역, 두 문항 중 한 문항 선택",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813771_ERkLUgQ6_019dac13f7bfd9fc30e287e5b3e33ed964a45f1d.pdf&ofn=2019%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "src_title": "2019학년도 전북대학교 학생부종합전형 면접문항"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "공통",
+      "type": "상황",
+      "q": "친구 10명 중 2명이 피자를 먹지 않겠다고 해서 8명이 돈을 모아 8조각을 주문했는데, 도착하자 돈을 내지 않은 2명이 같이 먹자고 요구한다. 이를 해결하는 가장 합리적인 방법과 그 이유를 설명하시오.",
+      "context": "인성 및 가치관(공통) 영역 문항(상황 요약)",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813771_ERkLUgQ6_019dac13f7bfd9fc30e287e5b3e33ed964a45f1d.pdf&ofn=2019%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "src_title": "2019학년도 전북대학교 학생부종합전형 면접문항"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "최근 '청소년 통계'에 따르면 중·고등학생 10명 중 1명은 가출 경험이 있다. 청소년 가출의 원인은 무엇이라고 생각하며, 그 문제를 해결하기 위해 가정, 학교, 사회가 해야 할 일은 무엇이라고 생각하는지 말해 보시오.",
+      "context": "잠재능력 및 발전가능성(인문) 영역 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813771_ERkLUgQ6_019dac13f7bfd9fc30e287e5b3e33ed964a45f1d.pdf&ofn=2019%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "src_title": "2019학년도 전북대학교 학생부종합전형 면접문항"
+    },
+    {
+      "year": 2019,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "최근 생명과학이 눈부시게 발전함에 따라 과거에 없던 사회적·윤리적 문제들이 발생하고 있다. 이러한 문제는 어떤 것들이 있는지 예를 들어 설명해 보시오.",
+      "context": "잠재능력 및 발전가능성(자연) 영역 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813771_ERkLUgQ6_019dac13f7bfd9fc30e287e5b3e33ed964a45f1d.pdf&ofn=2019%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "src_title": "2019학년도 전북대학교 학생부종합전형 면접문항"
+    },
+    {
+      "year": 2018,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "만약 자신이 재판을 받는 상황에서 사람과 인공지능을 판사로 선택할 수 있다면 어느 쪽을 선택하겠는가? 그 이유를 말해보시오.",
+      "context": "인성 및 가치관(공통) 영역. 인공지능 기술이 법률분야에서도 활용될 것으로 예상된다는 상황 제시",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=2109090320_6Ch1OZsB_985c214424f55e7da3805da5d9c9b9769f4760c7.pdf&ofn=2018%ed%95%99%eb%85%84%eb%8f%84+%ed%95%99%ec%83%9d%eb%b6%80%ec%a2%85%ed%95%a9%ec%a0%84%ed%98%95+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "src_title": "2018학년도 전북대학교 학생부종합전형 면접문항"
+    },
+    {
+      "year": 2018,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "인문",
+      "type": "제시문",
+      "q": "범죄를 저지른 만 14세 미만의 소년을 형사 처벌하지 못하도록 하고 있는 소년법에 대한 자신의 견해를 밝히시오.",
+      "context": "잠재능력 및 발전가능성(인문) 영역. 10대 청소년 폭행 사건이 사회 문제가 되고 있다는 상황 제시",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=2109090320_6Ch1OZsB_985c214424f55e7da3805da5d9c9b9769f4760c7.pdf&ofn=2018%ed%95%99%eb%85%84%eb%8f%84+%ed%95%99%ec%83%9d%eb%b6%80%ec%a2%85%ed%95%a9%ec%a0%84%ed%98%95+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "src_title": "2018학년도 전북대학교 학생부종합전형 면접문항"
+    },
+    {
+      "year": 2018,
+      "track": "학생부종합(큰사람 등, 제시 문항 2개 중 1개 선택 답변)",
+      "unit": "자연",
+      "type": "제시문",
+      "q": "동물실험이 갖는 유용성에도 불구하고 생명보호 차원에서 논란이 되고 있다. 과학기술 발전과 동물 복지 측면에서 동물을 활용한 실험에 대해 의견을 말하고, 어떤 방향으로 발전되어야 할지 설명하시오.",
+      "context": "잠재능력 및 발전가능성(자연) 영역 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=2109090320_6Ch1OZsB_985c214424f55e7da3805da5d9c9b9769f4760c7.pdf&ofn=2018%ed%95%99%eb%85%84%eb%8f%84+%ed%95%99%ec%83%9d%eb%b6%80%ec%a2%85%ed%95%a9%ec%a0%84%ed%98%95+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "src_title": "2018학년도 전북대학교 학생부종합전형 면접문항"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 교과 지식과 관련 없는 제출서류(학교생활기록부 등) 확인 면접으로, 지원자의 역량과 학생부 활동 내용의 진위를 판단한다. 공개된 예시 질문을 자신의 학생부와 비교해 연습하면 된다.",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf"
+    },
+    {
+      "text": "면접조는 입학정보 홈페이지에서 직접 확인(변경 불가), 지정 시간까지 입실, 수험표와 공적 신분증 지참. 진행위원 지시에 불응하면 합격사정 대상에서 제외될 수 있다.",
+      "source": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260813043538639_%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+2027%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ec%9e%85%ec%a0%84%ed%98%95+%ec%88%98%ec%8b%9c+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95(%ec%95%88)_26%eb%85%84+8%ec%9b%94+%ec%88%98%ec%a0%95.pdf&ofn=%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+2027%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ec%9e%85%ec%a0%84%ed%98%95+%ec%88%98%ec%8b%9c+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95(%ec%95%88)_26%eb%85%84+8%ec%9b%94+%ec%88%98%ec%a0%95.pdf"
+    },
+    {
+      "text": "면접 평가는 질문의 의도를 파악해 자신의 생각을 논리적으로 표현하는지, 지원 계열 이해도와 진학 후 학업 계획의 구체성·실현 가능성을 본다.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876929&q_fileId=740ae2d8-a30d-4180-857b-22402636dc6e"
+    }
+  ],
+  "changes_2028": "면접 실시 전형(큰사람, 지역인재1·2유형, SW인재, 사회통합, 특성화고교졸업자, 특성화고졸재직자)과 1단계 3배수 → 2단계 서류 80% + 면접 20% 구조는 2027과 같음. 2028 시행계획의 면접 평가항목은 '공동체 의식 및 협업 능력·의사소통 및 논리력·자세 및 태도'(30%), '융합적 사고력 및 문제해결 능력·지원계열 이해도·진학 후 학업 계획'(70%)으로 표현이 바뀜(2027 요강은 사회성 및 의사소통 능력, 종합적 사고력 등). 큰사람 모집인원 613명.",
+  "sources": [
+    {
+      "title": "전북대학교 2028학년도 대학입학전형 시행계획 (울산진로진학지원센터 대입자료실 게시본)",
+      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876929&q_fileId=740ae2d8-a30d-4180-857b-22402636dc6e",
+      "year": 2028
+    },
+    {
+      "title": "2027학년도 전북대학교 신입생 수시 모집요강(2026년 8월 수정)",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260813043538639_%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+2027%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ec%9e%85%ec%a0%84%ed%98%95+%ec%88%98%ec%8b%9c+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95(%ec%95%88)_26%eb%85%84+8%ec%9b%94+%ec%88%98%ec%a0%95.pdf&ofn=%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+2027%ed%95%99%eb%85%84%eb%8f%84+%eb%8c%80%ec%9e%85%ec%a0%84%ed%98%95+%ec%88%98%ec%8b%9c+%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95(%ec%95%88)_26%eb%85%84+8%ec%9b%94+%ec%88%98%ec%a0%95.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2026학년도 전북대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=20260316095114478_2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2026%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "year": 2026
+    },
+    {
+      "title": "2025학년도 전북대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=20250325104022588_2025%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2025%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "year": 2025
+    },
+    {
+      "title": "2024학년도 전북대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=20240325013019711_2024%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2024%ed%95%99%eb%85%84%eb%8f%84+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "year": 2024
+    },
+    {
+      "title": "2023학년도 전북대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=20230517094528806_2023%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2023%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "year": 2023
+    },
+    {
+      "title": "2022학년도 전북대학교 선행학습 영향평가 자체평가 보고서",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=20230517094424211_2022%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf&ofn=2022%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ec%9e%90%ec%b2%b4%ed%8f%89%ea%b0%80+%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "year": 2022
+    },
+    {
+      "title": "2021학년도 전북대학교 선행학습 영향평가 결과보고서",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813767_ReMov63y_de4669aaf769393632f77a8f75d75ee15915d842.pdf&ofn=2021%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "year": 2021
+    },
+    {
+      "title": "2020학년도 전북대학교 선행학습 영향평가 결과보고서",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813767_MQq2eKcp_18529913ff001b43906c245dc9b3f434ef9781fa.pdf&ofn=%ec%a0%9c%ec%b6%9c+2020%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%ec%84%a0%ed%96%89%ed%95%99%ec%8a%b5+%ec%98%81%ed%96%a5%ed%8f%89%ea%b0%80+%ea%b2%b0%ea%b3%bc%eb%b3%b4%ea%b3%a0%ec%84%9c.pdf",
+      "year": 2020
+    },
+    {
+      "title": "2019학년도 전북대학교 학생부종합전형 면접문항",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=1908813771_ERkLUgQ6_019dac13f7bfd9fc30e287e5b3e33ed964a45f1d.pdf&ofn=2019%ed%95%99%eb%85%84%eb%8f%84+%ec%a0%84%eb%b6%81%eb%8c%80%ed%95%99%ea%b5%90+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "year": 2019
+    },
+    {
+      "title": "2018학년도 전북대학교 학생부종합전형 면접문항",
+      "url": "https://enter.jbnu.ac.kr/file/download.do?sfn=2109090320_6Ch1OZsB_985c214424f55e7da3805da5d9c9b9769f4760c7.pdf&ofn=2018%ed%95%99%eb%85%84%eb%8f%84+%ed%95%99%ec%83%9d%eb%b6%80%ec%a2%85%ed%95%a9%ec%a0%84%ed%98%95+%eb%a9%b4%ec%a0%91%eb%ac%b8%ed%95%ad.pdf",
+      "year": 2018
+    },
+    {
+      "title": "전북대학교 경영학과 인재상 페이지(대학 인재상 인용)",
+      "url": "https://business.jbnu.ac.kr/business/10544/subview.do",
+      "year": 2026
+    },
+    {
+      "title": "전북대학교 2026년도 6대 핵심역량 인재상 선발 안내",
+      "url": "https://www.jbnu.ac.kr/web/Board/216760/detailView.do",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "입학처가 공식 발표한 신입생 인재상 페이지는 찾지 못해 대학 인재상(학과 페이지 인용)과 6대 핵심역량으로 대신함. 2028 시행계획 원본은 입학처 게시글을 찾지 못해 울산진로진학지원센터 게시본 사용. 공개 예시 문항이 학과 구분 없는 공통 문항뿐이며 모집단위별 문항은 비공개. 2018~2021학년도 문항은 당시 영역별 공통 질문(2개 중 택1) 방식이라 현재의 서류확인 면접과 형식이 다름(2022부터 폐지). 2017학년도 면접 문제는 HWP라 확인 못 함. 특성화고졸재직자 면접 평가영역(별도)은 옮기지 않음."
+}

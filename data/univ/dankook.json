@@ -1,0 +1,394 @@
+{
+  "id": "dankook",
+  "name": "단국대학교",
+  "short": "단국대",
+  "campus": "죽전캠퍼스(경기 용인 수지구)·천안캠퍼스(충남 천안)",
+  "region": "경기",
+  "city": "경기 용인시 수지구",
+  "address": "경기도 용인시 수지구 죽전로 152",
+  "lat": 37.3219,
+  "lng": 127.1267,
+  "type": "사립",
+  "admission_url": "https://ipsi.dankook.ac.kr/",
+  "talent": {
+    "summary": "",
+    "keywords": [],
+    "source": ""
+  },
+  "doc_eval": {
+    "elements": [
+      {
+        "name": "학업역량",
+        "weight": "35% (DKU인재 면접형: 학업성취도 20 + 탐구력 15)",
+        "items": [
+          "학업성취도: 교과 학업성취도 수준 및 학업발전 정도",
+          "탐구력: 교과와 탐구활동을 통한 지식확장 노력"
+        ]
+      },
+      {
+        "name": "진로역량",
+        "weight": "45% (진로의지 20 + 진로탐색활동과 경험 25)",
+        "items": [
+          "진로의지: 계열(전공) 관련 이수교과 성취와 선택과목 참여",
+          "진로탐색활동과 경험: 계열(전공) 관련 활동의 다양한 경험과 노력"
+        ]
+      },
+      {
+        "name": "공동체역량",
+        "weight": "20% (도덕성 및 성실성 10 + 협업과 소통능력 10)",
+        "items": [
+          "도덕성 및 성실성: 책임감과 규칙 준수",
+          "협업과 소통능력: 협력하고 의견을 조율하며 소통을 이끄는 능력"
+        ]
+      }
+    ],
+    "note": "DKU인재(면접형)·지역의료인재·군사학과 기준(2027). DKU인재(서류형)은 학업역량 45%(학업성취도 25+탐구력 20). 입학사정관 2~3인의 다단계 종합평가, 항목별 7단계(A+~E) 등급.",
+    "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 DKU인재(면접형)",
+      "kind": "학종",
+      "units": "죽전 전 모집단위(2028 계획 죽전 203명), 천안캠퍼스 일부(의·치·약 등)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 60% + 면접 40% (2027은 70:30). 수능최저는 의예·치의예·약학만",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "진로역량(진로의지)",
+          "weight": "50%",
+          "desc": "계열(전공)에 대한 관심과 이해, 계열 관련 진로탐색활동의 성과"
+        },
+        {
+          "name": "발전가능성(목표의식)",
+          "weight": "30%",
+          "desc": "목표 및 진로계획에 대한 의지와 태도"
+        },
+        {
+          "name": "공동체역량(공동체의식·소통능력)",
+          "weight": "20%",
+          "desc": "교내협력·공동체 활동에 대한 태도, 질문 이해도·논리적 표현력·전달력·면접태도"
+        }
+      ],
+      "notes": "다대일(입학사정관 2인 : 지원자 1인), 1인당 10분 이내, 학교생활기록부 기반 확인면접. 녹화·녹음할 수 있음. 블라인드(교복·단체복 금지, 인적사항·고교정보·부모 사회경제적 배경 언급 금지). 가번호 순 진행. 면접으로 합불이 바뀌는 비율 평균 약 20% 내외(2027 가이드북).",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 SW인재",
+      "kind": "학종",
+      "units": "죽전 SW 관련 모집단위 (2028 계획 34명)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 60% + 면접 40% (2027은 70:30)",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [
+        {
+          "name": "진로역량(성장의지)",
+          "weight": "50%",
+          "desc": "계열에 대한 관심과 이해, 계열 관련 진로탐색활동 성과"
+        },
+        {
+          "name": "발전가능성",
+          "weight": "30%",
+          "desc": "목표 및 진로계획에 대한 의지와 태도"
+        },
+        {
+          "name": "공동체역량",
+          "weight": "20%",
+          "desc": "공동체의식, 소통능력"
+        }
+      ],
+      "notes": "DKU인재(면접형)과 같은 방식.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 농어촌학생(정원외) 의학·약학계열 / 지역의료인재(천안 의예과)",
+      "kind": "학종",
+      "units": "천안캠퍼스 의예·치의예·약학",
+      "stage": "1단계 서류 100%(5배수) → 2단계 1단계 60% + 면접 40% (지역의료인재 2028 기준)",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 2,
+      "eval": [],
+      "notes": "천안캠퍼스 전형(campus 참고). 평가요소는 DKU인재(면접형)과 동일.",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "지원전공에 대하여 관심을 가지게 된 계기는 무엇입니까?",
+      "context": "평가요소: 진로역량(진로의지) · 모집요강 수록 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "OO수업에서 OO에 관한 토론활동을 했는데 본인의 관점은 무엇입니까?",
+      "context": "평가요소: 진로역량(진로의지) · 모집요강 수록 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "OO동아리 활동에서 OOOO에 대해 조사, 발표했는데 어떤 내용인지 말해 보세요.",
+      "context": "평가요소: 진로역량(진로의지)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "전공",
+      "q": "희망 진로탐색과정 중 가장 의미 있는 활동은 무엇이며 입학 후 진로계획은 무엇입니까?",
+      "context": "평가요소: 진로역량(진로의지) · 모집요강 수록 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "무엇인가를 열심히 해서 목표를 이룬 경험이 있습니까?",
+      "context": "평가요소: 발전가능성(목표의식) · 모집요강 수록 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "앞으로 자신이 성장하기 위하여 개발해야 할 영역(능력, 자질 등)이 있다면 무엇입니까?",
+      "context": "평가요소: 발전가능성(목표의식)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "친구들과 원활하게 과제를 수행하기 위해 기울였던 노력과 본인의 역할에 대해 말해 보세요.",
+      "context": "평가요소: 공동체역량(공동체의식·소통능력) · 모집요강 수록 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "OO수업 모둠장으로 의견조율의 과정에서의 충돌을 어떻게 해결했는지 말해 보세요.",
+      "context": "평가요소: 공동체역량(공동체의식·소통능력)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "리더십 또는 팔로워십을 발휘한 경험이 있다면 말해보시오.",
+      "context": "평가요소: 공동체역량(공동체의식·소통능력)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "친구 또는 주변 사람들을 위해 배려하거나 도움을 준 경험에 대해 말해 보세요.",
+      "context": "평가요소: 공동체역량 · 모집요강 수록 문항",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "자신의 성실성을 증명할 수 있는 대표적인 사례가 있다면 말해 보시오.",
+      "context": "평가요소: 공동체역량(공동체의식·소통능력)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2025,
+      "track": "학생부종합(DKU인재 면접형·SW인재·창업인재)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "공동의 목표를 달성하기 위한 경험에 대해 말해보세요. 또한 본인의 역할이 무엇이었는지 말해 보세요.",
+      "context": "평가요소: 공동체역량(공동체의식·소통능력)",
+      "follow": [],
+      "intent": "",
+      "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "src_title": "2025학년도 단국대학교(죽전) 대학별고사 선행학습 영향평가 자체평가보고서 부록 3. 학생부종합전형 면접 예시문항"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(DKU인재 면접형 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "진로 관련 활동에서 가장 기억에 남았던 부분과 배운 점에 대해 설명해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "src_title": "단국대학교 2027학년도 학생부위주전형 가이드북 (면접평가 예시 질문, 공통 질문 아님)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(DKU인재 면접형 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "진로를 ○○○학부(과)로 정한 후 자신이 중점적으로 노력한 것이 무엇인지 소개해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "src_title": "단국대학교 2027학년도 학생부위주전형 가이드북 (면접평가 예시 질문, 공통 질문 아님)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(DKU인재 면접형 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "도서 『○○○○』을 읽고 주제발표를 했다고 기술되어 있는데, 발표 내용을 구체적으로 설명해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "src_title": "단국대학교 2027학년도 학생부위주전형 가이드북 (면접평가 예시 질문, 공통 질문 아님)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(DKU인재 면접형 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "2학년 동아리 활동에서 ○○○에 대한 토의를 진행했는데, 본인이 생각하는 합리적인 해결 방안에 대해 근거 또는 논리를 제시해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "src_title": "단국대학교 2027학년도 학생부위주전형 가이드북 (면접평가 예시 질문, 공통 질문 아님)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(DKU인재 면접형 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "매년 멘토-멘티 활동을 했는데, 어려움이 있었다면 무엇이고 어떻게 극복했는지 말해 주세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "src_title": "단국대학교 2027학년도 학생부위주전형 가이드북 (면접평가 예시 질문, 공통 질문 아님)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(DKU인재 면접형 등)",
+      "unit": "공통",
+      "type": "생기부기반",
+      "q": "○○수업에서 토론활동을 했는데 본인의 관점에 대해 설명해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "src_title": "단국대학교 2027학년도 학생부위주전형 가이드북 (면접평가 예시 질문, 공통 질문 아님)"
+    },
+    {
+      "year": 2027,
+      "track": "학생부종합(DKU인재 면접형 등)",
+      "unit": "공통",
+      "type": "인성",
+      "q": "○○활동에서 친구들을 위해 배려하거나 도움을 준 경험에 대해 말해 보세요.",
+      "context": "",
+      "follow": [],
+      "intent": "",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "src_title": "단국대학교 2027학년도 학생부위주전형 가이드북 (면접평가 예시 질문, 공통 질문 아님)"
+    }
+  ],
+  "tips": [
+    {
+      "text": "면접은 학교생활기록부 기반 확인면접이므로 교과학습발달상황·세특(학습내용, 발표·탐구), 창체(진로 계획·탐색), 행동특성(공동체에서의 역할, 갈등과 해결)을 What-Why-How 순서로 정리하고, 3년 동안의 심화·발전 과정을 연결해 본다.",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf"
+    },
+    {
+      "text": "공개된 예시 문항은 공통 질문이 아니며 실제 면접은 지원자의 서류를 기반으로 진행된다. 평가항목별 예상 질문과 답변을 만들어 실전처럼 연습한다.",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf"
+    },
+    {
+      "text": "면접 시작 후에는 질문의 의도를 정확히 파악해 자신의 생각을 솔직하게 말하고, 바른 태도와 자신감 있는 어조로 임한다. 교복 착용 금지, 신분증·수험표 지참, 고사 2일 전 입실 시간과 대기실 확인.",
+      "source": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf"
+    }
+  ],
+  "changes_2028": "DKU인재(면접형)·SW인재 2단계 반영비율이 1단계 70+면접 30에서 1단계 60+면접 40으로 변경. 죽전 창업인재 폐지. 천안 지역의료인재(진료권·광역권, 의예과) 1단계 5배수 → 2단계 60+40. 천안 군사학과는 단계별(1단계 3배수 → 1단계 60+면접 30+체력 10)로 변경. 의·치·약 수능최저 변경.",
+  "sources": [
+    {
+      "title": "단국대학교 2027학년도 학생부위주전형 가이드북",
+      "url": "https://ipsi.dankook.ac.kr/file/2027_dku_guidebook.pdf",
+      "year": 2027
+    },
+    {
+      "title": "2025학년도 단국대학교(죽전) 선행학습 영향평가 자체평가보고서 (교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2025/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2025%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+      "year": 2025
+    },
+    {
+      "title": "단국대학교 2028학년도 대학입학전형시행계획 (교육청 진학정보 사본)",
+      "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)/%EB%8B%A8%EA%B5%AD%EB%8C%80%ED%95%99%EA%B5%90(%EC%A3%BD%EC%A0%84)_2028%ED%95%99%EB%85%84%EB%8F%84_%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EA%B3%84%ED%9A%8D.pdf",
+      "year": 2028
+    },
+    {
+      "title": "단국대학교 입학처 선행학습영향평가 게시판",
+      "url": "https://ipsi.dankook.ac.kr/jukjeon/doumi/previous_list.html?bbsid=juk_sunhang",
+      "year": 2026
+    }
+  ],
+  "checked": "2026-12-01",
+  "gaps": "공식 인재상 문구를 찾지 못해 talent 비워 둠. 2026학년도 죽전 선행학습 영향평가 보고서에는 면접 예시문항이 없어(논술 문항카드만) 2025 보고서와 2027 가이드북의 일반화된 예시만 수록(구체 학생부 기반 기출은 미공개). 2024 이전 보고서 미확인. 보고서·시행계획 PDF는 입학처 원본 대신 교육청 진학정보 CDN 사본 주소. 2028 면접 평가요소는 2027 가이드북 기준."
+}

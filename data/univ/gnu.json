@@ -1,0 +1,116 @@
+{
+  "id": "gnu",
+  "name": "경상국립대학교",
+  "short": "경상국립대",
+  "campus": "가좌캠퍼스(진주, 본부)·칠암캠퍼스(진주)·통영캠퍼스·창원 산학캠퍼스",
+  "region": "경남",
+  "city": "경남 진주시",
+  "address": "경상남도 진주시 진주대로 501",
+  "lat": 35.1537, "lng": 128.0988,
+  "type": "국립",
+  "admission_url": "https://www.gnu.ac.kr/new/main.do",
+  "talent": {
+    "summary": "대학 인재상은 '미래사회를 선도하는 혁신과 상생의 개척인'이다. 학생부종합전형에서는 기초적인 학업역량을 갖추고 지원 모집단위를 위한 지속적인 노력과 성과를 보이며, 창의적 개척 인재상에 부합하는 발전가능성이 뛰어난 학생을 찾는다.",
+    "keywords": ["혁신과 상생의 개척인", "문제해결", "자기관리", "창의융합", "도전정신", "의사소통", "시민정신"],
+    "source": "https://www.gnu.ac.kr/upload/cntntsFile/new/doc_acb1f5ae-7a5b-4f72-85af-43316730d9d51782193811009.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "지식탐구역량", "weight": "45%", "items": ["학업역량(지원 전공 주요 과목 학업역량, 학생 중심 교육과정 선택, 학업 성취 추이, 학업태도·지적호기심)", "탐구역량(교육과정 기반 전공 이해 탐구, 관심 분야 열의와 기초 탐구 역량)"]},
+      {"name": "진로역량", "weight": "25%", "items": ["진로탐색역량(관심 분야 관련 다양한 교내 활동, 교과 주제의 교내 활동 연계)", "계열심화역량(관련 교과활동 확장·심화 탐구, 지속적 탐색과 확장성)"]},
+      {"name": "자기주도역량", "weight": "20%", "items": ["자기주도성(자발적 동기와 목표의식에 따른 활동·성취)", "협력적 문제해결(공동 목적 달성을 위한 협력, 타인의 관심 분야 존중·융합)"]},
+      {"name": "공동체역량", "weight": "10%", "items": ["적극적 책임감", "관점 존중 및 의사소통", "성실성(출결, 봉사활동, 학교폭력 조치사항)"]}
+    ],
+    "note": "학생부종합전형 전체 공통. 전임·교수·위촉사정관 등 2인 1조가 학교생활기록부를 정성평가. 지식탐구역량은 교과활동(교과성취, 세특) 중심, 진로역량은 창의적 체험활동 중심으로 본다.",
+    "source": "https://www.gnu.ac.kr/upload/cntntsFile/new/doc_acb1f5ae-7a5b-4f72-85af-43316730d9d51782193811009.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(일반전형)_면접",
+      "kind": "학종",
+      "units": "사회과학대학(사회학과·심리학과·정치외교학과·미디어커뮤니케이션학과), 사범대학(물리교육과 제외), 수의과대학, 의과대학, 간호대학, 약학대학 (100명)",
+      "stage": "1단계 서류 100%(3배수, 의과대·약학대 5배수) → 2단계 1단계 80% + 면접 20%. 수능최저는 수의대·의과대·약학대만 적용",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "지식탐구역량", "weight": "45", "desc": "지원 전공(계열) 주요 과목 학업역량, 교육과정 기반 이해 탐구역량(교과활동 중심)"},
+        {"name": "진로역량", "weight": "25", "desc": "교내 다양한 활동 참여를 통한 진로 탐색, 지원 전공 준비 및 심화 탐구 역량(창의적 체험활동 중심)"},
+        {"name": "자기주도역량", "weight": "20", "desc": "학교생활에서 자기주도적 자세와 협력적 문제해결 태도(교과 및 비교과 연계)"},
+        {"name": "공동체역량", "weight": "10", "desc": "자기 역할에 대한 책임감 및 성실한 생활태도(활동 및 태도 중심)"}
+      ],
+      "notes": "전임·교수·위촉사정관·전공교수 등 3인 1조가 15분 내외 개별면접. 학교생활기록부 기반 확인 및 지원자 준비과정 질문. 블라인드 면접(가번호 부여, 교복 착용 금지). 2028부터 사범대학 물리교육과 면접 미시행. 면접시간·평가요소는 2027 모집요강 기준.",
+      "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=cc1edcb49b3bcb4704c5eeebae7e2e56",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 지역인재·지역의사선발·지역인재 기초생활수급자등·농어촌학생전형(의과대학)",
+      "kind": "학종",
+      "units": "의예과 (지역의사선발전형 28명은 진료권역별 모집)",
+      "stage": "1단계 서류 100%(5배수) → 2단계 1단계 80% + 면접 20%, 수능최저 3합 6",
+      "format": "서류확인",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "지식탐구역량", "weight": "45", "desc": "일반전형 면접과 동일 기준"},
+        {"name": "진로역량", "weight": "25", "desc": ""},
+        {"name": "자기주도역량", "weight": "20", "desc": ""},
+        {"name": "공동체역량", "weight": "10", "desc": ""}
+      ],
+      "notes": "의과대학은 학생부종합 모든 전형에서 면접 시행. 같은 전형의 다른 모집단위는 서류 100% 일괄선발(면접 없음).",
+      "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=cc1edcb49b3bcb4704c5eeebae7e2e56",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "공통", "type": "전공", "q": "지원동기", "context": "보고서에 공통 문항으로 정리된 항목(문장형 원문 아님)", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "공통", "type": "생기부기반", "q": "고교 활동 중 지원 전공과 관련된 활동과 배운점", "context": "공통 문항(항목형)", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "공통", "type": "전공", "q": "지원 전공에서 공부하고 싶은 교과목 혹은 분야", "context": "공통 문항(항목형)", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "사회학과", "type": "생기부기반", "q": "사회학을 공부하기 위한 고등학교 때의 경험", "context": "", "follow": [], "intent": "고교 재학 중 학생의 활동 확인(진위 확인)", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "사회학과", "type": "전공", "q": "최근에 관심가지게 된 사회 문제와 그 해결책", "context": "", "follow": [], "intent": "사회에 대한 관심과 탐색 노력 평가", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "심리학과", "type": "전공", "q": "심리학 이론 중 가장 흥미있었던 이론", "context": "", "follow": [], "intent": "고교 재학 중 학생의 활동 확인(진위 확인)", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "심리학과", "type": "인성", "q": "기억에 남는 대인관계 갈등상황과 그 대응", "context": "", "follow": [], "intent": "고교 재학 중 학생의 활동 확인(진위 확인)", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "정치외교학과", "type": "생기부기반", "q": "지원학과 관련 고등학교 때의 활동, 노력은 무엇이며 대학 입학 후 가장 원하는 활동", "context": "", "follow": [], "intent": "고교 재학 중 학생의 활동 확인(진위 확인)", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "행정학과", "type": "인성", "q": "학교에서 공동체 생활을 하며 겪은 갈등과 어떻게 해결했는지", "context": "행정학과는 2027학년도부터 면접 폐지", "follow": [], "intent": "고교 재학 중 학생의 활동 확인(진위 확인)", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "미디어커뮤니케이션학과", "type": "생기부기반", "q": "고등학교 생활을 토대로, 왜 미디어커뮤니케이션학과에 지원하였는지와 그 이유", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "교육학과", "type": "생기부기반", "q": "창의적 체험활동 중에서 전공 선택에 영향을 많이 준 활동과 그 이유", "context": "", "follow": [], "intent": "고교 재학 중 학생의 활동 확인(진위 확인)", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "윤리교육과", "type": "생기부기반", "q": "가장 흥미로웠던 과목과 어려웠던 과목, 그 이유 및 그 과목을 통해 전공 공부에 도움을 줄 수 있는 부분", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "영어교육과", "type": "교직", "q": "어떤 영어교사가 되고 싶은지와 그 이유", "context": "", "follow": [], "intent": "교육 환경에 대한 태도와 교사로서 지도 역량 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "지리교육과", "type": "교직", "q": "우리나라 중등학교에서 지리 관련 교과목을 가르치고 배우는 이유는 무엇인지", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "수학교육과", "type": "교직", "q": "협력을 통해 공통과업을 수행한 경험 / 자신이 생각하고 있는 교육관", "context": "", "follow": [], "intent": "지원전공 관심 및 고교 활동 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "화학교육과", "type": "교직", "q": "교사로서 가장 경계해야 할 태도", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(의과대학)", "unit": "의예과", "type": "인성", "q": "리더로서 역할을 수행했던 경험과 구성원간 의견 충돌이 있었을 때의 해결방법", "context": "", "follow": [], "intent": "의학계열 진로 결정이 스스로의 동기와 관심에서 발전된 것인지 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "간호학과", "type": "전공", "q": "간호사에게 필요한 중요한 역량", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부종합(일반전형)", "unit": "약학과", "type": "생기부기반", "q": "고교 생활 중 좋아했던 과목과 그 이유", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "src_title": "2026학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(일반전형)", "unit": "행정학과", "type": "전공", "q": "공직자의 청렴이 중요한 이유", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=04acc251fde17c85c92c730baabceae3", "src_title": "2025학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(일반전형)", "unit": "아동가족학과", "type": "전공", "q": "좋은 양육 환경을 구성하는데 꼭 필요한 요소", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=04acc251fde17c85c92c730baabceae3", "src_title": "2025학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(일반전형)", "unit": "수학교육과", "type": "전공", "q": "자신이 가장 흥미롭게 느꼈던 수학 개념에 대한 설명", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=04acc251fde17c85c92c730baabceae3", "src_title": "2025학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(의과대학)", "unit": "의예과", "type": "전공", "q": "진학 후 공부하고 싶은 세부 전공과 그 이유", "context": "", "follow": [], "intent": "지원전공 관심 확인", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=04acc251fde17c85c92c730baabceae3", "src_title": "2025학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합", "unit": "공통", "type": "생기부기반", "q": "학업에서 가장 어려웠던 점과 극복을 위해 기울인 노력은 무엇인가요?", "context": "모집단위별 공통 추출 문항", "follow": [], "intent": "", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "src_title": "2023학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합", "unit": "공통", "type": "인성", "q": "단체생활(공동체 생활)에서 가장 중요하게 여기는 점은 무엇인가요?", "context": "모집단위별 공통 추출 문항", "follow": [], "intent": "", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "src_title": "2023학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합", "unit": "행정학과", "type": "전공", "q": "효율성과 형평성에 대한 자신의 생각은 무엇인가요?", "context": "", "follow": [], "intent": "", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "src_title": "2023학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합", "unit": "물리교육과", "type": "교직", "q": "본인이 가장 어렵게 공부한 물리내용은 무엇이며, 그 개념을 일반학생한테 설명해보자", "context": "", "follow": [], "intent": "", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "src_title": "2023학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합", "unit": "수의예과", "type": "전공", "q": "동물실험에 대한 본인의 생각, 동물원은 있어야 하는가에 대한 본인의 생각을 말하시오", "context": "", "follow": [], "intent": "", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "src_title": "2023학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합", "unit": "의예과", "type": "인성", "q": "의사 중 가장 존경하는 사람과 이유를 설명하시오", "context": "", "follow": [], "intent": "", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "src_title": "2023학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합", "unit": "간호학과", "type": "전공", "q": "최근 간호 관련한 관심을 기울인 사회문제는 무엇이며 본인의 의견은 무엇인가요?", "context": "", "follow": [], "intent": "", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "src_title": "2023학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2023, "track": "학생부종합", "unit": "약학과", "type": "전공", "q": "약학 관련 서적을 읽었다면 예를 들고 내용을 설명하시오", "context": "", "follow": [], "intent": "", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "src_title": "2023학년도 경상국립대학교 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "모집요강 공개 평가요소별 면접 예시: (지식탐구) 전공(계열)에 대한 지식 확장을 위해 탐구하고 노력한 과정을 말씀해주세요. (진로) 지원 전공(계열)에 관심을 키운 고교활동을 말씀해주세요. (자기주도) 고교 재학 중 자기주도적 활동과 노력한 과정을 말씀해주세요. (공동체) 협력하여 공동 과제를 수행한 경험에서 자신의 역할을 말씀해주세요.", "source": "https://www.gnu.ac.kr/upload/cntntsFile/new/doc_acb1f5ae-7a5b-4f72-85af-43316730d9d51782193811009.pdf"},
+    {"text": "블라인드 면접: 본인 성명·수험번호·출신고교, 부모(친인척 포함)의 실명이나 직종·직장·직위 등을 암시하는 답변은 불이익. 출신고교를 암시하는 교복 착용 금지, 실물 공적신분증과 수험표 지참.", "source": "https://www.gnu.ac.kr/upload/cntntsFile/new/doc_acb1f5ae-7a5b-4f72-85af-43316730d9d51782193811009.pdf"},
+    {"text": "면접은 교과 지식을 묻는 구술면접이 아니라 고교활동을 확인하는 확인면접이며, 지원동기·고교생활에서 노력한 점·앞으로의 포부를 중심으로 묻고 학생부에서 확인이 필요한 내용을 질문한다. 모집단위 관련 최근 이슈·사회현상을 묻는 문항도 있다.", "source": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373"}
+  ],
+  "changes_2028": "학생부종합(지역의사선발전형, 의과대 28명) 신설(1단계 5배수 → 면접 20%). 학생부종합(일반전형)을 _일괄(면접 없음)과 _면접(100명)으로 분리 고지. 사범대학 물리교육과는 2028부터 면접 미시행. 행정학과는 2027부터 면접 폐지. 대학은 일부 단과대학 외 면접 최소화·폐지 기조를 밝힘.",
+  "sources": [
+    {"title": "2028학년도 경상국립대학교 대학입학전형 기본계획", "url": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=cc1edcb49b3bcb4704c5eeebae7e2e56", "year": 2028},
+    {"title": "2027학년도 경상국립대학교 신입생 수시 모집요강", "url": "https://www.gnu.ac.kr/upload/cntntsFile/new/doc_acb1f5ae-7a5b-4f72-85af-43316730d9d51782193811009.pdf", "year": 2027},
+    {"title": "2026학년도 선행학습 영향평가 자체평가보고서(경상국립대학교)", "url": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=fcee173d7b9af3fac1614cffabf26373", "year": 2026},
+    {"title": "2025학년도 선행학습 영향평가 자체평가보고서(경상국립대학교)", "url": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=04acc251fde17c85c92c730baabceae3", "year": 2025},
+    {"title": "2023학년도 선행학습 영향평가 자체평가보고서(경상국립대학교)", "url": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=9d8c2e05875fd6339e8ca6931fa828c6", "year": 2023}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "보고서의 면접 문항이 '지원동기' 같은 항목형 요약이 많아 질문 원문 문장이 아닌 경우가 있음. 2024학년도 보고서는 내려받았지만 문항을 옮기지 않음. 2028 면접시간·면접위원 수·평가요소는 기본계획에 없어 2027 모집요강 기준."
+}

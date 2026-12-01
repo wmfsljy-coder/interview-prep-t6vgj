@@ -1,0 +1,86 @@
+{
+  "id": "hanshin",
+  "name": "한신대학교",
+  "short": "한신대",
+  "campus": "경기캠퍼스(오산시)",
+  "region": "경기",
+  "city": "경기 오산시",
+  "address": "경기도 오산시 한신대길 137 (양산동)",
+  "lat": 37.1938, "lng": 127.0247,
+  "type": "사립",
+  "admission_url": "https://ent.hs.ac.kr/",
+  "talent": {
+    "summary": "기독교 정신을 바탕으로 '정의를 일궈가는 진리, 민주를 피워내는 자유, 평화를 이루는 사랑을 실천한다'는 교육이념 아래 '글로벌 평화리더 양성'을 교육목표로 하며, 인재상은 소통하는 지성인·도전하는 창의인·실천하는 평화인이다.",
+    "keywords": ["글로벌 평화리더", "소통하는 지성인", "도전하는 창의인", "실천하는 평화인", "진리·자유·사랑"],
+    "source": "https://www.hs.ac.kr/bbs/sis/3062/58426/download.do"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "2026학년도부터 면접 전형(참인재)이 학생부종합에서 학생부교과로 바뀌어 서류(학생부 비교과) 평가가 없고, 면접에서도 학생부 질문을 하지 않는다(학생부는 교과·출결만 정량 반영). 2028 시행계획에도 학생부종합전형 없음.",
+    "source": "https://ent.hs.ac.kr/upload_data/mojib/RF(0)_260430135126.pdf",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과(참인재)전형",
+      "kind": "교과",
+      "units": "자유전공학부·신학인문·문화콘텐츠·글로벌융합·경영·미디어·휴먼서비스·첨단융합·AI·SW 등 전공별 모집(2028 312명, 신학은 목회자 추천 필요)",
+      "stage": "일괄합산: 학생부 교과 54% + 출결 6% + 면접 40% (수능최저 없음)",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "인성", "weight": null, "desc": "기본자세, 적극성, 자신감: 면접에 임하는 기본자세와 최선을 다하려는 적극성, 열정, 자신감"},
+        {"name": "기초소양", "weight": null, "desc": "가치관과 의사소통능력, 창의적 문제해결능력: 자신의 견해와 주장을 논리적이고 창의적으로 답변하는가"},
+        {"name": "전공적합성", "weight": null, "desc": "전공학문에 대한 관심 및 적성, 학업수행능력: 전공 기본 이해도·관심, 적응 가능성과 발전가능성"}
+      ],
+      "notes": "교과지식과 무관한 인성면접. 기초소양(공통) 1문항 + 전공적성(모집단위별) 1문항, 총 2문항을 면접 전에 입학 홈페이지에 사전 공개(2026학년도는 2025.9.26~10.11 공개). 학생부(생기부) 질문 없음. 2026학년도 면접일은 10월 11일로 수시 중 이른 편.",
+      "source": "https://ent.hs.ac.kr/upload_data/mojib/RF(0)_260430135126.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "공통", "type": "인성", "q": "고등학교 재학기간 중 자신의 진로와 관련하여 어떤 노력을 해왔는지 본인에게 의미 있는 학습 경험과 교내 활동을 통해 배우고 느낀 점을 말해 보시오.", "context": "기초소양 공통 문항(사전 공개). 2025학년도에도 같은 문항. 검정고시 출신자는 고교 재학기간에 준하는 기간의 경험으로 답함", "follow": [], "intent": "기초소양: 이해력·분석능력·주장의 합리성·문제해결의 창의성·적극성·자신감·정서적 안정성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "자유전공학부", "type": "전공", "q": "본인의 관심 분야를 소개하고, 자유전공학부 입학 후 본인의 관심 분야에 대한 공부를 어떻게 지속하고자 하는지 자신만의 계획을 말해 보시오.", "context": "", "follow": [], "intent": "전공적성: 전공 기본 이해도, 입학 후 적응·성장 가능성, 관심 계기와 열정", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "한국어문학", "type": "전공", "q": "한국문학 작품 하나를 들어, 외국인에게 그 문학 작품의 구체적인 특징과 아름다움을 설명한다고 가정하여 이야기해 보시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "철학", "type": "상황", "q": "인공지능 기술의 발전이 인류에게 미칠 영향에 대해 자신의 생각을 말해 보시오.", "context": "", "follow": ["개인과 사회에 미칠 영향의 긍정적인 측면과 부정적인 측면", "인간과 인공지능 간에 발생할 수 있는 윤리적 문제"], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "한국사학", "type": "전공", "q": "한국사학 전공을 지원하게 된 동기는 무엇이고, 한국사학이 어떤 학문이며 자기 자신과 우리 사회에 어떤 기여를 할 수 있는지를 말해 보세요.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "일본학", "type": "상황", "q": "최근 일본의 정치, 사회, 문화, 역사 분야 중에서 자신이 가장 관심을 갖고 있는 쟁점(이슈)이나 현상 한 가지를 골라 그 내용을 소개하고, 그에 대한 자신의 생각(맥락이나 의미, 긍정적 측면과 비판적 측면, 그렇게 판단하는 이유 등)을 말해 보세요.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "경제금융학", "type": "상황", "q": "디지털 경제의 발전을 시장의 자율에 맡길 것인지, 아니면 정부의 규제에 맡길 것인지에 대해 학생의 의견을 말해 보세요.", "context": "디지털 플랫폼 경제의 확산(예: 카카오택시)이 일부 개인과 기업에 기회와 혁신을 가져오지만 개인정보 유출, 시장 독점, 불평등 문제를 야기한다는 상황 제시.", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "국제관계학", "type": "상황", "q": "북-중-러 결속이 강화되는 조짐이 있는데 그 이유를 설명하고 한국이 어떻게 대응해야 하는지 제안해 보시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "공공인재빅데이터융합학", "type": "전공", "q": "AI와 빅데이터가 행정과 공공정책에서 활용되는 실제 사례를 제시하고 그 중요성과 의미에 대해 설명하시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "경영학", "type": "상황", "q": "현재 AI 기술은 기업의 주요 의사결정을 결정하는 데 매우 중요한 역할을 담당하고 있습니다. 이러한 상황에서 앞으로의 경영자에게 가장 중요한 역량은 무엇이라고 생각하나요? 또한 이러한 상황에서 인간만이 할 수 있는 일은 무엇이라고 생각하나요?", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "미디어영상광고홍보학", "type": "상황", "q": "최근 주목받고 있는 다양한 미디어 트렌드(숏폼, AI·디지털 콘텐츠, 소셜미디어 등) 중 본인이 주목하는 한 가지를 선택하고, 본인의 생각(선택한 이유, 장점과 단점, 앞으로의 전망 등)을 자유롭게 이야기해 보세요.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "사회복지학", "type": "상황", "q": "본인이 생각하기에 복지사각지대와 관련 있는 사건 중에서 가장 안타까운 사건이 무엇인지 설명하고, 그 원인과 해결방안에 대한 본인의 의견을 제시해 보십시오.", "context": "우리나라에 다양한 복지제도와 서비스가 있으나 복지사각지대가 발생하고 있다는 상황 제시(2025학년도와 같은 문항).", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "재활상담학", "type": "상황", "q": "최근 우리 사회에서 장애(신체적/심리적 장애 모두 포함), 재활상담(사회적응, 직업, 정신건강)과 관련해 제기된 이슈는 무엇이고 그에 대한 본인의 견해를 피력하시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "금융공학", "type": "전공", "q": "가상화폐에 대하여 기존 금융시장에 미치는 영향을 중심으로 설명하세요.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "AI·SW학", "type": "전공", "q": "인공지능(AI), 데이터사이언스, 지능형사물인터넷(AIoT), XR콘텐츠, 디지털라이프케어 중에서 한 가지를 선택한 후 (1) 선택한 분야에 대해 기본 개념을 간략히 설명하고, (2) 선택한 분야가 앞으로 우리 현실 세계에 어떻게 적용될 것으로 예상하는지, (3) 그리고 AI·SW 분야에서 추가적으로 연구/개발되어야 하는 기술은 무엇이라 생각하는지 답해 보시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(참인재)", "unit": "AI시스템반도체학", "type": "전공", "q": "본인이 직접 실험하거나 연구해 보고 싶은 AI와 반도체 융합 주제는 무엇인가요?", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "src_title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "자유전공학부", "type": "전공", "q": "자유전공학부에 지원하게 된 동기는 무엇이며, 자유전공학부의 특성이 자신의 진로와 미래 사회에 어떻게 기여할 수 있다고 생각하는지 말해 보시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "철학", "type": "상황", "q": "비대면 사회의 장단점에 대해 설명해 보시오. 장점을 발전시키고 단점을 줄일 수 있는 방법도 제시해 보시오.", "context": "인터넷 발달과 코로나19 같은 감염병으로 학교·직장에서 비대면 수업과 업무가 늘어났다는 상황 제시.", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "문예창작학", "type": "인성", "q": "가장 감명 깊게 읽은 책을 한 권 고르고 그 이유를 말해 보시오.", "context": "2026학년도에도 같은 문항", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "한국어문학", "type": "전공", "q": "한국문학 작품을 통해 외국인에게 한국어를 가르치고자 할 때 어떤 점을 염두에 두어야 할지 자신의 생각을 이야기하시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "일본학", "type": "상황", "q": "사도광산의 세계유산 등재로 빚어진 제반 논란에 대해 어떻게 생각하는지 말해 보시오.", "context": "2024년 7월 유네스코의 일본 사도광산 세계유산 등재 결정을 두고 강제동원 인정 여부로 한국 정치권이 양분되고(외교부 긍정 평가, 야당 비판) 전시 내용을 둘러싼 갈등이 이어진다는 상황 제시.", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "경제금융학", "type": "상황", "q": "기업의 사회적 책임에 대한 논란이 분분합니다. 이에 대한 본인의 생각을 기술해 보시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "경영학", "type": "전공", "q": "좋은 기업이란 어떤 기업인가? 왜 그렇게 생각하는가?", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "글로벌비즈니스학", "type": "전공", "q": "글로벌비즈니스학에 지원하게 된 동기는 무엇이며, ESG 경영에 대하여 설명해 보시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "사회학", "type": "상황", "q": "우리 사회에는 남녀 갈등, 빈부 갈등, 세대 갈등, 지역 갈등 등 다양한 갈등이 존재합니다. 어느 갈등이 가장 먼저 해소되어야 하는지, 그 이유와 방법 등을 제시하시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부종합(참인재)", "unit": "AI시스템반도체학", "type": "전공", "q": "AI 반도체가 가져올 산업 혁신에 대해 다양한 분야의 예를 들어 설명하시오.", "context": "", "follow": [], "intent": "전공적성", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "src_title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "면접 문항(기초소양 공통 1 + 전공적성 1)을 면접 전에 입학 홈페이지에 미리 공개한다. 2026 응시자 설문에서 사전 공개가 준비에 도움이 됐다는 응답이 100%였고, 준비 방법은 스스로 준비·대학 홈페이지 자료가 68.7%, 사교육 도움은 3.4%였다.", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877"},
+    {"text": "기초소양은 교과형 문제 풀이가 아니라 문제 이해력·분석능력·주장의 합리성·문제해결의 창의성·적극성·자신감·정서적 안정성을 보고, 전공적성은 전공 기본 이해도·입학 후 적응과 성장 가능성·관심 계기와 열정을 본다.", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877"},
+    {"text": "보고서 위원 의견: 공개 문항이라 답변이 암기 확인에 머물 수 있다는 지적과 함께 비공개 질문 1문항 추가가 제안됨. 외워 말하기보다 자기 생각을 풀어 말하는 연습이 필요하다.", "source": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877"}
+  ],
+  "changes_2028": "2028 입학전형 시행계획: 참인재전형 312명(2027 315명), 학생부 교과 54% + 출결 6% + 면접 40% 일괄합산, 수능최저 없음. 그 밖에 학생부우수자전형이 교과우수자전형으로 바뀌고 학교장추천전형에 출결 10%가 들어가며, 논술전형은 논술 100%로 바뀜(면접 전형 자체의 방식 변경은 계획에 명시되지 않음).",
+  "sources": [
+    {"title": "2028학년도 한신대학교 대학입학전형 시행계획(PDF)", "url": "https://ent.hs.ac.kr/upload_data/mojib/RF(0)_260430135126.pdf", "year": 2028},
+    {"title": "2027학년도 한신대학교 입학전형 시행계획(PDF)", "url": "https://ent.hs.ac.kr/upload_data/mojib/RF(0)_26033013135.pdf", "year": 2027},
+    {"title": "한신대학교 2026학년도 선행학습영향평가 자체평가보고서", "url": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=877", "year": 2026},
+    {"title": "2025학년도 한신대학교 선행학습영향평가 자체평가보고서", "url": "https://ent.hs.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=769", "year": 2025},
+    {"title": "한신대학교 전공소개 책자(교육이념·인재상)", "url": "https://www.hs.ac.kr/bbs/sis/3062/58426/download.do", "year": 2024}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접 1인당 시간·면접위원 수·평가영역별 배점은 확인 못 함. 2024학년도 이전 보고서(참인재가 학생부종합이던 시기의 학생부 기반 문항 포함 여부)는 확인하지 않음. 2025 문항의 track 표기는 보고서 기준 '참인재'이며, 2025학년도에는 학생부종합 소속이었던 것으로 보고서 설문 문구에서 추정(2026부터 학생부교과로 변경)."
+}
