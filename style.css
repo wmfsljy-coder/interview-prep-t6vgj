@@ -111,3 +111,5 @@ table.t th{background:#eef2f8}
 
 #map{position:relative;z-index:0}
 [hidden]{display:none!important}
+
+.lockline .btn{color:var(--navy);margin-left:6px;padding:2px 9px}
