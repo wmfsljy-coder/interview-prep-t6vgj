@@ -1,0 +1,122 @@
+{
+  "id": "sungkyul",
+  "name": "성결대학교",
+  "short": "성결대",
+  "campus": "안양캠퍼스",
+  "region": "경기",
+  "city": "경기 안양시 만안구",
+  "address": "경기도 안양시 만안구 성결대학로 53",
+  "lat": 37.3801, "lng": 126.9283,
+  "type": "사립",
+  "admission_url": "https://ipsi.sungkyul.ac.kr/",
+  "talent": {
+    "summary": "기독교 정신을 바탕으로 '전인적인 하나님의 사람을 양성'하는 것을 대학 이념으로 하고, '기독교적 인성과 세계시민 의식을 기반으로 사회에 기여하는 창의·융합 인재 양성'을 교육 목적으로 하며 3C형 인재(기독교적 인성 인재 Christianity, 세계시민 인재 Cosmopolitan, 창의·융합 인재 Creativity & Convergence)를 인재상으로 설정했다.",
+    "keywords": ["전인적인 하나님의 사람", "3C형 인재", "기독교적 인성", "세계시민", "창의·융합", "소통·협력"],
+    "source": "https://www.sungkyul.ac.kr/skukr/233/subview.do"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "35%", "items": ["학업성취도", "학업태도", "학업의지(성적추이 등)", "탐구력"]},
+      {"name": "진로역량", "weight": "45%", "items": ["전공(계열) 관련 교과목 이수", "진로탐색활동과 경험", "창의/융합적 사고능력"]},
+      {"name": "공동체역량", "weight": "20%", "items": ["협업과 소통능력", "성실성과 규칙준수", "나눔과 배려", "리더십"]}
+    ],
+    "note": "학생부종합 영암인재(면접형) 1단계 서류평가 기준(2028 시행계획). 영암인재(서류형)도 학업·진로·공동체역량을 종합 정성평가(서류형 비율은 이번에 확인하지 않음).",
+    "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202606/7aa7e17718060d4adaee9f0e8c9e7a90.pdf",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 SKU창의전형",
+      "kind": "교과",
+      "units": "자율전공학부·인문사회계열자율전공학부·공학계열자율전공학부·융합학부 73명(2028, 2027은 21개 학부(과) 248명)",
+      "stage": "1단계 학생부교과 100%(4배수) → 2단계 1단계 성적 40% + 면접 60%",
+      "format": "기타",
+      "time_min": 8,
+      "prep_min": 7,
+      "interviewers": null,
+      "eval": [
+        {"name": "주제의 이해력", "weight": null, "desc": ""},
+        {"name": "주장의 논리력", "weight": null, "desc": ""},
+        {"name": "언어구사능력", "weight": null, "desc": ""},
+        {"name": "성실성(태도)", "weight": null, "desc": ""}
+      ],
+      "notes": "다대다 토론면접(1개 조 2~4명). 하나의 시사상식 주제에 대해 찬성 또는 반대 입장에서 논리적으로 설득하며 토론. 2027학년도 진행: 준비실에서 조 대표가 문제번호 추첨 → 학교 제공 시험지·볼펜으로 7분 준비 → 면접고사장에서 8분 토론(조 단위 시간). 교복·생활복 착용 불가, 가번호 스티커 부착. 수능최저 없음.",
+      "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202606/7aa7e17718060d4adaee9f0e8c9e7a90.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 영암인재(면접형)전형",
+      "kind": "학종",
+      "units": "48명(2028 신설, 모집단위는 시행계획 모집인원표 참조)",
+      "stage": "1단계 학생부(교과·비교과) 100%(4배수) → 2단계 1단계 성적 40% + 면접 60%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "학업역량", "weight": "30%", "desc": "학업태도, 학업의지(성적추이 등), 탐구력"},
+        {"name": "진로역량", "weight": "40%", "desc": "자기주도성, 창의적 문제해결력, 성장가능성"},
+        {"name": "공동체역량", "weight": "30%", "desc": "서류의 진실성, 협업과 소통능력, 성실성과 규칙준수, 나눔과 배려, 리더십"}
+      ],
+      "notes": "개별면접. 2028학년도 신설 전형이라 기출 없음. 학교생활기록부가 없는 자는 지원 불가. 수능최저 없음.",
+      "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202606/7aa7e17718060d4adaee9f0e8c9e7a90.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과 목회자추천자전형·미래인재전형",
+      "kind": "교과",
+      "units": "신학과(목회자추천자 15명, 미래인재 25명)",
+      "stage": "일괄합산: 학생부교과 70% + 면접 30%",
+      "format": "기타",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "인성/사회성", "weight": null, "desc": ""},
+        {"name": "전공적합성", "weight": null, "desc": ""},
+        {"name": "의사소통능력", "weight": null, "desc": ""}
+      ],
+      "notes": "개별 구술면접, 면접위원 평균 평가점수 반영. 2026학년도 신설. 목회자추천자는 담임목회자의 추천을 받은 기독교인. 신학과 면접 문제(문항 풀)를 면접 전에 입학처 공지로 사전 공개(2027학년도는 2026.9.23 공지).",
+      "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202606/7aa7e17718060d4adaee9f0e8c9e7a90.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부교과(SKU창의적인재)", "unit": "공통", "type": "상황", "q": "고령운전자의 운전면허를 취소하자는 주장에 대해 찬성과 반대 의견으로 토론해 주시기 바랍니다.", "context": "다대다 찬반 토론 주제(2025학년도 보고서에도 같은 예시 수록)", "follow": [], "intent": "주제의 이해력, 주장의 논리력, 언어구사능력, 태도 및 성실성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf", "src_title": "2026학년도 성결대학교 대학입학전형 선행학습영향평가 결과보고서"},
+    {"year": 2026, "track": "학생부교과(SKU창의적인재)", "unit": "공통", "type": "상황", "q": "1인 미디어에 대한 규제를 강화해야 한다는 주장에 대해 찬성과 반대 의견으로 토론해 주시기 바랍니다.", "context": "다대다 찬반 토론 주제", "follow": [], "intent": "주제의 이해력, 주장의 논리력, 언어구사능력, 태도 및 성실성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf", "src_title": "2026학년도 성결대학교 대학입학전형 선행학습영향평가 결과보고서"},
+    {"year": 2026, "track": "학생부교과(SKU창의적인재)", "unit": "공통", "type": "상황", "q": "디지털 교과서를 전면적으로 도입해 종이 교과서를 대체해야 한다는 주장에 대해 찬성과 반대 의견으로 토론해 주시기 바랍니다.", "context": "다대다 찬반 토론 주제", "follow": [], "intent": "주제의 이해력, 주장의 논리력, 언어구사능력, 태도 및 성실성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf", "src_title": "2026학년도 성결대학교 대학입학전형 선행학습영향평가 결과보고서"},
+    {"year": 2026, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "인성", "q": "지금까지 지원자의 삶에 가장 큰 영향을 주신 분이나 책이 있다면 소개해 주세요.", "context": "", "follow": [], "intent": "인성/사회성, 전공적합성, 의사소통능력", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf", "src_title": "2026학년도 성결대학교 대학입학전형 선행학습영향평가 결과보고서"},
+    {"year": 2026, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "인성", "q": "사회봉사를 한 경험이 있는지 또 중요하게 느낀 점은 무엇인지 간단하게 설명해 보세요.", "context": "", "follow": [], "intent": "인성/사회성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf", "src_title": "2026학년도 성결대학교 대학입학전형 선행학습영향평가 결과보고서"},
+    {"year": 2026, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "전공", "q": "지원자가 생각하는 이웃 사랑이 무엇인지 설명하고 어떻게 실천할 수 있는지 설명해 보세요.", "context": "", "follow": [], "intent": "인성/사회성, 전공적합성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf", "src_title": "2026학년도 성결대학교 대학입학전형 선행학습영향평가 결과보고서"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "전공", "q": "신학과에 지원한 동기가 있다면 무엇인지 말해보세요.", "context": "면접 전 사전 공개된 신학과 면접 문제", "follow": [], "intent": "전공적합성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "전공", "q": "현재 자신의 신앙을 가장 잘 보여주는 단어 하나를 말하고 설명해보세요.", "context": "사전 공개 문항", "follow": [], "intent": "전공적합성, 의사소통능력", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "전공", "q": "신학과에서 배우고 싶은 주제나 과목이 있다면 무엇인지 이유와 함께 말해보세요.", "context": "사전 공개 문항", "follow": [], "intent": "전공적합성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "전공", "q": "구약과 신약의 차이는 무엇이라고 알고 있는지 자신의 말로 설명해보세요.", "context": "사전 공개 문항", "follow": [], "intent": "전공적합성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "전공", "q": "신앙이 일상으로 이어지려면 무엇이 필요하다고 생각하는지 말해보세요.", "context": "사전 공개 문항", "follow": [], "intent": "전공적합성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "인성", "q": "어려움이나 실패를 겪은 후 배우거나 성장한 점이 있다면 말해주세요.", "context": "사전 공개 문항", "follow": [], "intent": "인성/사회성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "인성", "q": "답을 찾는 중인 질문이 있다면 무엇이고 왜 그 질문이 중요한지 말해주세요.", "context": "사전 공개 문항", "follow": [], "intent": "의사소통능력", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "인성", "q": "본인이 생각하거나 다른 사람이 말하는 자신의 장단점은 무엇인지 말해주세요.", "context": "사전 공개 문항", "follow": [], "intent": "인성/사회성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "인성", "q": "친구 또는 공동체 구성원과 의견이 달랐을 때 어떤 노력을 했는지 말해주세요.", "context": "사전 공개 문항", "follow": [], "intent": "인성/사회성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "인성", "q": "공동체 생활에서 가장 중요한 것은 무엇이라고 생각하는지 말해보세요.", "context": "사전 공개 문항", "follow": [], "intent": "인성/사회성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "상황", "q": "다른 문화나 종교를 가진 사람과 만날 때 어떤 태도를 보여야 할지 말해보세요.", "context": "사전 공개 문항", "follow": [], "intent": "인성/사회성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "상황", "q": "청소년/청년이 교회에 많지 않은데 교회가 더 고민해야 할 점은 무엇일까요?", "context": "사전 공개 문항", "follow": [], "intent": "전공적합성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "상황", "q": "점점 늘어나는 국내 외국인을 대할 때 중요하다고 생각하는 태도는 무엇일까요?", "context": "사전 공개 문항", "follow": [], "intent": "인성/사회성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"},
+    {"year": 2027, "track": "학생부교과(목회자추천자·미래인재)", "unit": "신학과", "type": "상황", "q": "AI 시대에 교회나 신학대학이 어떤 도움을 줄 수 있을지 말해보세요.", "context": "사전 공개 문항", "follow": [], "intent": "전공적합성", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "src_title": "2027학년도 수시모집 신학과 면접 문제(입학처 공지)"}
+  ],
+  "tips": [
+    {"text": "SKU창의 토론면접은 정답이 있는 지식이 아니라 고교 교육과정에서 접했을 사회·문화·과학·기술 분야 시사 이슈에 대해 자기 의견을 논리적으로 표현하는지를 본다(보고서 위원 의견).", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf"},
+    {"text": "토론면접은 조(2~4명) 단위로 문제를 추첨해 7분 준비 후 8분 토론한다. 준비실에서 받은 시험지와 볼펜은 면접장에서도 쓸 수 있고 개인 필기도구는 불가. 교복·생활복 착용 금지, 결시자는 불합격.", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202610/fecc03eaf894e3bcecc91fd5272dde43.pdf"},
+    {"text": "대학은 지원자 부담을 줄이기 위해 모집요강·홈페이지에 면접 문제 설명과 예시(토론 출제 유형 포함)를 게시하고, 신학과 면접 문항은 면접 전에 공지한다.", "source": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf"}
+  ],
+  "changes_2028": "2028 대학입학전형시행계획: SKU창의전형이 248명(21개 학부·과) → 73명(자율전공 3개 학부·융합학부)으로 축소되고 1단계 6배수 → 4배수. 학생부종합 영암인재(면접형) 48명 신설(1단계 학생부 100% 4배수 → 2단계 40% + 개별면접 60%), 영암인재(서류형) 186 → 210명 확대. 기독교전형(기독교교육상담학과 10명, 교과 100%) 신설.",
+  "sources": [
+    {"title": "2028학년도 성결대학교 대학입학전형시행계획(배포용)", "url": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202606/7aa7e17718060d4adaee9f0e8c9e7a90.pdf", "year": 2028},
+    {"title": "2027학년도 수시모집 신학과 면접 문제(배포용)", "url": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202609/bd969b6a3c7f5a0db7d348612e3bce74.pdf", "year": 2027},
+    {"title": "2027학년도 수시 SKU창의전형 면접고사 유의사항·조별 시간", "url": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202610/fecc03eaf894e3bcecc91fd5272dde43.pdf", "year": 2027},
+    {"title": "2026학년도 대학입학전형 선행학습영향평가 결과보고서", "url": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/cc6241fed0a2f8b924ee2cf460af19c2.pdf", "year": 2026},
+    {"title": "2025학년도 대학입학전형 선행학습영향평가 결과보고서", "url": "https://ipsi.sungkyul.ac.kr/files/ipsi/content/202604/939b8961a7ec72855fc665f7a547597a.pdf", "year": 2025},
+    {"title": "성결대학교 대학이념·인재상", "url": "https://www.sungkyul.ac.kr/skukr/233/subview.do", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "SKU창의 토론 주제는 2025·2026 보고서에 같은 3개만 실려 있음(실제 출제 주제 전체는 비공개). 2024학년도 이전 보고서는 입학처 게시판에 없음. 영암인재(면접형)는 2028 신설이라 기출 없음. 면접위원 수, 평가요소별 배점, 영암인재(면접형) 모집단위별 인원은 확인하지 못함. 체육특기자 면접 문항(보고서 수록)은 일반 수험생 대상이 아니라 제외."
+}

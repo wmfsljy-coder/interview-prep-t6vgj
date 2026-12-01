@@ -1,0 +1,85 @@
+{
+  "id": "ysu",
+  "name": "영산대학교",
+  "short": "영산대",
+  "campus": "양산캠퍼스(경남 양산시 주남동)·해운대캠퍼스(부산 해운대구)",
+  "region": "경남",
+  "city": "경남 양산시",
+  "address": "경상남도 양산시 주남로 288",
+  "lat": 35.3800, "lng": 129.0520,
+  "type": "사립",
+  "admission_url": "https://ipsi.ysu.ac.kr/",
+  "talent": {
+    "summary": "건학이념 원융무애·홍익인간 구현을 위해 지혜(W)와 공감(I)으로 자신과 세상을 주도(S)하는 기업가 정신(E)을 갖춘 'WISE 인재'를 인재상으로 한다. 교육목적은 참된 인성, 창의성, 실용성이다.",
+    "keywords": ["WISE 인재", "지혜(Wisdom)", "공감(Interpersonal skill)", "자기주도(Self-path building)", "융합실무(Entrepreneurship)", "원융무애", "홍익인간"],
+    "source": "https://www.ysu.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN028"
+  },
+  "doc_eval": {
+    "elements": [],
+    "note": "학생부종합전형이 없고 면접전형도 학생부교과(교과성적) 전형이라 서류 정성평가 요소가 없음.",
+    "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyMjUwLFk=",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 면접전형",
+      "kind": "교과",
+      "units": "학생부 60% + 면접 40%: 항공관광학과, 레저스포츠관광학과, 게임VR학과, 태권도학과, 동양무예학과 / 학생부 70% + 면접 30%: 간호학과, 물리치료학과, 치위생학과, 경찰행정학과",
+      "stage": "일괄합산(교과 + 면접), 수능최저 없음",
+      "format": "기타",
+      "time_min": 15,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "지원동기/전공 적합성", "weight": "", "desc": "지원동기 및 전공에 대한 이해도, 비전에 관한 질의응답"},
+        {"name": "논리성/표현력/창의성", "weight": "", "desc": "사회적 이슈에 대한 논리적 표현에 관한 질의응답"},
+        {"name": "인성/예절/가치관", "weight": "", "desc": "인성 및 가치관에 관한 질의응답"},
+        {"name": "기타 학업성취능력/잠재력", "weight": "", "desc": "학업성취방법 및 잠재력에 관한 질의응답"}
+      ],
+      "notes": "구술평가 원칙, 15분 내외. 다수(3~4명)의 면접관이 다수(3~4명)의 수험생에게 질의응답(2026 보고서 기준). 학과별 면접 질문·평가기준을 입학처가 사전 공개. 자유복장(교복 제외), 결시자 불합격.",
+      "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyMjUwLFk=",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "항공관광학과", "type": "전공", "q": "승무원에 관심을 두게 된 계기와 항공관광학과에 지원한 동기를 말해보세요", "context": "", "follow": [], "intent": "지원동기와 전공의 이해도: 지원동기를 구체적 이유·사례로 진솔하게 설명하는가", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "항공관광학과", "type": "인성", "q": "살면서 가장 잘했다고 생각하는 선택과 가장 후회하는 선택이 있다면?", "context": "", "follow": [], "intent": "논리성·표현력·창의성: 질문을 정확히 이해하고 구체적 사례로 논리적으로 설명하는가", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "항공관광학과", "type": "인성", "q": "훌륭한 서비스 종사자에게 가장 필요한 덕목이 무엇이라고 생각하는지요?", "context": "", "follow": [], "intent": "인성·예절·가치관: 긍정적 태도, 서비스직에 맞는 밝은 표정, 배려심과 봉사 정신", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "레저스포츠관광학과", "type": "인성", "q": "외모지상주의에 대해 어떻게 생각하나요?", "context": "", "follow": [], "intent": "외모에 대한 확실한 기준과 자기 의견을 통한 논리성, 표현력 평가", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "레저스포츠관광학과", "type": "인성", "q": "고교시절 리더십을 발휘한 사례를 들어보세요.", "context": "", "follow": [], "intent": "주도적인 리더십 평가", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "경찰행정학과", "type": "전공", "q": "범죄가 발생한 후 처벌하는 것과 범죄를 미리 예방하는 것 중 어느 것이 더 중요하다고 생각하나요?", "context": "2027학년도 모집단위명은 법행정학부(경찰행정전공)", "follow": [], "intent": "전공에 대한 관심도와 선택 이유의 구체성", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "경찰행정학과", "type": "전공", "q": "만 14세 미만 촉법소년은 범죄를 저질러도 형사재판을 받지 않은 상황에서, 촉법소년 연령 기준에 대한 본인의 의견과 그 이유를 이야기해 주세요.", "context": "청소년 범죄 연령이 낮아지고 수법도 잔혹해지는 추세라는 설명이 앞에 붙음.", "follow": [], "intent": "구체적 논거 제시에 의한 창의적이고 논리적인 사고력", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "경찰행정학과", "type": "상황", "q": "층간소음이 발생하여 신고를 받고 출동하였습니다. 동료가 신원을 확인하고 있는데, 다른 곳에서 여성의 비명이 들립니다. 당신은 어떻게 대처하시겠습니까? 그런 행동을 한 이유는 무엇입니까?", "context": "", "follow": [], "intent": "질문 이해도와 창의적·논리적 사고력", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "경찰행정학과", "type": "상황", "q": "당신이 만약 경찰이라면, 상관이 부당한 일을 지시한다면 어떻게 대처하겠습니까?", "context": "", "follow": [], "intent": "합리적·윤리적 판단능력", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "게임VR학과", "type": "전공", "q": "확률형 아이템 규제나 게임 중독 질병 코드 등록 등 최근 게임 업계의 주요 이슈 중 하나를 선택하고, 이에 대한 본인의 견해를 말씀해 주세요.", "context": "2027학년도 모집단위명은 게임콘텐츠학과", "follow": [], "intent": "사회적·산업적 이슈에 대해 논리적으로 표현할 수 있는가", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "게임VR학과", "type": "전공", "q": "게임을 개발할 때 '대중성(상업성)'과 '독창성(예술성)' 중 어느 것이 더 중요하다고 생각하는지 이에 대한 본인의 견해를 말씀해 주세요.", "context": "", "follow": [], "intent": "논리성·창의성", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "게임VR학과", "type": "인성", "q": "고등학교 시절 팀 활동(수행평가, 동아리 등) 중 무임승차를 하거나 참여도가 낮은 팀원이 있었다면 어떻게 대처했나요?", "context": "", "follow": [], "intent": "공동체 의식과 협업 능력, 타인 배려", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "간호학과", "type": "전공", "q": "'AI 간호사'가 도입되는 시대에, 인간 간호사의 역할은 앞으로 어떻게 변화할 것이라고 생각하나요?", "context": "", "follow": [], "intent": "주어진 질문에 대한 논리적·창의적 답변 정도", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "간호학과", "type": "전공", "q": "최근 간호 인력 부족 문제로 외국 간호사를 국내에 도입하자는 의견이 있습니다. 이에 대해 어떻게 생각하나요?", "context": "", "follow": [], "intent": "논리적·창의적 답변 정도", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "간호학과", "type": "상황", "q": "경제적인 이유로 꼭 아르바이트를 해야 하는 상황인데, 교수님이 갑자기 보강을 하신다고 합니다. 당신의 선택은 무엇이며, 그 이유는 무엇인가요?", "context": "", "follow": [], "intent": "우선순위 판단과 책임, 상황 조율 능력", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "간호학과", "type": "상황", "q": "외국인 환자나 보호자를 응대할 때, 언어나 문화가 달라 어려움이 생긴다면 어떻게 대응하겠습니까?", "context": "", "follow": [], "intent": "갈등 상황에서의 대처 방식과 소통 능력", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "물리치료학과", "type": "전공", "q": "물리치료사가 환자를 치료할 때 가장 먼저 고려해야 할 것은 무엇이라고 생각합니까?", "context": "", "follow": [], "intent": "물리치료사 직무에 대한 이해도", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "물리치료학과", "type": "인성", "q": "본인이 실수했을 때 어떻게 행동하는 것이 바람직하다고 생각합니까?", "context": "", "follow": [], "intent": "다른 사람을 이해할 수 있는 인성, 문제해결 능력", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "치위생학과", "type": "전공", "q": "치과위생사라는 직업이 우리 사회에 왜 필요하다고 생각하나요?", "context": "", "follow": [], "intent": "치과위생사 가치관 정립과 역할 이해", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "치위생학과", "type": "인성", "q": "학교생활에서 발생한 문제의 해결을 위해 자신이 노력한 사례를 이야기해 주세요.", "context": "", "follow": [], "intent": "타인에 대한 배려심, 적극성 및 실천능력", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "태권도학과", "type": "전공", "q": "태권도의 가라데설에 대해 이야기 해주세요.", "context": "", "follow": [], "intent": "논쟁적인 주제에 대해 감정적이지 않고 균형 잡힌 시각으로 근거를 들어 설명하는가", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "태권도학과", "type": "전공", "q": "인성교육은 AI가 대체할 수 없는 영역입니다. 이러한 흐름 속에서 태권도가 가진 성장 잠재력과 발전 가능성을 어떻게 생각하나요?", "context": "", "follow": [], "intent": "AI 시대에도 대체 불가능한 태권도 지도자의 역할 이해", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2027, "track": "학생부교과(면접전형)", "unit": "동양무예학과", "type": "인성", "q": "무예를 시작하게 된 계기와 지금까지 무예를 수련하면서 즐거웠던 경험에 대해 1분 동안 설명해 보시기 바랍니다.", "context": "", "follow": [], "intent": "논리적 표현 방법 및 창의성", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "src_title": "2027학년도 영산대학교 수시모집 면접고사 문항"},
+    {"year": 2026, "track": "학생부교과(면접전형)", "unit": "항공관광학과", "type": "인성", "q": "동아리 활동을 하면서 가장 힘들었던 갈등은 무엇이고, 어떻게 해결했나요?", "context": "", "follow": [], "intent": "인성·예절·가치관", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzg5ODg5LFk=", "src_title": "2026학년도 영산대학교 선행학습영향평가 결과 보고서"},
+    {"year": 2026, "track": "학생부교과(면접전형)", "unit": "항공관광학과", "type": "인성", "q": "고등학교 다니면서 가장 성실하게 생활했던 일은 무엇인가요?", "context": "", "follow": [], "intent": "인성·예절·가치관", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzg5ODg5LFk=", "src_title": "2026학년도 영산대학교 선행학습영향평가 결과 보고서"}
+  ],
+  "tips": [
+    {"text": "면접은 교과 관련 사항이 아니라 지원동기, 전공 이해도, 논리성·표현력·창의성, 인성·예절·가치관, 잠재력을 평가하며, 대학이 학과별 질문과 평가기준을 미리 공개하므로 공개 문항으로 답변을 준비할 수 있다.", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzg5ODg5LFk="},
+    {"text": "면접은 자유복장(교복 제외)으로 단정하게, 휴대폰은 전원을 끄고, 신분증 지참. 시간대별(1~3타임)로 지정된 대기실 도착시간을 지킬 것. 결시자·제출서류 미제출자는 불합격.", "source": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk0MDk3LFk="}
+  ],
+  "changes_2028": "면접전형 반영비율: 항공관광·레저스포츠관광·게임VR·태권도·동양무예 학생부 60% + 면접 40%, 간호·물리치료·치위생·경찰행정 학생부 70% + 면접 30%(2026과 같은 구분). 2028 시행계획 주요 변경은 모집단위 개편, 정시 나군 일반전형 신설, 교과 반영방법 등으로 면접 방식 변경은 없음.",
+  "sources": [
+    {"title": "영산대학교 2028학년도 대학입학전형 시행계획(안)_수정", "url": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyMjUwLFk=", "year": 2028},
+    {"title": "2027학년도 수시모집 면접고사 문항", "url": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzkyNjY3LFk=", "year": 2027},
+    {"title": "2027학년도 수시모집 양산캠퍼스 면접고사 안내", "url": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzk0MDk3LFk=", "year": 2027},
+    {"title": "2026학년도 영산대학교 선행학습영향평가 결과", "url": "https://ipsi.ysu.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsMzg5ODg5LFk=", "year": 2026},
+    {"title": "영산대학교 건학이념과 인재상", "url": "https://www.ysu.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN028", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "학생부종합전형이 없어 서류평가 요소 없음. 면접시간·면접관 수(3~4명 다대다)는 2026 보고서 기준이며 2028 계획은 '다수의 면접관이 다수의 수험생에게 질의응답, 15분 내외'로만 기재. 2025학년도 이전 문항은 확인하지 않음. 공개 문항 PDF에는 '모범답안' 칸이 있으나 추출본에는 답안 내용이 없음. 재외국민·외국인 전형 면접은 제외."
+}

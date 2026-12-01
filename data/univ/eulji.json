@@ -1,0 +1,111 @@
+{
+  "id": "eulji",
+  "name": "을지대학교",
+  "short": "을지대",
+  "campus": "성남캠퍼스(수정구)·의정부캠퍼스·대전캠퍼스(의예과)",
+  "region": "경기",
+  "city": "경기 성남시 수정구",
+  "address": "경기도 성남시 수정구 산성대로 553",
+  "lat": 37.4592, "lng": 127.1676,
+  "type": "사립",
+  "admission_url": "https://admission.eulji.ac.kr/",
+  "talent": {
+    "summary": "학생부종합 EU면접형 지원자격에서 '올바른 인성과 전공적합성을 갖춘 창의적 HUMAN인재로서 스스로를 추천할 수 있는 자'를 선발 대상으로 밝히고 있다. 보건의료 특성화 대학으로 학업·진로·공동체역량을 블라인드 다수-다단계로 평가한다.",
+    "keywords": ["창의적 HUMAN인재", "올바른 인성", "전공적합성", "보건의료인재"],
+    "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "35%", "items": ["학업성취도", "학업태도 및 탐구력"]},
+      {"name": "진로역량", "weight": "35%", "items": ["계열(전공) 관련 교과 이수 노력", "계열(전공) 관련 교과 성취도", "진로 탐색 활동과 경험"]},
+      {"name": "공동체역량", "weight": "30%", "items": ["협업 소통능력", "성실성과 규칙준수", "나눔과 배려", "리더십"]}
+    ],
+    "note": "EU면접형 기준(2027 수시모집요강). 서류형 전형(EU서류형 등)은 학업 40·진로 30·공동체 30. 학교생활기록부 대입정보제공항목만 블라인드로 활용, 교과는 석차등급·성취도·원점수·평균·표준편차를 정성평가하며 세부 항목을 문항당 배점화하지 않음.",
+    "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합 EU면접형",
+      "kind": "학종",
+      "units": "간호대학·보건과학대학·전체 학부(성남·의정부 등, 의예과 제외) 123명(2028)",
+      "stage": "1단계 서류(학생부 교과/비교과) 100%(4배수) → 2단계 1단계 성적 70% + 면접 30%",
+      "format": "서류확인",
+      "time_min": null,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "계열(전공) 적합성", "weight": "30%", "desc": "계열(전공)에 대한 관심과 이해, 계열(전공) 관련 활동과 진로계획"},
+        {"name": "발전 가능성", "weight": "30%", "desc": "창의적 문제해결력, 자기주도성"},
+        {"name": "인성", "weight": "20%", "desc": "성실성과 규칙준수, 협업과 소통역량"},
+        {"name": "자세 및 태도", "weight": "20%", "desc": "면접태도 및 자세, 제출서류 진위여부"}
+      ],
+      "notes": "서류기반 일반면접(제출서류 기반으로 서류 진위를 종합 검증), 입학사정관 등이 참여하는 블라인드 면접. 성명·수험번호·출신고교명·고교유형·부모 직업 언급 금지, 교복 대신 단정한 사복. 2027학년도는 성남캠퍼스에서 시행. 수능최저 없음. 평가항목 비율은 2027 요강 기준(추후 변경 가능 명시).",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=0e9c5dfe-9c06-40f6-afa2-800da3e0a06b&q_fileSn=876938",
+      "basis_year": 2028
+    },
+    {
+      "track": "의예과 MMI(학교장추천·지역의료인재(일반형)·기회균형·농어촌학생 / 학생부종합 지역의사선발)",
+      "kind": "기타",
+      "units": "의예과(대전캠퍼스)",
+      "stage": "학교장추천·기회균형·농어촌: 교과 70% + 면접 30% / 지역의료인재(일반형): 1단계 교과 100%(4배수) → 2단계 70% + 면접 25% + 서류 5% / 지역의사선발: 1단계 서류 100%(4배수) → 2단계 70% + 면접 30%",
+      "format": "MMI",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": null,
+      "eval": [
+        {"name": "인성(교과전형)", "weight": null, "desc": "제시문 기반 인성 MMI"},
+        {"name": "인성+일반(지역의사선발)", "weight": null, "desc": "제시문 + 학교생활기록부 기반"}
+      ],
+      "notes": "다수의 방을 이동하며 방마다 다른 역량을 평가, 방당 10분 내외(time_min은 방당). 수능최저: 탐구(평균) 포함 3개 영역 합 6 이내. 성남캠퍼스 기준 수험생에게는 해당 적음.",
+      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=0e9c5dfe-9c06-40f6-afa2-800da3e0a06b&q_fileSn=876938",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "생기부기반", "q": "미인정 결석과 지각이 다소 있는 편인데, 특별한 사유가 있었나요?", "context": "출결에 미인정 결석·지각이 있는 경우", "follow": [], "intent": "전년도 실제 면접 문항(대학 공개)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "인성", "q": "봉사 활동 시간이 많은 편입니다. 가장 의미 있었던 봉사 경험과 느낀 점을 말해 주세요.", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "생기부기반", "q": "성적을 꾸준히 올리며 가장 힘들었던 과목은 무엇이었고, 어떤 노력을 통해 극복했나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "인성", "q": "행동특성에 기재된 타인과의 갈등이 발생했을 때 회피하지 않고 직면했던 당시 상황과 본인만의 해결 방법을 이야기해 주세요.", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "생기부기반", "q": "공학에 관심이 많다가 학년이 바뀌면서 관심 분야가 바뀐 것으로 보입니다. 특별한 계기가 있나요?", "context": "학생부 진로 희망이 바뀐 경우", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "임상병리학과", "type": "생기부기반", "q": "3학년 동아리 활동에서 탐구했던 '항원-항체 반응 및 효소 반응 기반 센서의 원리'를 이야기해 보세요.", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 문항 내용으로 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "간호학과", "type": "생기부기반", "q": "교과 시간에 '치료용 주사액의 약효 지속시간'에 대한 문항을 제시했다고 하는데, 이를 해결하는 과정에 대해 지수함수와 연관 지어 설명해 주세요.", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "임상병리학과", "type": "생기부기반", "q": "진로 활동에서 분석했던 '비예기항체'의 개념과 수혈에서 이것이 중요한 이유는 무엇인가요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "응급구조학과", "type": "생기부기반", "q": "동아리 시간 때 '응급처치 시뮬레이션을 기획하고, 심폐소생술의 단계별 효과를 설명하는 자료를 제작하여 발표'하였다고 하는데 어떤 내용이었나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "물리치료학과", "type": "전공", "q": "2학년 진로활동 시간에 '물리치료학과의 커리큘럼'을 심도 있게 조사했다고 하는데, 본인이 가장 배우고 싶다고 생각한 과목과 그 이유는 무엇인가요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "의료경영학과", "type": "생기부기반", "q": "진로활동 시간에 조사한 '베이즈 정리의 개념과 데이터 분석에서의 활용 가능성'을 설명해 보세요.", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "생기부기반", "q": "스마트 의료기기 사용 확대에 관한 찬반 토론을 주도했다는 내용이 있는데, 이 주제에 대한 찬성과 반대 의견은 각각 어떤 내용이었나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "인문사회계열학부", "type": "생기부기반", "q": "진로활동 시간에 사회복지사에 대한 정의를 다각도에서 바라보려고 노력한 활동들이 있는데, 가장 와닿았던 정의는 무엇인가요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2026, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "생기부기반", "q": "3학년 창의적 체험활동 시간에 진행한 '글로벌 전공이슈 토론'에서 다룬 미성년자의 소셜미디어 사용 규제에 대한 본인의 생각은 무엇인가요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "src_title": "2027학년도 을지대학교 수시모집요강 '전년도(2026학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "생기부기반", "q": "1학년 입학 이후 성적이 꾸준히 올랐습니다. 특별한 계기나 학습방법이 있었나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(대학 공개)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "인성", "q": "봉사활동이 현저히 적은 데, 그 이유는 무엇이고 본인에게 봉사활동은 어떤 의미인가요?", "context": "봉사활동 기록이 적은 경우", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "인성", "q": "학급자치회 임원으로 활동하면서 어떤 점이 가장 보람 있었고, 어떤 점이 가장 어려웠나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "임상병리학과", "type": "생기부기반", "q": "'말초혈액도말 진단법'을 주제로 탐구 활동을 한걸로 보입니다. 관련해서 알아낸 내용에 대해 얘기해주세요.", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "방사선학과", "type": "생기부기반", "q": "진로활동 시간에 '자기공명 원리를 이용한 MRI 원리를 탐구한 후'라고 적혀있는데, 지구과학과 MRI는 어떤 관련성이 있다고 생각하나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "물리치료학과", "type": "생기부기반", "q": "동아리 활동에 '물리치료와 재활의학, 작업치료의 연관성 및 차이점에 대한 자료조사'가 기재되어있는데, 어떤 내용인가요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "공통", "type": "생기부기반", "q": "행동특성에 '인공지능과 머신러닝의 차이와 인공지능의 다양한 활용 분야를 담아냄'이라는 내용이 있는데, 인공지능과 머신러닝의 차이에 대해 설명해주세요.", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "자연계열학부", "type": "생기부기반", "q": "동아리활동에서 참외와 꿀의 pH를 측정하고 피부에 발라보는 실험을 설계하고 수행할 때 pH측정은 어떻게 하였나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2025, "track": "학생부종합(EU면접형)", "unit": "인문사회계열학부", "type": "생기부기반", "q": "기본 교육 중 청소년 마약 거래 및 복용과 중독 예방 교육을 받았다고 했는데, 그 내용을 바탕으로 본인이 제시한 예방이나 근절을 위한 대책은 무엇이었나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "src_title": "2026학년도 을지대학교 수시모집요강 '전년도(2025학년도) 면접문항 예시'"},
+    {"year": 2024, "track": "학생부종합(EU자기추천)", "unit": "공통", "type": "인성", "q": "지원자 꿈의 변천사에 대해 설명해 주세요.", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(대학 공개)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2025/2025sy_eu_susiguide.pdf", "src_title": "2025학년도 을지대학교 수시모집요강 '전년도(2024학년도) 면접문항 예시'"},
+    {"year": 2024, "track": "학생부종합(EU자기추천)", "unit": "공통", "type": "인성", "q": "자신은 리더십 또는 팔로우십 중에 무엇이 더 주를 이루나요? 발휘되었던 경험이 있나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2025/2025sy_eu_susiguide.pdf", "src_title": "2025학년도 을지대학교 수시모집요강 '전년도(2024학년도) 면접문항 예시'"},
+    {"year": 2024, "track": "학생부종합(EU자기추천)", "unit": "간호학과", "type": "생기부기반", "q": "보건의료 관련 동아리 활동에서 보건지식, 감염, 의학 이슈, 심폐소생술 등 다양한 활동을 하였는데 간호와 가장 관련 있는 주제는 무엇이라고 생각하나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2025/2025sy_eu_susiguide.pdf", "src_title": "2025학년도 을지대학교 수시모집요강 '전년도(2024학년도) 면접문항 예시'"},
+    {"year": 2024, "track": "학생부종합(EU자기추천)", "unit": "안경광학과", "type": "전공", "q": "사람이 하는 일과 기계가 하는 일을 분석하여 'VR 눈 검안사'라는 미래직업을 상상했는데, 향후 안경사의 직업에 어떠한 변화가 올 것으로 생각하나요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2025/2025sy_eu_susiguide.pdf", "src_title": "2025학년도 을지대학교 수시모집요강 '전년도(2024학년도) 면접문항 예시'"},
+    {"year": 2024, "track": "학생부종합(EU자기추천)", "unit": "인문사회계열학부", "type": "상황", "q": "아동과 복지에 관심이 많은데, 학대받는 아동을 찾아내어 도움을 주기 위해 정부가 해야 할 역할은 무엇일까요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항(모집단위는 추정)", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2025/2025sy_eu_susiguide.pdf", "src_title": "2025학년도 을지대학교 수시모집요강 '전년도(2024학년도) 면접문항 예시'"},
+    {"year": 2024, "track": "학생부종합(EU자기추천)", "unit": "공통", "type": "상황", "q": "사회문제로 스마트폰중독을 제시했는데, 스마트폰과의존은 어떤 문제를 발생시킬까요?", "context": "", "follow": [], "intent": "전년도 실제 면접 문항", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2025/2025sy_eu_susiguide.pdf", "src_title": "2025학년도 을지대학교 수시모집요강 '전년도(2024학년도) 면접문항 예시'"}
+  ],
+  "tips": [
+    {"text": "EU면접형은 서류기반면접이라 지원자마다 질문이 다르다. 대학은 '기출문제의 모범답안을 준비하여 외우기보다는 나의 경험에 대입해 깊이 있는 내면의 성찰이 드러나길 기대'한다고 밝혔다.", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"},
+    {"text": "질문은 출결·봉사·임원·성적 추이·진로 변화 같은 학생부 전체 흐름과, 세특·창체에 적힌 탐구 주제의 원리·내용을 묻는 형태가 많다(공개된 실제 문항 기준). 자세 및 태도 항목에서 '제출서류 진위여부'도 평가한다.", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"},
+    {"text": "블라인드 면접: 성명·수험번호·출신고교명·고교유형·부모 직업을 언급하거나 유추할 정보를 주면 안 되며, 교복 대신 단정한 사복을 입는다.", "source": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf"}
+  ],
+  "changes_2028": "2028 대학입학전형계획: EU면접형(123명)은 1단계 서류 100%(4배수) → 2단계 70% + 면접 30%로 유지. EU서류형·기회균형(정원내)은 학생부종합(서류 100%)에서 학생부교과(1단계 교과 100% 4배수 → 2단계 70% + 서류 30%, 면접 없음)로 전환. 의예과는 학교장추천·기회균형·농어촌 면접 비중이 30%로 커지고(교과 70%), 지역의료인재(일반형)에 면접 25%·서류 5%, 지역의사선발이 학생부종합(서류 → 면접 30%)으로 바뀜(모두 MMI). 의예과 수능최저는 탐구 포함 3개 합 6 이내로 변경.",
+  "sources": [
+    {"title": "2028학년도 을지대학교 대학입학전형계획(울산진로진학지원센터 게시본, 대학 원본 PDF)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=0e9c5dfe-9c06-40f6-afa2-800da3e0a06b&q_fileSn=876938", "year": 2028},
+    {"title": "2028학년도 대학입학전형 시행계획 공지(을지대 입학처)", "url": "https://admission.eulji.ac.kr/index.html?act=view&bbsno=72748&boardno=545&menuno=2750&siteno=195", "year": 2028},
+    {"title": "2027학년도 을지대학교 수시모집요강", "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2027/2027sy_eu_susiguide.pdf", "year": 2027},
+    {"title": "2026학년도 을지대학교 수시모집요강", "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2026/2026sy_eu_susiguide.pdf", "year": 2026},
+    {"title": "2025학년도 을지대학교 수시모집요강", "url": "https://admission.eulji.ac.kr/webshr/univ/download/ipsi/2025/2025sy_eu_susiguide.pdf", "year": 2025}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "선행학습 영향평가 보고서는 확인하지 않았고(입학처 게시판 접속이 불안정), 대신 모집요강에 대학이 공개한 '전년도 실제 면접 문항'을 사용. 질문의 모집단위(unit)는 요강에 표시가 없어 문항 내용으로 추정한 것이 많음. 2028 계획 PDF는 입학처 공지 페이지가 열리지 않아 울산진로진학지원센터 게시본을 사용. EU면접형 면접 시간·면접위원 수 미공개. 의예과 MMI 기출과 평가요소는 수집하지 않음."
+}

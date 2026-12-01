@@ -1,0 +1,86 @@
+{
+  "id": "cs",
+  "name": "창신대학교",
+  "short": "창신대",
+  "campus": "창원시 마산회원구 본교",
+  "region": "경남",
+  "city": "경남 창원시 마산회원구",
+  "address": "경상남도 창원시 마산회원구 팔용로 262",
+  "lat": 35.2440, "lng": 128.5900,
+  "type": "사립",
+  "admission_url": "https://admission.cs.ac.kr/",
+  "talent": {
+    "summary": "교훈 '성실과 봉사' 아래 인성기반의 지역혁신형 융·복합 인재 양성을 교육목표로 하며, 인재상은 윤리적 봉사인(타인에게 봉사하는 실천인), 창의적 전문인(현장문제 해결능력을 갖춘 전문인), 실천적 혁신인(능동적이고 주도적인 혁신인)이다.",
+    "keywords": ["성실과 봉사", "윤리적 봉사인", "창의적 전문인", "실천적 혁신인", "인성", "창의융합", "소통", "글로컬", "AI"],
+    "source": "https://www.cs.ac.kr/document/intro2_3"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "25%", "items": ["기초학업성취도(전 교과·주요 교과 성취 수준, 원점수/평균/표준편차)", "학업태도 및 의지(수업 참여도, 지적호기심을 통한 확장 노력)"]},
+      {"name": "진로역량", "weight": "50%", "items": ["전공(계열) 관련 이수 노력(과목 선택 적절성 및 이수 성과)", "전공(계열) 관련 성취도(세특 내 전공 관련 심화 탐구)", "진로 탐색 활동과 경험(창체·독서 활동 연계성)"]},
+      {"name": "공동체역량", "weight": "25%", "items": ["진로 탐색 활동과 경험", "협업 및 소통능력(갈등 관리, 협업, 리더십 발휘 사례)"]}
+    ],
+    "note": "2028 신설 학생부종합 CSU종합전형(간호학과 20명)에만 해당. 입학사정관 2인 이상의 독립적 정성 종합평가. CSU면접전형은 교과 성적 전형.",
+    "source": "https://admission.cs.ac.kr/api/attach/view?BOARD_ID=388&FILE_ID=10959&MENU_CD=569&PATH=%2F569%2F",
+    "basis_year": 2028
+  },
+  "interviews": [
+    {
+      "track": "학생부교과 CSU면접전형(2027 명칭: 창신인재면접전형)",
+      "kind": "교과",
+      "units": "전 모집단위 180명",
+      "stage": "일괄합산: 학생부 60% + 면접 40%(면접 400점 만점, 최저 280점)",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "인성 및 태도", "weight": "100점", "desc": "공동체의 일원으로서 필요한 바람직한 사고와 행동, 면접과정에서의 면접 태도(공통평가문항 1)"},
+        {"name": "의사소통능력 및 표현력", "weight": "100점", "desc": "평가문항 이해, 논리적 사고력, 생각을 효과적으로 표현·전달하는 역량(공통평가문항 2)"},
+        {"name": "지원동기 및 전공관심도", "weight": "150점", "desc": "모집단위(학과) 이해도, 전공학습 목표, 대학생활 목표 확인(학과평가문항 1)"},
+        {"name": "평가위원 종합평가", "weight": "50점", "desc": "면접태도, 가치관, 대학 인재상 적합성 등 종합평가(질문 없음)"}
+      ],
+      "notes": "평가위원 2~3명, 수험생 3~5명 공동 구술면접 10분 내외, 문항당 1분 내외 답변(자기소개·꼬리질문 없음). 면접 문항 100% 사전 공개(2027). 배점 구성은 2027 공개 출제문항 기준. interviewers는 최대값(2~3명).",
+      "source": "https://admission.cs.ac.kr/api/attach/view?BOARD_ID=388&FILE_ID=10959&MENU_CD=569&PATH=%2F569%2F",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합 CSU종합전형 [2028 신설]",
+      "kind": "학종",
+      "units": "간호학과 20명",
+      "stage": "1단계 서류(학업·진로·공동체역량) 5배수 → 2단계 학생부종합 60% + 학생부교과 20% + 면접 20%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "CSU면접전형과 동일", "weight": "20%", "desc": "적성, 인성, 태도, 의사소통 능력, 표현력, 전공에 대한 관심도 등 대학 평가기준에 의한 종합평가"}
+      ],
+      "notes": "면접은 CSU면접전형과 동일하게 진행. 두 전형 동시 지원 시 각각 면접 응시.",
+      "source": "https://admission.cs.ac.kr/api/attach/view?BOARD_ID=388&FILE_ID=10959&MENU_CD=569&PATH=%2F569%2F",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2027, "track": "창신인재면접전형", "unit": "공통", "type": "인성", "q": "지원자가 중·고등학교 시절 동안 타인을 배려했거나 공동체를 위해 노력했던 경험에 대해 말씀해 주세요.", "context": "공통평가문항 1(인성 및 태도, 100점)", "follow": [], "intent": "공동체의 일원으로서 필요한 바람직한 사고와 행동, 면접 태도", "source": "https://admission.cs.ac.kr/api/attach/download?BOARD_ID=399&MENU_CD=569&FILE_ID=11501&PATH=/569/", "src_title": "2027학년도 창신대학교 수시모집 면접 출제문항(공지용)"},
+    {"year": 2027, "track": "창신인재면접전형", "unit": "공통", "type": "인성", "q": "대학 축제는 주로 학생회비를 통해 운영됩니다. 최근에는 큰 비용을 들여 유명 연예인을 초청하는 대학 축제가 많은데, 이에 대해 지원자가 갖고 있는 의견에 대해 말씀해 주세요.", "context": "공통평가문항 2(의사소통능력 및 표현력, 100점)", "follow": [], "intent": "평가문항 이해, 논리적 사고력, 생각을 효과적으로 표현·전달하는 역량", "source": "https://admission.cs.ac.kr/api/attach/download?BOARD_ID=399&MENU_CD=569&FILE_ID=11501&PATH=/569/", "src_title": "2027학년도 창신대학교 수시모집 면접 출제문항(공지용)"},
+    {"year": 2027, "track": "창신인재면접전형", "unit": "공통", "type": "전공", "q": "지원하신 학과의 전공과 졸업 후 취업하게 될 전공 관련 직업이 AI 기술과 어떻게 융합 또는 발전할 것으로 생각되는지 지원자의 의견을 말씀해 주세요.", "context": "학과평가문항 1(지원동기 및 전공관심도, 150점)", "follow": [], "intent": "모집단위(학과) 이해도와 전공학습 목표, 대학생활 목표 확인", "source": "https://admission.cs.ac.kr/api/attach/download?BOARD_ID=399&MENU_CD=569&FILE_ID=11501&PATH=/569/", "src_title": "2027학년도 창신대학교 수시모집 면접 출제문항(공지용)"},
+    {"year": 2025, "track": "창신인재면접전형", "unit": "공통", "type": "상황", "q": "학교폭력 가해자에 대한 사회적 이슈가 끊임없이 제기되고 있습니다. 대학 졸업 후 첫 직장에서 만난 친한 동료가 학교폭력 가해 사실이 있다는 것을 우연히 알게 되었습니다. 지원자는 어떻게 행동할 것인지 말씀해 주십시오.", "context": "공통 평가문항", "follow": [], "intent": "공동체의 일원으로서 바람직한 사고와 행동, 논리적 사고력과 표현력", "source": "https://admission.cs.ac.kr/api/attach/view?BOARD_ID=354&FILE_ID=8649&MENU_CD=569&PATH=%2F569", "src_title": "2025학년도 창신대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "창신인재면접전형", "unit": "공통", "type": "전공", "q": "지원자가 우리 학과에 지원한 이유가 무엇이며, 합격 후 앞으로의 계획(학업과 진로 등)에 대해 말씀해 주십시오.", "context": "학과평가문항(지원동기)", "follow": [], "intent": "모집단위(학과)에 대한 지원자의 생각을 통해 대학 생활의 목표 확인", "source": "https://admission.cs.ac.kr/api/attach/view?BOARD_ID=354&FILE_ID=8649&MENU_CD=569&PATH=%2F569", "src_title": "2025학년도 창신대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "창신인재면접전형", "unit": "공통", "type": "전공", "q": "지원자는 우리 학과가 어떤 내용을 배우는 전공이라고 생각하고 있으며, 입학하기 위해 준비해 온 것이 있다면 말씀해 주십시오.", "context": "학과평가문항(적성, 전공관심도)", "follow": [], "intent": "모집단위(학과)에 대한 이해도, 전공 학습을 통해 얻고자 하는 목표 확인", "source": "https://admission.cs.ac.kr/api/attach/view?BOARD_ID=354&FILE_ID=8649&MENU_CD=569&PATH=%2F569", "src_title": "2025학년도 창신대학교 선행학습 영향평가 자체평가보고서"}
+  ],
+  "tips": [
+    {"text": "면접 문항은 100% 사전 공개되며, 수험생 3~5명이 함께 10분 내외로 문항당 1분 내외씩 답한다. 자기소개와 꼬리질문은 없다.", "source": "https://admission.cs.ac.kr/board/569/view?boardId=399&menuId=551"},
+    {"text": "수험표와 신분증을 지참하고 본인 면접시간 10분 전까지 대기실에 입실. 휴대폰 등 방해 물품 소지 불가, 대리응시·반입금지 물품 소지 시 퇴실 및 불합격. 서류제출 대상자가 기한 내 미제출하면 면접 응시 불가.", "source": "https://admission.cs.ac.kr/api/attach/download?BOARD_ID=399&MENU_CD=569&FILE_ID=11531&PATH=/569/"}
+  ],
+  "changes_2028": "면접 전형 명칭이 '창신인재면접'에서 'CSU면접'으로 바뀌고 전 모집단위 180명을 학생부 60% + 면접 40%로 선발. 학생부종합 CSU종합전형(간호학과 20명) 신설: 1단계 서류 5배수 → 학생부종합 60% + 교과 20% + 면접 20%.",
+  "sources": [
+    {"title": "2028학년도 창신대학교 대학입학전형 시행계획 주요사항", "url": "https://admission.cs.ac.kr/api/attach/view?BOARD_ID=388&FILE_ID=10959&MENU_CD=569&PATH=%2F569%2F", "year": 2028},
+    {"title": "2027학년도 창신대학교 수시모집 면접 출제문항(공지용)", "url": "https://admission.cs.ac.kr/api/attach/download?BOARD_ID=399&MENU_CD=569&FILE_ID=11501&PATH=/569/", "year": 2027},
+    {"title": "2027학년도 수시모집 면접고사 안내(공지용)", "url": "https://admission.cs.ac.kr/api/attach/download?BOARD_ID=399&MENU_CD=569&FILE_ID=11531&PATH=/569/", "year": 2027},
+    {"title": "2025학년도 창신대학교 선행학습 영향평가 자체평가보고서", "url": "https://admission.cs.ac.kr/api/attach/view?BOARD_ID=354&FILE_ID=8649&MENU_CD=569&PATH=%2F569", "year": 2025},
+    {"title": "창신대학교 인재상 및 핵심역량", "url": "https://www.cs.ac.kr/document/intro2_3", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "면접 전형은 있음(제외 대상 아님). 공통 출제라 학과별 문항이 따로 없고 해마다 3문항 정도만 공개돼 질문 수가 적음. 2026학년도 선행학습 보고서는 확인하지 않음. 평가위원 수는 2~3명(정확한 수 미정). CSU종합(간호) 면접은 2028 신설이라 기출 없음."
+}

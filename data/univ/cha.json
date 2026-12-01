@@ -1,0 +1,121 @@
+{
+  "id": "cha",
+  "name": "차의과학대학교",
+  "short": "차의과학대",
+  "campus": "포천캠퍼스",
+  "region": "경기",
+  "city": "경기 포천시",
+  "address": "경기도 포천시 해룡로 120",
+  "lat": 37.8480, "lng": 127.1570,
+  "type": "사립",
+  "admission_url": "https://admission.cha.ac.kr/",
+  "talent": {
+    "summary": "설립정신 C(Christianity, 기독교적 이웃사랑)·H(Humanism, 인간 존중)·A(Academia, 연구와 탐구)를 바탕으로, 인재상은 CHAllenge(차별화된 도전정신을 갖춘 창의적 인재), CHAnce(미래 가능성을 함양한 융복합 인재), CHAnge(변화를 주도하는 전인적 글로벌 인재)이다.",
+    "keywords": ["CHAllenge 창의적 인재", "CHAnce 융복합 인재", "CHAnge 전인적 글로벌 인재", "이웃사랑", "인간 존중", "의과학 융복합"],
+    "source": "https://www.cha.ac.kr/%ED%95%99%EA%B5%90%EC%86%8C%EA%B0%9C/%EC%9D%B4%EB%85%90%EA%B3%BC-%EB%B9%84%EC%A0%84/%EB%B9%84%EC%A0%84-%EB%B0%8F-%EA%B5%90%EC%9C%A1%EB%AA%A9%ED%91%9C"
+  },
+  "doc_eval": {
+    "elements": [
+      {"name": "학업역량", "weight": "40%", "items": ["학업성취도", "학업태도와 학업의지", "탐구활동"]},
+      {"name": "진로역량", "weight": "40%", "items": ["관심 진로(전공) 관련 교과목 이수 및 성취 노력", "관심 진로(전공)에 대한 탐구 의지와 이해", "관심 진로(전공) 관련 활동과 경험"]},
+      {"name": "공동체역량", "weight": "20%", "items": ["협동성", "나눔과 배려", "소통능력", "준법성", "성실성", "리더십"]}
+    ],
+    "note": "학생부종합전형 전체 공통(2027 수시모집요강). 블라인드 서류평가로 지원자 1인당 평가위원 3인 이상이 학교생활기록부를 정성평가, 활동 결과뿐 아니라 준비 과정·노력·이후 변화를 종합 평가. 척도 A~F(학업역량은 A-~D- 조정등급 추가). 2028 계획은 '학업역량, 진로역량, 공동체역량 등 종합평가'라고만 적혀 있어 비율은 2027 기준.",
+    "source": "https://admission.cha.ac.kr/wp-content/uploads/2026/07/%EA%B3%B5%EA%B0%9C-2027%ED%95%99%EB%85%84%EB%8F%84-%EC%B0%A8%EC%9D%98%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EA%B5%90-%EC%88%98%EC%8B%9C-%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B8.pdf",
+    "basis_year": 2027
+  },
+  "interviews": [
+    {
+      "track": "학생부종합(CHA세대인재면접전형)",
+      "kind": "학종",
+      "units": "전 모집단위 108명(간호대학 22, 약학대학 6, 미래융합대학 80) / 2028 신설(2027 CHA학생부종합전형 개편)",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "진로역량", "weight": "40%", "desc": "관심 진로(전공)에 대한 탐구 의지와 이해, 관심 진로 관련 활동과 경험"},
+        {"name": "인성", "weight": "40%", "desc": "소통능력"},
+        {"name": "발전가능성", "weight": "20%", "desc": "창의적 문제해결능력, 자기주도성"}
+      ],
+      "notes": "제출서류 기반 확인 면접, 인성을 중심으로 학교생활 충실성 종합평가. 평가위원 3인 이상 대 지원자 1인, 10분 내외. 블라인드(이름·수험번호·고교명·1단계 성적 가림), 교복 착용 금지, 성명·출신고교를 암시하는 답변 금지. 면접 결시 또는 일정 점수 이하이면 불합격 가능. 약학대학은 수능최저(국·수·영·과탐 중 수학 포함 3개 합 6 이내). 평가요소 비율·면접 형식은 2027 CHA학생부종합전형 기준(2028 계획에는 미기재).",
+      "source": "https://admission.cha.ac.kr/wp-content/uploads/2026/04/%EA%B3%B5%EA%B0%9C-2028%ED%95%99%EB%85%84%EB%8F%84-%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D%EC%95%88.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부종합(사회통합전형)",
+      "kind": "학종",
+      "units": "간호대학 6, 미래융합대학 28 (34명) / 장애인·농어촌·특성화고·기회균등·보훈·서해5도·자립지원·북한이탈주민·만학도 대상",
+      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 60% + 면접 40%",
+      "format": "서류확인",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "진로역량", "weight": "40%", "desc": "관심 진로에 대한 탐구 의지와 이해, 관련 활동과 경험"},
+        {"name": "인성", "weight": "40%", "desc": "소통능력"},
+        {"name": "발전가능성", "weight": "20%", "desc": "창의적 문제해결능력, 자기주도성"}
+      ],
+      "notes": "면접 방식·평가요소는 학생부종합 면접과 같음(2027 요강 기준).",
+      "source": "https://admission.cha.ac.kr/wp-content/uploads/2026/04/%EA%B3%B5%EA%B0%9C-2028%ED%95%99%EB%85%84%EB%8F%84-%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D%EC%95%88.pdf",
+      "basis_year": 2028
+    },
+    {
+      "track": "학생부교과(CHA학생부교과전형)",
+      "kind": "교과",
+      "units": "약학대학 6, 미래융합대학 60 (66명, 2028년 간호대학은 미선발)",
+      "stage": "1단계 학생부 교과 100%(4배수) → 2단계 1단계 성적 80% + 면접 20%",
+      "format": "기타",
+      "time_min": 10,
+      "prep_min": null,
+      "interviewers": 3,
+      "eval": [
+        {"name": "진로역량", "weight": "20%", "desc": "관심 진로(전공)에 대한 탐구 의지와 이해, 관련 활동과 경험"},
+        {"name": "인성", "weight": "40%", "desc": "개인적 인성, 공동체적 인성"},
+        {"name": "발전가능성", "weight": "40%", "desc": "창의적 문제해결능력, 자기주도성"}
+      ],
+      "notes": "학교생활 충실성과 모집단위별 인재상에 부합하는 역량을 종합 평가. 평가위원이 모집단위별 '가이드 문항'을 참고해 질문(활용은 필수 아님), 면접관 3인 대 지원자 1인 개별 대면면접. 대학이 전년도 가이드 문항 자료를 입학 홈페이지에 사전 공개. 블라인드·교복 금지. 평가요소 비율은 2027 요강 기준.",
+      "source": "https://admission.cha.ac.kr/wp-content/uploads/2026/04/%EA%B3%B5%EA%B0%9C-2028%ED%95%99%EB%85%84%EB%8F%84-%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D%EC%95%88.pdf",
+      "basis_year": 2028
+    }
+  ],
+  "questions": [
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "전공", "q": "본인의 자질 중 희망 전공 학업을 수행하는 데 장점이 되는 점과 그 이유는 무엇인가요?", "context": "평가위원용 가이드 문항(간호·약학·미래융합)", "follow": [], "intent": "진로역량", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "생기부기반", "q": "고등학교 재학 중 가장 흥미를 가졌던 과목은? 그 과목 수업에서 가장 의미 있거나 기억에 남는 활동은 무엇인가요?", "context": "가이드 문항", "follow": [], "intent": "진로역량", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "전공", "q": "고등학교에서 수행한 교과 또는 비교과 활동 중 관심 진로(전공)와 가장 관련이 깊은 활동은 무엇이었는지? 이야기 해주세요.", "context": "가이드 문항", "follow": [], "intent": "진로역량", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "본인이 추구하는 리더십 유형과 그 이유를 말씀해 주세요.", "context": "가이드 문항", "follow": [], "intent": "인성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "고등학교 생활 중 규칙을 지키기 어려운 상황이 있었다면 어떻게 대처했는지 이야기해 주세요.", "context": "가이드 문항", "follow": [], "intent": "인성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "지원자는 손해를 감수하면서까지 자신이 중요하게 여긴 가치를 지키기 위해 노력했던 점이 있나요?", "context": "가이드 문항", "follow": [], "intent": "인성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "고등학교 때 경험한 가장 어려운 상황은 어떤 것이었습니까? 또한 그것을 어떻게 극복했습니까?", "context": "가이드 문항", "follow": [], "intent": "발전가능성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "평상시, 시간을 효율적으로 사용하기 위해 했던 노력(경험)에 대해 이야기해 주세요.", "context": "가이드 문항", "follow": [], "intent": "발전가능성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2026, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "상황", "q": "대학에 입학한 후 어려운 이론이나 문제를 접했을 때 해결하기 위해 어떤 노력과 활동을 수행할 수 있을까요?", "context": "가이드 문항", "follow": [], "intent": "발전가능성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "src_title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "전공", "q": "본인의 희망전공 분야에 필요한 능력은 무엇이라고 생각하는지 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "진로역량", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "전공", "q": "본인의 희망전공을 선택하는데 계기가 된 활동이 있다면 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "진로역량", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "전공", "q": "본인의 희망전공을 결정한 이후 가장 중점적으로 준비한 사항은 무엇인가요?", "context": "가이드 문항", "follow": [], "intent": "진로역량", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "주변에 도움을 준 경험이 있다면 어떤 것이며, 그 안에서 지원자의 역할은 무엇이었는지 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "인성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "본인에게 가장 중요한 가치관은 무엇인가요?", "context": "가이드 문항", "follow": [], "intent": "인성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "고교 생활 중 리더십을 발휘한 경험이 있으면 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "인성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "다른 사람과 마찰이나 어려움이 발생했을 때, 어떻게 해결했는지 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "인성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "고교 생활 중 나눔을 실천했던 사례가 있다면 구체적으로 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "인성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "우리 대학에 입학 후, 1학년을 어떻게 보낼 계획인지 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "발전가능성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "고교 생활 중 본인의 역량 개발을 위해 노력한 활동이 있다면 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "발전가능성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "문제가 발생되었을 때 해결 방안을 제시하여 해결한 경험이 있다면 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "발전가능성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"},
+    {"year": 2025, "track": "학생부교과(CHA학생부교과)", "unit": "공통", "type": "인성", "q": "지원자의 꿈은 무엇이며 어떻게 실현할 것인지 이야기해주세요.", "context": "가이드 문항", "follow": [], "intent": "발전가능성", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "src_title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서"}
+  ],
+  "tips": [
+    {"text": "학생부종합 면접은 제출서류 기반 확인 면접으로, 인성을 중심으로 학교생활 충실성을 종합 평가한다. 평가위원은 서류평가 때 기록한 면접 질문을 활용한다.", "source": "https://admission.cha.ac.kr/wp-content/uploads/2026/07/%EA%B3%B5%EA%B0%9C-2027%ED%95%99%EB%85%84%EB%8F%84-%EC%B0%A8%EC%9D%98%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EA%B5%90-%EC%88%98%EC%8B%9C-%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B8.pdf"},
+    {"text": "면접에서 기재 금지 항목(논문·도서 출간, 특허, 해외활동, 교외 인증시험, 자율동아리, 소논문, 수상경력, 독서활동 내용 등)을 답변하거나 성명·출신고교를 암시하면 불이익을 받을 수 있다. 교복 착용 금지.", "source": "https://admission.cha.ac.kr/wp-content/uploads/2026/07/%EA%B3%B5%EA%B0%9C-2027%ED%95%99%EB%85%84%EB%8F%84-%EC%B0%A8%EC%9D%98%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EA%B5%90-%EC%88%98%EC%8B%9C-%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B8.pdf"},
+    {"text": "CHA학생부교과 면접은 평가위원용 가이드 문항(진로역량·인성·발전가능성)을 참고해 진행하며, 대학은 전년도 자료를 입학 홈페이지에 미리 공개한다.", "source": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283"}
+  ],
+  "changes_2028": "2028 대학입학전형시행계획(안): CHA학생부종합전형이 CHA세대인재면접전형(108명, 1단계 서류 3배수 → 2단계 60% + 면접 40%)과 CHA세대인재서류전형(78명, 서류 100%, 면접 없음)으로 나뉨. 사회통합전형 면접 비중 30% → 40%(1단계 60%). CHA학생부교과전형은 1단계 5배수 → 4배수, 2단계 면접 30% → 20%로 축소, 간호대학은 미선발. 약학대학 수능최저 탐구가 과학탐구로 한정.",
+  "sources": [
+    {"title": "2028학년도 차 의과학대학교 대학입학전형시행계획(안)", "url": "https://admission.cha.ac.kr/wp-content/uploads/2026/04/%EA%B3%B5%EA%B0%9C-2028%ED%95%99%EB%85%84%EB%8F%84-%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D%EC%95%88.pdf", "year": 2028},
+    {"title": "2027 차 의과학대학교 수시모집요강", "url": "https://admission.cha.ac.kr/wp-content/uploads/2026/07/%EA%B3%B5%EA%B0%9C-2027%ED%95%99%EB%85%84%EB%8F%84-%EC%B0%A8%EC%9D%98%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EA%B5%90-%EC%88%98%EC%8B%9C-%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B8.pdf", "year": 2027},
+    {"title": "2026학년도 차 의과학대학교 선행학습 영향평가 자체평가보고서(게시글)", "url": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=3283", "year": 2026},
+    {"title": "2025학년도 차 의과학대학교 선행학습 영향평가 자체 평가 보고서(게시글)", "url": "https://admission.cha.ac.kr/%EC%9E%85%EC%8B%9C%EB%8F%84%EC%9A%B0%EB%AF%B8/%ED%86%B5%ED%95%A9-%EC%9E%90%EB%A3%8C%EC%8B%A4/?pageid=1&mod=document&uid=2689", "year": 2025},
+    {"title": "차 의과학대학교 비전 및 교육목표", "url": "https://www.cha.ac.kr/%ED%95%99%EA%B5%90%EC%86%8C%EA%B0%9C/%EC%9D%B4%EB%85%90%EA%B3%BC-%EB%B9%84%EC%A0%84/%EB%B9%84%EC%A0%84-%EB%B0%8F-%EA%B5%90%EC%9C%A1%EB%AA%A9%ED%91%9C", "year": 2026}
+  ],
+  "checked": "2026-12-01",
+  "gaps": "보고서에 실린 문항은 CHA학생부교과 면접의 '가이드 문항' 요약(일부, <생략> 표기)뿐이며, 학생부종합 면접은 학생부 기반 개별 질문이라 공개 문항이 없음. 2024학년도 이전 보고서는 자료실에서 찾지 못함. 2027 '전형평가기준'의 학종 면접 예시문항 4개는 원문을 확인하지 못해 넣지 않음. 2028 면접 평가요소 비율·시간·면접위원 수는 2028 계획에 없어 2027 요강 값을 씀. 첨부 PDF 직접 주소는 nonce 방식이라 게시글 주소를 출처로 적음."
+}
