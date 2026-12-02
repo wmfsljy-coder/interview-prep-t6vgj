@@ -113,3 +113,18 @@ table.t th{background:#eef2f8}
 [hidden]{display:none!important}
 
 .lockline .btn{color:var(--navy);margin-left:6px;padding:2px 9px}
+
+.chip.sm{padding:2px 10px;font-size:12.5px;border-width:1px}
+.print-head{display:none}
+.fq .qhead label{margin-top:3px}
+.fq .pick{width:17px;height:17px}
+.fq.unpicked{opacity:.45}
+.lines{height:84px;margin-top:6px;background:repeating-linear-gradient(#fff 0 27px,#cbd5e1 27px 28px)}
+@media print{
+  .print-head{display:block;font-weight:800;font-size:15px;margin:0 0 8px;border-bottom:2px solid #333;padding-bottom:4px}
+  .fq.unpicked{display:none!important}
+  .fq{opacity:1!important}
+  .card:has(> .fq):not(:has(.fq:not(.unpicked))){display:none}
+}
+
+@media print{.card{break-inside:auto!important}.qcard{break-inside:avoid}}
