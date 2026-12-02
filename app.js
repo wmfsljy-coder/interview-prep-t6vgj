@@ -46,6 +46,8 @@ function debounce(fn, ms) { let t; return (...a) => { clearTimeout(t); t = setTi
 function appInterview(a) { const u = UMAP[a.univ]; if (!u) return null; const ivs = u.interviews || []; if (a.trackIdx >= 0 && ivs[a.trackIdx]) return ivs[a.trackIdx]; return ivs.find((iv) => !isSpecial(iv)) || null; }
 
 // ---------- 저장: 고른 지역·학교·학과, 선배 후기(학생 정보 아님)만 이 브라우저에. 생기부는 저장하지 않음 ----------
+// 예전 판의 잠금 암호(학생 목록) 저장분은 더 쓰지 않으므로 지움
+try { localStorage.removeItem("ip.enc.v1"); localStorage.removeItem("ip.v1"); } catch (e) {}
 const LS_SEL = "ip.sel.v1", LS_CUSTOM = "ip.custom.v1", LS_AI = "ip.ai.v1", LS_AIKEY = "ip.aikey.v1";
 const jget = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") || d; } catch (e) { return d; } };
 let SEL = Object.assign({ region: "전체", univ: "", unit: "", track: -1, rev: true, old: false, lines: false }, jget(LS_SEL, {}));
