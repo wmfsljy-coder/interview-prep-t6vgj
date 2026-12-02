@@ -128,3 +128,9 @@ table.t th{background:#eef2f8}
 }
 
 @media print{.card{break-inside:auto!important}.qcard{break-inside:avoid}}
+
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:3px dashed #94a3b8;border-radius:14px;background:#f8fafc;padding:26px 16px;margin:12px 0 8px;cursor:pointer;text-align:center;transition:.15s}
+.drop b{font-size:17px;color:var(--navy)}
+.drop span{color:var(--mute);font-size:13.5px}
+.drop:hover{border-color:var(--navy2);background:#eef2f8}
+.drop.over{border-color:var(--accent);background:var(--accent2);transform:scale(1.01)}

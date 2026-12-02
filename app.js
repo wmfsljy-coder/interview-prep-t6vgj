@@ -224,8 +224,8 @@ function bindFind(u) {
   $("#optLines").onchange = (e) => { SEL.lines = e.target.checked; saveSel(); viewFind(); };
   $("#pickAll").onclick = () => $$(".pick").forEach((c) => { c.checked = true; c.dispatchEvent(new Event("change")); });
   $("#pickNone").onclick = () => $$(".pick").forEach((c) => { c.checked = false; c.dispatchEvent(new Event("change")); });
-  const renum = () => { let n = 0; $("[data-fq]").forEach((card) => { const on = $(".pick", card).checked; card.classList.toggle("unpicked", !on); $(".qnum", card).textContent = on ? ++n : "–"; }); };
-  $(".pick").forEach((c) => (c.onchange = renum));
+  const renum = () => { let n = 0; $$("[data-fq]").forEach((card) => { const on = $(".pick", card).checked; card.classList.toggle("unpicked", !on); $(".qnum", card).textContent = on ? ++n : "–"; }); };
+  $$(".pick").forEach((c) => (c.onchange = renum));
   $("#printFind").onclick = () => { if (!pickedQs().length) return toast("인쇄할 문항을 하나 이상 고르세요."); printNow(); };
   $("#practice").onclick = () => practice(pickedQs());
   $("#toSgb").onclick = (e) => { e.preventDefault(); go("sgb"); };
@@ -266,9 +266,9 @@ function viewSgb(keepFocus) {
   $("#view").innerHTML = selectorHTML() + `
   <div class="card noprint">
     <div class="row"><h2 class="grow" style="margin:0">생기부로 질문 만들기</h2>
-      <label class="btn acc" style="cursor:pointer">생기부 PDF 첨부<input type="file" id="pdfIn" accept="application/pdf" hidden></label>
-      <button class="btn" id="pasteBtn">글 붙여넣기</button>
+            <button class="btn" id="pasteBtn">글 붙여넣기</button>
       ${filled ? `<button class="btn danger sm" id="clearSg">생기부 지우기</button>` : ""}</div>
+    <label class="drop" id="dropZone"><input type="file" id="pdfIn" accept="application/pdf" hidden><b>생기부 PDF를 여기로 끌어다 놓으세요</b><span>또는 눌러서 파일 고르기</span></label>
     <p class="hint">나이스에서 출력한 학교생활기록부 PDF를 넣으면 이 브라우저 안에서 글을 읽어 영역별로 나눕니다. <b>생기부는 어디에도 저장하지 않습니다</b>(새로고침하면 사라짐). AI로 만들 때만 이름·학교명·연락처 등을 가린 글이 선택한 AI로 전송됩니다.</p>
     <div id="pdfStatus">${SG.file ? `<div class="note">${esc(SG.file)} · ${filled}개 영역</div>` : ""}</div>
     ${filled ? `<details><summary>읽은 생기부 확인·고치기 (${filled}개 영역)</summary>
@@ -282,7 +282,7 @@ function viewSgb(keepFocus) {
       <button class="btn" id="genRule" ${u ? "" : "disabled"}>AI 없이 만들기</button>
       ${u ? "" : `<span class="hint">위에서 학교를 먼저 고르세요.</span>`}
     </div>
-    <p class="hint">AI: ${aiReady ? `<b>${esc(PROV[AI.provider].label)} · ${esc(curModel())}</b>` : `<b>연결 안 됨</b> → ⚙ 설정에서 키를 넣으세요 (Gemini 무료 키 가능). 'AI 없이 만들기'는 키 없이 됩니다.`}</p>` : ""}
+    <p class="hint">AI: ${aiReady ? `<b>${esc(PROV[AI.provider].label)} · ${esc(curModel())}</b> <button class="btn sm" id="keyBtn">키 바꾸기</button>` : `<b>연결 안 됨</b> · AI로 만들려면 API 키가 필요합니다 (Gemini는 무료). <button class="btn sm acc" id="keyBtn">API 키 넣기</button> · 'AI 없이 만들기'는 키 없이 됩니다.`}</p>` : ""}
   </div>
   <div id="sgOut">${SG.result ? sgResultHTML() : ""}</div>`;
   bindSelector(viewSgb);
@@ -301,6 +301,7 @@ function sgResultHTML() {
 }
 function bindSgb() {
   $("#pdfIn").onchange = (e) => { const f = e.target.files[0]; e.target.value = ""; if (f) importSgPdf(f); };
+  const kb = $("#keyBtn"); if (kb) kb.onclick = () => keyWizard(() => viewSgb());
   $("#pasteBtn").onclick = () => {
     openModal(`<h3>생기부 글 붙여넣기</h3><p class="hint">나이스 화면이나 PDF에서 복사한 글을 붙여 넣으면 영역별로 나눕니다. 저장되지 않습니다.</p>
       <textarea id="pasteTa" style="min-height:300px"></textarea><div class="row" style="margin-top:10px"><button class="btn pri" id="pasteGo">나누기</button></div>`);
@@ -315,6 +316,49 @@ function bindSgb() {
   const gr = $("#genRule"); if (gr) gr.onclick = () => { const a = selApp(); SG.hope = SEL.unit; const r = genRule(SG, a); SG.result = Object.assign(r, { univ: a.univ, unit: a.unit }); viewSgb(); setTimeout(() => $("#sgOut").scrollIntoView({ behavior: "smooth" }), 50); };
   const sp = $("#sgPrint"); if (sp) sp.onclick = () => printNow();
   const pr = $("#sgPractice"); if (pr) pr.onclick = () => practice(SG.result.questions.map((q) => q.q));
+}
+function isPdf(f) { return f && (f.type === "application/pdf" || /\.pdf$/i.test(f.name)); }
+let dragDepth = 0;
+window.addEventListener("dragenter", (e) => { if (![...(e.dataTransfer?.types || [])].includes("Files")) return; e.preventDefault(); dragDepth++; const z = $("#dropZone"); if (z) z.classList.add("over"); });
+window.addEventListener("dragover", (e) => { if ([...(e.dataTransfer?.types || [])].includes("Files")) e.preventDefault(); });
+window.addEventListener("dragleave", () => { dragDepth = Math.max(0, dragDepth - 1); if (!dragDepth) { const z = $("#dropZone"); if (z) z.classList.remove("over"); } });
+window.addEventListener("drop", (e) => {
+  if (![...(e.dataTransfer?.types || [])].includes("Files")) return;
+  e.preventDefault(); dragDepth = 0; const z = $("#dropZone"); if (z) z.classList.remove("over");
+  const f = [...(e.dataTransfer.files || [])].find(isPdf);
+  if (!f) return toast("PDF 파일만 넣을 수 있습니다.");
+  if (!$("#dropZone")) { go("sgb"); }
+  importSgPdf(f);
+});
+// API 키 넣기 창 (Gemini 무료 키 받는 법 안내 포함)
+function keyWizard(after) {
+  let p = AI.provider;
+  const draw = () => {
+    openModal(`<h3>AI 연결: API 키 넣기</h3>
+      <p class="hint">생기부를 AI로 읽어 질문을 만들려면 AI 회사의 API 키가 필요합니다. 키는 이 브라우저에만 있고, 질문을 만들 때 그 회사로만 직접 전송됩니다.</p>
+      <div class="chips">${["gemini", "claude", "openai"].map((k) => `<button class="chip ${k === p ? "on" : ""}" data-kp="${k}">${esc(PROV[k].label)}</button>`).join("")}</div>
+      ${p === "gemini" ? `<div class="note"><b>Gemini 무료 키 받는 법 (1~2분, 카드 필요 없음)</b><ol style="margin:6px 0 0 18px;padding:0">
+        <li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio 키 페이지 ↗</a>를 열고 교사 본인 구글 계정으로 로그인</li>
+        <li>'API 키 만들기(Create API key)'를 누르고 프로젝트를 고르거나 새로 만들기</li>
+        <li>만들어진 키(AIza…로 시작)를 복사해서 아래 칸에 붙여 넣기</li></ol>
+        <p class="hint" style="margin:6px 0 0">무료 키는 분당·하루 요청 수 한도가 있고, 구글 약관상 보낸 내용이 제품 개선에 쓰일 수 있으며 18세 이상만 쓸 수 있습니다. 교사 본인 키로 교사가 직접 쓰세요.</p></div>`
+        : `<div class="note blue">${esc(PROV[p].label)}는 유료 키입니다. <a href="${PROV[p].link}" target="_blank" rel="noopener noreferrer">키 받는 곳 ↗</a></div>`}
+      <label class="f">API 키</label><input type="password" id="kwKey" value="${esc(AI.keys[p] || "")}" placeholder="여기에 붙여 넣기" autocomplete="off">
+      <label class="hint" style="display:block;margin-top:8px"><input type="checkbox" id="kwRem" ${AI.remember ? "checked" : ""}> 이 PC에 키 기억하기 (공용 PC에서는 끄세요)</label>
+      <div class="row" style="margin-top:12px"><button class="btn pri" id="kwGo">연결 시험하고 저장</button><button class="btn" id="kwNo">취소</button><span id="kwMsg" class="hint"></span></div>`);
+    $$("[data-kp]").forEach((b) => (b.onclick = () => { p = b.dataset.kp; draw(); }));
+    $("#kwNo").onclick = closeModal;
+    $("#kwGo").onclick = async () => {
+      const key = $("#kwKey").value.trim(); if (!key) return ($("#kwMsg").textContent = "키를 붙여 넣으세요.");
+      $("#kwMsg").innerHTML = '<span class="spin"></span> 확인 중...';
+      const cfg = { provider: p, key, model: (AI.models[p] || PROV[p].model).trim() };
+      try { parseJSON(await callAI("JSON으로만 답하세요.", '{"ok":true} 를 그대로 출력하세요.', cfg)); }
+      catch (e) { $("#kwMsg").textContent = "연결 실패: " + String(e.message || e).slice(0, 160); return; }
+      AI.provider = p; AI.keys[p] = key; AI.remember = $("#kwRem").checked; saveAI();
+      closeModal(); toast("연결됐습니다."); if (after) after();
+    };
+  };
+  draw();
 }
 async function importSgPdf(file) {
   const st = $("#pdfStatus");
@@ -335,7 +379,7 @@ function applySg(text, label) {
 function startSgAI() {
   const a = selApp(); SG.hope = SEL.unit;
   const cfg = { provider: AI.provider, key: (AI.keys[AI.provider] || "").trim(), model: curModel() };
-  if (!cfg.key) { toast("⚙ 설정에서 AI 키를 먼저 넣어 주세요. 키 없이는 'AI 없이 만들기'를 쓰세요.", 4000); return; }
+  if (!cfg.key) { keyWizard(() => startSgAI()); return; }
   const user = buildUserPrompt(SG, a, AI.count);
   const onlyEtc = !SEC_KEYS.some((k) => k !== "기타" && (SG.sections[k] || "").trim()) && (SG.sections["기타"] || "").trim();
   openModal(`<h3>AI로 보낼 내용 확인 (필수)</h3>
