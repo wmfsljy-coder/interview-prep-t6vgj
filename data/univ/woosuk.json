@@ -1,87 +1,254 @@
 {
-  "id": "woosuk",
-  "name": "우석대학교",
-  "short": "우석대",
-  "campus": "전주캠퍼스(전북특별자치도 완주군 삼례읍)·진천캠퍼스(충북 진천군)",
-  "region": "전북",
-  "city": "전북 완주군",
-  "address": "전북특별자치도 완주군 삼례읍 삼례로 443",
-  "lat": 35.9066,
-  "lng": 127.0500,
-  "type": "사립",
-  "admission_url": "https://enter.woosuk.ac.kr/main/",
-  "talent": {
-    "summary": "",
-    "keywords": [],
-    "source": ""
-  },
-  "doc_eval": {
-    "elements": [],
-    "note": "우석대는 2027학년도 수시에서 학생부종합전형을 운영하지 않고 학생부교과·실기/실적 전형만 모집(학생부 서류평가 요소 없음).",
-    "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000255210&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000157&searchSyr=2027",
-    "basis_year": 2027
-  },
-  "interviews": [
+ "id": "woosuk",
+ "name": "우석대학교",
+ "short": "우석대",
+ "campus": "전주캠퍼스(전북특별자치도 완주군 삼례읍)·진천캠퍼스(충북 진천군)",
+ "region": "전북",
+ "city": "전북 완주군",
+ "address": "전북특별자치도 완주군 삼례읍 삼례로 443",
+ "lat": 35.9066,
+ "lng": 127.05,
+ "type": "사립",
+ "admission_url": "https://enter.woosuk.ac.kr/main/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "우석대는 2027학년도 수시에서 학생부종합전형을 운영하지 않고 학생부교과·실기/실적 전형만 모집(학생부 서류평가 요소 없음).",
+  "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000255210&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000157&searchSyr=2027",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "학생부교과(교과면접) [2026학년도 명칭: 학생부교과(면접중심)]",
+   "kind": "교과",
+   "units": "교과면접 모집단위 약 218명(전주·진천 캠퍼스). 면접 방식은 모집단위별로 대면/비대면(영상 업로드) 구분: 비대면=경찰행정, 국어교육, 식품영양, 심리, 아동사회복지, 유아특수교육, 작업치료, 정보보안, 조리제과제빵, 태권도, 특수교육(이상 전주), 건축학부·글로벌디자인문화경영학부(진천). 한의예과·한약학과·물리치료학과·군사학과 등은 대면.",
+   "stage": "1단계 교과성적 100%(5배수) → 2단계 1단계 성적 70% + 면접 30%",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
     {
-      "track": "학생부교과(교과면접) [2026학년도 명칭: 학생부교과(면접중심)]",
-      "kind": "교과",
-      "units": "교과면접 모집단위 약 218명(전주·진천 캠퍼스). 면접 방식은 모집단위별로 대면/비대면(영상 업로드) 구분: 비대면=경찰행정, 국어교육, 식품영양, 심리, 아동사회복지, 유아특수교육, 작업치료, 정보보안, 조리제과제빵, 태권도, 특수교육(이상 전주), 건축학부·글로벌디자인문화경영학부(진천). 한의예과·한약학과·물리치료학과·군사학과 등은 대면.",
-      "stage": "1단계 교과성적 100%(5배수) → 2단계 1단계 성적 70% + 면접 30%",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {"name": "전공적합성", "weight": "", "desc": "전공을 선택하게 된 이유와 배경, 선택에 영향을 준 경험"},
-        {"name": "학업의지", "weight": "", "desc": "지원학과와 관련된 학업능력과 적성을 개발하기 위한 평소 노력"},
-        {"name": "진로계획의 구체성", "weight": "", "desc": "입학 후 전공과 관련해 관심을 갖고 노력할 분야"},
-        {"name": "자기극복 의지(문제해결능력)", "weight": "", "desc": "생활 중 보람 있었던/어려웠던 일, 목표 등"},
-        {"name": "봉사정신 및 성실성", "weight": "", "desc": "봉사활동 경험과 그 의미"}
-      ],
-      "notes": "교과 지식과 무관한 인성면접(고교 교육과정 범위). 5개 평가항목을 공지하고 학과가 이 중 3개를 선택해 평가. 면접 문항은 홈페이지에 사전 공지, 추가질문은 교과 지식과 무관한 내용으로 한정. 비대면은 스마트폰 앱(컴패스톡)으로 녹화 후 업로드(실시간 아님), 문항당 3분 이내(최소 답변 10초), 마스크·모자 금지, 횟수 제한 없이 재녹화 가능, 영상 재생 불가 시 불합격·소리 없음 시 해당 문항 최저점. 개인정보(성명·수험번호·출신고교·교복 등)와 부모 직업 언급 시 불이익(블라인드). 2027학년도 비대면 면접일 2026.10.30. 수능최저는 한의예과·약학과·한약학과 적용(교과면접 간호학과는 미적용).",
-      "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231",
-      "basis_year": 2027
+     "name": "전공적합성",
+     "weight": "",
+     "desc": "전공을 선택하게 된 이유와 배경, 선택에 영향을 준 경험"
     },
     {
-      "track": "실기/실적(실기일반·기회균형·농어촌학생) 면접",
-      "kind": "기타",
-      "units": "체육·예체능 계열 모집단위(실기일반 160명 등)",
-      "stage": "실기 60% + 면접 30% + 학생부교과 10% 일괄(실기일반)",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [],
-      "notes": "대면 면접을 실기고사와 같은 날 실시. 학과 기초지식·적성·전공 관심도·인성 및 가치관 평가. 교복·본인 및 부모 직업 등 언급 금지(블라인드).",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000255210&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000157&searchSyr=2027",
-      "basis_year": 2027
+     "name": "학업의지",
+     "weight": "",
+     "desc": "지원학과와 관련된 학업능력과 적성을 개발하기 위한 평소 노력"
+    },
+    {
+     "name": "진로계획의 구체성",
+     "weight": "",
+     "desc": "입학 후 전공과 관련해 관심을 갖고 노력할 분야"
+    },
+    {
+     "name": "자기극복 의지(문제해결능력)",
+     "weight": "",
+     "desc": "생활 중 보람 있었던/어려웠던 일, 목표 등"
+    },
+    {
+     "name": "봉사정신 및 성실성",
+     "weight": "",
+     "desc": "봉사활동 경험과 그 의미"
     }
-  ],
-  "questions": [
-    {"year": 2027, "track": "학생부교과(교과면접) 비대면 면접 예상 질문", "unit": "공통", "type": "전공", "q": "전공을 선택하게 된 이유와 배경은 무엇이며, 그 선택에 영향을 준 경험(사람, 서적, 사건 등)에 대해 설명해 보세요.", "context": "평가영역: 전공적합성 (입학처 공지 예상 질문)", "follow": [], "intent": "전공적합성", "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231", "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"},
-    {"year": 2027, "track": "학생부교과(교과면접) 비대면 면접 예상 질문", "unit": "공통", "type": "전공", "q": "지원학과와 관련된 학업능력과 적성을 개발하기 위하여 평소 어떻게 노력하였는지 말해보세요.", "context": "평가영역: 학업의지 (입학처 공지 예상 질문)", "follow": [], "intent": "학업의지", "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231", "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"},
-    {"year": 2027, "track": "학생부교과(교과면접) 비대면 면접 예상 질문", "unit": "공통", "type": "전공", "q": "입학 후 대학에 들어오면 전공과 관련해서 어떤 분야에 관심을 가지고 노력할 것인지 말해보세요.", "context": "평가영역: 진로계획의 구체성 (입학처 공지 예상 질문)", "follow": [], "intent": "진로계획의 구체성", "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231", "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"},
-    {"year": 2027, "track": "학생부교과(교과면접) 비대면 면접 예상 질문", "unit": "공통", "type": "인성", "q": "지금까지의 생활 중 가장 보람 있었던(가장 자랑스러운, 가장 어려웠었던, 목표, 해보고 싶었던 일 등) 일은 무엇인지 말해보세요.", "context": "평가영역: 자기극복 의지(문제해결능력) (입학처 공지 예상 질문)", "follow": [], "intent": "자기극복 의지(문제해결능력)", "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231", "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"},
-    {"year": 2027, "track": "학생부교과(교과면접) 비대면 면접 예상 질문", "unit": "공통", "type": "인성", "q": "지금까지 한 봉사활동 중 가장 의미 있고 기억에 남는 것은 무엇이며, 그 이유는 무엇입니까?", "context": "평가영역: 봉사정신 및 성실성 (입학처 공지 예상 질문)", "follow": [], "intent": "봉사정신 및 성실성", "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231", "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"},
-    {"year": 2026, "track": "학생부교과(면접중심)", "unit": "공통", "type": "전공", "q": "전공을 선택하게 된 이유와 배경은 무엇이며, 그 선택에 영향을 준 경험에 대해 설명해 보세요.", "context": "평가영역: 전공적합성", "follow": [], "intent": "전공적합성", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543", "src_title": "2026학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"},
-    {"year": 2026, "track": "학생부교과(면접중심)", "unit": "공통", "type": "전공", "q": "입학 후 대학에 들어오면 전공과 관련해서 어떤 분야에 관심을 가지고 노력할 것인지 말해보세요.", "context": "평가영역: 진로계획의 구체성", "follow": [], "intent": "진로계획의 구체성", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543", "src_title": "2026학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"},
-    {"year": 2026, "track": "학생부교과(면접중심)", "unit": "공통", "type": "인성", "q": "지금까지 한 봉사활동 중 가장 의미 있고 기억에 남는 것은 무엇이며, 그 이유는 무엇인지 말씀해 보세요.", "context": "평가영역: 봉사정신 및 성실성", "follow": [], "intent": "봉사정신 및 성실성", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543", "src_title": "2026학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"},
-    {"year": 2025, "track": "학생부교과(면접중심)", "unit": "공통", "type": "전공", "q": "전공을 선택하게 된 이유와 배경은 무엇이며, 그 선택에 영향을 준 경험에 대해 설명해 보세요.", "context": "평가영역: 전공적합성 및 학업의지", "follow": [], "intent": "전공적합성 및 학업의지", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=a03ccf22-6370-480b-b91b-507979cc0780&q_fileSn=821832", "src_title": "2025학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"},
-    {"year": 2025, "track": "학생부교과(면접중심)", "unit": "공통", "type": "전공", "q": "입학 후 대학에 들어오면 전공과 관련해서 어떤 분야에 관심을 가지고 노력할 것인지 말해보세요.", "context": "평가영역: 진로계획의 구체성 및 자기극복의지", "follow": [], "intent": "진로계획의 구체성 및 자기극복의지", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=a03ccf22-6370-480b-b91b-507979cc0780&q_fileSn=821832", "src_title": "2025학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"},
-    {"year": 2025, "track": "학생부교과(면접중심)", "unit": "공통", "type": "인성", "q": "지금까지 한 봉사활동 중 가장 의미 있고 기억에 남는 것은 무엇이며, 이 활동이 본인에게 어떠한 영향을 주었는지 말씀해 보세요.", "context": "평가영역: 봉사정신 및 성실성", "follow": [], "intent": "봉사정신 및 성실성", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=a03ccf22-6370-480b-b91b-507979cc0780&q_fileSn=821832", "src_title": "2025학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"}
-  ],
-  "tips": [
-    {"text": "면접은 교과 지식과 무관한 인성면접이며, 5개 평가항목(전공적합성·학업의지·진로계획의 구체성·자기극복 의지·봉사정신 및 성실성) 중 학과가 3개를 골라 평가한다. 입학처가 예상 질문을 사전에 공지하므로 항목별로 자기 경험을 정리해 둔다.", "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543"},
-    {"text": "비대면 면접은 앱으로 녹화하며 횟수 제한 없이 재녹화할 수 있고 연습면접도 가능하다. 마스크·모자 착용 금지, 영상·음성 확인 필수, 성명·출신고교·교복 등 개인정보를 밝히면 불이익.", "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231"}
-  ],
-  "changes_2028": "2027학년도에 '학생부교과(면접중심)'가 '학생부교과(교과면접)'로 명칭 변경, 교과면접 간호학과 수능최저 미적용, 재외국민·외국인 전형 폐지. 2028학년도 면접 관련 변경은 2028 시행계획 본문을 확인하지 못해 미확인.",
-  "sources": [
-    {"title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내", "url": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231", "year": 2027},
-    {"title": "[대면 면접, 실기고사] 2027학년도 수시모집 대학별고사 안내", "url": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362234", "year": 2027},
-    {"title": "2027학년도 우석대학교 수시모집요강(어디가 게재본)", "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000255210&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000157&searchSyr=2027", "year": 2027},
-    {"title": "2026학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543", "year": 2026},
-    {"title": "2025학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=a03ccf22-6370-480b-b91b-507979cc0780&q_fileSn=821832", "year": 2025}
-  ],
-  "checked": "2026-12-01",
-  "gaps": "학생부종합전형이 없어 서류평가 요소 없음. 공식 인재상 문구 미확인(talent 비움). 면접 시간(분)·면접위원 수·학과별 면접 비중은 확인하지 못함. 2024학년도 이전 보고서와 2028 시행계획 본문 미확인. 공개 문항이 사전 공지 예상 질문(영역별 1개) 위주라 총 11개로 적음. 대면 면접 안내 PDF 첨부(학과별 문항)는 열람하지 못함."
+   ],
+   "notes": "교과 지식과 무관한 인성면접(고교 교육과정 범위). 5개 평가항목을 공지하고 학과가 이 중 3개를 선택해 평가. 면접 문항은 홈페이지에 사전 공지, 추가질문은 교과 지식과 무관한 내용으로 한정. 비대면은 스마트폰 앱(컴패스톡)으로 녹화 후 업로드(실시간 아님), 문항당 3분 이내(최소 답변 10초), 마스크·모자 금지, 횟수 제한 없이 재녹화 가능, 영상 재생 불가 시 불합격·소리 없음 시 해당 문항 최저점. 개인정보(성명·수험번호·출신고교·교복 등)와 부모 직업 언급 시 불이익(블라인드). 2027학년도 비대면 면접일 2026.10.30. 수능최저는 한의예과·약학과·한약학과 적용(교과면접 간호학과는 미적용).",
+   "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231",
+   "basis_year": 2027
+  },
+  {
+   "track": "실기/실적(실기일반·기회균형·농어촌학생) 면접",
+   "kind": "기타",
+   "units": "체육·예체능 계열 모집단위(실기일반 160명 등)",
+   "stage": "실기 60% + 면접 30% + 학생부교과 10% 일괄(실기일반)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [],
+   "notes": "대면 면접을 실기고사와 같은 날 실시. 학과 기초지식·적성·전공 관심도·인성 및 가치관 평가. 교복·본인 및 부모 직업 등 언급 금지(블라인드).",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000255210&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000157&searchSyr=2027",
+   "basis_year": 2027
+  }
+ ],
+ "questions": [
+  {
+   "year": 2027,
+   "track": "학생부교과(교과면접) 비대면 면접 예상 질문",
+   "unit": "공통",
+   "type": "전공",
+   "q": "전공을 선택하게 된 이유와 배경은 무엇이며, 그 선택에 영향을 준 경험(사람, 서적, 사건 등)에 대해 설명해 보세요.",
+   "context": "평가영역: 전공적합성 (입학처 공지 예상 질문)",
+   "follow": [],
+   "intent": "전공적합성",
+   "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231",
+   "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부교과(교과면접) 비대면 면접 예상 질문",
+   "unit": "공통",
+   "type": "전공",
+   "q": "지원학과와 관련된 학업능력과 적성을 개발하기 위하여 평소 어떻게 노력하였는지 말해보세요.",
+   "context": "평가영역: 학업의지 (입학처 공지 예상 질문)",
+   "follow": [],
+   "intent": "학업의지",
+   "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231",
+   "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부교과(교과면접) 비대면 면접 예상 질문",
+   "unit": "공통",
+   "type": "전공",
+   "q": "입학 후 대학에 들어오면 전공과 관련해서 어떤 분야에 관심을 가지고 노력할 것인지 말해보세요.",
+   "context": "평가영역: 진로계획의 구체성 (입학처 공지 예상 질문)",
+   "follow": [],
+   "intent": "진로계획의 구체성",
+   "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231",
+   "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부교과(교과면접) 비대면 면접 예상 질문",
+   "unit": "공통",
+   "type": "인성",
+   "q": "지금까지의 생활 중 가장 보람 있었던(가장 자랑스러운, 가장 어려웠었던, 목표, 해보고 싶었던 일 등) 일은 무엇인지 말해보세요.",
+   "context": "평가영역: 자기극복 의지(문제해결능력) (입학처 공지 예상 질문)",
+   "follow": [],
+   "intent": "자기극복 의지(문제해결능력)",
+   "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231",
+   "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부교과(교과면접) 비대면 면접 예상 질문",
+   "unit": "공통",
+   "type": "인성",
+   "q": "지금까지 한 봉사활동 중 가장 의미 있고 기억에 남는 것은 무엇이며, 그 이유는 무엇입니까?",
+   "context": "평가영역: 봉사정신 및 성실성 (입학처 공지 예상 질문)",
+   "follow": [],
+   "intent": "봉사정신 및 성실성",
+   "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231",
+   "src_title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내(입학처 공지)"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과(면접중심)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "전공을 선택하게 된 이유와 배경은 무엇이며, 그 선택에 영향을 준 경험에 대해 설명해 보세요.",
+   "context": "평가영역: 전공적합성",
+   "follow": [],
+   "intent": "전공적합성",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543",
+   "src_title": "2026학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과(면접중심)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "입학 후 대학에 들어오면 전공과 관련해서 어떤 분야에 관심을 가지고 노력할 것인지 말해보세요.",
+   "context": "평가영역: 진로계획의 구체성",
+   "follow": [],
+   "intent": "진로계획의 구체성",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543",
+   "src_title": "2026학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"
+  },
+  {
+   "year": 2026,
+   "track": "학생부교과(면접중심)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "지금까지 한 봉사활동 중 가장 의미 있고 기억에 남는 것은 무엇이며, 그 이유는 무엇인지 말씀해 보세요.",
+   "context": "평가영역: 봉사정신 및 성실성",
+   "follow": [],
+   "intent": "봉사정신 및 성실성",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543",
+   "src_title": "2026학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부교과(면접중심)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "전공을 선택하게 된 이유와 배경은 무엇이며, 그 선택에 영향을 준 경험에 대해 설명해 보세요.",
+   "context": "평가영역: 전공적합성 및 학업의지",
+   "follow": [],
+   "intent": "전공적합성 및 학업의지",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=a03ccf22-6370-480b-b91b-507979cc0780&q_fileSn=821832",
+   "src_title": "2025학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부교과(면접중심)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "입학 후 대학에 들어오면 전공과 관련해서 어떤 분야에 관심을 가지고 노력할 것인지 말해보세요.",
+   "context": "평가영역: 진로계획의 구체성 및 자기극복의지",
+   "follow": [],
+   "intent": "진로계획의 구체성 및 자기극복의지",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=a03ccf22-6370-480b-b91b-507979cc0780&q_fileSn=821832",
+   "src_title": "2025학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부교과(면접중심)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "지금까지 한 봉사활동 중 가장 의미 있고 기억에 남는 것은 무엇이며, 이 활동이 본인에게 어떠한 영향을 주었는지 말씀해 보세요.",
+   "context": "평가영역: 봉사정신 및 성실성",
+   "follow": [],
+   "intent": "봉사정신 및 성실성",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=a03ccf22-6370-480b-b91b-507979cc0780&q_fileSn=821832",
+   "src_title": "2025학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "면접은 교과 지식과 무관한 인성면접이며, 5개 평가항목(전공적합성·학업의지·진로계획의 구체성·자기극복 의지·봉사정신 및 성실성) 중 학과가 3개를 골라 평가한다. 입학처가 예상 질문을 사전에 공지하므로 항목별로 자기 경험을 정리해 둔다.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543"
+  },
+  {
+   "text": "비대면 면접은 앱으로 녹화하며 횟수 제한 없이 재녹화할 수 있고 연습면접도 가능하다. 마스크·모자 착용 금지, 영상·음성 확인 필수, 성명·출신고교·교복 등 개인정보를 밝히면 불이익.",
+   "source": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231"
+  }
+ ],
+ "changes_2028": "2027학년도에 '학생부교과(면접중심)'가 '학생부교과(교과면접)'로 명칭 변경, 교과면접 간호학과 수능최저 미적용, 재외국민·외국인 전형 폐지. 2028학년도 면접 관련 변경은 2028 시행계획 본문을 확인하지 못해 미확인.",
+ "sources": [
+  {
+   "title": "[비대면 면접] 2027학년도 수시모집 비대면 면접고사 안내",
+   "url": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362231",
+   "year": 2027
+  },
+  {
+   "title": "[대면 면접, 실기고사] 2027학년도 수시모집 대학별고사 안내",
+   "url": "https://enter.woosuk.ac.kr/main/?menu=42&mode=view&no=362234",
+   "year": 2027
+  },
+  {
+   "title": "2027학년도 우석대학교 수시모집요강(어디가 게재본)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000255210&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000157&searchSyr=2027",
+   "year": 2027
+  },
+  {
+   "title": "2026학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=3a048d0e-df3b-4fe9-80a4-fc7279e5129c&q_fileSn=871543",
+   "year": 2026
+  },
+  {
+   "title": "2025학년도 우석대학교 선행학습 영향평가 자체평가보고서 (울산진로진학지원센터 게재 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=a03ccf22-6370-480b-b91b-507979cc0780&q_fileSn=821832",
+   "year": 2025
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "학생부종합전형이 없어 서류평가 요소 없음. 공식 인재상 문구 미확인(talent 비움). 면접 시간(분)·면접위원 수·학과별 면접 비중은 확인하지 못함. 2024학년도 이전 보고서와 2028 시행계획 본문 미확인. 공개 문항이 사전 공지 예상 질문(영역별 1개) 위주라 총 11개로 적음. 대면 면접 안내 PDF 첨부(학과별 문항)는 열람하지 못함. / [2026-12-05 추가 조사] 이번 조사(시간 제한)에서 교육청 진학정보 서버의 2020~2024학년도 보고서 사본을 확인했으나 해당 대학 파일이 없어 새 문항을 찾지 못함. 입학처 자료실의 옛 보고서는 기존 gaps 그대로 남음."
 }

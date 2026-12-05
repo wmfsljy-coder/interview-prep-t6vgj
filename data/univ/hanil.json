@@ -1,69 +1,221 @@
 {
-  "id": "hanil",
-  "name": "한일장신대학교",
-  "short": "한일장신대",
-  "campus": "본교(전북특별자치도 완주군 상관면)",
-  "region": "전북",
-  "city": "전북 완주군",
-  "address": "전북특별자치도 완주군 상관면 왜목로 726-15",
-  "lat": 35.8447,
-  "lng": 127.2038,
-  "type": "사립",
-  "admission_url": "https://www.hanil.ac.kr/portal/ipsi/main/main.do",
-  "talent": {
-    "summary": "",
-    "keywords": [],
-    "source": ""
-  },
-  "doc_eval": {
-    "elements": [],
-    "note": "학생부종합전형 없음. 수시는 학생부교과 중심(교과성적 100%) 전형이며 서류평가 요소 없음.",
-    "source": "https://www.hanil.ac.kr/link/2026/08/31/995f2245-c811-42ff-a7b8-5ad1321d4b35.pdf",
-    "basis_year": 2027
-  },
-  "interviews": [
+ "id": "hanil",
+ "name": "한일장신대학교",
+ "short": "한일장신대",
+ "campus": "본교(전북특별자치도 완주군 상관면)",
+ "region": "전북",
+ "city": "전북 완주군",
+ "address": "전북특별자치도 완주군 상관면 왜목로 726-15",
+ "lat": 35.8447,
+ "lng": 127.2038,
+ "type": "사립",
+ "admission_url": "https://www.hanil.ac.kr/portal/ipsi/main/main.do",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "학생부종합전형 없음. 수시는 학생부교과 중심(교과성적 100%) 전형이며 서류평가 요소 없음.",
+  "source": "https://www.hanil.ac.kr/link/2026/08/31/995f2245-c811-42ff-a7b8-5ad1321d4b35.pdf",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "수시 학생부교과(일반학생·운동부특기자·특수교육대상자 등) 면접",
+   "kind": "교과",
+   "units": "신학과, 사회복지학과, 심리상담학과, 운동처방재활학과 (간호학과는 2027학년도부터 면접 폐지·학생부 100%, 공연예술학과는 면접 없이 실기만)",
+   "stage": "단계별 전형 아님. 학생부와 면접 점수를 합산해 총점 순위로 선발(면접 비율은 입수한 요강 텍스트에서 확인 못함). 면접위원 3인의 평균점 반영",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": 3,
+   "eval": [
     {
-      "track": "수시 학생부교과(일반학생·운동부특기자·특수교육대상자 등) 면접",
-      "kind": "교과",
-      "units": "신학과, 사회복지학과, 심리상담학과, 운동처방재활학과 (간호학과는 2027학년도부터 면접 폐지·학생부 100%, 공연예술학과는 면접 없이 실기만)",
-      "stage": "단계별 전형 아님. 학생부와 면접 점수를 합산해 총점 순위로 선발(면접 비율은 입수한 요강 텍스트에서 확인 못함). 면접위원 3인의 평균점 반영",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": 3,
-      "eval": [
-        {"name": "인성 및 가치관", "weight": "", "desc": "성격의 장단점, 가치관 등"},
-        {"name": "전공 관심도", "weight": "", "desc": "해당 전공(목사·사회복지사·심리상담사 등)에 필요한 덕목과 자질, 졸업 후 모습"},
-        {"name": "소명감", "weight": "", "desc": "가장 의미 있고 보람 있었던 일, 직업에 대한 생각"},
-        {"name": "적성 및 지원동기", "weight": "", "desc": "학과 지원을 위해 기울인 관심과 노력, 지원 동기"}
-      ],
-      "notes": "2027학년도 수시 면접일 2026.10.16(금) 14시(2028학년도 시행계획(안): 2027.10.15(금) 14시, 간호학과 제외·정시는 공연예술학과만 실기). 교과 지식과 무관한 인성면접이며 면접위원 2~3인이 면접질문지에 근거해 수험생 3명을 다대다로 진행(2026학년도 보고서). 면접 결시자는 점수에 불이익. 정시(나군)에는 면접 없음(2027학년도).",
-      "source": "https://www.hanil.ac.kr/link/2026/08/31/995f2245-c811-42ff-a7b8-5ad1321d4b35.pdf",
-      "basis_year": 2027
+     "name": "인성 및 가치관",
+     "weight": "",
+     "desc": "성격의 장단점, 가치관 등"
+    },
+    {
+     "name": "전공 관심도",
+     "weight": "",
+     "desc": "해당 전공(목사·사회복지사·심리상담사 등)에 필요한 덕목과 자질, 졸업 후 모습"
+    },
+    {
+     "name": "소명감",
+     "weight": "",
+     "desc": "가장 의미 있고 보람 있었던 일, 직업에 대한 생각"
+    },
+    {
+     "name": "적성 및 지원동기",
+     "weight": "",
+     "desc": "학과 지원을 위해 기울인 관심과 노력, 지원 동기"
     }
-  ],
-  "questions": [
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "인성", "q": "자신의 성격과 성격의 장점과 단점을 말해보세요", "context": "인성 및 가치관 영역 면접 문항 예시", "follow": [], "intent": "인성 및 가치관 확인(교과 지식과 무관)", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "인성", "q": "이 세상에서 가장 가치 있다고 생각되는 것은?", "context": "인성 및 가치관 영역 면접 문항 예시", "follow": [], "intent": "인성 및 가치관 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "전공", "q": "000(전공별 목사, 사회복지사, 심리상담사, 간호사등)로써 필요한 덕목, 자질은 무엇이라고 생각하는지 말해보세요", "context": "전공 관심도 영역 면접 문항 예시(000에 지원 전공의 직업이 들어감)", "follow": [], "intent": "전공 관심도 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "전공", "q": "졸업 후 자신은 어떤 모습을 가지기를 원하며, 이를 위해 어떤 노력을 해야 할 것인지 말해보세요", "context": "전공 관심도 영역 면접 문항 예시", "follow": [], "intent": "전공 관심도 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "인성", "q": "지금까지 살면서 가장 의미 있고 보람 있었던 일과 그 이유가 무엇입니까?", "context": "소명감 영역 면접 문항 예시", "follow": [], "intent": "소명감 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "인성", "q": "직업은 무엇이라 생각하는지 말해보세요", "context": "소명감 영역 면접 문항 예시", "follow": [], "intent": "소명감 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "전공", "q": "한일장신대학교 000학과에 지원하기위해 어떤 점에 관심을 가지고 노력을 했는지 말해보세요", "context": "적성 및 지원동기 영역 면접 문항 예시(000에 지원 학과가 들어감)", "follow": [], "intent": "적성 및 지원동기 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "전공", "q": "한일장신대학교 000학과에 지원하게 된 동기는 무엇인가?", "context": "적성 및 지원동기 영역 면접 문항 예시", "follow": [], "intent": "적성 및 지원동기 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "신학과", "type": "전공", "q": "예수님의 제자 중 생각나는 사람과 특징을 말해보세요", "context": "기타(신학: 성경 지식 등) 문항 예시", "follow": [], "intent": "신학 전공 기본 지식·관심 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "인성", "q": "한일장신대학교를 알게 된 경로와 어떤 대학교로 생각하고 있는지?", "context": "기타 문항 예시", "follow": [], "intent": "대학 이해도 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"},
-    {"year": 2026, "track": "수시 학생부교과", "unit": "전체 모집단위", "type": "생기부기반", "q": "고등학교 생활 중 가장 기억에 남는 일과 이유는?", "context": "기타 문항 예시", "follow": [], "intent": "학교생활 경험 확인", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"}
-  ],
-  "tips": [
-    {"text": "면접은 교과 지식과 무관한 인성면접이다. 인성 및 가치관, 전공 관심도, 소명감, 적성 및 지원동기, 기타(신학과는 성경 지식 등) 5개 영역에서 질문이 나오므로 지원 학과 직업에 필요한 자질과 졸업 후 모습, 지원 동기를 미리 정리해 둔다.", "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863"}
-  ],
-  "changes_2028": "2027학년도부터 간호학과 면접 폐지(학생부 100%), 공연예술학과(구 실용음악학과)는 면접 없이 실기만 실시, 엘리트스포츠학과·혁신경영학과·소프트웨어엔지니어링학과 폐과. 2028학년도 시행계획(안)(1차수)도 간호학과 면접 폐지 유지, 면접(실기)고사 수시 2027.10.15 14:00 예정, 정시는 공연예술학과 실기만.",
-  "sources": [
-    {"title": "2027학년도 한일장신대학교 수시모집요강", "url": "https://www.hanil.ac.kr/link/2026/08/31/995f2245-c811-42ff-a7b8-5ad1321d4b35.pdf", "year": 2027},
-    {"title": "한일장신대학교 2028학년도 대학입학전형 시행계획(1차수) 공지", "url": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=104110", "year": 2028},
-    {"title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서(입학처 공지)", "url": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863", "year": 2026}
-  ],
-  "checked": "2026-12-01",
-  "gaps": "학생부종합전형이 없어 서류평가 요소 없음. 공식 인재상 문구 미확인(talent 비움). 면접 반영 비율·면접 시간(분)은 요강 텍스트 추출에서 확인하지 못함. 문항은 2026학년도 보고서의 예시 11개뿐이며 2025학년도 이전 보고서는 열람하지 못함(2026 보고서 자체가 5개 영역 예시 문항 형식). 문항 중 '000'은 지원 전공명이 들어가는 자리표시자."
+   ],
+   "notes": "2027학년도 수시 면접일 2026.10.16(금) 14시(2028학년도 시행계획(안): 2027.10.15(금) 14시, 간호학과 제외·정시는 공연예술학과만 실기). 교과 지식과 무관한 인성면접이며 면접위원 2~3인이 면접질문지에 근거해 수험생 3명을 다대다로 진행(2026학년도 보고서). 면접 결시자는 점수에 불이익. 정시(나군)에는 면접 없음(2027학년도).",
+   "source": "https://www.hanil.ac.kr/link/2026/08/31/995f2245-c811-42ff-a7b8-5ad1321d4b35.pdf",
+   "basis_year": 2027
+  }
+ ],
+ "questions": [
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "인성",
+   "q": "자신의 성격과 성격의 장점과 단점을 말해보세요",
+   "context": "인성 및 가치관 영역 면접 문항 예시",
+   "follow": [],
+   "intent": "인성 및 가치관 확인(교과 지식과 무관)",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "인성",
+   "q": "이 세상에서 가장 가치 있다고 생각되는 것은?",
+   "context": "인성 및 가치관 영역 면접 문항 예시",
+   "follow": [],
+   "intent": "인성 및 가치관 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "전공",
+   "q": "000(전공별 목사, 사회복지사, 심리상담사, 간호사등)로써 필요한 덕목, 자질은 무엇이라고 생각하는지 말해보세요",
+   "context": "전공 관심도 영역 면접 문항 예시(000에 지원 전공의 직업이 들어감)",
+   "follow": [],
+   "intent": "전공 관심도 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "전공",
+   "q": "졸업 후 자신은 어떤 모습을 가지기를 원하며, 이를 위해 어떤 노력을 해야 할 것인지 말해보세요",
+   "context": "전공 관심도 영역 면접 문항 예시",
+   "follow": [],
+   "intent": "전공 관심도 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "인성",
+   "q": "지금까지 살면서 가장 의미 있고 보람 있었던 일과 그 이유가 무엇입니까?",
+   "context": "소명감 영역 면접 문항 예시",
+   "follow": [],
+   "intent": "소명감 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "인성",
+   "q": "직업은 무엇이라 생각하는지 말해보세요",
+   "context": "소명감 영역 면접 문항 예시",
+   "follow": [],
+   "intent": "소명감 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "전공",
+   "q": "한일장신대학교 000학과에 지원하기위해 어떤 점에 관심을 가지고 노력을 했는지 말해보세요",
+   "context": "적성 및 지원동기 영역 면접 문항 예시(000에 지원 학과가 들어감)",
+   "follow": [],
+   "intent": "적성 및 지원동기 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "전공",
+   "q": "한일장신대학교 000학과에 지원하게 된 동기는 무엇인가?",
+   "context": "적성 및 지원동기 영역 면접 문항 예시",
+   "follow": [],
+   "intent": "적성 및 지원동기 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "신학과",
+   "type": "전공",
+   "q": "예수님의 제자 중 생각나는 사람과 특징을 말해보세요",
+   "context": "기타(신학: 성경 지식 등) 문항 예시",
+   "follow": [],
+   "intent": "신학 전공 기본 지식·관심 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "인성",
+   "q": "한일장신대학교를 알게 된 경로와 어떤 대학교로 생각하고 있는지?",
+   "context": "기타 문항 예시",
+   "follow": [],
+   "intent": "대학 이해도 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "수시 학생부교과",
+   "unit": "전체 모집단위",
+   "type": "생기부기반",
+   "q": "고등학교 생활 중 가장 기억에 남는 일과 이유는?",
+   "context": "기타 문항 예시",
+   "follow": [],
+   "intent": "학교생활 경험 확인",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "src_title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서"
+  }
+ ],
+ "tips": [
+  {
+   "text": "면접은 교과 지식과 무관한 인성면접이다. 인성 및 가치관, 전공 관심도, 소명감, 적성 및 지원동기, 기타(신학과는 성경 지식 등) 5개 영역에서 질문이 나오므로 지원 학과 직업에 필요한 자질과 졸업 후 모습, 지원 동기를 미리 정리해 둔다.",
+   "source": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863"
+  }
+ ],
+ "changes_2028": "2027학년도부터 간호학과 면접 폐지(학생부 100%), 공연예술학과(구 실용음악학과)는 면접 없이 실기만 실시, 엘리트스포츠학과·혁신경영학과·소프트웨어엔지니어링학과 폐과. 2028학년도 시행계획(안)(1차수)도 간호학과 면접 폐지 유지, 면접(실기)고사 수시 2027.10.15 14:00 예정, 정시는 공연예술학과 실기만.",
+ "sources": [
+  {
+   "title": "2027학년도 한일장신대학교 수시모집요강",
+   "url": "https://www.hanil.ac.kr/link/2026/08/31/995f2245-c811-42ff-a7b8-5ad1321d4b35.pdf",
+   "year": 2027
+  },
+  {
+   "title": "한일장신대학교 2028학년도 대학입학전형 시행계획(1차수) 공지",
+   "url": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=104110",
+   "year": 2028
+  },
+  {
+   "title": "2026학년도 한일장신대학교 대입전형 선행학습 영향평가 보고서(입학처 공지)",
+   "url": "https://www.hanil.ac.kr/portal/ipsi/bbs/view.do?menuId=M0012000200000000&boardSeq=103863",
+   "year": 2026
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "학생부종합전형이 없어 서류평가 요소 없음. 공식 인재상 문구 미확인(talent 비움). 면접 반영 비율·면접 시간(분)은 요강 텍스트 추출에서 확인하지 못함. 문항은 2026학년도 보고서의 예시 11개뿐이며 2025학년도 이전 보고서는 열람하지 못함(2026 보고서 자체가 5개 영역 예시 문항 형식). 문항 중 '000'은 지원 전공명이 들어가는 자리표시자. / [2026-12-05 추가 조사] 이번 조사(시간 제한)에서 교육청 진학정보 서버의 2020~2024학년도 보고서 사본을 확인했으나 해당 대학 파일이 없어 새 문항을 찾지 못함. 입학처 자료실의 옛 보고서는 기존 gaps 그대로 남음."
 }

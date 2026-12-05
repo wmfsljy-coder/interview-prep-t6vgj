@@ -1,129 +1,296 @@
 {
-  "id": "korea-sejong",
-  "name": "고려대학교 세종캠퍼스",
-  "short": "고려대(세종)",
-  "campus": "세종캠퍼스(세종특별자치시 조치원읍, 분교)",
-  "region": "세종",
-  "city": "세종특별자치시 조치원읍",
-  "address": "세종특별자치시 세종로 2511",
-  "lat": 36.6173,
-  "lng": 127.2865,
-  "type": "사립",
-  "admission_url": "https://oku.korea.ac.kr/sejong/index.do",
-  "talent": {
-    "summary": "",
-    "keywords": [],
-    "source": ""
+ "id": "korea-sejong",
+ "name": "고려대학교 세종캠퍼스",
+ "short": "고려대(세종)",
+ "campus": "세종캠퍼스(세종특별자치시 조치원읍, 분교)",
+ "region": "세종",
+ "city": "세종특별자치시 조치원읍",
+ "address": "세종특별자치시 세종로 2511",
+ "lat": 36.6173,
+ "lng": 127.2865,
+ "type": "사립",
+ "admission_url": "https://oku.korea.ac.kr/sejong/index.do",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "세종캠퍼스 학생부종합 서류평가 요소는 시행계획에 \"학교생활기록부 종합 평가\"로만 기재되어 세부 요소·비율은 확인하지 못함(실기/실적 미래인재전형은 전공적합성·창의적 발전성·공동체역량으로 평가한다는 2차 자료가 있으나 공식 문서에서 직접 확인하지 못함).",
+  "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "학생부종합 일반전형-면접형 (2028 신설)",
+   "kind": "학종",
+   "units": "전 모집단위(약학과만 수능최저 적용)",
+   "stage": "1단계 서류평가 100%(모집인원 3배수) → 2단계 1단계 70% + 면접 30%",
+   "format": "서류확인",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [],
+   "notes": "2028학년도 신설. 면접 시간·평가항목은 시행계획에 미기재. 본교 면접은 제출서류 기반 인·적성면접(교과 지식 미출제)이라고 2026 영향평가 보고서에 기술. 학교폭력 조치사항은 서류·면접 정성평가.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
+   "basis_year": 2028
   },
-  "doc_eval": {
-    "elements": [],
-    "note": "세종캠퍼스 학생부종합 서류평가 요소는 시행계획에 \"학교생활기록부 종합 평가\"로만 기재되어 세부 요소·비율은 확인하지 못함(실기/실적 미래인재전형은 전공적합성·창의적 발전성·공동체역량으로 평가한다는 2차 자료가 있으나 공식 문서에서 직접 확인하지 못함).",
-    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
-    "basis_year": 2028
+  {
+   "track": "학생부종합 지역인재전형(약학과)",
+   "kind": "학종",
+   "units": "약학과(그 외 모집단위는 서류 100% 일괄)",
+   "stage": "1단계 서류 100% → 2단계 1단계 70% + 면접 30%",
+   "format": "서류확인",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [],
+   "notes": "학교생활기록부 기반 면접(2025학년도 시행계획). 수능최저 약학과 적용.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
+   "basis_year": 2028
   },
-  "interviews": [
+  {
+   "track": "학생부종합 지역인재-사회배려자전형(약학과)",
+   "kind": "학종",
+   "units": "약학과",
+   "stage": "1단계 서류 100% → 2단계 1단계 70% + 면접 30%",
+   "format": "서류확인",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [],
+   "notes": "수능최저 적용.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
+   "basis_year": 2028
+  },
+  {
+   "track": "실기/실적 글로벌스포츠인재전형",
+   "kind": "기타",
+   "units": "국제스포츠학부",
+   "stage": "1단계 서류 100% → 2단계 1단계 70% + 면접 30%",
+   "format": "서류확인",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [],
+   "notes": "제출서류 기반 인·적성면접(2026 영향평가 보고서).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
+   "basis_year": 2028
+  },
+  {
+   "track": "실기/실적 체육특기자전형",
+   "kind": "기타",
+   "units": "국제스포츠학부",
+   "stage": "2027학년도 기준 1단계 서류(경기실적) 70%+학생부 30% → 2단계 1단계 80% + 면접 20% (2028 세부는 시행계획 P.18 참고)",
+   "format": "서류확인",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
     {
-      "track": "학생부종합 일반전형-면접형 (2028 신설)",
-      "kind": "학종",
-      "units": "전 모집단위(약학과만 수능최저 적용)",
-      "stage": "1단계 서류평가 100%(모집인원 3배수) → 2단계 1단계 70% + 면접 30%",
-      "format": "서류확인",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [],
-      "notes": "2028학년도 신설. 면접 시간·평가항목은 시행계획에 미기재. 본교 면접은 제출서류 기반 인·적성면접(교과 지식 미출제)이라고 2026 영향평가 보고서에 기술. 학교폭력 조치사항은 서류·면접 정성평가.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
-      "basis_year": 2028
-    },
-    {
-      "track": "학생부종합 지역인재전형(약학과)",
-      "kind": "학종",
-      "units": "약학과(그 외 모집단위는 서류 100% 일괄)",
-      "stage": "1단계 서류 100% → 2단계 1단계 70% + 면접 30%",
-      "format": "서류확인",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [],
-      "notes": "학교생활기록부 기반 면접(2025학년도 시행계획). 수능최저 약학과 적용.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
-      "basis_year": 2028
-    },
-    {
-      "track": "학생부종합 지역인재-사회배려자전형(약학과)",
-      "kind": "학종",
-      "units": "약학과",
-      "stage": "1단계 서류 100% → 2단계 1단계 70% + 면접 30%",
-      "format": "서류확인",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [],
-      "notes": "수능최저 적용.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
-      "basis_year": 2028
-    },
-    {
-      "track": "실기/실적 글로벌스포츠인재전형",
-      "kind": "기타",
-      "units": "국제스포츠학부",
-      "stage": "1단계 서류 100% → 2단계 1단계 70% + 면접 30%",
-      "format": "서류확인",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [],
-      "notes": "제출서류 기반 인·적성면접(2026 영향평가 보고서).",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
-      "basis_year": 2028
-    },
-    {
-      "track": "실기/실적 체육특기자전형",
-      "kind": "기타",
-      "units": "국제스포츠학부",
-      "stage": "2027학년도 기준 1단계 서류(경기실적) 70%+학생부 30% → 2단계 1단계 80% + 면접 20% (2028 세부는 시행계획 P.18 참고)",
-      "format": "서류확인",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "면접 평가요소",
-          "weight": "",
-          "desc": "체육 전문성, 발전가능성, 지도자 소양 등 미래 체육 지도자로서의 기본 소양 및 본교 인재상"
-        }
-      ],
-      "notes": "2027학년도 수시모집요강 기준 평가요소.",
-      "source": "https://oku.korea.ac.kr/attach/202605/1780045234886_0.pdf",
-      "basis_year": 2027
+     "name": "면접 평가요소",
+     "weight": "",
+     "desc": "체육 전문성, 발전가능성, 지도자 소양 등 미래 체육 지도자로서의 기본 소양 및 본교 인재상"
     }
-  ],
-  "questions": [],
-  "tips": [
-    {
-      "text": "세종캠퍼스의 모든 면접은 제출서류 기반 인·적성면접이며 교과 지식을 묻지 않는다고 영향평가 보고서에 명시.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=797e8e82-f7a0-4b89-a71a-69ed71383520&q_fileSn=871539"
-    }
-  ],
-  "changes_2028": "2028학년도 학생부종합 일반전형-면접형(1단계 서류 100% 3배수, 2단계 1단계 70%+면접 30%) 신설, 크림슨인재전형은 일반전형-서류형(서류 100%)으로 명칭 변경, 실기/실적 미래인재전형과 논술 지역인재전형 폐지. 수능최저는 약학과 외 1개 영역 3등급 이내로 완화(논술·교과 일반전형).",
-  "sources": [
-    {
-      "title": "2028학년도 고려대학교 세종캠퍼스 대학입학전형 시행계획(use.go.kr 사본)",
-      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
-      "year": 2028
-    },
-    {
-      "title": "2026학년도 고려대학교 세종캠퍼스 대학별고사 선행학습 영향평가 자체평가보고서(use.go.kr 사본)",
-      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=797e8e82-f7a0-4b89-a71a-69ed71383520&q_fileSn=871539",
-      "year": 2026
-    },
-    {
-      "title": "2027학년도 고려대학교 세종캠퍼스 수시모집요강",
-      "url": "https://oku.korea.ac.kr/attach/202605/1780045234886_0.pdf",
-      "year": 2027
-    }
-  ],
-  "checked": "2026-12-01",
-  "gaps": "공식 자료에서 면접 기출·예시 문항을 찾지 못함(영향평가 보고서는 면접이 제출서류 기반 인·적성면접이라 문항카드를 싣지 않음). 면접 시간·평가항목·면접관 수 등 2028 일반전형-면접형 세부 운영 방식은 시행계획에 없어 미확인. 인재상·학종 서류평가 요소 미확인. 안암(서울) 본교 자료는 섞지 않음."
+   ],
+   "notes": "2027학년도 수시모집요강 기준 평가요소.",
+   "source": "https://oku.korea.ac.kr/attach/202605/1780045234886_0.pdf",
+   "basis_year": 2027
+  }
+ ],
+ "questions": [
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "본 모집단위에 지원하게 된 동기를 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형1 지원동기, 학업 계획 및 진로, 삶의 가치관. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "대학 생활에서 가장 중점을 둘 학습 및 활동은 무엇인지 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형1 지원동기, 학업 계획 및 진로, 삶의 가치관. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "졸업 이후의 진로에 대해 생각하고 있는 바를 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형1 지원동기, 학업 계획 및 진로, 삶의 가치관. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "지금까지 살아오는 동안 힘들었던 시기와 상황은 무엇이며, 이 시기와 상황을 극복하려고 학생이 어떤 노력을 하였는지 그리고 그 노력의 결과에 대하여 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형2 인성, 협동심, 진취성. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "학급 교우 등 공동체를 위해 했던 일은 무엇이 있었으며, 가장 보람되었던 일을 중심으로 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형2 인성, 협동심, 진취성. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "동아리 활동(혹은 팀 프로젝트 등) 수행 시 구성원과의 마찰이 있을 때 의견을 어떻게 조율하였는지 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형2 인성, 협동심, 진취성. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "지원하는 모집단위에 관심을 가지게 된 계기와 앞으로 해당 전공을 수학할 때 도움이 되는 준비된 역량이 있는지 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형3 지원 모집단위 관련 배경지식·경험·생각. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "교내외 활동 중 가장 기억에 남는 활동은 무엇인가요?",
+   "context": "",
+   "follow": [],
+   "intent": "유형3 지원 모집단위 관련 배경지식·경험·생각. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "지원하는 모집단위를 수학함에 있어 본인이 갖고 있는 강점은 무엇인지 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형3 지원 모집단위 관련 배경지식·경험·생각. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "지원하는 모집단위와 고교 시절 활동이 어떻게 연관될 수 있는지 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형4 고교 시절 활동 명확성 확인 및 추가 질문. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "자기소개서에 기재한 활동을 통해 무엇을 배우고 어떠한 교훈을 얻었는지 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형4 고교 시절 활동 명확성 확인 및 추가 질문. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "수시·재외국민 면접고사(제출서류 기반 인·적성 확인 면접)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "학습한 활동 가운데 가장 인상 깊거나 흥미로웠던 사항을 말해 보세요.",
+   "context": "",
+   "follow": [],
+   "intent": "유형4 고교 시절 활동 명확성 확인 및 추가 질문. 보고서 '[수시 및 재외국민 면접고사 문항] 면접 문항 예시'. 2023학년도 보고서에도 같은 예시 12개가 실려 있음.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "src_title": "2025학년도 고려대학교 세종캠퍼스 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  }
+ ],
+ "tips": [
+  {
+   "text": "세종캠퍼스의 모든 면접은 제출서류 기반 인·적성면접이며 교과 지식을 묻지 않는다고 영향평가 보고서에 명시.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=797e8e82-f7a0-4b89-a71a-69ed71383520&q_fileSn=871539"
+  }
+ ],
+ "changes_2028": "2028학년도 학생부종합 일반전형-면접형(1단계 서류 100% 3배수, 2단계 1단계 70%+면접 30%) 신설, 크림슨인재전형은 일반전형-서류형(서류 100%)으로 명칭 변경, 실기/실적 미래인재전형과 논술 지역인재전형 폐지. 수능최저는 약학과 외 1개 영역 3등급 이내로 완화(논술·교과 일반전형).",
+ "sources": [
+  {
+   "title": "2028학년도 고려대학교 세종캠퍼스 대학입학전형 시행계획(use.go.kr 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=f1275dc0-6d01-4951-8105-a31e3be70394&q_fileSn=876932",
+   "year": 2028
+  },
+  {
+   "title": "2026학년도 고려대학교 세종캠퍼스 대학별고사 선행학습 영향평가 자체평가보고서(use.go.kr 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=797e8e82-f7a0-4b89-a71a-69ed71383520&q_fileSn=871539",
+   "year": 2026
+  },
+  {
+   "title": "2027학년도 고려대학교 세종캠퍼스 수시모집요강",
+   "url": "https://oku.korea.ac.kr/attach/202605/1780045234886_0.pdf",
+   "year": 2027
+  },
+  {
+   "title": "2025학년도 고려대학교(세종) 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821814&q_fileId=179d9a3e-95ba-4be6-a53c-e083006e85ab",
+   "year": 2025
+  },
+  {
+   "title": "2023학년도 고려대학교 세종캠퍼스 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 강원충청전라제주권)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad3a6-7b2b-11ee-a1ae-00215e26e7d0",
+   "year": 2023
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "공식 자료에서 면접 기출·예시 문항을 찾지 못함(영향평가 보고서는 면접이 제출서류 기반 인·적성면접이라 문항카드를 싣지 않음). 면접 시간·평가항목·면접관 수 등 2028 일반전형-면접형 세부 운영 방식은 시행계획에 없어 미확인. 인재상·학종 서류평가 요소 미확인. 안암(서울) 본교 자료는 섞지 않음. / [2026-12-05 추가 조사] 공개된 것은 유형별 예시 문항뿐이고, 실제 학년도별 출제 문항(기출)이나 약학과 면접의 개별 질문은 찾지 못함. 2024·2026학년도 보고서의 예시 문항 변화 여부는 확인하지 않음."
 }

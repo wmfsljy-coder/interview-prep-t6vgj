@@ -1,78 +1,220 @@
 {
-  "id": "skuniv",
-  "name": "서경대학교",
-  "short": "서경대",
-  "campus": "본교(성북구 정릉동)",
-  "region": "서울",
-  "city": "서울 성북구",
-  "address": "서울특별시 성북구 서경로 124",
-  "lat": 37.6152, "lng": 127.0131,
-  "type": "사립",
-  "admission_url": "https://go.skuniv.ac.kr/",
-  "talent": {
-    "summary": "'CREOS형 인재를 양성하는 글로컬 실용중심대학'을 비전으로, 창의성과 전문성·책임감을 갖추고 협력과 소통을 통해 상생 발전을 도모하는 CREOS형 인재(Creativity·Responsibility·Expertise·Outreach·Self-Efficacy)를 인재상으로 제시.",
-    "keywords": ["CREOS형 인재", "창의성", "책임감", "전문성", "봉사(공동체)", "자기효능감", "실용교육 중심대학"],
-    "source": "https://www.skuniv.ac.kr/vision"
+ "id": "skuniv",
+ "name": "서경대학교",
+ "short": "서경대",
+ "campus": "본교(성북구 정릉동)",
+ "region": "서울",
+ "city": "서울 성북구",
+ "address": "서울특별시 성북구 서경로 124",
+ "lat": 37.6152,
+ "lng": 127.0131,
+ "type": "사립",
+ "admission_url": "https://go.skuniv.ac.kr/",
+ "talent": {
+  "summary": "'CREOS형 인재를 양성하는 글로컬 실용중심대학'을 비전으로, 창의성과 전문성·책임감을 갖추고 협력과 소통을 통해 상생 발전을 도모하는 CREOS형 인재(Creativity·Responsibility·Expertise·Outreach·Self-Efficacy)를 인재상으로 제시.",
+  "keywords": [
+   "CREOS형 인재",
+   "창의성",
+   "책임감",
+   "전문성",
+   "봉사(공동체)",
+   "자기효능감",
+   "실용교육 중심대학"
+  ],
+  "source": "https://www.skuniv.ac.kr/vision"
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "2028 시행계획 기준 학생부종합전형 없음(교과·논술·실기·특별전형 위주). 서류평가 요소 해당 없음.",
+  "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "군사학과 특별전형",
+   "kind": "교과",
+   "units": "군사학과(2028 입학정원 30명)",
+   "stage": "일괄합산: 학생부(교과) 60% + 면접 20% + 체력 20% (신체검사·인성검사는 합격/불합격으로만 적용)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [],
+   "notes": "인성면접(조별면접). 출제 영역 예: 희생정신, 리더십, 국가관/안보관, 지원동기, 성장 환경. 교과지식과 무관한 인성 중심 면접(선행학습 영향평가 대상 아님).",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484",
+   "basis_year": 2028
   },
-  "doc_eval": {
-    "elements": [],
-    "note": "2028 시행계획 기준 학생부종합전형 없음(교과·논술·실기·특별전형 위주). 서류평가 요소 해당 없음.",
-    "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484",
-    "basis_year": 2028
+  {
+   "track": "재외국민과 외국인·북한이탈주민·전교육과정해외이수자 특별전형(정원외)",
+   "kind": "기타",
+   "units": "미래융합대학·융합대학·미용예술대학(공연예술·디자인&영상대학은 실기 100%)",
+   "stage": "일괄합산: 면접 100%(서류 P/NP)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [],
+   "notes": "인성면접(개별면접). 2028 시행계획에는 '전공관련지식 등 질의응답'으로 안내, 면접 과락제 적용.",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2026,
+   "track": "군사학과 특별전형",
+   "unit": "군사학과",
+   "type": "상황",
+   "q": "학교의 큰 행사를 위해 시험기간에 임박하여 반장이 동참을 요구했다. 어떻게 할 것이며 그 이유는?",
+   "context": "인성면접(조별면접)",
+   "follow": [],
+   "intent": "희생정신 (2024·2025·2026 보고서에 같은 예시)",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
   },
-  "interviews": [
-    {
-      "track": "군사학과 특별전형",
-      "kind": "교과",
-      "units": "군사학과(2028 입학정원 30명)",
-      "stage": "일괄합산: 학생부(교과) 60% + 면접 20% + 체력 20% (신체검사·인성검사는 합격/불합격으로만 적용)",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [],
-      "notes": "인성면접(조별면접). 출제 영역 예: 희생정신, 리더십, 국가관/안보관, 지원동기, 성장 환경. 교과지식과 무관한 인성 중심 면접(선행학습 영향평가 대상 아님).",
-      "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484",
-      "basis_year": 2028
-    },
-    {
-      "track": "재외국민과 외국인·북한이탈주민·전교육과정해외이수자 특별전형(정원외)",
-      "kind": "기타",
-      "units": "미래융합대학·융합대학·미용예술대학(공연예술·디자인&영상대학은 실기 100%)",
-      "stage": "일괄합산: 면접 100%(서류 P/NP)",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [],
-      "notes": "인성면접(개별면접). 2028 시행계획에는 '전공관련지식 등 질의응답'으로 안내, 면접 과락제 적용.",
-      "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484",
-      "basis_year": 2028
-    }
-  ],
-  "questions": [
-    {"year": 2026, "track": "군사학과 특별전형", "unit": "군사학과", "type": "상황", "q": "학교의 큰 행사를 위해 시험기간에 임박하여 반장이 동참을 요구했다. 어떻게 할 것이며 그 이유는?", "context": "인성면접(조별면접)", "follow": [], "intent": "희생정신 (2024·2025·2026 보고서에 같은 예시)", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "군사학과 특별전형", "unit": "군사학과", "type": "상황", "q": "소대원 중 지시를 불이행하는 인원이 있을 경우 어떻게 할 것인가?", "context": "인성면접(조별면접)", "follow": [], "intent": "리더십", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "군사학과 특별전형", "unit": "군사학과", "type": "상황", "q": "해외 유학 중 북한이 침략을 하여 전쟁이 발생하였다. 어떻게 할 것인가?", "context": "인성면접(조별면접)", "follow": [], "intent": "국가관/안보관", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "군사학과 특별전형", "unit": "군사학과", "type": "인성", "q": "자신의 성격이나 적성 등의 어떤 면이 장교의 길을 택하고자 하였는지 말해 보시오.", "context": "인성면접(조별면접)", "follow": [], "intent": "지원동기", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "군사학과 특별전형", "unit": "군사학과", "type": "인성", "q": "자신이 가장 싫어하는 사람과 좋아하는 사람의 유형은 무엇인가?", "context": "인성면접(조별면접)", "follow": [], "intent": "성장 환경", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "재외국민 및 외국인 특별전형", "unit": "공통", "type": "인성", "q": "본교 지원동기는 무엇인가요?", "context": "인성면접(개별면접)", "follow": [], "intent": "(2024·2025·2026 보고서에 같은 예시)", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "재외국민 및 외국인 특별전형", "unit": "공통", "type": "인성", "q": "대학 입학을 위한 준비 과정을 설명하세요", "context": "인성면접(개별면접)", "follow": [], "intent": "", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "재외국민 및 외국인 특별전형", "unit": "공통", "type": "인성", "q": "학업에 대한 각오 및 의지는?", "context": "인성면접(개별면접)", "follow": [], "intent": "", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "재외국민 및 외국인 특별전형", "unit": "공통", "type": "전공", "q": "전공을 지원한 동기는 무엇인가요?", "context": "인성면접(개별면접)", "follow": [], "intent": "", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2026, "track": "재외국민 및 외국인 특별전형", "unit": "공통", "type": "인성", "q": "학업 후 미래 계획은?", "context": "인성면접(개별면접)", "follow": [], "intent": "", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"}
-  ],
-  "tips": [
-    {"text": "군사학과·재외국민 면접은 교과지식과 관계없는 인성 중심 면접으로 운영되며(선행학습 영향평가 대상 아님), 대학은 사전교육과 평가항목·세부평가표 확인을 강화한다고 밝힘.", "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047"}
-  ],
-  "changes_2028": "군사학과 입학정원 40명→30명. 교과균형전형이 미래인재전형으로, 논술우수자·교과우수자는 언어위주/수리위주로 나뉨(2028 시행계획). 학생부종합전형은 없음.",
-  "sources": [
-    {"title": "2028학년도 서경대학교 대학입학전형시행계획 주요사항(공지)", "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484", "year": 2028},
-    {"title": "대입전형 선행학습 영향평가보고서(2026)(공지)", "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047", "year": 2026},
-    {"title": "대입전형 선행학습 영향평가 보고서(2025)(공지)", "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=209184", "year": 2025},
-    {"title": "대입전형 선행학습 영향평가 보고서(2024)(공지)", "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=195639", "year": 2024},
-    {"title": "서경대학교 서경비전(인재상)", "url": "https://www.skuniv.ac.kr/vision", "year": 2025}
-  ],
-  "checked": "2026-12-01",
-  "gaps": "학생부종합전형이 없어 학종 서류평가 요소·학생부 기반 면접 문항 없음. 면접은 군사학과 특별전형(면접 20%)과 재외국민 특별전형에만 있음. 공식 예시 문항은 2024~2026 보고서에 같은 10개만 반복 게시(목표 15개 미달). 군사학과 면접 시간·면접위원 수·세부 평가항목은 미확인(2027 수시 모집요강은 열람하지 못함). 2023 이전 보고서 미확인."
+  {
+   "year": 2026,
+   "track": "군사학과 특별전형",
+   "unit": "군사학과",
+   "type": "상황",
+   "q": "소대원 중 지시를 불이행하는 인원이 있을 경우 어떻게 할 것인가?",
+   "context": "인성면접(조별면접)",
+   "follow": [],
+   "intent": "리더십",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "군사학과 특별전형",
+   "unit": "군사학과",
+   "type": "상황",
+   "q": "해외 유학 중 북한이 침략을 하여 전쟁이 발생하였다. 어떻게 할 것인가?",
+   "context": "인성면접(조별면접)",
+   "follow": [],
+   "intent": "국가관/안보관",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "군사학과 특별전형",
+   "unit": "군사학과",
+   "type": "인성",
+   "q": "자신의 성격이나 적성 등의 어떤 면이 장교의 길을 택하고자 하였는지 말해 보시오.",
+   "context": "인성면접(조별면접)",
+   "follow": [],
+   "intent": "지원동기",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "군사학과 특별전형",
+   "unit": "군사학과",
+   "type": "인성",
+   "q": "자신이 가장 싫어하는 사람과 좋아하는 사람의 유형은 무엇인가?",
+   "context": "인성면접(조별면접)",
+   "follow": [],
+   "intent": "성장 환경",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "재외국민 및 외국인 특별전형",
+   "unit": "공통",
+   "type": "인성",
+   "q": "본교 지원동기는 무엇인가요?",
+   "context": "인성면접(개별면접)",
+   "follow": [],
+   "intent": "(2024·2025·2026 보고서에 같은 예시)",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "재외국민 및 외국인 특별전형",
+   "unit": "공통",
+   "type": "인성",
+   "q": "대학 입학을 위한 준비 과정을 설명하세요",
+   "context": "인성면접(개별면접)",
+   "follow": [],
+   "intent": "",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "재외국민 및 외국인 특별전형",
+   "unit": "공통",
+   "type": "인성",
+   "q": "학업에 대한 각오 및 의지는?",
+   "context": "인성면접(개별면접)",
+   "follow": [],
+   "intent": "",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "재외국민 및 외국인 특별전형",
+   "unit": "공통",
+   "type": "전공",
+   "q": "전공을 지원한 동기는 무엇인가요?",
+   "context": "인성면접(개별면접)",
+   "follow": [],
+   "intent": "",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2026,
+   "track": "재외국민 및 외국인 특별전형",
+   "unit": "공통",
+   "type": "인성",
+   "q": "학업 후 미래 계획은?",
+   "context": "인성면접(개별면접)",
+   "follow": [],
+   "intent": "",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "src_title": "2026학년도 서경대학교 선행학습 영향평가 자체평가 보고서"
+  }
+ ],
+ "tips": [
+  {
+   "text": "군사학과·재외국민 면접은 교과지식과 관계없는 인성 중심 면접으로 운영되며(선행학습 영향평가 대상 아님), 대학은 사전교육과 평가항목·세부평가표 확인을 강화한다고 밝힘.",
+   "source": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047"
+  }
+ ],
+ "changes_2028": "군사학과 입학정원 40명→30명. 교과균형전형이 미래인재전형으로, 논술우수자·교과우수자는 언어위주/수리위주로 나뉨(2028 시행계획). 학생부종합전형은 없음.",
+ "sources": [
+  {
+   "title": "2028학년도 서경대학교 대학입학전형시행계획 주요사항(공지)",
+   "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484",
+   "year": 2028
+  },
+  {
+   "title": "대입전형 선행학습 영향평가보고서(2026)(공지)",
+   "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226047",
+   "year": 2026
+  },
+  {
+   "title": "대입전형 선행학습 영향평가 보고서(2025)(공지)",
+   "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=209184",
+   "year": 2025
+  },
+  {
+   "title": "대입전형 선행학습 영향평가 보고서(2024)(공지)",
+   "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=195639",
+   "year": 2024
+  },
+  {
+   "title": "서경대학교 서경비전(인재상)",
+   "url": "https://www.skuniv.ac.kr/vision",
+   "year": 2025
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "학생부종합전형이 없어 학종 서류평가 요소·학생부 기반 면접 문항 없음. 면접은 군사학과 특별전형(면접 20%)과 재외국민 특별전형에만 있음. 공식 예시 문항은 2024~2026 보고서에 같은 10개만 반복 게시(목표 15개 미달). 군사학과 면접 시간·면접위원 수·세부 평가항목은 미확인(2027 수시 모집요강은 열람하지 못함). 2023 이전 보고서 미확인. / [2026-12-05 추가 조사] 이번 조사(시간 제한)에서 교육청 진학정보 서버의 2020~2024학년도 보고서 사본을 확인했으나 해당 대학 파일이 없어 새 문항을 찾지 못함. 입학처 자료실의 옛 보고서는 기존 gaps 그대로 남음."
 }

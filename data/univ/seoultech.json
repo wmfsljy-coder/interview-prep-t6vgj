@@ -1,103 +1,296 @@
 {
-  "id": "seoultech",
-  "name": "서울과학기술대학교",
-  "short": "서울과기대",
-  "campus": "서울캠퍼스(노원구 공릉동)",
-  "region": "서울",
-  "city": "서울 노원구",
-  "address": "서울특별시 노원구 공릉로 232",
-  "lat": 37.6318, "lng": 127.0773,
-  "type": "국립",
-  "admission_url": "https://admission.seoultech.ac.kr/",
-  "talent": {
-    "summary": "EPiC 인재상: 진정성을 추구하고 도덕적 판단 능력을 갖춘 윤리적 인재(Ethic), 지식을 실용화할 수 있고 실제적 설계 능력을 갖춘 실천적 인재(Practicality), 창의적이고 통섭적인 사고를 통하여 문제를 해결할 수 있는 창의적 인재(ideal Creativity). 대학이념은 ‘조국과 인류의 미래에 기여하는 세계속의 대학’, 교훈은 성실·창의·협동.",
-    "keywords": ["EPiC", "윤리적 인재", "실천적 인재", "창의적 인재", "성실·창의·협동", "인문·소통·학문·글로벌·창의·융합 역량"],
-    "source": "https://www.seoultech.ac.kr/intro/univ/stechplan"
-  },
-  "doc_eval": {
-    "elements": [
-      {"name": "진로역량", "weight": "45%(450점)", "items": ["전공(계열) 관련 교과 이수 노력", "전공(계열) 관련 교과 성취도", "진로 탐색 활동과 경험"]},
-      {"name": "학업역량", "weight": "35%(350점)", "items": ["학업성취도", "학업태도", "탐구력"]},
-      {"name": "공동체역량", "weight": "20%(200점)", "items": ["협업과 소통능력", "나눔과 배려", "성실성과 규칙준수", "리더십"]}
-    ],
-    "note": "학교생활기록부를 정성적·종합적으로 평가하며 활동 결과보다 준비 과정·노력·이후 변화 중심. 학교폭력 사항은 본교 기준으로 반영. 블라인드 평가.",
-    "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
-    "basis_year": 2027
-  },
-  "interviews": [
+ "id": "seoultech",
+ "name": "서울과학기술대학교",
+ "short": "서울과기대",
+ "campus": "서울캠퍼스(노원구 공릉동)",
+ "region": "서울",
+ "city": "서울 노원구",
+ "address": "서울특별시 노원구 공릉로 232",
+ "lat": 37.6318,
+ "lng": 127.0773,
+ "type": "국립",
+ "admission_url": "https://admission.seoultech.ac.kr/",
+ "talent": {
+  "summary": "EPiC 인재상: 진정성을 추구하고 도덕적 판단 능력을 갖춘 윤리적 인재(Ethic), 지식을 실용화할 수 있고 실제적 설계 능력을 갖춘 실천적 인재(Practicality), 창의적이고 통섭적인 사고를 통하여 문제를 해결할 수 있는 창의적 인재(ideal Creativity). 대학이념은 ‘조국과 인류의 미래에 기여하는 세계속의 대학’, 교훈은 성실·창의·협동.",
+  "keywords": [
+   "EPiC",
+   "윤리적 인재",
+   "실천적 인재",
+   "창의적 인재",
+   "성실·창의·협동",
+   "인문·소통·학문·글로벌·창의·융합 역량"
+  ],
+  "source": "https://www.seoultech.ac.kr/intro/univ/stechplan"
+ },
+ "doc_eval": {
+  "elements": [
+   {
+    "name": "진로역량",
+    "weight": "45%(450점)",
+    "items": [
+     "전공(계열) 관련 교과 이수 노력",
+     "전공(계열) 관련 교과 성취도",
+     "진로 탐색 활동과 경험"
+    ]
+   },
+   {
+    "name": "학업역량",
+    "weight": "35%(350점)",
+    "items": [
+     "학업성취도",
+     "학업태도",
+     "탐구력"
+    ]
+   },
+   {
+    "name": "공동체역량",
+    "weight": "20%(200점)",
+    "items": [
+     "협업과 소통능력",
+     "나눔과 배려",
+     "성실성과 규칙준수",
+     "리더십"
+    ]
+   }
+  ],
+  "note": "학교생활기록부를 정성적·종합적으로 평가하며 활동 결과보다 준비 과정·노력·이후 변화 중심. 학교폭력 사항은 본교 기준으로 반영. 블라인드 평가.",
+  "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "학생부종합 서울텍인재전형(구 학교생활우수자전형)",
+   "kind": "학종",
+   "units": "전 모집단위(599명)",
+   "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
+   "format": "서류확인",
+   "time_min": 10,
+   "prep_min": null,
+   "interviewers": 2,
+   "eval": [
     {
-      "track": "학생부종합 서울텍인재전형(구 학교생활우수자전형)",
-      "kind": "학종",
-      "units": "전 모집단위(599명)",
-      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
-      "format": "서류확인",
-      "time_min": 10,
-      "prep_min": null,
-      "interviewers": 2,
-      "eval": [
-        {"name": "진로역량", "weight": "40%", "desc": "전공(계열) 관련 관심과 이해, 진로 탐색 활동과 경험, 창의적 사고력과 판단력"},
-        {"name": "학업역량", "weight": "35%", "desc": "학업태도, 탐구력, 문제파악 능력"},
-        {"name": "공동체역량", "weight": "25%", "desc": "협업과 소통능력, 나눔과 배려, 성실성과 규칙준수, 리더십"}
-      ],
-      "notes": "제출서류 기반 일반면접(제시문·공통문항 없음), 정답이 있는 면접이 아님. 보통 평가자 2명이 지원자 1인을 10분 내외 면접(2025 보고서: 입장 1분 + 면접 10분 + 퇴장 1분). 블라인드: 교복 착용 금지, 성명·수험번호·고교명·부모 성명·직업 언급 시 부정행위 처리. 수능최저 없음. 면접 평가비율은 2027 가이드북 기준.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876415&q_fileId=cc65c1ce-a888-4da1-af72-ecb57d5c1dfb",
-      "basis_year": 2028
+     "name": "진로역량",
+     "weight": "40%",
+     "desc": "전공(계열) 관련 관심과 이해, 진로 탐색 활동과 경험, 창의적 사고력과 판단력"
     },
     {
-      "track": "학생부종합 서울텍미래전형(구 창의융합인재전형)",
-      "kind": "학종",
-      "units": "해당 모집단위(106명)",
-      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
-      "format": "서류확인",
-      "time_min": 10,
-      "prep_min": null,
-      "interviewers": 2,
-      "eval": [],
-      "notes": "면접 방식·평가요소는 서울텍인재전형과 같은 학생부종합 면접으로 안내됨.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876415&q_fileId=cc65c1ce-a888-4da1-af72-ecb57d5c1dfb",
-      "basis_year": 2028
+     "name": "학업역량",
+     "weight": "35%",
+     "desc": "학업태도, 탐구력, 문제파악 능력"
     },
     {
-      "track": "학생부종합 기회균형전형(국가보훈대상자·기회균등·평생학습자·농어촌학생·특수교육대상자)",
-      "kind": "학종",
-      "units": "국가보훈 19명, 기회균등 86명, 평생학습자 72명, 농어촌 68명, 특수교육대상자 10명",
-      "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30% (군위탁은 서류 70% + 면접 30% 일괄)",
-      "format": "서류확인",
-      "time_min": 10,
-      "prep_min": null,
-      "interviewers": 2,
-      "eval": [],
-      "notes": "학생부종합 공통 면접.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876415&q_fileId=cc65c1ce-a888-4da1-af72-ecb57d5c1dfb",
-      "basis_year": 2028
+     "name": "공동체역량",
+     "weight": "25%",
+     "desc": "협업과 소통능력, 나눔과 배려, 성실성과 규칙준수, 리더십"
     }
-  ],
-  "questions": [
-    {"year": 2025, "track": "학생부종합(학교생활우수자 등)", "unit": "공통", "type": "생기부기반", "q": "1학년 영어 수행평가 과제로 ○○학습 문제를 제기하고 다양한 해결방안을 조사하여 발표하였다고 하였는데, ○○학습을 주제로 선택한 이유는 무엇인가요? 어떤 해결방안이었는지 소개해주시고 왜 그러한 해결방안을 제시하였는지 그 이유를 설명해주세요.", "context": "대학 공개 ‘면접질문 예시’(2025·2026학년도 선행학습 보고서, 2027 가이드북에 같은 예시)", "follow": [], "intent": "학교생활기록부 진위 확인 및 인성, 진로, 사고력, 가치관 확인", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"},
-    {"year": 2025, "track": "학생부종합(학교생활우수자 등)", "unit": "공통", "type": "인성", "q": "2년 동안 동아리를 하면서 3학년 때는 부장을 하였는데, 부장으로서 했던 활동 중 기억에 남는 것이 있다면, 과정과 결과를 간단하게 소개해주세요.", "context": "대학 공개 ‘면접질문 예시’", "follow": [], "intent": "", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"},
-    {"year": 2025, "track": "학생부종합(학교생활우수자 등)", "unit": "공통", "type": "생기부기반", "q": "2학년 언어와 매체 시간에 발표주제로 ‘생활 속에서 발견되는 국어의 ○○현상’을 선택해서 발표했다고 되어있는데, 발표한 내용에 대해 간략하게 말씀해주세요. 이 현상을 발표하게 된 이유는 무엇인가요?", "context": "대학 공개 ‘면접질문 예시’", "follow": [], "intent": "", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"},
-    {"year": 2025, "track": "학생부종합(학교생활우수자 등)", "unit": "공통", "type": "생기부기반", "q": "2학년 화학시간에 ○○실험을 통해 조별 보고서를 완성하고 발표를 진행했다고 기술되어 있는데, 어떤 내용이었나요? 조별 보고서를 작성하면서 본인은 어떤 역할을 수행했나요? 실험의 결과는 사전에 본인이 예측한 결과였나요?", "context": "대학 공개 ‘면접질문 예시’", "follow": [], "intent": "", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"},
-    {"year": 2025, "track": "학생부종합(학교생활우수자 등)", "unit": "공통", "type": "생기부기반", "q": "물리부문 ○○대회에 참여하였는데, 어떤 형태로 진행되는 대회인지 설명해보고 대회를 준비하기 위해 실험·실습한 원리에 대해 소개해주세요.", "context": "2025·2026학년도 선행학습 영향평가 보고서 ‘면접 질문 예시’(2027 가이드북에는 미수록)", "follow": [], "intent": "", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "src_title": "2026학년도 서울과학기술대학교 선행학습 영향평가 자체평가 보고서"},
-    {"year": 2025, "track": "학생부종합(학교생활우수자 등)", "unit": "공통", "type": "인성", "q": "2학년 때 학급에 장애가 있는 친구를 보조하는 역할을 했는데 원활한 통합수업이 이루어질 수 있도록 본인이 기울인 노력에 대해 말해보세요.", "context": "대학 공개 ‘면접질문 예시’", "follow": [], "intent": "", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"},
-    {"year": 2026, "track": "학생부종합(학교생활우수자)", "unit": "안경광학 계열(합격자 수기)", "type": "생기부기반", "q": "학생부에 기재되어 있던 렌즈 세척액의 세척 기전 탐구 활동에 대해 설명해 주세요.", "context": "2027 가이드북 합격자 인터뷰에서 실제 면접 질문으로 회상한 내용(질문 문구는 수기 표현)", "follow": [], "intent": "", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(합격자 인터뷰)"},
-    {"year": 2026, "track": "학생부종합", "unit": "바이오 계열(합격자 수기)", "type": "인성", "q": "졸업하고 무엇을 하고 싶은가?", "context": "합격자 회상: 대학원에서 면역·암 연구를 이어가고 싶다고 답하자 꼬리질문이 이어짐", "follow": ["그 이후에는?"], "intent": "", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(합격자 인터뷰)"},
-    {"year": 2026, "track": "학생부종합", "unit": "바이오 계열(합격자 수기)", "type": "전공", "q": "CRISPR-Cas9과 위고비·마운자로의 작용 원리를 설명해보라.", "context": "합격자 회상: 학생부 탐구 내용에서 이어진 확장 질문", "follow": [], "intent": "", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(합격자 인터뷰)"},
-    {"year": 2027, "track": "학생부종합", "unit": "경영 계열(면접위원 사례)", "type": "전공", "q": "기업의 본래 목적은 이윤 추구인데 ESG와 어떻게 균형을 이루어야 하나요? ESG의 한계나 부작용은 없나요?", "context": "가이드북 ‘면접위원에게 듣는 면접 이야기’: ESG 경영 관련 답변에 이어지는 심층 질문 사례", "follow": ["왜 그렇게 생각했나요?", "반대 의견은 어떻게 생각하나요?", "그렇다면 이런 상황에서는 어떻게 설명할 수 있을까요?"], "intent": "하나의 주장만이 아니라 찬반 관점을 모두 고민하고 자신의 논리로 결론을 내릴 수 있는지 확인", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접위원 인터뷰)"}
-  ],
-  "tips": [
-    {"text": "학생부의 진로 관련 활동·탐구활동·동아리·세특은 직접 설명할 수 있어야 한다. 활동마다 ‘왜 했는가, 무엇을 했는가, 어떤 점이 어려웠는가, 무엇을 배웠는가, 이후 어떤 변화가 있었는가’를 정리하고 답변을 통째로 외우지 않는다.", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601"},
-    {"text": "면접위원은 말솜씨보다 사고 과정을 본다. 암기한 답변은 ‘왜 그렇게 생각했나요?’ 같은 두세 차례 심층 질문에서 막히기 쉽다. 모르는 것은 아는 척하지 말고 아는 범위에서 차분히 답한다.", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601"},
-    {"text": "질문 의도를 파악해 지나치게 짧거나 장황하지 않게 답한다. 캠퍼스가 넓어 정문에서 고사장까지 15분 정도 걸리므로 입실 완료 시간에 여유 있게 도착한다(지각 시 불합격).", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601"},
-    {"text": "표현력이 부족해도 전달하려는 내용과 의도를 담아 진정성 있게 말하면 좋은 평가를 받을 수 있다. 질문을 정확히 이해하고 그에 맞게 답하는 것이 핵심.", "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601"}
-  ],
-  "changes_2028": "학생부종합 전형 명칭 변경: 학교생활우수자 → 서울텍인재(490→599명), 창의융합인재 → 서울텍미래(85→106명). 전형방법(1단계 서류 100% 3배수 → 2단계 1단계 70% + 면접 30%)은 유지. 고교추천(교과) 521→393명 감축.",
-  "sources": [
-    {"title": "서울과학기술대학교 2028학년도 대학입학전형 시행계획(울산진로진학지원센터 게시본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876415&q_fileId=cc65c1ce-a888-4da1-af72-ecb57d5c1dfb", "year": 2028},
-    {"title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북", "url": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601", "year": 2027},
-    {"title": "2026학년도 서울과학기술대학교 선행학습 영향평가 자체평가 보고서(사본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "year": 2026},
-    {"title": "2025학년도 서울과학기술대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=feb40e0c-3ede-4b42-8a3c-f08981e83d79&q_fileSn=821861", "year": 2025},
-    {"title": "서울과학기술대학교 STECH 발전계획 체계도(EPiC 인재상)", "url": "https://www.seoultech.ac.kr/intro/univ/stechplan", "year": 2026}
-  ],
-  "checked": "2026-12-01",
-  "gaps": "공식 면접 예시는 해마다 같은 6문항(2025·2026 보고서, 2027 가이드북)뿐이고 모집단위별 기출은 미공개라 문항 수가 목표(15개)에 못 미침(10개, 합격자 회상 질문 포함). 2028 시행계획과 선행학습 보고서는 입학처 직접 주소를 못 찾아 교육청 게시본·사본 주소로 표기. 서울텍미래·기회균형전형의 별도 면접 평가 비율은 확인 못 함. 2024학년도 이전 보고서는 확인 안 함."
+   ],
+   "notes": "제출서류 기반 일반면접(제시문·공통문항 없음), 정답이 있는 면접이 아님. 보통 평가자 2명이 지원자 1인을 10분 내외 면접(2025 보고서: 입장 1분 + 면접 10분 + 퇴장 1분). 블라인드: 교복 착용 금지, 성명·수험번호·고교명·부모 성명·직업 언급 시 부정행위 처리. 수능최저 없음. 면접 평가비율은 2027 가이드북 기준.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876415&q_fileId=cc65c1ce-a888-4da1-af72-ecb57d5c1dfb",
+   "basis_year": 2028
+  },
+  {
+   "track": "학생부종합 서울텍미래전형(구 창의융합인재전형)",
+   "kind": "학종",
+   "units": "해당 모집단위(106명)",
+   "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30%",
+   "format": "서류확인",
+   "time_min": 10,
+   "prep_min": null,
+   "interviewers": 2,
+   "eval": [],
+   "notes": "면접 방식·평가요소는 서울텍인재전형과 같은 학생부종합 면접으로 안내됨.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876415&q_fileId=cc65c1ce-a888-4da1-af72-ecb57d5c1dfb",
+   "basis_year": 2028
+  },
+  {
+   "track": "학생부종합 기회균형전형(국가보훈대상자·기회균등·평생학습자·농어촌학생·특수교육대상자)",
+   "kind": "학종",
+   "units": "국가보훈 19명, 기회균등 86명, 평생학습자 72명, 농어촌 68명, 특수교육대상자 10명",
+   "stage": "1단계 서류 100%(3배수) → 2단계 1단계 성적 70% + 면접 30% (군위탁은 서류 70% + 면접 30% 일괄)",
+   "format": "서류확인",
+   "time_min": 10,
+   "prep_min": null,
+   "interviewers": 2,
+   "eval": [],
+   "notes": "학생부종합 공통 면접.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876415&q_fileId=cc65c1ce-a888-4da1-af72-ecb57d5c1dfb",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2025,
+   "track": "학생부종합(학교생활우수자 등)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "1학년 영어 수행평가 과제로 ○○학습 문제를 제기하고 다양한 해결방안을 조사하여 발표하였다고 하였는데, ○○학습을 주제로 선택한 이유는 무엇인가요? 어떤 해결방안이었는지 소개해주시고 왜 그러한 해결방안을 제시하였는지 그 이유를 설명해주세요.",
+   "context": "대학 공개 ‘면접질문 예시’(2025·2026학년도 선행학습 보고서, 2027 가이드북에 같은 예시)",
+   "follow": [],
+   "intent": "학교생활기록부 진위 확인 및 인성, 진로, 사고력, 가치관 확인",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부종합(학교생활우수자 등)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "2년 동안 동아리를 하면서 3학년 때는 부장을 하였는데, 부장으로서 했던 활동 중 기억에 남는 것이 있다면, 과정과 결과를 간단하게 소개해주세요.",
+   "context": "대학 공개 ‘면접질문 예시’",
+   "follow": [],
+   "intent": "",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부종합(학교생활우수자 등)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "2학년 언어와 매체 시간에 발표주제로 ‘생활 속에서 발견되는 국어의 ○○현상’을 선택해서 발표했다고 되어있는데, 발표한 내용에 대해 간략하게 말씀해주세요. 이 현상을 발표하게 된 이유는 무엇인가요?",
+   "context": "대학 공개 ‘면접질문 예시’",
+   "follow": [],
+   "intent": "",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부종합(학교생활우수자 등)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "2학년 화학시간에 ○○실험을 통해 조별 보고서를 완성하고 발표를 진행했다고 기술되어 있는데, 어떤 내용이었나요? 조별 보고서를 작성하면서 본인은 어떤 역할을 수행했나요? 실험의 결과는 사전에 본인이 예측한 결과였나요?",
+   "context": "대학 공개 ‘면접질문 예시’",
+   "follow": [],
+   "intent": "",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"
+  },
+  {
+   "year": 2025,
+   "track": "학생부종합(학교생활우수자 등)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "물리부문 ○○대회에 참여하였는데, 어떤 형태로 진행되는 대회인지 설명해보고 대회를 준비하기 위해 실험·실습한 원리에 대해 소개해주세요.",
+   "context": "2025·2026학년도 선행학습 영향평가 보고서 ‘면접 질문 예시’(2027 가이드북에는 미수록)",
+   "follow": [],
+   "intent": "",
+   "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+   "src_title": "2026학년도 서울과학기술대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2025,
+   "track": "학생부종합(학교생활우수자 등)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "2학년 때 학급에 장애가 있는 친구를 보조하는 역할을 했는데 원활한 통합수업이 이루어질 수 있도록 본인이 기울인 노력에 대해 말해보세요.",
+   "context": "대학 공개 ‘면접질문 예시’",
+   "follow": [],
+   "intent": "",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접질문 예시)"
+  },
+  {
+   "year": 2026,
+   "track": "학생부종합(학교생활우수자)",
+   "unit": "안경광학 계열(합격자 수기)",
+   "type": "생기부기반",
+   "q": "학생부에 기재되어 있던 렌즈 세척액의 세척 기전 탐구 활동에 대해 설명해 주세요.",
+   "context": "2027 가이드북 합격자 인터뷰에서 실제 면접 질문으로 회상한 내용(질문 문구는 수기 표현)",
+   "follow": [],
+   "intent": "",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(합격자 인터뷰)"
+  },
+  {
+   "year": 2026,
+   "track": "학생부종합",
+   "unit": "바이오 계열(합격자 수기)",
+   "type": "인성",
+   "q": "졸업하고 무엇을 하고 싶은가?",
+   "context": "합격자 회상: 대학원에서 면역·암 연구를 이어가고 싶다고 답하자 꼬리질문이 이어짐",
+   "follow": [
+    "그 이후에는?"
+   ],
+   "intent": "",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(합격자 인터뷰)"
+  },
+  {
+   "year": 2026,
+   "track": "학생부종합",
+   "unit": "바이오 계열(합격자 수기)",
+   "type": "전공",
+   "q": "CRISPR-Cas9과 위고비·마운자로의 작용 원리를 설명해보라.",
+   "context": "합격자 회상: 학생부 탐구 내용에서 이어진 확장 질문",
+   "follow": [],
+   "intent": "",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(합격자 인터뷰)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부종합",
+   "unit": "경영 계열(면접위원 사례)",
+   "type": "전공",
+   "q": "기업의 본래 목적은 이윤 추구인데 ESG와 어떻게 균형을 이루어야 하나요? ESG의 한계나 부작용은 없나요?",
+   "context": "가이드북 ‘면접위원에게 듣는 면접 이야기’: ESG 경영 관련 답변에 이어지는 심층 질문 사례",
+   "follow": [
+    "왜 그렇게 생각했나요?",
+    "반대 의견은 어떻게 생각하나요?",
+    "그렇다면 이런 상황에서는 어떻게 설명할 수 있을까요?"
+   ],
+   "intent": "하나의 주장만이 아니라 찬반 관점을 모두 고민하고 자신의 논리로 결론을 내릴 수 있는지 확인",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "src_title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북(면접위원 인터뷰)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "학생부의 진로 관련 활동·탐구활동·동아리·세특은 직접 설명할 수 있어야 한다. 활동마다 ‘왜 했는가, 무엇을 했는가, 어떤 점이 어려웠는가, 무엇을 배웠는가, 이후 어떤 변화가 있었는가’를 정리하고 답변을 통째로 외우지 않는다.",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601"
+  },
+  {
+   "text": "면접위원은 말솜씨보다 사고 과정을 본다. 암기한 답변은 ‘왜 그렇게 생각했나요?’ 같은 두세 차례 심층 질문에서 막히기 쉽다. 모르는 것은 아는 척하지 말고 아는 범위에서 차분히 답한다.",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601"
+  },
+  {
+   "text": "질문 의도를 파악해 지나치게 짧거나 장황하지 않게 답한다. 캠퍼스가 넓어 정문에서 고사장까지 15분 정도 걸리므로 입실 완료 시간에 여유 있게 도착한다(지각 시 불합격).",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601"
+  },
+  {
+   "text": "표현력이 부족해도 전달하려는 내용과 의도를 담아 진정성 있게 말하면 좋은 평가를 받을 수 있다. 질문을 정확히 이해하고 그에 맞게 답하는 것이 핵심.",
+   "source": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601"
+  }
+ ],
+ "changes_2028": "학생부종합 전형 명칭 변경: 학교생활우수자 → 서울텍인재(490→599명), 창의융합인재 → 서울텍미래(85→106명). 전형방법(1단계 서류 100% 3배수 → 2단계 1단계 70% + 면접 30%)은 유지. 고교추천(교과) 521→393명 감축.",
+ "sources": [
+  {
+   "title": "서울과학기술대학교 2028학년도 대학입학전형 시행계획(울산진로진학지원센터 게시본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876415&q_fileId=cc65c1ce-a888-4da1-af72-ecb57d5c1dfb",
+   "year": 2028
+  },
+  {
+   "title": "2027학년도 서울과학기술대학교 학생부종합전형 가이드북",
+   "url": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=920&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "year": 2027
+  },
+  {
+   "title": "2026학년도 서울과학기술대학교 선행학습 영향평가 자체평가 보고서(사본)",
+   "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%84%9C%EC%9A%B8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EA%B5%90/%EC%84%9C%EC%9A%B8%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EA%B5%90_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+   "year": 2026
+  },
+  {
+   "title": "2025학년도 서울과학기술대학교 선행학습 영향평가 자체평가 보고서(울산진로진학지원센터 게시본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileId=feb40e0c-3ede-4b42-8a3c-f08981e83d79&q_fileSn=821861",
+   "year": 2025
+  },
+  {
+   "title": "서울과학기술대학교 STECH 발전계획 체계도(EPiC 인재상)",
+   "url": "https://www.seoultech.ac.kr/intro/univ/stechplan",
+   "year": 2026
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "공식 면접 예시는 해마다 같은 6문항(2025·2026 보고서, 2027 가이드북)뿐이고 모집단위별 기출은 미공개라 문항 수가 목표(15개)에 못 미침(10개, 합격자 회상 질문 포함). 2028 시행계획과 선행학습 보고서는 입학처 직접 주소를 못 찾아 교육청 게시본·사본 주소로 표기. 서울텍미래·기회균형전형의 별도 면접 평가 비율은 확인 못 함. 2024학년도 이전 보고서는 확인 안 함. / [2026-12-05 추가 조사] 교육청 진학정보 서버에 2024 이전 보고서 사본이 없음(2025·2026만). 2025 보고서 \"주요 면접 질문\"은 기존 공개 예시와 같은 문항. 입학처 자료실의 2024 이전 보고서는 이번 조사 시간 안에 확인 못 함."
 }

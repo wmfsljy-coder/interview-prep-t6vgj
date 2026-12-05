@@ -1,98 +1,98 @@
 {
-  "id": "chugye",
-  "name": "추계예술대학교",
-  "short": "추계예대",
-  "campus": "본교(서울 서대문구 북아현동)",
-  "region": "서울",
-  "city": "서울 서대문구",
-  "address": "서울특별시 서대문구 북아현로11가길 7",
-  "lat": 37.5603,
-  "lng": 126.9563,
-  "type": "사립",
-  "admission_url": "https://enter.chugye.ac.kr/",
-  "talent": {
-    "summary": "교훈 지성(至誠)·창조(創造)·순화(醇化)를 바탕으로, 교양을 겸비한 전인적 예술교육을 통해 시대를 탐구하고 선도하는 창조적 전문예술인을 양성(교육목적). 교육목표는 예술적 창의력과 전문능력 신장, 동시대 문제를 탐구하는 철학적 사유능력, 문화예술계를 선도하는 실천력.",
-    "keywords": [
-      "지성·창조·순화",
-      "창조적 전문예술인",
-      "전인적 예술교육",
-      "철학적 사유능력",
-      "실천력"
-    ],
-    "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821866&q_fileId=3f9f2e28-6209-46ca-9d18-d107ef0f2cc8"
+ "id": "chugye",
+ "name": "추계예술대학교",
+ "short": "추계예대",
+ "campus": "본교(서울 서대문구 북아현동)",
+ "region": "서울",
+ "city": "서울 서대문구",
+ "address": "서울특별시 서대문구 북아현로11가길 7",
+ "lat": 37.5603,
+ "lng": 126.9563,
+ "type": "사립",
+ "admission_url": "https://enter.chugye.ac.kr/",
+ "talent": {
+  "summary": "교훈 지성(至誠)·창조(創造)·순화(醇化)를 바탕으로, 교양을 겸비한 전인적 예술교육을 통해 시대를 탐구하고 선도하는 창조적 전문예술인을 양성(교육목적). 교육목표는 예술적 창의력과 전문능력 신장, 동시대 문제를 탐구하는 철학적 사유능력, 문화예술계를 선도하는 실천력.",
+  "keywords": [
+   "지성·창조·순화",
+   "창조적 전문예술인",
+   "전인적 예술교육",
+   "철학적 사유능력",
+   "실천력"
+  ],
+  "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821866&q_fileId=3f9f2e28-6209-46ca-9d18-d107ef0f2cc8"
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "학생부종합전형 없음. 면접이 있는 학생부교과(미래인재전형)는 1단계에서 학생부 교과(국어·영어·수학)를 정량 100% 반영하므로 정성 서류평가 요소 해당 없음.",
+  "source": "https://enter.chugye.ac.kr/file/pdfView.do?seq=1740461553",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "학생부교과 미래인재전형",
+   "kind": "교과",
+   "units": "콘텐츠창작학부(2028 10명, 2학년 때 콘텐츠스토리·콘텐츠비즈니스·메타콘텐츠 전공 선택)",
+   "stage": "1단계 학생부(교과) 100%(3배수) → 2단계 1단계 40% + 면접 60%",
+   "format": "기타",
+   "time_min": 7,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
+    {
+     "name": "전공 적합성",
+     "weight": "",
+     "desc": "지원 분야에 대한 이해도와 자신의 강점을 연결하는 역량"
+    },
+    {
+     "name": "탐색의지",
+     "weight": "",
+     "desc": "학부 내 다양한 세부 전공에 대한 관심 및 자기주도성"
+    },
+    {
+     "name": "인성 및 태도",
+     "weight": "",
+     "desc": "공동체 활동을 통한 소통 능력 및 학업에 임하는 성실한 자세"
+    }
+   ],
+   "notes": "대면 개인면접, 지원자 1명을 복수의 평가위원이 평가(7분 내외, 2027 수시모집요강). 수능최저 없음. 면접 대기장소에 면접시간 20분 전까지 도착, 불참 시 불합격.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=f1be37c0-cdea-4889-987c-befede1fd0d0",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [],
+ "tips": [
+  {
+   "text": "면접시간 20분 전까지 대기장소에 도착하고 수험표·신분증을 지참, 수험번호 순으로 1명씩 입실(2027 면접 세부일정).",
+   "source": "https://enter.chugye.ac.kr/file/fileDownLoad.do?seq=1782546728"
   },
-  "doc_eval": {
-    "elements": [],
-    "note": "학생부종합전형 없음. 면접이 있는 학생부교과(미래인재전형)는 1단계에서 학생부 교과(국어·영어·수학)를 정량 100% 반영하므로 정성 서류평가 요소 해당 없음.",
-    "source": "https://enter.chugye.ac.kr/file/pdfView.do?seq=1740461553",
-    "basis_year": 2027
+  {
+   "text": "AI 스마트안경·링, 휴대전화 등 전자기기 사용 금지(시험 중 수거).",
+   "source": "https://enter.chugye.ac.kr/BoardView.do?categorySeq=235&dataSeq=218&idx=1754287128&menuSeq=114"
+  }
+ ],
+ "changes_2028": "2028 시행계획: 미래인재전형(콘텐츠창작학부 10명, 1단계 학생부 100% 3배수 → 2단계 학생부 40%+면접 60%)은 2027과 같음. 그 밖에 미술창작학부 전공 분리 병행 모집, 국악과 수시 전원 선발, 작곡과 정시 피아노 실기 폐지, 정시 기회균형 서해5도 특별전형 도입(콘텐츠창작학부, 구술면접(영상자료 제출)·원서접수 이후 면접문항 안내).",
+ "sources": [
+  {
+   "title": "추계예술대 2028학년도 대학입학전형시행계획(안)(울산시교육청 진학정보 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=f1be37c0-cdea-4889-987c-befede1fd0d0",
+   "year": 2028
   },
-  "interviews": [
-    {
-      "track": "학생부교과 미래인재전형",
-      "kind": "교과",
-      "units": "콘텐츠창작학부(2028 10명, 2학년 때 콘텐츠스토리·콘텐츠비즈니스·메타콘텐츠 전공 선택)",
-      "stage": "1단계 학생부(교과) 100%(3배수) → 2단계 1단계 40% + 면접 60%",
-      "format": "기타",
-      "time_min": 7,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "전공 적합성",
-          "weight": "",
-          "desc": "지원 분야에 대한 이해도와 자신의 강점을 연결하는 역량"
-        },
-        {
-          "name": "탐색의지",
-          "weight": "",
-          "desc": "학부 내 다양한 세부 전공에 대한 관심 및 자기주도성"
-        },
-        {
-          "name": "인성 및 태도",
-          "weight": "",
-          "desc": "공동체 활동을 통한 소통 능력 및 학업에 임하는 성실한 자세"
-        }
-      ],
-      "notes": "대면 개인면접, 지원자 1명을 복수의 평가위원이 평가(7분 내외, 2027 수시모집요강). 수능최저 없음. 면접 대기장소에 면접시간 20분 전까지 도착, 불참 시 불합격.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=f1be37c0-cdea-4889-987c-befede1fd0d0",
-      "basis_year": 2028
-    }
-  ],
-  "questions": [],
-  "tips": [
-    {
-      "text": "면접시간 20분 전까지 대기장소에 도착하고 수험표·신분증을 지참, 수험번호 순으로 1명씩 입실(2027 면접 세부일정).",
-      "source": "https://enter.chugye.ac.kr/file/fileDownLoad.do?seq=1782546728"
-    },
-    {
-      "text": "AI 스마트안경·링, 휴대전화 등 전자기기 사용 금지(시험 중 수거).",
-      "source": "https://enter.chugye.ac.kr/BoardView.do?categorySeq=235&dataSeq=218&idx=1754287128&menuSeq=114"
-    }
-  ],
-  "changes_2028": "2028 시행계획: 미래인재전형(콘텐츠창작학부 10명, 1단계 학생부 100% 3배수 → 2단계 학생부 40%+면접 60%)은 2027과 같음. 그 밖에 미술창작학부 전공 분리 병행 모집, 국악과 수시 전원 선발, 작곡과 정시 피아노 실기 폐지, 정시 기회균형 서해5도 특별전형 도입(콘텐츠창작학부, 구술면접(영상자료 제출)·원서접수 이후 면접문항 안내).",
-  "sources": [
-    {
-      "title": "추계예술대 2028학년도 대학입학전형시행계획(안)(울산시교육청 진학정보 사본)",
-      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876420&q_fileId=f1be37c0-cdea-4889-987c-befede1fd0d0",
-      "year": 2028
-    },
-    {
-      "title": "2027 추계예술대학교 신입생 수시 모집요강",
-      "url": "https://enter.chugye.ac.kr/file/pdfView.do?seq=1740461553",
-      "year": 2027
-    },
-    {
-      "title": "2027 콘텐츠창작학부 수시모집 수험생 유의사항 및 세부일정(1단계 합격자 면접대상자)",
-      "url": "https://enter.chugye.ac.kr/file/fileDownLoad.do?seq=1782546728",
-      "year": 2027
-    },
-    {
-      "title": "2025학년도 추계예술대학교 선행학습 영향평가 자체평가보고서(울산시교육청 진학정보 사본)",
-      "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821866&q_fileId=3f9f2e28-6209-46ca-9d18-d107ef0f2cc8",
-      "year": 2025
-    }
-  ],
-  "checked": "2026-12-01",
-  "gaps": "추계예대는 예술 실기 중심 대학으로 면접은 콘텐츠창작학부 미래인재전형(정원 10명)에만 있음. 선행학습 영향평가 보고서는 면접을 영향평가 대상이 아니라고 보고 문항을 싣지 않아 공식 면접 기출 문항을 찾지 못함(questions 비어 있음). 면접위원 수(‘복수’로만 안내)·평가항목별 배점 미공개. 2026학년도 보고서는 열람하지 못함. 정시 기회균형(서해5도) 구술면접 문항은 원서접수 후 안내라 미확인."
+  {
+   "title": "2027 추계예술대학교 신입생 수시 모집요강",
+   "url": "https://enter.chugye.ac.kr/file/pdfView.do?seq=1740461553",
+   "year": 2027
+  },
+  {
+   "title": "2027 콘텐츠창작학부 수시모집 수험생 유의사항 및 세부일정(1단계 합격자 면접대상자)",
+   "url": "https://enter.chugye.ac.kr/file/fileDownLoad.do?seq=1782546728",
+   "year": 2027
+  },
+  {
+   "title": "2025학년도 추계예술대학교 선행학습 영향평가 자체평가보고서(울산시교육청 진학정보 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821866&q_fileId=3f9f2e28-6209-46ca-9d18-d107ef0f2cc8",
+   "year": 2025
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "추계예대는 예술 실기 중심 대학으로 면접은 콘텐츠창작학부 미래인재전형(정원 10명)에만 있음. 선행학습 영향평가 보고서는 면접을 영향평가 대상이 아니라고 보고 문항을 싣지 않아 공식 면접 기출 문항을 찾지 못함(questions 비어 있음). 면접위원 수(‘복수’로만 안내)·평가항목별 배점 미공개. 2026학년도 보고서는 열람하지 못함. 정시 기회균형(서해5도) 구술면접 문항은 원서접수 후 안내라 미확인. / [2026-12-05 추가 조사] 2023 묶음 zip에 추계예대 보고서 없음. 2025 보고서는 기존 출처. 콘텐츠창작학부 미래인재전형 면접 문항은 여전히 비공개."
 }

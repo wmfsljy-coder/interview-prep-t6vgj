@@ -117,9 +117,9 @@ table.t th{background:#eef2f8}
 .chip.sm{padding:2px 10px;font-size:12.5px;border-width:1px}
 .print-head{display:none}
 .fq .qhead label{margin-top:3px}
-.fq .pick{width:17px;height:17px}
+.fq .pick{width:22px;height:22px}
 .fq.unpicked{opacity:.45}
-.lines{height:84px;margin-top:6px;background:repeating-linear-gradient(#fff 0 27px,#cbd5e1 27px 28px)}
+.lines{margin-top:6px}.lines i{display:block;height:28px;border-bottom:1px solid #94a3b8}
 @media print{
   .print-head{display:block;font-weight:800;font-size:15px;margin:0 0 8px;border-bottom:2px solid #333;padding-bottom:4px}
   .fq.unpicked{display:none!important}
@@ -134,3 +134,35 @@ table.t th{background:#eef2f8}
 .drop span{color:var(--mute);font-size:13.5px}
 .drop:hover{border-color:var(--navy2);background:#eef2f8}
 .drop.over{border-color:var(--accent);background:var(--accent2);transform:scale(1.01)}
+
+/* 학교 고르기 큰 버튼 */
+.uchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 2px}
+.uchip{display:inline-flex;flex-direction:column;align-items:flex-start;gap:1px;min-height:46px;border:2px solid var(--line);background:#fff;border-radius:12px;padding:6px 12px;cursor:pointer;font-weight:700;font-size:14.5px;text-align:left}
+.uchip small{font-weight:600;font-size:12px;color:var(--ok)}
+.uchip:hover{border-color:var(--navy2)}
+.uchip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.uchip.on small{color:#cfe3ff}
+.uchip.zero small{color:var(--warn)}
+.uchip.none{background:#f1f3f7;color:#7a8394}
+.uchip.none small{color:#7a8394}
+.chips .chip{min-height:38px}
+.chip.sm{min-height:32px}
+.chip input{vertical-align:-2px;margin-right:4px}
+.chip.warnc{border-color:#f1b5ae}
+.btn.big{font-size:16px;padding:10px 18px}
+.rvlinks{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.rvlinks a{font-size:13px;border:1px solid var(--line);border-radius:16px;padding:3px 10px;text-decoration:none;background:#fff}
+.tscroll{overflow-x:auto}
+button.ucard{font:inherit;color:inherit;text-align:left;width:100%}
+@media (max-width:640px){
+  .top{gap:8px;padding:8px 10px;position:static}
+  .lockline{margin-left:0}
+  #tabs button{padding:6px 9px;font-size:13.5px}
+  main{padding:10px}
+  .kv{grid-template-columns:90px 1fr}
+}
+@media print{
+  .modal,.toast{display:none!important}
+  .src a{display:none}
+  .uchips,.rvlinks{display:none!important}
+}

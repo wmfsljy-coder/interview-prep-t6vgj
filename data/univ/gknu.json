@@ -1,84 +1,780 @@
 {
-  "id": "gknu",
-  "name": "국립경국대학교",
-  "short": "경국대",
-  "campus": "안동캠퍼스(본교)·예천캠퍼스 (2025년 국립안동대와 경북도립대 통합)",
-  "region": "경북",
-  "city": "경북 안동시",
-  "address": "경상북도 안동시 경동로 1375",
-  "lat": 36.5442, "lng": 128.7981,
-  "type": "국립",
-  "admission_url": "https://ipsi.gknu.ac.kr/",
-  "talent": {
-    "summary": "인재상은 '바른 됨됨이로 꿈을 실현하는 경국대 人'. 교육이념은 민주주의 정신에 입각하여 진리를 탐구하고 성실하며 창조적인 인재양성을 추구하며, 올바른 품성으로 스스로 해결하는 인재, 넓고 깊은 배움으로 자신감을 갖는 인재, 하나를 보며 다음을 그려내는 인재, 여러 가치와 함께 어울리는 인재를 기른다.",
-    "keywords": ["바른 됨됨이", "꿈을 실현하는 경국대人", "올바른 품성", "넓고 깊은 배움", "여러 가치와 어울림"],
-    "source": "https://www.gknu.ac.kr/main/html.do?menu_idx=663"
-  },
-  "doc_eval": {
-    "elements": [
-      {"name": "학업역량", "weight": "40%", "items": ["학업성취도", "학업태도", "탐구능력"]},
-      {"name": "진로역량", "weight": "40%", "items": ["관심 분야 관련 교과 이수 노력", "관심 분야 관련 교과 성취도", "진로 탐색 노력과 경험"]},
-      {"name": "공동체역량", "weight": "20%", "items": ["협업과 소통능력", "나눔과 배려", "성실성과 규칙준수"]}
-    ],
-    "note": "학생부종합(바른인재전형) 서류평가. 블라인드(성명·수험번호·출신고교·사진·성별·고교유형·봉사활동 장소 등) 처리 후 평가위원 2명이 정성평가해 합산·평균. 척도 A+~F 8단계.",
-    "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf",
-    "basis_year": 2027
-  },
-  "interviews": [
+ "id": "gknu",
+ "name": "국립경국대학교",
+ "short": "경국대",
+ "campus": "안동캠퍼스(본교)·예천캠퍼스 (2025년 국립안동대와 경북도립대 통합)",
+ "region": "경북",
+ "city": "경북 안동시",
+ "address": "경상북도 안동시 경동로 1375",
+ "lat": 36.5442,
+ "lng": 128.7981,
+ "type": "국립",
+ "admission_url": "https://ipsi.gknu.ac.kr/",
+ "talent": {
+  "summary": "인재상은 '바른 됨됨이로 꿈을 실현하는 경국대 人'. 교육이념은 민주주의 정신에 입각하여 진리를 탐구하고 성실하며 창조적인 인재양성을 추구하며, 올바른 품성으로 스스로 해결하는 인재, 넓고 깊은 배움으로 자신감을 갖는 인재, 하나를 보며 다음을 그려내는 인재, 여러 가치와 함께 어울리는 인재를 기른다.",
+  "keywords": [
+   "바른 됨됨이",
+   "꿈을 실현하는 경국대人",
+   "올바른 품성",
+   "넓고 깊은 배움",
+   "여러 가치와 어울림"
+  ],
+  "source": "https://www.gknu.ac.kr/main/html.do?menu_idx=663"
+ },
+ "doc_eval": {
+  "elements": [
+   {
+    "name": "학업역량",
+    "weight": "40%",
+    "items": [
+     "학업성취도",
+     "학업태도",
+     "탐구능력"
+    ]
+   },
+   {
+    "name": "진로역량",
+    "weight": "40%",
+    "items": [
+     "관심 분야 관련 교과 이수 노력",
+     "관심 분야 관련 교과 성취도",
+     "진로 탐색 노력과 경험"
+    ]
+   },
+   {
+    "name": "공동체역량",
+    "weight": "20%",
+    "items": [
+     "협업과 소통능력",
+     "나눔과 배려",
+     "성실성과 규칙준수"
+    ]
+   }
+  ],
+  "note": "학생부종합(바른인재전형) 서류평가. 블라인드(성명·수험번호·출신고교·사진·성별·고교유형·봉사활동 장소 등) 처리 후 평가위원 2명이 정성평가해 합산·평균. 척도 A+~F 8단계.",
+  "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "학생부종합 바른인재전형 (간호학부)",
+   "kind": "학종",
+   "units": "간호학부 16명 (다른 모집단위 263명은 서류 100%, 면접 없음)",
+   "stage": "1단계 서류 100%(4배수) → 2단계 1단계 70% + 면접 30%",
+   "format": "서류확인",
+   "time_min": 10,
+   "prep_min": null,
+   "interviewers": 2,
+   "eval": [
     {
-      "track": "학생부종합 바른인재전형 (간호학부)",
-      "kind": "학종",
-      "units": "간호학부 16명 (다른 모집단위 263명은 서류 100%, 면접 없음)",
-      "stage": "1단계 서류 100%(4배수) → 2단계 1단계 70% + 면접 30%",
-      "format": "서류확인",
-      "time_min": 10,
-      "prep_min": null,
-      "interviewers": 2,
-      "eval": [
-        {"name": "인성", "weight": "30%", "desc": "공동체의식(사회적 관계에 대해 생각하고 공동체 발전에 기여하는 태도), 의사소통능력(자기 주장을 설득력 있게 전달하고 상대 의견을 경청·이해)"},
-        {"name": "성장잠재력", "weight": "70%", "desc": "전공적합성(관심분야 소질과 관련 경험·성취), 논리적 사고력, 탐구능력(관심분야 주도적 탐색으로 목표 설정·실천)"}
-      ],
-      "notes": "제출서류(학교생활기록부) 기반 구술문답식 블라인드 대면 개별면접. 질문은 사전 출제하지 않고 면접위원이 전날 학생부를 받아 공통항목(인성 등)과 개별 질문으로 운영. '성장잠재력' 실질반영점수가 40% 미만이면 불합격. 면접 녹화·녹음. 개인정보가 드러나는 복장 금지, 성명·출신고교·부모 직업·교외 수상 등 발언 금지. 평가요소·방식은 2027 수시요강 기준이며, 2028 시행계획에도 '개별 면접 1인당 10분 내외'로 같은 전형방법 명시.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=3a54f334-ee6a-4c35-89bd-528dca0384ff",
-      "basis_year": 2028
+     "name": "인성",
+     "weight": "30%",
+     "desc": "공동체의식(사회적 관계에 대해 생각하고 공동체 발전에 기여하는 태도), 의사소통능력(자기 주장을 설득력 있게 전달하고 상대 의견을 경청·이해)"
     },
     {
-      "track": "학생부종합 장애인등대상자전형 (정원외)",
-      "kind": "학종",
-      "units": "2명 (2027 기준 사범대학 윤리교육과·컴퓨터교육과)",
-      "stage": "1단계 서류 100%(4배수) → 2단계 1단계 70% + 면접 30%",
-      "format": "서류확인",
-      "time_min": 10,
-      "prep_min": null,
-      "interviewers": 2,
-      "eval": [
-        {"name": "인성", "weight": "30%", "desc": "2027 요강 기준 간호학부 면접과 같은 평가 항목"},
-        {"name": "성장잠재력", "weight": "70%", "desc": ""}
-      ],
-      "notes": "학교생활기록부 기반 개별면접 10분 내외.",
-      "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=3a54f334-ee6a-4c35-89bd-528dca0384ff",
-      "basis_year": 2028
+     "name": "성장잠재력",
+     "weight": "70%",
+     "desc": "전공적합성(관심분야 소질과 관련 경험·성취), 논리적 사고력, 탐구능력(관심분야 주도적 탐색으로 목표 설정·실천)"
     }
-  ],
-  "questions": [
-    {"year": 2027, "track": "학생부종합(바른인재·간호학부)", "unit": "간호학부", "type": "생기부기반", "q": "생명과학 시간에 ‘인공신경망 기술과 딥러닝’에 대해 조사하고 발표하는 활동을 하였는데, 그 내용에 대해 간단히 소개해 주세요.", "context": "모집요강의 '제출서류 기반 면접문항 예시'", "follow": [], "intent": "", "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf", "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"},
-    {"year": 2027, "track": "학생부종합(바른인재·간호학부)", "unit": "간호학부", "type": "생기부기반", "q": "○○동아리 활동에서 다양한 활동을 하였는데, 가장 유의미한 활동과 그 이유를 설명해주세요.", "context": "모집요강의 '제출서류 기반 면접문항 예시'", "follow": [], "intent": "", "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf", "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"},
-    {"year": 2027, "track": "학생부종합(바른인재·간호학부)", "unit": "간호학부", "type": "생기부기반", "q": "‘미적분의 역사’라는 주제로 보고서를 작성하였는데, 이 활동을 통해 배우고 느낀 점을 말해 주세요.", "context": "모집요강의 '제출서류 기반 면접문항 예시'", "follow": [], "intent": "", "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf", "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"},
-    {"year": 2027, "track": "학생부종합(바른인재·간호학부)", "unit": "간호학부", "type": "인성", "q": "친구들과의 갈등 상황을 극복하고 해결한 과정이 무엇이었으며, 이를 통해 배우고 느낀 점을 말해 주세요.", "context": "모집요강의 '제출서류 기반 면접문항 예시'", "follow": [], "intent": "", "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf", "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"},
-    {"year": 2027, "track": "학생부종합(바른인재·간호학부)", "unit": "간호학부", "type": "생기부기반", "q": "○○수업 시간에 실험을 진행하였는데, 결론 도출 과정에서 중요한 점은 무엇이었는지 말해 주세요.", "context": "모집요강의 '제출서류 기반 면접문항 예시'", "follow": [], "intent": "", "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf", "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"}
-  ],
-  "tips": [
-    {"text": "질문은 미리 출제하지 않고, 면접위원이 지원자의 학교생활기록부를 보고 공통항목(인성 등)과 개별 질문을 한다. 문제풀이식 구술 면접은 하지 않는다.", "source": "https://ipsi.gknu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTMzNzY5JnN0YXJ0UGFnZT0wJmxpc3RObz02NSZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1na24xNzQzMzg0MjYyJmNvZGU9aXBzaW5vdGljZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU97IiY7Iuc66qo7KeRJnZpZXdfY2F0ZTI9%7C%7C"},
-    {"text": "면접에서 성명·출신고교·수험번호, 부모의 직업·직장, 공인어학성적, 교외 수상실적, 어학연수 등 사교육 유발 교외활동을 말하면 불이익을 받을 수 있다. 개인정보가 드러나는 복장은 금지된다.", "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf"},
-    {"text": "면접 평가에서 '성장잠재력'(전공적합성·논리적 사고력·탐구능력) 점수가 실질반영점수의 40% 미만이면 불합격 처리되므로, 전공 관련 활동의 동기와 과정을 논리적으로 설명하는 준비가 중요하다.", "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf"}
-  ],
-  "changes_2028": "2028 시행계획 기준: 바른인재전형 간호학부 16명(2027 13명)으로 면접 30% 유지, 나머지 모집단위 263명은 서류 100%. 장애인등대상자전형 2명 면접 30% 유지. 정시·교과 전형에는 면접 없음.",
-  "sources": [
-    {"title": "국립경국대학교 2028학년도 대학입학전형시행계획 (울산교육청 진로진학지원센터 게시 사본)", "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=3a54f334-ee6a-4c35-89bd-528dca0384ff", "year": 2028},
-    {"title": "국립경국대학교 2027학년도 신입생 수시모집요강", "url": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf", "year": 2027},
-    {"title": "2026학년도 국립경국대학교 선행학습영향평가 결과 보고서 (입학처 공지)", "url": "https://ipsi.gknu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTMzNzY5JnN0YXJ0UGFnZT0wJmxpc3RObz02NSZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1na24xNzQzMzg0MjYyJmNvZGU9aXBzaW5vdGljZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU97IiY7Iuc66qo7KeRJnZpZXdfY2F0ZTI9%7C%7C", "year": 2026},
-    {"title": "국립경국대학교 교육이념·인재상", "url": "https://www.gknu.ac.kr/main/html.do?menu_idx=663", "year": 2026}
-  ],
-  "checked": "2026-12-01",
-  "gaps": "선행학습영향평가 보고서(2026)는 면접이 학생부 기반 사실확인 면접이라 영향평가 대상이 아니라며 기출 문항을 싣지 않음. 공개 문항은 2027 수시요강의 예시 5개뿐이고, 다른 학년도 공식 기출 문항은 찾지 못함(2017~2023 안동대 보고서는 열어보지 않음). 학생부종합 가이드북은 확인하지 못함. 면접은 간호학부(바른인재)와 장애인등대상자전형에만 있음."
+   ],
+   "notes": "제출서류(학교생활기록부) 기반 구술문답식 블라인드 대면 개별면접. 질문은 사전 출제하지 않고 면접위원이 전날 학생부를 받아 공통항목(인성 등)과 개별 질문으로 운영. '성장잠재력' 실질반영점수가 40% 미만이면 불합격. 면접 녹화·녹음. 개인정보가 드러나는 복장 금지, 성명·출신고교·부모 직업·교외 수상 등 발언 금지. 평가요소·방식은 2027 수시요강 기준이며, 2028 시행계획에도 '개별 면접 1인당 10분 내외'로 같은 전형방법 명시.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=3a54f334-ee6a-4c35-89bd-528dca0384ff",
+   "basis_year": 2028
+  },
+  {
+   "track": "학생부종합 장애인등대상자전형 (정원외)",
+   "kind": "학종",
+   "units": "2명 (2027 기준 사범대학 윤리교육과·컴퓨터교육과)",
+   "stage": "1단계 서류 100%(4배수) → 2단계 1단계 70% + 면접 30%",
+   "format": "서류확인",
+   "time_min": 10,
+   "prep_min": null,
+   "interviewers": 2,
+   "eval": [
+    {
+     "name": "인성",
+     "weight": "30%",
+     "desc": "2027 요강 기준 간호학부 면접과 같은 평가 항목"
+    },
+    {
+     "name": "성장잠재력",
+     "weight": "70%",
+     "desc": ""
+    }
+   ],
+   "notes": "학교생활기록부 기반 개별면접 10분 내외.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=3a54f334-ee6a-4c35-89bd-528dca0384ff",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2027,
+   "track": "학생부종합(바른인재·간호학부)",
+   "unit": "간호학부",
+   "type": "생기부기반",
+   "q": "생명과학 시간에 ‘인공신경망 기술과 딥러닝’에 대해 조사하고 발표하는 활동을 하였는데, 그 내용에 대해 간단히 소개해 주세요.",
+   "context": "모집요강의 '제출서류 기반 면접문항 예시'",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf",
+   "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"
+  },
+  {
+   "year": 2027,
+   "track": "학생부종합(바른인재·간호학부)",
+   "unit": "간호학부",
+   "type": "생기부기반",
+   "q": "○○동아리 활동에서 다양한 활동을 하였는데, 가장 유의미한 활동과 그 이유를 설명해주세요.",
+   "context": "모집요강의 '제출서류 기반 면접문항 예시'",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf",
+   "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"
+  },
+  {
+   "year": 2027,
+   "track": "학생부종합(바른인재·간호학부)",
+   "unit": "간호학부",
+   "type": "생기부기반",
+   "q": "‘미적분의 역사’라는 주제로 보고서를 작성하였는데, 이 활동을 통해 배우고 느낀 점을 말해 주세요.",
+   "context": "모집요강의 '제출서류 기반 면접문항 예시'",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf",
+   "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"
+  },
+  {
+   "year": 2027,
+   "track": "학생부종합(바른인재·간호학부)",
+   "unit": "간호학부",
+   "type": "인성",
+   "q": "친구들과의 갈등 상황을 극복하고 해결한 과정이 무엇이었으며, 이를 통해 배우고 느낀 점을 말해 주세요.",
+   "context": "모집요강의 '제출서류 기반 면접문항 예시'",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf",
+   "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"
+  },
+  {
+   "year": 2027,
+   "track": "학생부종합(바른인재·간호학부)",
+   "unit": "간호학부",
+   "type": "생기부기반",
+   "q": "○○수업 시간에 실험을 진행하였는데, 결론 도출 과정에서 중요한 점은 무엇이었는지 말해 주세요.",
+   "context": "모집요강의 '제출서류 기반 면접문항 예시'",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf",
+   "src_title": "국립경국대학교 2027학년도 신입생 수시모집요강"
+  },
+  {
+   "year": 2017,
+   "track": "수시 심층면접",
+   "unit": "인문계열(국어)",
+   "type": "전공",
+   "q": "이육사 시인의 <광야>에 보이는 작가 의식은 무엇인지 설명해 보십시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 기초수학능력 A, 교육과정 과목: 문학.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "수시 심층면접",
+   "unit": "인문계열(국어)",
+   "type": "전공",
+   "q": "훈민정음의 특징과 의미에 대해 설명해 보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 기초수학능력 B, 교육과정 과목: 문법.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "일반면접",
+   "unit": "인문계열(한문)",
+   "type": "전공",
+   "q": "친구 사이의 우정과 관련된 고사성어를 아는 대로 말해 보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. A형 문제 2, 교육과정 과목: 한문Ⅰ.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "일반면접",
+   "unit": "인문계열(한문)",
+   "type": "전공",
+   "q": "김시습의 금오신화에 대해 말해 보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. B형 문제 3, 교육과정 과목: 한문Ⅰ.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "일반면접",
+   "unit": "인문계열(한문)",
+   "type": "전공",
+   "q": "조선시대 실학파 문인에 대해 말해 보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. B형 문제 4, 교육과정 과목: 한문Ⅰ.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "심층면접",
+   "unit": "사회과학(경제)",
+   "type": "전공",
+   "q": "현재 본인이 사용하는 제품 중 가격이 오를 때 구매하기를 꺼리는 제품은 어떤 게 있나요?",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 교육과정 과목: 경제(수요의 가격탄력성).",
+   "follow": [
+    "수요의 가격탄력성에 대해 설명해보시오.",
+    "수요의 가격탄력성이 낮은 제품은 어떤 것이 있나요?"
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "일반면접",
+   "unit": "사회과학(경제)",
+   "type": "전공",
+   "q": "환율(원/달러)이란 무엇이며, 환율이 상승했을 때 우리나라 산업에 미치는 영향이 무엇인지 설명해보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 학생이 하나의 산업을 선택해 설명하도록 유도.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "수시 교과전형",
+   "unit": "경영학과",
+   "type": "전공",
+   "q": "기업이 하는 일이 무엇이라고 생각하는지, 우리나라 기업들은 그러한 역할을 제대로 한다고 생각하는지 본인의 의견을 말해 보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문제 2, 사회과.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "수시 일반학생전형(심층 B유형)",
+   "unit": "사회계열(경제)",
+   "type": "전공",
+   "q": "최근 원/달러 환율이 1달러=1100원에서 1달러=1200원으로 변했다면 이것은 환율상승(절상)인가요 아니면 환율하락(절하)인가요?",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 심층B유형 문제④ 기초수학능력 중심질문.",
+   "follow": [
+    "환율하락(원화가치상승)은 수출에 유리한가요 아니면 불리한가요?"
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "인적성 면접",
+   "unit": "인문계열(윤리)",
+   "type": "전공",
+   "q": "맹자와 순자의 인간관과 통치관을 비교하세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 교육과정 과목: 윤리와 사상. 같은 유형 문항: 칸트 의무론, 아리스토텔레스 중용의 덕, 불교 사법인, 공리주의.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "인적성 면접",
+   "unit": "인문계열(윤리)",
+   "type": "전공",
+   "q": "공자와 묵자의 대표적인 윤리적 덕목을 말하고 그 차이를 설명해보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 교육과정 과목: 윤리와 사상.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "면접전형",
+   "unit": "자연(수학)",
+   "type": "전공",
+   "q": "시속 20 km/h로 달리는 전동 킥보드와 시속 40 km/h로 비행하는 드론이 동일한 길로 이동하고 있다. 30분후 전동 킥보드와 드론의 거리차이가 어떻게 되는지 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "면접전형",
+   "unit": "자연(수학)",
+   "type": "전공",
+   "q": "Sine 함수나 Cosine 함수를 두 번 미분하면 어떠한 결과가 나오는지 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 교육과정 과목: 삼각함수의 미·적분.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "학생부종합(ANU미래인재·농어촌학생)",
+   "unit": "기계교육(물리Ⅰ)",
+   "type": "전공",
+   "q": "Newton의 세 가지 운동법칙에 대하여 설명해 보시기 바랍니다.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 중심질문.",
+   "follow": [
+    "관성이란 무엇을 의미합니까?",
+    "가속도는 어떤 것을 의미하며, 그 단위는 어떠한가요?",
+    "힘과 일의 차이점에 대하여 설명해 보시기 바랍니다."
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "학생부종합(ANU미래인재·농어촌학생)",
+   "unit": "기계교육(물리Ⅰ)",
+   "type": "전공",
+   "q": "역학적 에너지 보존법칙에 대하여 설명해 보시기 바랍니다.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 중심질문.",
+   "follow": [
+    "에너지란 무엇을 의미합니까?",
+    "일률에 대하여 설명해 보세요.",
+    "에너지 손실을 일으키는 요인에 대하여 설명해 보세요."
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "일반전형",
+   "unit": "자연계열(지구과학Ⅱ)",
+   "type": "전공",
+   "q": "지하에서 채굴한 광물이나 암석이 실생활에 어떻게 이용되는가?",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 같은 유형 문항: 퇴적암과 화성암이 만들어지는 과정의 차이점, 화강암을 구성하는 광물.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "일반전형",
+   "unit": "자연계열(지구과학Ⅱ)",
+   "type": "전공",
+   "q": "중생대 백악기말에 공룡이 갑자기 사라진 원인은 무엇인가?",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "농어촌학생전형",
+   "unit": "자연계열(지구과학Ⅰ)",
+   "type": "전공",
+   "q": "지진은 왜 일어난다고 생각합니까?",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항4.",
+   "follow": [
+    "단층은 무엇입니까?",
+    "판은 왜 움직입니까?",
+    "판과 판이 부딪칠 때 어떤 지질현상이 일어납니까?"
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "농어촌학생전형",
+   "unit": "자연계열(지구과학Ⅱ)",
+   "type": "전공",
+   "q": "암석의 순환에 대하여 설명해 보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항4.",
+   "follow": [
+    "퇴적암이 생기는 과정을 설명해 보시오.",
+    "변성암이 생기는 과정을 설명해 보시오.",
+    "화성암이 생기는 과정을 설명해 보시오."
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "교과·지역인재·사회통합·특성화고·농어촌전형",
+   "unit": "자연계열(생명과학)",
+   "type": "전공",
+   "q": "생명체의 지도인 염색체, 유전자에 대해 아는 대로 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문제 4번.",
+   "follow": [
+    "생명과 무생물 또는 진핵생물과 원핵생물의 차이점을 중심으로 아는 대로 설명하시오.",
+    "생명체의 가장 근원적인 에너지원은 무엇인가요? 또 그 에너지원의 흐름을 생태계를 중심으로 설명하시오."
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "수시 교과전형",
+   "unit": "공학(기계·자동차 계열)",
+   "type": "전공",
+   "q": "자동차 구성품 중 가장 중요하다고 생각하는 구성품이 어떻게 동작하는지 설명하라.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 3번. 같은 전형 4번: 위치, 속도, 가속도의 정의 및 차이점.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "수시 일반면접고사(A형)",
+   "unit": "자연계열(환경, 지구과학Ⅰ)",
+   "type": "전공",
+   "q": "4대강 사업이후 부영양화 문제가 계속 제기되었는데, 그 원인이 무엇인가?",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 4번. 같은 유형: BOD, DO, 부영양화에 대해 아는 대로 설명.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "src_title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "일반학생전형",
+   "unit": "인문사회계열(도덕)",
+   "type": "전공",
+   "q": "근대 윤리사상 중 의무론과 공리주의를 비교해 보세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항 4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "src_title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "일반학생전형",
+   "unit": "공학계열(수학)",
+   "type": "전공",
+   "q": "다음과 같은 수열이 있을 때, Fn(일반항으로)의 값을 구하기위한 각 숫자 사이의 규칙성을 이야기하시오. 0, 1, 1, 2, 3, 5, 8, 13, 21, 34 ...",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항 4, 수학Ⅱ.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "src_title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "일반학생전형",
+   "unit": "공학계열(물리Ⅰ)",
+   "type": "전공",
+   "q": "자동차에서 브레이크를 작동하였을 경우 가속도를 속도와 거리와 함께 설명해보세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항 4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "src_title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "일반학생전형",
+   "unit": "공학계열(물리Ⅰ)",
+   "type": "전공",
+   "q": "코일에 유도전류를 나타내는 패러데이 법칙을 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항 4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "src_title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "학생부종합전형",
+   "unit": "공학계열(물리Ⅰ)",
+   "type": "전공",
+   "q": "태양전지의 발전 원리를 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항 4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "src_title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "일반학생전형",
+   "unit": "공학계열(화학Ⅰ)",
+   "type": "전공",
+   "q": "원자의 구조를 설명해보세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항 4. 같은 유형: 원소와 원자에 대해 설명.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "src_title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "일반학생전형",
+   "unit": "자연과학계열(생명과학Ⅰ)",
+   "type": "전공",
+   "q": "유전질환인 다운증후군에 대해 설명해 보세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항 4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "src_title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "학생부종합전형",
+   "unit": "자연과학계열(생명과학Ⅰ)",
+   "type": "전공",
+   "q": "인체가 외부 기온에 상관없이 일정 체온을 유지하는 체온조절기능에 대해 설명하세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항 4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "src_title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2019,
+   "track": "학생부교과(일반학생전형)",
+   "unit": "인문사회계열(도덕)",
+   "type": "전공",
+   "q": "칸트와 벤담의 윤리 사상의 차이를 비교해 보시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000073543&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2020",
+   "src_title": "[안동대학교] 2019학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2019,
+   "track": "학생부교과(일반학생전형)",
+   "unit": "수리계열(수학)",
+   "type": "전공",
+   "q": "평균값정리를 가정과 결론으로 나누어 말하고, 평균값정리를 활용할 수 있는 사례를 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 4번, 미적분Ⅰ.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000073543&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2020",
+   "src_title": "[안동대학교] 2019학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2019,
+   "track": "학생부교과(일반학생전형)",
+   "unit": "수리계열(과학)",
+   "type": "전공",
+   "q": "열역학 제1법칙에 대하여 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 4번.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000073543&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2020",
+   "src_title": "[안동대학교] 2019학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2019,
+   "track": "학생부교과(지역인재전형)",
+   "unit": "수리계열(과학)",
+   "type": "전공",
+   "q": "높은 곳에 있는 물체가 자유 낙하하는 동안 마찰을 무시할 경우 역학적 에너지는 높이에 따라 어떻게 변화되는지 설명해보세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 4번.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000073543&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2020",
+   "src_title": "[안동대학교] 2019학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2020,
+   "track": "학생부교과(일반학생전형-A)",
+   "unit": "인문사회계열(도덕)",
+   "type": "전공",
+   "q": "아리스토텔레스가 말한 ‘행복’의 의미와 실현 방법을 말해 보세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089901&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2021",
+   "src_title": "[안동대학교] 2020학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2020,
+   "track": "학생부교과(지역인재전형-B)",
+   "unit": "인문사회계열(도덕)",
+   "type": "전공",
+   "q": "칸트가 말한 ‘도덕적으로 올바른 행위’는 어떤 행위인지 설명해 보세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 문항4.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089901&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2021",
+   "src_title": "[안동대학교] 2020학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2020,
+   "track": "학생부교과(일반학생전형-A)",
+   "unit": "자연계열(수학)",
+   "type": "전공",
+   "q": "미분계수가 가지고 있는 기하학적 의미를 설명하세요.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 4번, 미적분Ⅰ.",
+   "follow": [
+    "미분가능성과 연속성의 관계를 설명하세요."
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089901&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2021",
+   "src_title": "[안동대학교] 2020학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2020,
+   "track": "학생부교과(지역인재전형-B)",
+   "unit": "자연계열(수학)",
+   "type": "전공",
+   "q": "“함수 f의 역함수가 존재한다”는 말의 의미를 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 4번, 수학Ⅱ.",
+   "follow": [
+    "함수 f의 역함수가 존재하는 예를 드시오.",
+    "함수 f의 역함수가 존재하지 않는 예를 드시오."
+   ],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089901&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2021",
+   "src_title": "[안동대학교] 2020학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2020,
+   "track": "학생부교과(일반학생전형-B)",
+   "unit": "자연계열(물리Ⅰ)",
+   "type": "전공",
+   "q": "원자력발전에 대하여 설명하시오.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 4번. 같은 해 다른 문항: 뉴턴의 만유인력 법칙, 열전달 과정 3가지.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089901&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2021",
+   "src_title": "[안동대학교] 2020학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2020,
+   "track": "학생부교과(지역인재전형-B)",
+   "unit": "자연계열(물리Ⅰ)",
+   "type": "전공",
+   "q": "열전달 과정 3가지에 대하여 설명해보라.",
+   "context": "당시 안동대학교(현 국립경국대학교) 면접고사 문항카드. 4번.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089901&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2021",
+   "src_title": "[안동대학교] 2020학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "기출"
+  }
+ ],
+ "tips": [
+  {
+   "text": "질문은 미리 출제하지 않고, 면접위원이 지원자의 학교생활기록부를 보고 공통항목(인성 등)과 개별 질문을 한다. 문제풀이식 구술 면접은 하지 않는다.",
+   "source": "https://ipsi.gknu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTMzNzY5JnN0YXJ0UGFnZT0wJmxpc3RObz02NSZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1na24xNzQzMzg0MjYyJmNvZGU9aXBzaW5vdGljZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU97IiY7Iuc66qo7KeRJnZpZXdfY2F0ZTI9%7C%7C"
+  },
+  {
+   "text": "면접에서 성명·출신고교·수험번호, 부모의 직업·직장, 공인어학성적, 교외 수상실적, 어학연수 등 사교육 유발 교외활동을 말하면 불이익을 받을 수 있다. 개인정보가 드러나는 복장은 금지된다.",
+   "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf"
+  },
+  {
+   "text": "면접 평가에서 '성장잠재력'(전공적합성·논리적 사고력·탐구능력) 점수가 실질반영점수의 40% 미만이면 불합격 처리되므로, 전공 관련 활동의 동기와 과정을 논리적으로 설명하는 준비가 중요하다.",
+   "source": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf"
+  }
+ ],
+ "changes_2028": "2028 시행계획 기준: 바른인재전형 간호학부 16명(2027 13명)으로 면접 30% 유지, 나머지 모집단위 263명은 서류 100%. 장애인등대상자전형 2명 면접 30% 유지. 정시·교과 전형에는 면접 없음.",
+ "sources": [
+  {
+   "title": "국립경국대학교 2028학년도 대학입학전형시행계획 (울산교육청 진로진학지원센터 게시 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=876949&q_fileId=3a54f334-ee6a-4c35-89bd-528dca0384ff",
+   "year": 2028
+  },
+  {
+   "title": "국립경국대학교 2027학년도 신입생 수시모집요강",
+   "url": "https://ipsi.gknu.ac.kr/data/mojib/202609041112146a9a28fe35992.pdf",
+   "year": 2027
+  },
+  {
+   "title": "2026학년도 국립경국대학교 선행학습영향평가 결과 보고서 (입학처 공지)",
+   "url": "https://ipsi.gknu.ac.kr/admission/sub.htm?mode=view&mv_data=aWR4PTMzNzY5JnN0YXJ0UGFnZT0wJmxpc3RObz02NSZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1na24xNzQzMzg0MjYyJmNvZGU9aXBzaW5vdGljZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU97IiY7Iuc66qo7KeRJnZpZXdfY2F0ZTI9%7C%7C",
+   "year": 2026
+  },
+  {
+   "title": "국립경국대학교 교육이념·인재상",
+   "url": "https://www.gknu.ac.kr/main/html.do?menu_idx=663",
+   "year": 2026
+  },
+  {
+   "title": "2017학년도 안동대학교 입학전형 선행학습 영향평가 보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000049157&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2018",
+   "year": 2017
+  },
+  {
+   "title": "2018학년도 안동대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058489&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2019",
+   "year": 2018
+  },
+  {
+   "title": "[안동대학교] 2019학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000073543&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2020",
+   "year": 2019
+  },
+  {
+   "title": "[안동대학교] 2020학년도 대학별고사 선행학습 영향평가 보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089901&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000021&searchSyr=2021",
+   "year": 2020
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "선행학습영향평가 보고서(2026)는 면접이 학생부 기반 사실확인 면접이라 영향평가 대상이 아니라며 기출 문항을 싣지 않음. 공개 문항은 2027 수시요강의 예시 5개뿐이고, 다른 학년도 공식 기출 문항은 찾지 못함(2017~2023 안동대 보고서는 열어보지 않음). 학생부종합 가이드북은 확인하지 못함. 면접은 간호학부(바른인재)와 장애인등대상자전형에만 있음. / [2026-12-05 추가 조사] 2017~2020학년도(옛 안동대)는 학생부교과·일반학생전형에서 교과 기초지식 구술 문항(문항4)을 냈으나 2021학년도부터 서류확인 면접으로 바뀌어 이후 보고서에는 문항이 없음. 수식 기호가 깨진 수학 문항 일부(근의 종류, 대칭이동, 급수 등)는 넣지 않음. 현재(2027~) 면접은 간호학부·장애인등대상자전형만 있어 이 기출은 참고용."
 }

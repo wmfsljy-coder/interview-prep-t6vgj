@@ -1,108 +1,108 @@
 {
-  "id": "yewon",
-  "name": "예원예술대학교",
-  "short": "예원예대",
-  "campus": "경기드림캠퍼스(경기 양주시 은현면, 이 파일 기준)·전북희망캠퍼스(전북 임실군, 소속 학과도 입학 고사는 경기드림캠퍼스에서 실시)",
-  "region": "경기",
-  "city": "경기 양주시",
-  "address": "경기도 양주시 은현면 예원대학로 56",
-  "lat": 37.866,
-  "lng": 127.048,
-  "type": "사립",
-  "admission_url": "https://admission.yewon.ac.kr/",
-  "talent": {
-    "summary": "",
-    "keywords": [],
-    "source": ""
-  },
-  "doc_eval": {
-    "elements": [],
-    "note": "학생부종합전형 없음(실기 위주 + 정원외 학생부교과).",
-    "source": "https://admission.yewon.ac.kr/main/filedown.php?menu=292&no=1629",
-    "basis_year": 2027
-  },
-  "interviews": [
+ "id": "yewon",
+ "name": "예원예술대학교",
+ "short": "예원예대",
+ "campus": "경기드림캠퍼스(경기 양주시 은현면, 이 파일 기준)·전북희망캠퍼스(전북 임실군, 소속 학과도 입학 고사는 경기드림캠퍼스에서 실시)",
+ "region": "경기",
+ "city": "경기 양주시",
+ "address": "경기도 양주시 은현면 예원대학로 56",
+ "lat": 37.866,
+ "lng": 127.048,
+ "type": "사립",
+ "admission_url": "https://admission.yewon.ac.kr/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "학생부종합전형 없음(실기 위주 + 정원외 학생부교과).",
+  "source": "https://admission.yewon.ac.kr/main/filedown.php?menu=292&no=1629",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "실기위주 일반전형 면접·실기 (스포츠과학과·스포츠융합복지학과)",
+   "kind": "기타",
+   "units": "스포츠과학과, 스포츠융합복지학과",
+   "stage": "실기 70% + 면접 30% (일괄합산, 1,000점)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": "3인 이상",
+   "eval": [
     {
-      "track": "실기위주 일반전형 면접·실기 (스포츠과학과·스포츠융합복지학과)",
-      "kind": "기타",
-      "units": "스포츠과학과, 스포츠융합복지학과",
-      "stage": "실기 70% + 면접 30% (일괄합산, 1,000점)",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": "3인 이상",
-      "eval": [
-        {
-          "name": "학과 지원동기 및 장래 포부",
-          "weight": "20%",
-          "desc": ""
-        },
-        {
-          "name": "전공 적성 및 소질",
-          "weight": "20%",
-          "desc": ""
-        },
-        {
-          "name": "인성 및 가치관",
-          "weight": "20%",
-          "desc": ""
-        },
-        {
-          "name": "창의력과 창의적 사고",
-          "weight": "20%",
-          "desc": ""
-        },
-        {
-          "name": "의사표현력",
-          "weight": "20%",
-          "desc": ""
-        }
-      ],
-      "notes": "면접 점수는 면접위원 항목별 점수의 총합을 위원 수로 나눈 평균. 면접 30%에서 최저점 264점·최고점 300점(면접 30% 환산). 결시자는 불합격. 예비소집 없이 면접 대기실에서 유의사항 전달. 고사는 경기드림캠퍼스(양주)에서 실시.",
-      "source": "https://admission.yewon.ac.kr/main/filedown.php?menu=292&no=1629",
-      "basis_year": 2027
+     "name": "학과 지원동기 및 장래 포부",
+     "weight": "20%",
+     "desc": ""
     },
     {
-      "track": "정원외 특수교육대상자 (학생부교과)",
-      "kind": "교과",
-      "units": "지원 모집단위 전체",
-      "stage": "학생부 70% + 면접 30%",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": "3인 이상",
-      "eval": [
-        {
-          "name": "지원동기·전공 적성·인성·창의력·의사표현력",
-          "weight": "각 20%",
-          "desc": "위와 동일한 5개 항목"
-        }
-      ],
-      "notes": "정원외 특별전형 중 특수교육대상자만 면접 실시(나머지 정원외 특별전형은 면접·실기 없음).",
-      "source": "https://admission.yewon.ac.kr/main/filedown.php?menu=292&no=1629",
-      "basis_year": 2027
+     "name": "전공 적성 및 소질",
+     "weight": "20%",
+     "desc": ""
+    },
+    {
+     "name": "인성 및 가치관",
+     "weight": "20%",
+     "desc": ""
+    },
+    {
+     "name": "창의력과 창의적 사고",
+     "weight": "20%",
+     "desc": ""
+    },
+    {
+     "name": "의사표현력",
+     "weight": "20%",
+     "desc": ""
     }
-  ],
-  "questions": [],
-  "tips": [],
-  "changes_2028": "",
-  "sources": [
+   ],
+   "notes": "면접 점수는 면접위원 항목별 점수의 총합을 위원 수로 나눈 평균. 면접 30%에서 최저점 264점·최고점 300점(면접 30% 환산). 결시자는 불합격. 예비소집 없이 면접 대기실에서 유의사항 전달. 고사는 경기드림캠퍼스(양주)에서 실시.",
+   "source": "https://admission.yewon.ac.kr/main/filedown.php?menu=292&no=1629",
+   "basis_year": 2027
+  },
+  {
+   "track": "정원외 특수교육대상자 (학생부교과)",
+   "kind": "교과",
+   "units": "지원 모집단위 전체",
+   "stage": "학생부 70% + 면접 30%",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": "3인 이상",
+   "eval": [
     {
-      "title": "2027학년도 예원예술대학교 수시모집요강",
-      "url": "https://admission.yewon.ac.kr/main/filedown.php?menu=292&no=1629",
-      "year": 2027
-    },
-    {
-      "title": "2027학년도 예원예술대학교 정시모집요강",
-      "url": "https://admission.yewon.ac.kr/main/filedown.php?menu=301&no=1751",
-      "year": 2027
-    },
-    {
-      "title": "예원예술대학교 면접 및 실기고사 안내(2026 수시)",
-      "url": "https://admission.yewon.ac.kr/main/?menu=336",
-      "year": 2026
+     "name": "지원동기·전공 적성·인성·창의력·의사표현력",
+     "weight": "각 20%",
+     "desc": "위와 동일한 5개 항목"
     }
-  ],
-  "checked": "2026-12-01",
-  "gaps": "2028학년도 시행계획과 선행학습 영향평가 보고서를 입학처·학교 사이트에서 찾지 못해 2027학년도 수시·정시 모집요강 기준으로 작성. 공개된 면접 기출 문항 없음(questions 비어 있음, 입학처는 미술 실기 주제만 공개). 면접은 소수 전형에만 있고 대부분 전공은 실기 100%. 공식 인재상 미확인. 2026년 대학기관평가인증 미인증으로 2027학년도 신입생 국가장학금 제한 안내가 있음(입학처 공지)."
+   ],
+   "notes": "정원외 특별전형 중 특수교육대상자만 면접 실시(나머지 정원외 특별전형은 면접·실기 없음).",
+   "source": "https://admission.yewon.ac.kr/main/filedown.php?menu=292&no=1629",
+   "basis_year": 2027
+  }
+ ],
+ "questions": [],
+ "tips": [],
+ "changes_2028": "",
+ "sources": [
+  {
+   "title": "2027학년도 예원예술대학교 수시모집요강",
+   "url": "https://admission.yewon.ac.kr/main/filedown.php?menu=292&no=1629",
+   "year": 2027
+  },
+  {
+   "title": "2027학년도 예원예술대학교 정시모집요강",
+   "url": "https://admission.yewon.ac.kr/main/filedown.php?menu=301&no=1751",
+   "year": 2027
+  },
+  {
+   "title": "예원예술대학교 면접 및 실기고사 안내(2026 수시)",
+   "url": "https://admission.yewon.ac.kr/main/?menu=336",
+   "year": 2026
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "2028학년도 시행계획과 선행학습 영향평가 보고서를 입학처·학교 사이트에서 찾지 못해 2027학년도 수시·정시 모집요강 기준으로 작성. 공개된 면접 기출 문항 없음(questions 비어 있음, 입학처는 미술 실기 주제만 공개). 면접은 소수 전형에만 있고 대부분 전공은 실기 100%. 공식 인재상 미확인. 2026년 대학기관평가인증 미인증으로 2027학년도 신입생 국가장학금 제한 안내가 있음(입학처 공지). / [2026-12-05 추가 조사] 2025학년도 예원예술대 선행학습 영향평가 보고서(교육청 게시 사본)를 새로 찾았으나 면접은 '질문 유형(대표사례): 지원동기·장래포부, 전공적성, 인성·가치관, 창의적 사고, 의사표현력'만 있고 질문 문장이 없어 넣지 않음."
 }

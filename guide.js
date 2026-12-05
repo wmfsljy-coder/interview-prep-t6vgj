@@ -5,9 +5,9 @@ window.GUIDE_HTML = `
 <p class="hint">이 탭의 내용은 대학·교육청 공식 자료를 바탕으로 정리했습니다. 대학별 세부 내용은 ③ 대학 정보 탭에서 대학을 눌러 확인하세요.</p>
 
 <h3>1. 이 앱 쓰는 순서</h3>
-<div class="step"><span class="n">1</span><div><b>① 면접 문제 찾기</b>: 지역 → 학교 → 학과를 고르면 그 학교의 면접 전형 정보와 면접 문제(공식 기출, 수험생 후기, 공통 문항)가 학과 → 같은 계열 → 공통 순서로 나옵니다.</div></div>
+<div class="step"><span class="n">1</span><div><b>① 면접 문제 찾기</b>: 지역 → 학교 → 학과를 고르면 그 학교의 면접 전형 정보와 면접 문제(공식 기출, 대학 공개 예시, 우리 학교 선배 후기)가 같은 학과 → 비슷한 학과·같은 계열 → 공통 순서로 나옵니다. 공개 문항이 적은 학교는 '일반 연습 문항 보기'로 이 앱이 만든 연습 문항을 따로 볼 수 있습니다(그 학교 기출 아님).</div></div>
 <div class="step"><span class="n">2</span><div><b>고르고 인쇄</b>: 문항 앞 상자로 필요한 문항만 남기고 '선택한 문항 인쇄 / PDF'를 누르세요. '답변 메모 칸'을 켜면 문항마다 쓸 칸이 생깁니다. '연습하기'는 고른 문항을 타이머와 함께 하나씩 보여 줍니다.</div></div>
-<div class="step"><span class="n">3</span><div><b>② 생기부로 질문 만들기</b>: 같은 학교·학과를 고른 상태에서 학생의 나이스 생기부 PDF를 첨부하고 'AI로 생기부 질문 만들기'를 누르면, AI가 생기부를 읽고 그 학교 면접 방식에 맞춘 질문, 근거 문장, 답변 뼈대, 꼬리질문을 만듭니다. 결과는 인쇄할 수 있습니다.</div></div>
+<div class="step"><span class="n">3</span><div><b>② 생기부로 질문 만들기</b>: 같은 학교·학과를 고른 상태에서 학생의 나이스 생기부 PDF를 넣고 <b>'AI 없이 만들기'</b>를 누르면 이 PC 안에서만 생기부 문장으로 질문을 만듭니다. 'AI로 만들기'는 보낼 영역을 고르고 가린 글을 확인한 뒤에만 유료 AI로 보냅니다. 결과는 인쇄할 수 있고, 끝나면 '학생 자료 지우기'를 누르세요.</div></div>
 <div class="step"><span class="n">4</span><div><b>학생 메모</b>: 활동 계기, 어려웠던 점, 배운 점처럼 생기부에 없는 내용을 적어 넣으면 답변 예시가 학생 자신의 말에 가까워집니다.</div></div>
 <h3>2. 학생부 기반(서류 확인) 면접은 무엇을 보나</h3>
 <ul>
@@ -76,13 +76,13 @@ window.GUIDE_HTML = `
 <h3>9. 개인정보 수칙</h3>
 <ul>
 <li><b>교사용 앱</b>입니다. 학생에게 이 앱을 직접 쓰게 하지 말고, 교사가 화면을 보여 주며 지도하세요.</li>
-<li><b>생기부는 저장하지 않습니다.</b> PDF는 이 브라우저 안에서만 읽고, 새로고침하거나 창을 닫으면 사라집니다. 이 앱은 서버가 없어 학생 자료를 어디에도 올리지 않습니다. 결과가 필요하면 인쇄(PDF로 저장)하세요.</li>
-<li>공용 PC에서는 ⚙ 설정의 '키 기억하기'를 끄고 쓰세요. 이 PC에 남는 것은 고른 학교·학과, 선배 후기 문항, (켰다면) AI 키뿐입니다.</li>
-
-<li>AI로 문항을 만들 때만, <b>가림 처리된</b> 생기부 글이 선택한 AI 회사로 전송됩니다. 이름(띄어 쓴 이름 포함)·학교명·주민번호·연락처·주소·이메일을 자동으로 가리고 인적사항·출결·수상·독서는 보내지 않습니다. 보내기 전에 <b>실제로 보낼 글 전체를 반드시 확인</b>하고 직접 고칠 수 있으며, 실명·주민번호 모양 숫자 등이 남아 있으면 보내지 않습니다.</li>
-<li><b>Gemini 무료 키</b>도 쓸 수 있습니다(카드 없이 Google AI Studio에서 발급). 다만 구글 약관상 무료(Unpaid) 사용분은 보낸 내용이 제품 개선에 쓰이고 사람이 검토할 수 있으며, 민감한 개인정보를 넣지 말라고 되어 있습니다. 또 Gemini API는 18세 이상만 쓸 수 있고 18세 미만이 쓰는 서비스에는 쓸 수 없으므로, <b>교사 본인 키로 교사가 직접</b> 쓰세요. 결제가 연결된 키나 Claude·OpenAI 유료 키는 학습에 쓰이지 않습니다. <span class="src">(<a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Gemini API 추가 약관</a>)</span></li>
+<li><b>생기부는 이 PC에 저장하지 않습니다.</b> PDF는 이 브라우저 안에서만 읽고, 새로고침하거나 창을 닫으면 사라집니다. 인쇄하거나 PDF로 저장한 결과물은 별도 파일로 남으니 관리에 주의하세요.</li>
+<li><b>'AI로 만들기'를 누르면 외부 전송입니다.</b> 교사가 고른 영역의 가린 글만 선택한 AI 회사로 가고, 그 회사 정책에 따라 일정 기간(예: 남용 감시용 최대 30일) 보관될 수 있습니다. '기타(분류 안 된 글)'와 학생 메모는 기본으로 보내지 않고, 영역을 나누지 못한 생기부는 AI로 보낼 수 없습니다.</li>
+<li>자동 가림(학생·담임 이름, 학교 이름, 날짜, 학년·반·번호, 연락처, 주소, 이메일)은 <b>완벽하지 않습니다.</b> 보내기 전 화면에서 남은 이름(친구·교사), 특이한 대회·기관명처럼 학생을 알아볼 수 있는 내용을 직접 지우세요. '같이 가릴 이름·학교' 칸에 넣은 낱말은 모두 가립니다.</li>
+<li><b>Gemini 무료 키는 쓰지 마세요.</b> 구글 약관상 무료(결제 없는) 사용분은 보낸 내용이 구글의 AI 개발에 쓰이고 사람이 검토할 수 있으며, 개인정보를 넣지 말라고 되어 있습니다. 이 앱은 결제가 연결된 Gemini 키로 표시했을 때만 보냅니다. <span class="src">(<a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Gemini API 추가 약관</a>)</span></li>
+<li>AI 키는 기본으로 이 화면에만 두고 새로고침하면 잊습니다. '키 기억하기'를 켜면 같은 주소(wmfsljy-coder.github.io)의 다른 앱도 읽을 수 있는 곳에 저장되니, 이 앱 전용 키를 만들고 사용 한도를 걸어 두세요.</li>
+<li>학생 자료를 외부 AI로 보내는 것은 학교의 개인정보 처리 방침과 보호자 동의 기준을 따르세요. 확인 전에는 'AI 없이 만들기'를 쓰세요.</li>
 <li>AI를 쓰기 어렵거나 동의를 받지 못한 학생은 <b>'AI 없이 만들기'</b>를 쓰면 생기부가 PC 밖으로 나가지 않습니다.</li>
-<li>학생·보호자에게 AI 활용 여부를 알리고 동의를 받는 것을 권합니다.</li>
 <li>지도(③ 대학 정보의 '지도로 보기')는 OpenStreetMap에서 지도 그림만 받아 옵니다. 학생 자료는 보내지 않습니다.</li>
 </ul>
 <h3>10. 더 볼 만한 공식 자료</h3>
@@ -93,10 +93,11 @@ window.GUIDE_HTML = `
 <tr><td>대학별 선행학습 영향평가 보고서</td><td>각 대학 입학처에 매년 3월 말쯤 공개. 면접 기출 문항과 평가 방식이 실려 있어 기출의 가장 확실한 공식 출처입니다. 대학별 링크는 ③ 대학 정보의 출처 목록에 있습니다.</td></tr>
 <tr><td><a href="https://ipsi.sen.go.kr/" target="_blank" rel="noopener noreferrer">서울시교육청 쎈(SEN)진학 나침판</a></td><td>대학별 선행학습 영향평가 보고서, 학종 가이드북을 대학별로 모아 내려받기</td></tr>
 <tr><td><a href="https://dream.pen.go.kr/" target="_blank" rel="noopener noreferrer">부산진로진학지원센터</a></td><td>수시모집 대비 면접자료집(매년), 2028학년도 시행계획 분석 자료</td></tr>
-<tr><td><a href="https://jinhakai.pen.go.kr/information/interview?type=detail" target="_blank" rel="noopener noreferrer">부산교육청 진학 PEN AI · 면접후기분석자료</a></td><td>2023~2026학년도 대학별 면접 후기(상황, 질문, 답변)</td></tr>
-<tr><td><a href="https://use.go.kr/jinhak/user/bbs/BD_selectBbsList.do?q_bbsSn=1095" target="_blank" rel="noopener noreferrer">울산진로진학지원센터 대입 자료실</a></td><td>대입 면접후기 자료집, 부울경 대학 정보 안내서, 2028 시행계획(부울경)</td></tr>
+<tr><td><a href="https://jinhakai.pen.go.kr/information/interview?type=detail" target="_blank" rel="noopener noreferrer">부산교육청 진학 PEN AI · 면접후기분석자료</a></td><td>2023~2026학년도 대학별 수험생 면접 후기 검색(상황, 질문, 답변)</td></tr>
+<tr><td><a href="https://use.go.kr/jinhak/user/bbs/BD_selectBbs.do?q_bbsDocNo=20260810142937368&amp;q_bbsSn=1095" target="_blank" rel="noopener noreferrer">울산교육청 2026 대입 면접 후기 자료집 1·2</a></td><td>대학별 수험생 면접 후기 모음(2026학년도). <a href="https://use.go.kr/jinhak/user/bbs/BD_selectBbsList.do?q_bbsSn=1095" target="_blank" rel="noopener noreferrer">울산진로진학지원센터 대입 자료실</a>에 지난 학년도 자료집과 부울경 대학 안내서도 있습니다.</td></tr>
+<tr><td><a href="https://jinro.sje.go.kr/user/board/page_view.do?board_no=867&amp;menu_cd=141&amp;menu_kind=brd" target="_blank" rel="noopener noreferrer">세종교육청 2027 수시 면접 전형 자료집</a></td><td>대학별 면접 방식, 예시 문항, 기출 링크(193쪽)</td></tr>
 <tr><td><a href="https://jinhak.gne.go.kr/" target="_blank" rel="noopener noreferrer">경남대입정보센터 (경남교육청)</a></td><td>학생부 기반 면접 전략 자료집, 대입 자료실</td></tr>
-<tr><td><a href="https://cafe.naver.com/suhui" target="_blank" rel="noopener noreferrer">수만휘 카페 · 면접+논술 후기</a></td><td>수험생이 면접을 보고 기억으로 남긴 후기. 이 앱의 대학 정보에 \"수험생 면접 후기\"로 질문만 짧게 정리해 두었습니다(2024~2027학년도). <b>공식 자료가 아니므로</b> 표현이 실제와 다를 수 있고, 질문 경향을 보는 참고용으로만 쓰세요.</td></tr>
+<tr><td><a href="https://cafe.naver.com/suhui" target="_blank" rel="noopener noreferrer">수만휘 카페 · 면접+논술 후기</a></td><td>수험생이 면접을 보고 기억으로 남긴 후기(비공식). 이 앱은 질문을 옮기지 않고, ① 면접 문제 찾기·③ 대학 정보에서 대학별 <b>원글 주소만</b> 연결합니다.</td></tr>
 <tr><td><a href="https://www.academyinfo.go.kr/" target="_blank" rel="noopener noreferrer">대학알리미</a></td><td>대학 기본 정보(위치, 규모, 취업률 등) 공식 공시</td></tr>
 </table>
 <p class="hint">학교 진학부에 선배들의 면접 후기가 있다면 가장 값진 자료입니다. 후기를 모아 ③ 대학 정보의 학교 창에 있는 '우리 학교 선배 면접 후기'에 적어 두면 ① 면접 문제 찾기에 함께 보면 좋습니다.</p>

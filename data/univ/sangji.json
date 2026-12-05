@@ -1,89 +1,142 @@
 {
-  "id": "sangji",
-  "name": "상지대학교",
-  "short": "상지대",
-  "campus": "원주 본캠퍼스(우산동)",
-  "region": "강원",
-  "city": "강원 원주시",
-  "address": "강원특별자치도 원주시 상지대길 83",
-  "lat": 37.3484,
-  "lng": 127.9043,
-  "type": "사립",
-  "admission_url": "https://iphak.sangji.ac.kr/",
-  "talent": {"summary": "", "keywords": [], "source": ""},
-  "doc_eval": {
-    "elements": [
-      {"name": "학업역량", "weight": "", "items": []},
-      {"name": "진로역량", "weight": "", "items": []},
-      {"name": "공동체역량", "weight": "", "items": []}
-    ],
-    "note": "2028 시행계획: 한의예과 학생부종합은 1단계 교과 20%+서류 60%(5배수), 2단계 면접 20%. 일반학과 학종은 서류평가 100%(면접 없음). 평가요소 세부 비율은 모집요강에서 확인 필요.",
-    "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0",
-    "basis_year": 2028
-  },
-  "interviews": [
+ "id": "sangji",
+ "name": "상지대학교",
+ "short": "상지대",
+ "campus": "원주 본캠퍼스(우산동)",
+ "region": "강원",
+ "city": "강원 원주시",
+ "address": "강원특별자치도 원주시 상지대길 83",
+ "lat": 37.3484,
+ "lng": 127.9043,
+ "type": "사립",
+ "admission_url": "https://iphak.sangji.ac.kr/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [
+   {
+    "name": "학업역량",
+    "weight": "",
+    "items": []
+   },
+   {
+    "name": "진로역량",
+    "weight": "",
+    "items": []
+   },
+   {
+    "name": "공동체역량",
+    "weight": "",
+    "items": []
+   }
+  ],
+  "note": "2028 시행계획: 한의예과 학생부종합은 1단계 교과 20%+서류 60%(5배수), 2단계 면접 20%. 일반학과 학종은 서류평가 100%(면접 없음). 평가요소 세부 비율은 모집요강에서 확인 필요.",
+  "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "학생부종합 한의예과(종합일반·종합강원인재·농어촌학생·교육기회균등)",
+   "kind": "학종",
+   "units": "한의예과",
+   "stage": "1단계 교과 20% + 서류 60%(모집인원의 5배수) → 2단계 1단계 80% + 면접 20% (2027까지는 일괄합산 교과 20%+서류 80%였음, 2028 신규 면접 도입)",
+   "format": "서류확인",
+   "time_min": 15,
+   "prep_min": null,
+   "interviewers": 3,
+   "eval": [
     {
-      "track": "학생부종합 한의예과(종합일반·종합강원인재·농어촌학생·교육기회균등)",
-      "kind": "학종",
-      "units": "한의예과",
-      "stage": "1단계 교과 20% + 서류 60%(모집인원의 5배수) → 2단계 1단계 80% + 면접 20% (2027까지는 일괄합산 교과 20%+서류 80%였음, 2028 신규 면접 도입)",
-      "format": "서류확인",
-      "time_min": 15,
-      "prep_min": null,
-      "interviewers": 3,
-      "eval": [
-        {"name": "종합적 사고력·문제해결능력·의사소통능력·제출서류의 진실성", "weight": "20%(총점 중)", "desc": "진로역량, 학업역량, 공동체역량을 중심으로 평가. 1인당 10~15분 내외"}
-      ],
-      "notes": "3인의 면접관이 수험생 1인을 평가. 수능최저(한의예과) 적용.",
-      "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0",
-      "basis_year": 2028
-    },
-    {
-      "track": "실기/실적 특기자전형(체능계)",
-      "kind": "기타",
-      "units": "체육학부 태권도학전공(겨루기 5·품새 2·시범 2), 체육학부 생활체육학전공(야간)(복싱 3·소프트볼 3·양궁 2·축구 7)",
-      "stage": "교과 10% + 실적 60% + 면접 30% (2027 요강 기준)",
-      "format": "기타",
-      "time_min": 15,
-      "prep_min": null,
-      "interviewers": 3,
-      "eval": [
-        {"name": "공통 인·적성 면접", "weight": "30%", "desc": "교과 지식과 무관한 인성, 학과에 대한 관심도 및 향후 진로 등에 대한 질의응답. 사전 공개된 3문항 중 당일 추첨 1문항 + 학과 선택 동기 및 학업계획"}
-      ],
-      "notes": "모집단위별 3인 이상 면접관이 수험생 1인을 10~15분 내외 면접. 2019학년도부터 공통 인·적성 문항으로 출제. 문항은 입학 홈페이지에서 지원자만 확인 가능(공개 게시 문항 없음).",
-      "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000105269Qc1&fileSn=0",
-      "basis_year": 2028
-    },
-    {
-      "track": "재외국민 특별전형",
-      "kind": "기타",
-      "units": "입학정원 2% 이내 전 교육과정 국외 이수자",
-      "stage": "서류 70% + 면접 30% (수능최저 적용)",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {"name": "인성 및 적성 평가", "weight": "30%", "desc": "면접심사: 인성 및 적성 평가"}
-      ],
-      "notes": "서류심사는 자기소개서, 교과성적, 수상실적, 어학능력 등 종합 심사.",
-      "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0",
-      "basis_year": 2028
+     "name": "종합적 사고력·문제해결능력·의사소통능력·제출서류의 진실성",
+     "weight": "20%(총점 중)",
+     "desc": "진로역량, 학업역량, 공동체역량을 중심으로 평가. 1인당 10~15분 내외"
     }
-  ],
-  "questions": [],
-  "tips": [
-    {"text": "2027학년도 수시에서 면접이 있는 전형은 체능계 특기자전형뿐이고, 일반 학생부종합은 면접 없이 서류평가 100%였다. 2028학년도에는 한의예과 학종에 2단계 면접(20%)이 새로 들어간다.", "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0"},
-    {"text": "한의예과 면접은 진로역량·학업역량·공동체역량을 중심으로 종합적 사고력, 문제해결능력, 의사소통능력, 제출서류의 진실성을 본다고 안내하므로 학생부 기재 내용을 근거로 한 설명 준비가 필요하다.", "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0"},
-    {"text": "특기자전형 면접은 교과 지식과 무관한 인성·학과 관심도·진로 질의응답이며, 면접고사 결시자·부정행위자는 불합격 처리된다.", "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000105269Qc1&fileSn=0"}
-  ],
-  "changes_2028": "한의예과 학생부종합이 일괄전형(교과 20%+서류 80%)에서 단계전형(1단계 교과 20%+서류 60%, 5배수 → 2단계 면접 20%)으로 변경되어 면접이 신설됨. 수능최저(한의예과)도 표현이 변경됨. 일반학과 학종은 서류 100% 유지.",
-  "sources": [
-    {"title": "2028학년도 상지대학교 대학입학전형시행계획", "url": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0", "year": 2028},
-    {"title": "2026학년도 상지대학교 선행학습영향평가 자체평가보고서", "url": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000105269Qc1&fileSn=0", "year": 2026},
-    {"title": "2024학년도 상지대학교 선행학습영향평가 자체평가보고서", "url": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000080697Hz0&fileSn=0", "year": 2024},
-    {"title": "상지대학교 입학처 공지사항", "url": "https://www.sangji.ac.kr/prog/bbsArticle/BBSMSTR_000000000199/list.do?cmsNoStr=1201&kind=notice0", "year": 2026}
-  ],
-  "checked": "2026-12-01",
-  "gaps": "면접 기출 문항은 공식 자료에서 찾지 못함: 선행학습 영향평가 보고서(2024·2026)는 면접이 교과 지식과 무관한 공통 인·적성 문항이라 문항카드 대상이 아니라며 문항을 싣지 않고, 특기자 면접 문항은 지원자 로그인 후에만 확인 가능. 2028 한의예과 면접 세부(질문 유형, 면접 일정)와 서류평가 비율은 2028 모집요강 확인 필요. 공식 인재상 문구 미확인(talent 비움). 캠퍼스 좌표는 대략값. 2025·2023학년도 이전 보고서는 열람하지 않음."
+   ],
+   "notes": "3인의 면접관이 수험생 1인을 평가. 수능최저(한의예과) 적용.",
+   "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0",
+   "basis_year": 2028
+  },
+  {
+   "track": "실기/실적 특기자전형(체능계)",
+   "kind": "기타",
+   "units": "체육학부 태권도학전공(겨루기 5·품새 2·시범 2), 체육학부 생활체육학전공(야간)(복싱 3·소프트볼 3·양궁 2·축구 7)",
+   "stage": "교과 10% + 실적 60% + 면접 30% (2027 요강 기준)",
+   "format": "기타",
+   "time_min": 15,
+   "prep_min": null,
+   "interviewers": 3,
+   "eval": [
+    {
+     "name": "공통 인·적성 면접",
+     "weight": "30%",
+     "desc": "교과 지식과 무관한 인성, 학과에 대한 관심도 및 향후 진로 등에 대한 질의응답. 사전 공개된 3문항 중 당일 추첨 1문항 + 학과 선택 동기 및 학업계획"
+    }
+   ],
+   "notes": "모집단위별 3인 이상 면접관이 수험생 1인을 10~15분 내외 면접. 2019학년도부터 공통 인·적성 문항으로 출제. 문항은 입학 홈페이지에서 지원자만 확인 가능(공개 게시 문항 없음).",
+   "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000105269Qc1&fileSn=0",
+   "basis_year": 2028
+  },
+  {
+   "track": "재외국민 특별전형",
+   "kind": "기타",
+   "units": "입학정원 2% 이내 전 교육과정 국외 이수자",
+   "stage": "서류 70% + 면접 30% (수능최저 적용)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
+    {
+     "name": "인성 및 적성 평가",
+     "weight": "30%",
+     "desc": "면접심사: 인성 및 적성 평가"
+    }
+   ],
+   "notes": "서류심사는 자기소개서, 교과성적, 수상실적, 어학능력 등 종합 심사.",
+   "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [],
+ "tips": [
+  {
+   "text": "2027학년도 수시에서 면접이 있는 전형은 체능계 특기자전형뿐이고, 일반 학생부종합은 면접 없이 서류평가 100%였다. 2028학년도에는 한의예과 학종에 2단계 면접(20%)이 새로 들어간다.",
+   "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0"
+  },
+  {
+   "text": "한의예과 면접은 진로역량·학업역량·공동체역량을 중심으로 종합적 사고력, 문제해결능력, 의사소통능력, 제출서류의 진실성을 본다고 안내하므로 학생부 기재 내용을 근거로 한 설명 준비가 필요하다.",
+   "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0"
+  },
+  {
+   "text": "특기자전형 면접은 교과 지식과 무관한 인성·학과 관심도·진로 질의응답이며, 면접고사 결시자·부정행위자는 불합격 처리된다.",
+   "source": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000105269Qc1&fileSn=0"
+  }
+ ],
+ "changes_2028": "한의예과 학생부종합이 일괄전형(교과 20%+서류 80%)에서 단계전형(1단계 교과 20%+서류 60%, 5배수 → 2단계 면접 20%)으로 변경되어 면접이 신설됨. 수능최저(한의예과)도 표현이 변경됨. 일반학과 학종은 서류 100% 유지.",
+ "sources": [
+  {
+   "title": "2028학년도 상지대학교 대학입학전형시행계획",
+   "url": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000107249Vp1&fileSn=0",
+   "year": 2028
+  },
+  {
+   "title": "2026학년도 상지대학교 선행학습영향평가 자체평가보고서",
+   "url": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000105269Qc1&fileSn=0",
+   "year": 2026
+  },
+  {
+   "title": "2024학년도 상지대학교 선행학습영향평가 자체평가보고서",
+   "url": "https://www.sangji.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000080697Hz0&fileSn=0",
+   "year": 2024
+  },
+  {
+   "title": "상지대학교 입학처 공지사항",
+   "url": "https://www.sangji.ac.kr/prog/bbsArticle/BBSMSTR_000000000199/list.do?cmsNoStr=1201&kind=notice0",
+   "year": 2026
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "면접 기출 문항은 공식 자료에서 찾지 못함: 선행학습 영향평가 보고서(2024·2026)는 면접이 교과 지식과 무관한 공통 인·적성 문항이라 문항카드 대상이 아니라며 문항을 싣지 않고, 특기자 면접 문항은 지원자 로그인 후에만 확인 가능. 2028 한의예과 면접 세부(질문 유형, 면접 일정)와 서류평가 비율은 2028 모집요강 확인 필요. 공식 인재상 문구 미확인(talent 비움). 캠퍼스 좌표는 대략값. 2025·2023학년도 이전 보고서는 열람하지 않음. / [2026-12-05 추가 조사] 2023 보고서(교육청 묶음 zip)는 '사전 공개된 3문항 중 1문항 추첨' 방식이라고만 적고 문항 원문은 없음. 면접 문항은 지원자가 학과 선택 동기를 입력한 뒤 원서 사이트에서만 보여 공개 출처로 확인 불가."
 }

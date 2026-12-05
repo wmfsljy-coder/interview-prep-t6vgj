@@ -1,63 +1,160 @@
 {
-  "id": "sangha",
-  "name": "중앙승가대학교",
-  "short": "승가대",
-  "campus": "본교(경기 김포시 풍무동)",
-  "region": "경기",
-  "city": "경기 김포시",
-  "address": "경기도 김포시 승가로 123",
-  "lat": 37.616,
-  "lng": 126.717,
-  "type": "사립",
-  "admission_url": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
-  "talent": {
-    "summary": "",
-    "keywords": [],
-    "source": ""
+ "id": "sangha",
+ "name": "중앙승가대학교",
+ "short": "승가대",
+ "campus": "본교(경기 김포시 풍무동)",
+ "region": "경기",
+ "city": "경기 김포시",
+ "address": "경기도 김포시 승가로 123",
+ "lat": 37.616,
+ "lng": 126.717,
+ "type": "사립",
+ "admission_url": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "학생부종합전형 없음. 학생부 교과(우수 4과목) 60% + 면접(인성) 40%.",
+  "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "수시 일반전형·특별전형(고른기회·만학도), 승가학부",
+   "kind": "교과",
+   "units": "승가학부(인문·사회, 정원 60명: 일반 46·특별 14)",
+   "stage": "고교내신성적(학생부) 60%(600점) + 면접(인성)고사 40%(400점), 일괄합산",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
+    {
+     "name": "면접(인성) 및 인성검사",
+     "weight": "40%",
+     "desc": "면접 점수 만점의 50% 이하이면 합격권이어도 불합격 가능"
+    }
+   ],
+   "notes": "지원자격은 조계종 승려·행자 등 불교 승려 대상(만학도 전형은 만 30세 이상). 면접 및 인성검사는 교학처장실에서 오후 2시(2027학년도 수시 면접일 2026.10.15). 준비물: 승려증, 가사, 장삼. 면접 미응시 시 불합격. 동점 시 면접점수 우선. 건강·대중생활 부적합자는 불합격 가능.",
+   "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+   "basis_year": 2027
+  }
+ ],
+ "questions": [
+  {
+   "year": 2025,
+   "track": "신입학 면접(학인승려 대상)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "승려로서 본인의 역할은 무엇이라 생각하는가?",
+   "context": "",
+   "follow": [],
+   "intent": "면접위원용 질문예시, Ⅱ. 학인승려로서 자질평가. 항목당 10점.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=ad4403c3-348c-4489-93d1-5115ab97fb5a",
+   "src_title": "2025학년도 중앙승가대학교 자체평가보고서(선행학습 영향평가) '입시 면접 질의 유형'(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
   },
-  "doc_eval": {
-    "elements": [],
-    "note": "학생부종합전형 없음. 학생부 교과(우수 4과목) 60% + 면접(인성) 40%.",
-    "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
-    "basis_year": 2027
+  {
+   "year": 2025,
+   "track": "신입학 면접(학인승려 대상)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "출가수행자로서 중생들을 위해 무엇을 해야 하는가?",
+   "context": "",
+   "follow": [],
+   "intent": "면접위원용 질문예시, Ⅱ. 학인승려로서 자질평가. 항목당 10점.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=ad4403c3-348c-4489-93d1-5115ab97fb5a",
+   "src_title": "2025학년도 중앙승가대학교 자체평가보고서(선행학습 영향평가) '입시 면접 질의 유형'(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
   },
-  "interviews": [
-    {
-      "track": "수시 일반전형·특별전형(고른기회·만학도), 승가학부",
-      "kind": "교과",
-      "units": "승가학부(인문·사회, 정원 60명: 일반 46·특별 14)",
-      "stage": "고교내신성적(학생부) 60%(600점) + 면접(인성)고사 40%(400점), 일괄합산",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "면접(인성) 및 인성검사",
-          "weight": "40%",
-          "desc": "면접 점수 만점의 50% 이하이면 합격권이어도 불합격 가능"
-        }
-      ],
-      "notes": "지원자격은 조계종 승려·행자 등 불교 승려 대상(만학도 전형은 만 30세 이상). 면접 및 인성검사는 교학처장실에서 오후 2시(2027학년도 수시 면접일 2026.10.15). 준비물: 승려증, 가사, 장삼. 면접 미응시 시 불합격. 동점 시 면접점수 우선. 건강·대중생활 부적합자는 불합격 가능.",
-      "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
-      "basis_year": 2027
-    }
-  ],
-  "questions": [],
-  "tips": [
-    {
-      "text": "면접고사 준비물은 승려증, 가사, 장삼이며, 면접(인성) 점수가 만점의 50% 이하이면 합격권 내에 들어도 불합격 처리될 수 있다고 안내.",
-      "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR"
-    }
-  ],
-  "changes_2028": "",
-  "sources": [
-    {
-      "title": "중앙승가대학교 2027학년도 수시모집요강(신입학 안내 페이지)",
-      "url": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
-      "year": 2027
-    }
-  ],
-  "checked": "2026-12-01",
-  "gaps": "2028학년도 시행계획·모집요강은 확인하지 못해 2027학년도 수시모집요강 기준으로 작성(승려·행자 대상 종립대학, 모집 60명). 공개된 면접 기출 문항과 선행학습 영향평가 보고서는 찾지 못함(questions 비어 있음). 공식 인재상·면접 시간·면접위원 수 미확인."
+  {
+   "year": 2025,
+   "track": "신입학 면접(학인승려 대상)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "○○○○학부에 지원하게 된 동기는 무엇인가?",
+   "context": "",
+   "follow": [],
+   "intent": "면접위원용 질문예시, Ⅲ. 지원학부의 관심도 및 인지도 평가. 항목당 10점.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=ad4403c3-348c-4489-93d1-5115ab97fb5a",
+   "src_title": "2025학년도 중앙승가대학교 자체평가보고서(선행학습 영향평가) '입시 면접 질의 유형'(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "신입학 면접(학인승려 대상)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "○○○○학부에서 무엇에 대해 배울 것이라 생각하는가?",
+   "context": "",
+   "follow": [],
+   "intent": "면접위원용 질문예시, Ⅲ. 지원학부의 관심도 및 인지도 평가. 항목당 10점.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=ad4403c3-348c-4489-93d1-5115ab97fb5a",
+   "src_title": "2025학년도 중앙승가대학교 자체평가보고서(선행학습 영향평가) '입시 면접 질의 유형'(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "신입학 면접(학인승려 대상)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "졸업 후에는 어떤 분야에서 활동하고자 하는가?",
+   "context": "",
+   "follow": [],
+   "intent": "면접위원용 질문예시, Ⅲ. 지원학부의 관심도 및 인지도 평가. 항목당 10점.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=ad4403c3-348c-4489-93d1-5115ab97fb5a",
+   "src_title": "2025학년도 중앙승가대학교 자체평가보고서(선행학습 영향평가) '입시 면접 질의 유형'(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "신입학 면접(학인승려 대상)",
+   "unit": "공통",
+   "type": "상황",
+   "q": "본교는 전원 수행생활을 하는데 수행생활의 장점은 무엇인가?",
+   "context": "",
+   "follow": [],
+   "intent": "면접위원용 질문예시, Ⅳ. 대중생활의 적응도 평가. 항목당 10점.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=ad4403c3-348c-4489-93d1-5115ab97fb5a",
+   "src_title": "2025학년도 중앙승가대학교 자체평가보고서(선행학습 영향평가) '입시 면접 질의 유형'(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  },
+  {
+   "year": 2025,
+   "track": "신입학 면접(학인승려 대상)",
+   "unit": "공통",
+   "type": "상황",
+   "q": "수행관(기숙사)생활에 불편한 점이 있다면 이를 어떻게 해결할 것인가?",
+   "context": "",
+   "follow": [],
+   "intent": "면접위원용 질문예시, Ⅳ. 대중생활의 적응도 평가. 항목당 10점.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=ad4403c3-348c-4489-93d1-5115ab97fb5a",
+   "src_title": "2025학년도 중앙승가대학교 자체평가보고서(선행학습 영향평가) '입시 면접 질의 유형'(울산진로진학지원센터 게시 사본)",
+   "kind": "예시"
+  }
+ ],
+ "tips": [
+  {
+   "text": "면접고사 준비물은 승려증, 가사, 장삼이며, 면접(인성) 점수가 만점의 50% 이하이면 합격권 내에 들어도 불합격 처리될 수 있다고 안내.",
+   "source": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR"
+  }
+ ],
+ "changes_2028": "",
+ "sources": [
+  {
+   "title": "중앙승가대학교 2027학년도 수시모집요강(신입학 안내 페이지)",
+   "url": "https://www.sangha.ac.kr/SANGHA/?ACT=ADMISSION_FRESH&FOR",
+   "year": 2027
+  },
+  {
+   "title": "2025학년도 중앙승가대학교 선행학습 영향평가 자체평가보고서(울산진로진학지원센터 게시 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=ad4403c3-348c-4489-93d1-5115ab97fb5a",
+   "year": 2025
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "2028학년도 시행계획·모집요강은 확인하지 못해 2027학년도 수시모집요강 기준으로 작성(승려·행자 대상 종립대학, 모집 60명). 공개된 면접 기출 문항과 선행학습 영향평가 보고서는 찾지 못함(questions 비어 있음). 공식 인재상·면접 시간·면접위원 수 미확인. / [2026-12-05 추가 조사] 면접위원용 질문 예시만 공개되어 실제 출제 문항(기출)은 알 수 없음. 2026·2028학년도 자료와 학부별 질문 차이는 미확인."
 }

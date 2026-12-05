@@ -1,301 +1,568 @@
 {
-  "id": "donga",
-  "name": "동아대학교",
-  "short": "동아대",
-  "campus": "승학캠퍼스(사하구, 본교)·부민캠퍼스(서구, 면접 장소)·구덕캠퍼스(서구)",
-  "region": "부산",
-  "city": "부산 사하구",
-  "address": "부산광역시 사하구 낙동대로550번길 37",
-  "lat": 35.1162,
-  "lng": 128.968,
-  "type": "사립",
-  "admission_url": "https://ent.donga.ac.kr/",
-  "talent": {
-    "summary": "인재상: 도전하고 소통하는 창의 인재. 핵심역량은 도전·글로컬·인성·소통·창의·전문성 역량의 6가지이며, 설립자 교육철학은 동좌문도(同坐問道, \"함께 길을 묻다\").",
-    "keywords": [
-      "도전",
-      "소통",
-      "창의 인재",
-      "인성 역량",
-      "전문성 역량",
-      "글로컬 역량"
-    ],
-    "source": "https://www.donga.ac.kr/about/intro/vision"
+ "id": "donga",
+ "name": "동아대학교",
+ "short": "동아대",
+ "campus": "승학캠퍼스(사하구, 본교)·부민캠퍼스(서구, 면접 장소)·구덕캠퍼스(서구)",
+ "region": "부산",
+ "city": "부산 사하구",
+ "address": "부산광역시 사하구 낙동대로550번길 37",
+ "lat": 35.1162,
+ "lng": 128.968,
+ "type": "사립",
+ "admission_url": "https://ent.donga.ac.kr/",
+ "talent": {
+  "summary": "인재상: 도전하고 소통하는 창의 인재. 핵심역량은 도전·글로컬·인성·소통·창의·전문성 역량의 6가지이며, 설립자 교육철학은 동좌문도(同坐問道, \"함께 길을 묻다\").",
+  "keywords": [
+   "도전",
+   "소통",
+   "창의 인재",
+   "인성 역량",
+   "전문성 역량",
+   "글로컬 역량"
+  ],
+  "source": "https://www.donga.ac.kr/about/intro/vision"
+ },
+ "doc_eval": {
+  "elements": [
+   {
+    "name": "학업역량",
+    "weight": "35% (350점)",
+    "items": [
+     "학업성취도",
+     "학업태도",
+     "탐구력"
+    ]
+   },
+   {
+    "name": "진로역량",
+    "weight": "45% (450점)",
+    "items": [
+     "전공(계열) 관련 교과 이수 노력",
+     "전공(계열) 관련 교과 성취도",
+     "진로 탐색 활동과 경험"
+    ]
+   },
+   {
+    "name": "공동체역량",
+    "weight": "20% (200점)",
+    "items": [
+     "협업과 소통능력",
+     "나눔과 배려",
+     "성실성과 규칙준수",
+     "리더십"
+    ]
+   }
+  ],
+  "note": "2027 잠재능력우수자·지역인재종합(의예과) 1단계 서류평가 배점 기준. 면접평가 배점은 학업 100·진로 200·공동체 100(400점). 모집단위별 관련 교과(2027~2028) 공지 활용.",
+  "source": "http://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31367",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "학생부종합(잠재능력우수자전형)",
+   "kind": "학종",
+   "units": "전 모집단위(의예과 제외)",
+   "stage": "1단계 서류(학생부) 100%(5배수) → 2단계 1단계 60% + 면접 40%",
+   "format": "서류확인",
+   "time_min": 10,
+   "prep_min": null,
+   "interviewers": 2,
+   "eval": [
+    {
+     "name": "학업역량",
+     "weight": "100점",
+     "desc": "학업성취도, 학업태도, 탐구력"
+    },
+    {
+     "name": "진로역량",
+     "weight": "200점",
+     "desc": "전공(계열) 관련 교과 성취도, 진로 탐색 활동과 경험"
+    },
+    {
+     "name": "공동체역량",
+     "weight": "100점",
+     "desc": "협업과 소통능력, 나눔과 배려, 성실성과 규칙준수, 리더십"
+    }
+   ],
+   "notes": "학생부 기반 개별면접, 입학사정관 2인이 1인 평가, 10분 내외(2027 기준). 블라인드(성명·출신고교 가림, 가번호), 교복 착용 불가, 교과 지식 질문 없음. 서류평가 때 지원자별 사전 면접질문 작성. 면접은 부민캠퍼스. 수능최저 없음.",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252429&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2028",
+   "basis_year": 2028
   },
-  "doc_eval": {
-    "elements": [
-      {
-        "name": "학업역량",
-        "weight": "35% (350점)",
-        "items": [
-          "학업성취도",
-          "학업태도",
-          "탐구력"
-        ]
-      },
-      {
-        "name": "진로역량",
-        "weight": "45% (450점)",
-        "items": [
-          "전공(계열) 관련 교과 이수 노력",
-          "전공(계열) 관련 교과 성취도",
-          "진로 탐색 활동과 경험"
-        ]
-      },
-      {
-        "name": "공동체역량",
-        "weight": "20% (200점)",
-        "items": [
-          "협업과 소통능력",
-          "나눔과 배려",
-          "성실성과 규칙준수",
-          "리더십"
-        ]
-      }
-    ],
-    "note": "2027 잠재능력우수자·지역인재종합(의예과) 1단계 서류평가 배점 기준. 면접평가 배점은 학업 100·진로 200·공동체 100(400점). 모집단위별 관련 교과(2027~2028) 공지 활용.",
-    "source": "http://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31367",
-    "basis_year": 2027
+  {
+   "track": "학생부종합(지역인재종합전형)",
+   "kind": "학종",
+   "units": "의예과 (부산·울산·경남 고교 이수자)",
+   "stage": "1단계 서류(학생부) 100%(8배수) → 2단계 1단계 60% + 면접 40%",
+   "format": "서류확인",
+   "time_min": 14,
+   "prep_min": null,
+   "interviewers": 2,
+   "eval": [
+    {
+     "name": "학업역량·공동체역량",
+     "weight": "",
+     "desc": "1실 7분 내외"
+    },
+    {
+     "name": "진로역량",
+     "weight": "",
+     "desc": "2실 7분 내외"
+    }
+   ],
+   "notes": "2027 기준 면접실 2곳을 돌며 각 2인 1조가 7분씩(총 14분) 학생부 기반 면접. 2027은 지역의사선발전형과 함께 실시. 수능최저 3개 영역 합 4 이내.",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252429&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2028",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2026,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "OO 활동 경험 사례는 어떤 상황에서(목적으로/의도로) 이루어진 것입니까?",
+   "context": "서류에서 확인해야 할 활동 사례가 있는 경우의 메인 질문(지역인재종합 의예과도 같은 틀)",
+   "follow": [
+    "그 준비 과정에서 어떤 아이디어를 냈습니까? 역할을 했습니까?",
+    "활동 과정에서 무엇을 배웠습니까?"
+   ],
+   "intent": "",
+   "source": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202026%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%C0%DA%C3%BC%C6%F2%B0%A1%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20260320091813KFKHJU.PDF",
+   "src_title": "2026학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
   },
-  "interviews": [
-    {
-      "track": "학생부종합(잠재능력우수자전형)",
-      "kind": "학종",
-      "units": "전 모집단위(의예과 제외)",
-      "stage": "1단계 서류(학생부) 100%(5배수) → 2단계 1단계 60% + 면접 40%",
-      "format": "서류확인",
-      "time_min": 10,
-      "prep_min": null,
-      "interviewers": 2,
-      "eval": [
-        {
-          "name": "학업역량",
-          "weight": "100점",
-          "desc": "학업성취도, 학업태도, 탐구력"
-        },
-        {
-          "name": "진로역량",
-          "weight": "200점",
-          "desc": "전공(계열) 관련 교과 성취도, 진로 탐색 활동과 경험"
-        },
-        {
-          "name": "공동체역량",
-          "weight": "100점",
-          "desc": "협업과 소통능력, 나눔과 배려, 성실성과 규칙준수, 리더십"
-        }
-      ],
-      "notes": "학생부 기반 개별면접, 입학사정관 2인이 1인 평가, 10분 내외(2027 기준). 블라인드(성명·출신고교 가림, 가번호), 교복 착용 불가, 교과 지식 질문 없음. 서류평가 때 지원자별 사전 면접질문 작성. 면접은 부민캠퍼스. 수능최저 없음.",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252429&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2028",
-      "basis_year": 2028
-    },
-    {
-      "track": "학생부종합(지역인재종합전형)",
-      "kind": "학종",
-      "units": "의예과 (부산·울산·경남 고교 이수자)",
-      "stage": "1단계 서류(학생부) 100%(8배수) → 2단계 1단계 60% + 면접 40%",
-      "format": "서류확인",
-      "time_min": 14,
-      "prep_min": null,
-      "interviewers": 2,
-      "eval": [
-        {
-          "name": "학업역량·공동체역량",
-          "weight": "",
-          "desc": "1실 7분 내외"
-        },
-        {
-          "name": "진로역량",
-          "weight": "",
-          "desc": "2실 7분 내외"
-        }
-      ],
-      "notes": "2027 기준 면접실 2곳을 돌며 각 2인 1조가 7분씩(총 14분) 학생부 기반 면접. 2027은 지역의사선발전형과 함께 실시. 수능최저 3개 영역 합 4 이내.",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252429&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2028",
-      "basis_year": 2028
-    }
-  ],
-  "questions": [
-    {
-      "year": 2026,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "생기부기반",
-      "q": "OO 활동 경험 사례는 어떤 상황에서(목적으로/의도로) 이루어진 것입니까?",
-      "context": "서류에서 확인해야 할 활동 사례가 있는 경우의 메인 질문(지역인재종합 의예과도 같은 틀)",
-      "follow": [
-        "그 준비 과정에서 어떤 아이디어를 냈습니까? 역할을 했습니까?",
-        "활동 과정에서 무엇을 배웠습니까?"
-      ],
-      "intent": "",
-      "source": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202026%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%C0%DA%C3%BC%C6%F2%B0%A1%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20260320091813KFKHJU.PDF",
-      "src_title": "2026학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    },
-    {
-      "year": 2026,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "인성",
-      "q": "공동체의 발전(리더십 발휘/이타적 봉사활동 등)을 위한 활동에 참여했던 경험이 있다면 이야기 해보세요.",
-      "context": "서류에서 특징적인 활동 사례가 없는 경우의 메인 질문",
-      "follow": [
-        "그 과정에서 본인의 역할은 무엇입니까?",
-        "문제 상황에서 어떤 행동을 취했습니까?",
-        "그 행동 결과(본인의 성장 및 변화 포함)는 어떻게 되었습니까?"
-      ],
-      "intent": "",
-      "source": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202026%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%C0%DA%C3%BC%C6%F2%B0%A1%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20260320091813KFKHJU.PDF",
-      "src_title": "2026학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    },
-    {
-      "year": 2025,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "생기부기반",
-      "q": "OO 활동 경험 사례는 어떤 상황에서(목적으로/의도로) 이루어진 것입니까?",
-      "context": "서류에서 확인해야 할 활동 사례가 있는 경우(2026과 같은 예시)",
-      "follow": [
-        "그 준비 과정에서 어떤 아이디어를 냈습니까? 역할을 했습니까?",
-        "활동 과정에서 무엇을 배웠습니까?"
-      ],
-      "intent": "",
-      "source": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202025%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%B0%E1%B0%FA%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20250325111921X3P5FK.PDF",
-      "src_title": "2025학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    },
-    {
-      "year": 2024,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "인성",
-      "q": "~학년 ~학기에 실시한 ○○○ 봉사활동에서 본인의 역할과 활동 과정 등을 구체적으로 말하고 그 활동을 통해 배운 점이나 느낀 점이 있다면 말해 보세요.",
-      "context": "평가영역: 인성(100점)",
-      "follow": [],
-      "intent": "",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
-      "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    },
-    {
-      "year": 2024,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "인성",
-      "q": "학교생활기록부에 보면 학생회나 학급에서 임원을 한 경험을 볼 수 있다. 본인의 리더로서의 역할 사례와 리더십 실천사례가 있다면 말해 보세요.",
-      "context": "평가영역: 인성",
-      "follow": [],
-      "intent": "",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
-      "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    },
-    {
-      "year": 2024,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "생기부기반",
-      "q": "~학년 ~학기에 실시했던 교내 ○○○활동의 과정을 구체적으로 말하고 그 활동이 지원 전공과 관련하여 어떤 의미를 가지는지 말해 보세요.",
-      "context": "평가영역: 전공적합성(200점)",
-      "follow": [],
-      "intent": "",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
-      "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    },
-    {
-      "year": 2024,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "생기부기반",
-      "q": "○○○ 동아리에 지원한 동기와 3년간 지속적으로 활동했던 내용을 동아리 내 본인의 역할 중심으로 말해보세요.",
-      "context": "평가영역: 전공적합성",
-      "follow": [],
-      "intent": "",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
-      "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    },
-    {
-      "year": 2024,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "전공",
-      "q": "대학 입학 후 본인의 역량이나 자질을 향상 시킬 수 있는 자신의 강점이 있다면 말해보세요.",
-      "context": "평가영역: 발전가능성(100점)",
-      "follow": [],
-      "intent": "",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
-      "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    },
-    {
-      "year": 2024,
-      "track": "학생부종합(잠재능력우수자전형)",
-      "unit": "공통",
-      "type": "생기부기반",
-      "q": "독서활동상황의 ○○관련 책들을 읽게 된 동기와 그것을 통해 배우고 느낀 점이 있다면 특별히 기억에 남는 부분을 중심으로 말해 보세요.",
-      "context": "평가영역: 발전가능성",
-      "follow": [],
-      "intent": "",
-      "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
-      "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
-    }
-  ],
-  "tips": [
-    {
-      "text": "면접은 학교생활기록부 기재 내용을 바탕으로 진행되니 질문을 끝까지 듣고 자신의 경험과 생각을 차분하게 이야기할 것. 교복 대신 단정한 복장, 성명·출신학교·친인척 성명과 직업 등 개인 식별 정보 언급 금지.",
-      "source": "https://www.youtube.com/watch?v=pREFDns_5PY"
-    },
-    {
-      "text": "학생부 기재금지 사항(공인어학시험, 교외·해외활동 실적, 논문·특허·도서출간 등)을 발언하면 불이익을 받을 수 있다. 스마트안경·스마트워치 등 전자기기 소지 시 즉시 불합격.",
-      "source": "http://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31367"
-    },
-    {
-      "text": "면접 질문은 메인 질문 뒤에 탐침(꼬리) 질문이 이어지는 구조: 활동의 상황·목적 → 본인의 아이디어·역할 → 배운 점, 또는 문제 상황에서의 행동 → 결과와 성장.",
-      "source": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202026%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%C0%DA%C3%BC%C6%F2%B0%A1%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20260320091813KFKHJU.PDF"
-    }
-  ],
-  "changes_2028": "2028 시행계획 기준 면접 전형은 학생부종합 잠재능력우수자(1단계 5배수, 2단계 서류 60 + 면접 40)와 지역인재종합(의예과, 1단계 8배수, 2단계 60 + 40) 두 개로 2027과 같은 구조. 학생부교과(지역의사제 광역권·진료권) 의예과 신설(교과 80 + 20, 면접 없음). 특성화고교출신자(동일계) 전형이 학생부교과로 이동. 학생부종합 정원외 인원 축소(315→150).",
-  "sources": [
-    {
-      "title": "2028학년도 동아대학교 신입학 대학입학전형 시행계획(안) (어디가 제공, HWP)",
-      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252429&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2028",
-      "year": 2028
-    },
-    {
-      "title": "2028학년도 대학입학전형 시행계획 공지(동아대 입학처)",
-      "url": "https://ent.donga.ac.kr/admission/html/counsel/noticeView.asp?BOARD_IDX=30585",
-      "year": 2028
-    },
-    {
-      "title": "2027학년도 수시 학생부종합 잠재능력우수자전형 1단계 합격자 발표 및 면접 안내",
-      "url": "http://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31367",
-      "year": 2027
-    },
-    {
-      "title": "2027학년도 수시 학생부종합 의예과 1단계 합격자 발표 및 면접 안내",
-      "url": "https://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31368",
-      "year": 2027
-    },
-    {
-      "title": "[동아대학교] 학생부종합 면접평가 안내 영상(2027)",
-      "url": "https://www.youtube.com/watch?v=pREFDns_5PY",
-      "year": 2027
-    },
-    {
-      "title": "동아대학교 교육목표 및 인재상",
-      "url": "https://www.donga.ac.kr/about/intro/vision",
-      "year": 2026
-    },
-    {
-      "title": "2026학년도 동아대학교 선행학습 영향평가 자체평가 보고서",
-      "url": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202026%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%C0%DA%C3%BC%C6%F2%B0%A1%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20260320091813KFKHJU.PDF",
-      "year": 2026
-    },
-    {
-      "title": "2025학년도 동아대학교 선행학습 영향평가 결과 보고서",
-      "url": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202025%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%B0%E1%B0%FA%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20250325111921X3P5FK.PDF",
-      "year": 2025
-    },
-    {
-      "title": "2024학년도 동아대학교 선행학습 영향평가 보고서(어디가 제공)",
-      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
-      "year": 2024
-    }
-  ],
-  "checked": "2026-12-01",
-  "gaps": "보고서마다 예시 문항이 2~6개뿐이라 기출이 적음(2025·2026은 같은 예시). 2017~2023 보고서는 입학처 게시판·어디가에서 찾지 못함. 면접 안내 영상의 화면 속 문항 예시는 수집하지 않음. 지역인재종합 의예과 면접의 녹화 여부 등 세부는 2027 공지 원문 인코딩 문제로 일부 확인 못 함."
+  {
+   "year": 2026,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "공동체의 발전(리더십 발휘/이타적 봉사활동 등)을 위한 활동에 참여했던 경험이 있다면 이야기 해보세요.",
+   "context": "서류에서 특징적인 활동 사례가 없는 경우의 메인 질문",
+   "follow": [
+    "그 과정에서 본인의 역할은 무엇입니까?",
+    "문제 상황에서 어떤 행동을 취했습니까?",
+    "그 행동 결과(본인의 성장 및 변화 포함)는 어떻게 되었습니까?"
+   ],
+   "intent": "",
+   "source": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202026%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%C0%DA%C3%BC%C6%F2%B0%A1%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20260320091813KFKHJU.PDF",
+   "src_title": "2026학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2025,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "OO 활동 경험 사례는 어떤 상황에서(목적으로/의도로) 이루어진 것입니까?",
+   "context": "서류에서 확인해야 할 활동 사례가 있는 경우(2026과 같은 예시)",
+   "follow": [
+    "그 준비 과정에서 어떤 아이디어를 냈습니까? 역할을 했습니까?",
+    "활동 과정에서 무엇을 배웠습니까?"
+   ],
+   "intent": "",
+   "source": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202025%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%B0%E1%B0%FA%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20250325111921X3P5FK.PDF",
+   "src_title": "2025학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "~학년 ~학기에 실시한 ○○○ 봉사활동에서 본인의 역할과 활동 과정 등을 구체적으로 말하고 그 활동을 통해 배운 점이나 느낀 점이 있다면 말해 보세요.",
+   "context": "평가영역: 인성(100점)",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
+   "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "인성",
+   "q": "학교생활기록부에 보면 학생회나 학급에서 임원을 한 경험을 볼 수 있다. 본인의 리더로서의 역할 사례와 리더십 실천사례가 있다면 말해 보세요.",
+   "context": "평가영역: 인성",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
+   "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "~학년 ~학기에 실시했던 교내 ○○○활동의 과정을 구체적으로 말하고 그 활동이 지원 전공과 관련하여 어떤 의미를 가지는지 말해 보세요.",
+   "context": "평가영역: 전공적합성(200점)",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
+   "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "○○○ 동아리에 지원한 동기와 3년간 지속적으로 활동했던 내용을 동아리 내 본인의 역할 중심으로 말해보세요.",
+   "context": "평가영역: 전공적합성",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
+   "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "전공",
+   "q": "대학 입학 후 본인의 역량이나 자질을 향상 시킬 수 있는 자신의 강점이 있다면 말해보세요.",
+   "context": "평가영역: 발전가능성(100점)",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
+   "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2024,
+   "track": "학생부종합(잠재능력우수자전형)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "독서활동상황의 ○○관련 책들을 읽게 된 동기와 그것을 통해 배우고 느낀 점이 있다면 특별히 기억에 남는 부분을 중심으로 말해 보세요.",
+   "context": "평가영역: 발전가능성",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
+   "src_title": "2024학년도 동아대학교 선행학습 영향평가 자체평가 보고서"
+  },
+  {
+   "year": 2017,
+   "track": "학생부종합(서류확인 면접)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "출결사항란에 '무단' 결과로 기록된 사항을 몇 건이나 볼 수 있다. 어떤 이유였는지 말하고 학교생활 경험 중 본인의 성실함을 보여준 사례가 있다면 말해 보세요.",
+   "context": "평가영역: 인성(학교생활기록부 출결사항 확인)",
+   "follow": [],
+   "intent": "서류에서 확인된 인성 관련 내용을 질문하여 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "src_title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2017,
+   "track": "학생부종합(서류확인 면접)",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "○○교과에 대한 역량은 지원 전공 학업수행에 필요한 영역인데 지원자의 ○○교과에 대한 학업성취도는 타 교과에 비해 상대적으로 저조한 것을 볼 수 있다. 해당 교과목과 관련된 고교 학습활동 경험이나 노력이 있다면 말해보세요.",
+   "context": "평가영역: 전공적합성·발전가능성",
+   "follow": [],
+   "intent": "서류에서 확인된 전공적합성·발전가능성(학업 향상 노력, 전공분야 관련 활동, 전공 열정 등)을 질문하여 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "src_title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2017,
+   "track": "학생부교과 지역균형인재전형(의예과 다중미니면접)",
+   "unit": "의예과",
+   "type": "인성",
+   "q": "봉사활동의 경험을 말해 보세요.",
+   "context": "1번 고사실 제시문. 6개 고사실 다중미니면접, 2분 준비 후 5분 대화, 고사실당 면접관 2인.",
+   "follow": [
+    "봉사활동의 기간, 본인의 역할은 무엇이었나요?",
+    "봉사활동 중에 보람을 느꼈던 경험과 어려움을 느꼈던 경험을 말해 보세요.",
+    "봉사활동을 통해 자신의 부족한 점을 발견하였나요? 자신의 변화된 점은 무엇인가요?"
+   ],
+   "intent": "의사로서 갖추어야 할 인성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "src_title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "학생부교과 지역균형인재전형(의예과 다중미니면접)",
+   "unit": "의예과",
+   "type": "인성",
+   "q": "의과대학을 지원하는데 봉사 활동은 어떤 영향을 미쳤나요?",
+   "context": "1번 고사실 면접관 질문 3번.",
+   "follow": [
+    "의사로써 사회에 봉사할 수 있는 것은 무엇이라고 생각합니까?",
+    "당신에게 필요한 덕목은 무엇이라 생각합니까?"
+   ],
+   "intent": "의사로서 갖추어야 할 인성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "src_title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2018,
+   "track": "학생부교과 지역균형인재전형(의예과 다중미니면접)",
+   "unit": "의예과",
+   "type": "상황",
+   "q": "당신은 이 상황에서 어떻게 할 것인가요?",
+   "context": "1번 고사실 제시문: 나는 자율학습 시간에 친구 A, B와 소란을 피우다 1주일 간 학급청소 벌칙을 받았다. 친구 A는 예정된 장애인복지관 봉사로 이틀간 청소가 어렵다고 하고, 친구 B는 A가 청소를 같이 하지 않으면 자기도 안 하겠다고 불평한다. 5개 고사실, 2분 준비 후 5분 대화.",
+   "follow": [
+    "문제 해결에서 당신의 역할이 무엇인가요?",
+    "그렇게 생각한 이유는 무엇인가요?",
+    "합리적 해결방법은 무엇인가요?",
+    "당신은 이와 비슷한 경험이 있나요? 있다면 구체적으로 이야기해 보세요. 어떻게 해결하였나요?"
+   ],
+   "intent": "의사로서 갖추어야 할 인성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058248&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2019",
+   "src_title": "2018학년도 동아대학교 입학전형 선행학습 영향평가 결과 보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2019,
+   "track": "학생부교과 지역균형인재전형(의예과 다중미니면접)",
+   "unit": "의예과",
+   "type": "상황",
+   "q": "설립 반대 주민의 주장에 대해 당신은 어떻게 생각하십니까?",
+   "context": "5번 면접실 제시문: 우리 동네에 특수학교 설립 계획이 발표되었다. 몇 차례 공청회를 열었으나 합의점에 이르지 못했고, 몇몇 주민들이 설립 반대를 위해 소송을 준비하고 있다. 1분 준비 후 4분 대화.",
+   "follow": [
+    "당신의 의견을 어떻게 전하겠습니까?"
+   ],
+   "intent": "의사로서 갖추어야 할 인성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000073469&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2020",
+   "src_title": "2019학년도 동아대학교 선행학습 영향평가(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2020,
+   "track": "학생부교과 지역균형인재전형(의예과 다중미니면접)",
+   "unit": "의예과",
+   "type": "인성",
+   "q": "그림과 같이 거울에 비친 모습이 나의 내면과 다르게 느낀 적이 있는지 자신의 경험을 이야기해보세요.",
+   "context": "제시문: 자기 모습을 거울로 본 느낌을 표현한 그림. 3개 면접실 다중미니면접, 1분 준비 후 4분.",
+   "follow": [],
+   "intent": "의사로서 갖추어야 할 인성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089435&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2021",
+   "src_title": "2020학년도 동아대학교 선행학습 영향평가(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2020,
+   "track": "수능(지역균형인재·가군일반학생) 의예과 면접",
+   "unit": "의예과",
+   "type": "인성",
+   "q": "'당신의 초상화에 대해 생각해 보세요.'",
+   "context": "제시문: 오스카 와일드 『도리언 그레이의 초상』 일부(초상화가 점점 잔인하고 섬뜩한 얼굴로 변해 가는 장면).",
+   "follow": [],
+   "intent": "의사로서 갖추어야 할 인성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089435&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2021",
+   "src_title": "2020학년도 동아대학교 선행학습 영향평가(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2021,
+   "track": "학생부교과 지역균형인재전형(의예과 다중미니면접)",
+   "unit": "의예과",
+   "type": "상황",
+   "q": "COVID 19를 둘러싸고 다양한 사회적 차별과 편견을 볼 수 있습니다. 그 이유는 무엇이라고 생각합니까?",
+   "context": "제3면접실 문항. 비대면(영상 촬영) 다중미니면접, 1분 준비 후 4분. 블라인드 면접.",
+   "follow": [
+    "질병, 장애에 대한 차별과 편견은 개인과 사회에 어떤 영향을 주나요? 이를 줄이기 위해서 우리는 무엇을 할 수 있을까요?"
+   ],
+   "intent": "의사로서 갖추어야 할 인성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103104&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2022",
+   "src_title": "2021학년도 동아대학교 대학입학전형 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2021,
+   "track": "수능(일반학생·지역균형인재) 의예과 면접",
+   "unit": "의예과",
+   "type": "인성",
+   "q": "의사에게 중요한 자질은 무엇이라고 생각합니까? 스스로를 돌아보며 그러한 의사가 되기 위해 어떤 노력이 필요한지 이야기해 주세요.",
+   "context": "정시 의예과 면접. 비대면 영상 촬영, 1분 준비 후 3분.",
+   "follow": [],
+   "intent": "의사로서 갖추어야 할 인성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103104&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2022",
+   "src_title": "2021학년도 동아대학교 대학입학전형 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "기출"
+  },
+  {
+   "year": 2017,
+   "track": "재외국민 특별전형",
+   "unit": "공통",
+   "type": "인성",
+   "q": "국내 대학과정 진학을 선택하게 된 동기나 이유가 있다면 말해보세요.",
+   "context": "자기소개서·성적증명서 기반 인성면접, 면접관 1인.",
+   "follow": [],
+   "intent": "인성, 지원동기, 학업에 대한 열의",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "src_title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2017,
+   "track": "재외국민 특별전형",
+   "unit": "공통",
+   "type": "전공",
+   "q": "지원 전공을 선택하게 된 계기나 선택에 영향을 미친 교육과정이 있다면 말해보세요.",
+   "context": "재외국민 면접문항 예시.",
+   "follow": [],
+   "intent": "지원동기, 학업에 대한 열의",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "src_title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2017,
+   "track": "재외국민 특별전형",
+   "unit": "공통",
+   "type": "생기부기반",
+   "q": "자기소개서에 기술한 지원동기 중 ○○○ 활동을 구체적으로 말하고 그 활동이 지원 전공과 관련하여 어떤 의미를 가지는지 말해 보세요.",
+   "context": "재외국민 면접문항 예시(자기소개서 기반).",
+   "follow": [],
+   "intent": "지원동기, 학업에 대한 열의",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "src_title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2017,
+   "track": "재외국민 특별전형",
+   "unit": "공통",
+   "type": "인성",
+   "q": "대학 입학 후 학업계획이나 진로계획이 있다면 말해보세요.",
+   "context": "재외국민 면접문항 예시.",
+   "follow": [],
+   "intent": "대학교육 수학능력",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "src_title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2018,
+   "track": "체육특기자전형",
+   "unit": "체육학과·태권도학과",
+   "type": "인성",
+   "q": "고교 재학시 부상으로 운동을 중단한 적이 있는가?",
+   "context": "면접문항 예시(신체조건 및 건강상태). 개별면접, 교과지식과 무관.",
+   "follow": [],
+   "intent": "신체조건 및 건강상태, 태도 및 품성, 성장 가능성 종합 평가",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058248&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2019",
+   "src_title": "2018학년도 동아대학교 입학전형 선행학습 영향평가 결과 보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2018,
+   "track": "체육특기자전형",
+   "unit": "체육학과·태권도학과",
+   "type": "인성",
+   "q": "대학 진학 후 면학 및 훈련참가에 대한 마음 자세는?",
+   "context": "면접문항 예시(태도 및 품성).",
+   "follow": [],
+   "intent": "태도 및 품성",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058248&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2019",
+   "src_title": "2018학년도 동아대학교 입학전형 선행학습 영향평가 결과 보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2018,
+   "track": "체육특기자전형",
+   "unit": "체육학과·태권도학과",
+   "type": "인성",
+   "q": "우리대학교에 지원한 동기는?",
+   "context": "면접문항 예시(성장 가능성).",
+   "follow": [],
+   "intent": "성장 가능성",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058248&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2019",
+   "src_title": "2018학년도 동아대학교 입학전형 선행학습 영향평가 결과 보고서(어디가 제공)",
+   "kind": "예시"
+  }
+ ],
+ "tips": [
+  {
+   "text": "면접은 학교생활기록부 기재 내용을 바탕으로 진행되니 질문을 끝까지 듣고 자신의 경험과 생각을 차분하게 이야기할 것. 교복 대신 단정한 복장, 성명·출신학교·친인척 성명과 직업 등 개인 식별 정보 언급 금지.",
+   "source": "https://www.youtube.com/watch?v=pREFDns_5PY"
+  },
+  {
+   "text": "학생부 기재금지 사항(공인어학시험, 교외·해외활동 실적, 논문·특허·도서출간 등)을 발언하면 불이익을 받을 수 있다. 스마트안경·스마트워치 등 전자기기 소지 시 즉시 불합격.",
+   "source": "http://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31367"
+  },
+  {
+   "text": "면접 질문은 메인 질문 뒤에 탐침(꼬리) 질문이 이어지는 구조: 활동의 상황·목적 → 본인의 아이디어·역할 → 배운 점, 또는 문제 상황에서의 행동 → 결과와 성장.",
+   "source": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202026%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%C0%DA%C3%BC%C6%F2%B0%A1%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20260320091813KFKHJU.PDF"
+  }
+ ],
+ "changes_2028": "2028 시행계획 기준 면접 전형은 학생부종합 잠재능력우수자(1단계 5배수, 2단계 서류 60 + 면접 40)와 지역인재종합(의예과, 1단계 8배수, 2단계 60 + 40) 두 개로 2027과 같은 구조. 학생부교과(지역의사제 광역권·진료권) 의예과 신설(교과 80 + 20, 면접 없음). 특성화고교출신자(동일계) 전형이 학생부교과로 이동. 학생부종합 정원외 인원 축소(315→150).",
+ "sources": [
+  {
+   "title": "2028학년도 동아대학교 신입학 대학입학전형 시행계획(안) (어디가 제공, HWP)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000252429&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2028",
+   "year": 2028
+  },
+  {
+   "title": "2028학년도 대학입학전형 시행계획 공지(동아대 입학처)",
+   "url": "https://ent.donga.ac.kr/admission/html/counsel/noticeView.asp?BOARD_IDX=30585",
+   "year": 2028
+  },
+  {
+   "title": "2027학년도 수시 학생부종합 잠재능력우수자전형 1단계 합격자 발표 및 면접 안내",
+   "url": "http://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31367",
+   "year": 2027
+  },
+  {
+   "title": "2027학년도 수시 학생부종합 의예과 1단계 합격자 발표 및 면접 안내",
+   "url": "https://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31368",
+   "year": 2027
+  },
+  {
+   "title": "[동아대학교] 학생부종합 면접평가 안내 영상(2027)",
+   "url": "https://www.youtube.com/watch?v=pREFDns_5PY",
+   "year": 2027
+  },
+  {
+   "title": "동아대학교 교육목표 및 인재상",
+   "url": "https://www.donga.ac.kr/about/intro/vision",
+   "year": 2026
+  },
+  {
+   "title": "2026학년도 동아대학교 선행학습 영향평가 자체평가 보고서",
+   "url": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202026%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%C0%DA%C3%BC%C6%F2%B0%A1%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20260320091813KFKHJU.PDF",
+   "year": 2026
+  },
+  {
+   "title": "2025학년도 동아대학교 선행학습 영향평가 결과 보고서",
+   "url": "https://ent.donga.ac.kr/common/downLoad.asp?strFileName=%B5%BF%BE%C6%B4%EB%C7%D0%B1%B3%202025%C7%D0%B3%E2%B5%B5%20%BC%B1%C7%E0%C7%D0%BD%C0%20%BF%B5%C7%E2%C6%F2%B0%A1%20%B0%E1%B0%FA%20%BA%B8%B0%ED%BC%AD.pdf&strRealFileName=BBS0004/20250325111921X3P5FK.PDF",
+   "year": 2025
+  },
+  {
+   "title": "2024학년도 동아대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000127814&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2024",
+   "year": 2024
+  },
+  {
+   "title": "2017학년도 동아대학교 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000048633&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2018",
+   "year": 2017
+  },
+  {
+   "title": "2018학년도 동아대학교 입학전형 선행학습 영향평가 결과 보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000058248&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2019",
+   "year": 2018
+  },
+  {
+   "title": "2019학년도 동아대학교 선행학습 영향평가(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000073469&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2020",
+   "year": 2019
+  },
+  {
+   "title": "2020학년도 동아대학교 선행학습 영향평가(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000089435&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2021",
+   "year": 2020
+  },
+  {
+   "title": "2021학년도 동아대학교 대학입학전형 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103104&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2022",
+   "year": 2021
+  },
+  {
+   "title": "2022학년도 동아대학교 대학입학전형 선행학습 영향평가 자체평가보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000115330&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000105&searchSyr=2023",
+   "year": 2022
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "보고서마다 예시 문항이 2~6개뿐이라 기출이 적음(2025·2026은 같은 예시). 2017~2023 보고서는 입학처 게시판·어디가에서 찾지 못함. 면접 안내 영상의 화면 속 문항 예시는 수집하지 않음. 지역인재종합 의예과 면접의 녹화 여부 등 세부는 2027 공지 원문 인코딩 문제로 일부 확인 못 함. / [2026-12-05 추가 조사] 학생부종합 면접은 해마다 같은 서류확인 예시만 실리고 실제 개별 질문은 비공개. 의예과 다중미니면접은 보고서마다 고사실 1개 문항만 공개(나머지 고사실은 같은 유형이라고만 적음). 2022학년도 이후 보고서에는 의예과 면접 문항이 실리지 않음."
 }

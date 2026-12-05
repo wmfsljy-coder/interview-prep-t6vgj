@@ -1,62 +1,154 @@
 {
-  "id": "nambu",
-  "name": "남부대학교",
-  "short": "남부대",
-  "campus": "본교(광주 광산구)",
-  "region": "광주",
-  "city": "광주 광산구",
-  "address": "광주광역시 광산구 남부대길 1 (월계동)",
-  "lat": 35.1300, "lng": 126.7990,
-  "type": "사립",
-  "admission_url": "https://ipsi.nambu.ac.kr/",
-  "talent": {"summary": "", "keywords": [], "source": ""},
-  "doc_eval": {"elements": [], "note": "남부대 수시는 학생부교과 중심으로 학종·서류평가 전형이 없어 서류평가 요소는 해당 없음(2027학년도 수시모집요강 기준).", "source": "https://ipsi.nambu.ac.kr/upload/nambu/ipsi/susi_mojib_1.pdf", "basis_year": 2027},
-  "interviews": [
+ "id": "nambu",
+ "name": "남부대학교",
+ "short": "남부대",
+ "campus": "본교(광주 광산구)",
+ "region": "광주",
+ "city": "광주 광산구",
+ "address": "광주광역시 광산구 남부대길 1 (월계동)",
+ "lat": 35.13,
+ "lng": 126.799,
+ "type": "사립",
+ "admission_url": "https://ipsi.nambu.ac.kr/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "남부대 수시는 학생부교과 중심으로 학종·서류평가 전형이 없어 서류평가 요소는 해당 없음(2027학년도 수시모집요강 기준).",
+  "source": "https://ipsi.nambu.ac.kr/upload/nambu/ipsi/susi_mojib_1.pdf",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "학생부교과(일반학생, 정원내) 면접반영 학과",
+   "kind": "교과",
+   "units": "한국어학과, AI경영학과, 향장미용학과, 호텔조리학과, 스포츠레저학과, 무도경호학과(기초/차상위/한부모 정원외는 스포츠레저학과)",
+   "stage": "일괄합산: 학생부 70% + 면접고사 30%(면접 최고 300점, 기본점수 150점)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
     {
-      "track": "학생부교과(일반학생, 정원내) 면접반영 학과",
-      "kind": "교과",
-      "units": "한국어학과, AI경영학과, 향장미용학과, 호텔조리학과, 스포츠레저학과, 무도경호학과(기초/차상위/한부모 정원외는 스포츠레저학과)",
-      "stage": "일괄합산: 학생부 70% + 면접고사 30%(면접 최고 300점, 기본점수 150점)",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [{"name": "면접 평가내용", "weight": "30%", "desc": "지원동기 및 준비과정, 학과 관심도, 인성, 진로 계획, 태도 및 표현력 등"}],
-      "notes": "다대다 대면면접, 자율복장(교복 가능), 면접 미응시자는 불합격, 복수지원자는 면접 1회. 2027학년도 면접일 2026.10.14.",
-      "source": "https://ipsi.nambu.ac.kr/upload/nambu/ipsi/susi_mojib_1.pdf",
-      "basis_year": 2027
-    },
-    {
-      "track": "학생부교과(지역인재·지역인재기회균형, 정원내) 간호학과",
-      "kind": "교과",
-      "units": "간호학과(지역인재, 지역인재기회균형 지원자만 면접)",
-      "stage": "일괄합산: 학생부 70% + 면접고사 30%",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [{"name": "면접 평가내용", "weight": "30%", "desc": "지원동기 및 준비과정, 학과 관심도, 인성, 진로 계획, 태도 및 표현력 등"}],
-      "notes": "일반학생·농어촌·기초차상위 간호학과는 면접 없음(학생부 100%).",
-      "source": "https://ipsi.nambu.ac.kr/upload/nambu/ipsi/susi_mojib_1.pdf",
-      "basis_year": 2027
+     "name": "면접 평가내용",
+     "weight": "30%",
+     "desc": "지원동기 및 준비과정, 학과 관심도, 인성, 진로 계획, 태도 및 표현력 등"
     }
-  ],
-  "questions": [
-    {"year": 2027, "track": "학생부교과 면접반영 학과 공통예상질문", "unit": "공통", "type": "인성", "q": "우리 남부대학교 ○○학과에 지원하게 된 결정적 동기는 무엇인가요?", "context": "입학처 공지 '2027학년도 수시모집 면접고사 공통예상 질문'(지원 동기 및 준비과정)", "follow": [], "intent": "", "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001", "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지, 첨부 hwp 내용을 외부 요약으로 확인)"},
-    {"year": 2027, "track": "학생부교과 면접반영 학과 공통예상질문", "unit": "공통", "type": "인성", "q": "우리 남부대학교 ○○학과에 입학하기 위해 어떠한 노력을 하였나요?", "context": "지원 동기 및 준비과정", "follow": [], "intent": "", "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001", "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)"},
-    {"year": 2027, "track": "학생부교과 면접반영 학과 공통예상질문", "unit": "공통", "type": "전공", "q": "우리 남부대학교 ○○학과의 특성이나 느낀 점은 무엇인가요?", "context": "학과에 대한 관심도", "follow": [], "intent": "", "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001", "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)"},
-    {"year": 2027, "track": "학생부교과 면접반영 학과 공통예상질문", "unit": "공통", "type": "전공", "q": "대학 입학 후 전공 외에 하고 싶은 분야가 있다면 이를 전공과 연관시켜 말해주세요.", "context": "학과에 대한 관심도", "follow": [], "intent": "", "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001", "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)"},
-    {"year": 2027, "track": "학생부교과 면접반영 학과 공통예상질문", "unit": "공통", "type": "전공", "q": "우리 남부대학교 ○○학과에 입학해서 해 보고 싶은 것은 무엇인가요?", "context": "학과에 대한 관심도", "follow": [], "intent": "", "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001", "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)"}
-  ],
-  "tips": [
-    {"text": "학과 자체 면접 질문은 비공개이며, 질문 유형은 입학처가 올린 '2026학년도 수시모집 학과별 면접 자체질문' 파일을 참고하라고 안내.", "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001"}
-  ],
-  "changes_2028": "",
-  "sources": [
-    {"title": "남부대 2027학년도 수시모집요강(PDF)", "url": "https://ipsi.nambu.ac.kr/upload/nambu/ipsi/susi_mojib_1.pdf", "year": 2027},
-    {"title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)", "url": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001", "year": 2027},
-    {"title": "2026학년도 선행학습영향평가 결과 공지(입학처)", "url": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?menuCd=ipsi005001&bdId=BD_00000000000109173", "year": 2026}
-  ],
-  "checked": "2026-12-01",
-  "gaps": "2028학년도 남부대 면접 계획 미확인(2027 요강 기준). 인재상 미확인. 면접 시간·면접위원 수 미공개. 공통예상질문 원문(hwp)과 2026학년도 선행학습영향평가 보고서·학과별 면접 자체질문 첨부파일은 직접 열람하지 못해 질문 5개는 입학처 공지 내용을 요약한 외부 페이지로 확인한 것(입학처 원문 재확인 필요). 학종·서류평가 전형이 없는 교과 중심 대학이라 서류평가 요소 없음."
+   ],
+   "notes": "다대다 대면면접, 자율복장(교복 가능), 면접 미응시자는 불합격, 복수지원자는 면접 1회. 2027학년도 면접일 2026.10.14.",
+   "source": "https://ipsi.nambu.ac.kr/upload/nambu/ipsi/susi_mojib_1.pdf",
+   "basis_year": 2027
+  },
+  {
+   "track": "학생부교과(지역인재·지역인재기회균형, 정원내) 간호학과",
+   "kind": "교과",
+   "units": "간호학과(지역인재, 지역인재기회균형 지원자만 면접)",
+   "stage": "일괄합산: 학생부 70% + 면접고사 30%",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
+    {
+     "name": "면접 평가내용",
+     "weight": "30%",
+     "desc": "지원동기 및 준비과정, 학과 관심도, 인성, 진로 계획, 태도 및 표현력 등"
+    }
+   ],
+   "notes": "일반학생·농어촌·기초차상위 간호학과는 면접 없음(학생부 100%).",
+   "source": "https://ipsi.nambu.ac.kr/upload/nambu/ipsi/susi_mojib_1.pdf",
+   "basis_year": 2027
+  }
+ ],
+ "questions": [
+  {
+   "year": 2027,
+   "track": "학생부교과 면접반영 학과 공통예상질문",
+   "unit": "공통",
+   "type": "인성",
+   "q": "우리 남부대학교 ○○학과에 지원하게 된 결정적 동기는 무엇인가요?",
+   "context": "입학처 공지 '2027학년도 수시모집 면접고사 공통예상 질문'(지원 동기 및 준비과정)",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001",
+   "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지, 첨부 hwp 내용을 외부 요약으로 확인)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부교과 면접반영 학과 공통예상질문",
+   "unit": "공통",
+   "type": "인성",
+   "q": "우리 남부대학교 ○○학과에 입학하기 위해 어떠한 노력을 하였나요?",
+   "context": "지원 동기 및 준비과정",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001",
+   "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부교과 면접반영 학과 공통예상질문",
+   "unit": "공통",
+   "type": "전공",
+   "q": "우리 남부대학교 ○○학과의 특성이나 느낀 점은 무엇인가요?",
+   "context": "학과에 대한 관심도",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001",
+   "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부교과 면접반영 학과 공통예상질문",
+   "unit": "공통",
+   "type": "전공",
+   "q": "대학 입학 후 전공 외에 하고 싶은 분야가 있다면 이를 전공과 연관시켜 말해주세요.",
+   "context": "학과에 대한 관심도",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001",
+   "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)"
+  },
+  {
+   "year": 2027,
+   "track": "학생부교과 면접반영 학과 공통예상질문",
+   "unit": "공통",
+   "type": "전공",
+   "q": "우리 남부대학교 ○○학과에 입학해서 해 보고 싶은 것은 무엇인가요?",
+   "context": "학과에 대한 관심도",
+   "follow": [],
+   "intent": "",
+   "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001",
+   "src_title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)"
+  }
+ ],
+ "tips": [
+  {
+   "text": "학과 자체 면접 질문은 비공개이며, 질문 유형은 입학처가 올린 '2026학년도 수시모집 학과별 면접 자체질문' 파일을 참고하라고 안내.",
+   "source": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001"
+  }
+ ],
+ "changes_2028": "",
+ "sources": [
+  {
+   "title": "남부대 2027학년도 수시모집요강(PDF)",
+   "url": "https://ipsi.nambu.ac.kr/upload/nambu/ipsi/susi_mojib_1.pdf",
+   "year": 2027
+  },
+  {
+   "title": "2027학년도 수시모집 면접고사 공통예상 질문(입학처 공지)",
+   "url": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?bdId=BD_00000000000110865&menuCd=ipsi005001",
+   "year": 2027
+  },
+  {
+   "title": "2026학년도 선행학습영향평가 결과 공지(입학처)",
+   "url": "https://ipsi.nambu.ac.kr/board/IPSI_BOARD_007/boardView.do?menuCd=ipsi005001&bdId=BD_00000000000109173",
+   "year": 2026
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "2028학년도 남부대 면접 계획 미확인(2027 요강 기준). 인재상 미확인. 면접 시간·면접위원 수 미공개. 공통예상질문 원문(hwp)과 2026학년도 선행학습영향평가 보고서·학과별 면접 자체질문 첨부파일은 직접 열람하지 못해 질문 5개는 입학처 공지 내용을 요약한 외부 페이지로 확인한 것(입학처 원문 재확인 필요). 학종·서류평가 전형이 없는 교과 중심 대학이라 서류평가 요소 없음. / [2026-12-05 추가 조사] 교육청 사본 서버에 남부대 보고서 사본 없음. 입학처 공통예상질문 원문(hwp) 직접 열람은 이번에도 못 함. 추가 없음."
 }

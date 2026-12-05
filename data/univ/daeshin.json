@@ -1,78 +1,198 @@
 {
-  "id": "daeshin",
-  "name": "대신대학교",
-  "short": "대신대",
-  "campus": "경산캠퍼스(단일)",
-  "region": "경북",
-  "city": "경북 경산시",
-  "address": "경상북도 경산시 경청로222길 33",
-  "lat": 35.825,
-  "lng": 128.78,
-  "type": "사립",
-  "admission_url": "https://www.daeshin.ac.kr/html/02_admission/",
-  "talent": {
-    "summary": "",
-    "keywords": [],
-    "source": ""
-  },
-  "doc_eval": {
-    "elements": [],
-    "note": "학생부종합전형 없음(학생부교과·실기 위주).",
-    "source": "http://www.daeshin.ac.kr/admission/pages/main/popup_entr_2028plan.php",
-    "basis_year": 2028
-  },
-  "interviews": [
+ "id": "daeshin",
+ "name": "대신대학교",
+ "short": "대신대",
+ "campus": "경산캠퍼스(단일)",
+ "region": "경북",
+ "city": "경북 경산시",
+ "address": "경상북도 경산시 경청로222길 33",
+ "lat": 35.825,
+ "lng": 128.78,
+ "type": "사립",
+ "admission_url": "https://www.daeshin.ac.kr/html/02_admission/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "학생부종합전형 없음(학생부교과·실기 위주).",
+  "source": "http://www.daeshin.ac.kr/admission/pages/main/popup_entr_2028plan.php",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "학생부교과(일반전형·목사추천전형·기회균형전형)",
+   "kind": "교과",
+   "units": "신학과, 선교학부(상담영어·사회복지·글로벌비즈니스·글로벌한국어), 문화예술학부(뷰티케어·스포츠건강복지), DSU자율전공학부",
+   "stage": "단계 없음. 2028 시행계획: 선교학부 학생부 70% + 면접·구술 30%(150점), 신학과 70%+30%, 문화예술학부·DSU자율전공학부 학생부 60%(300점) + 면접·구술 40%(200점)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": 3,
+   "eval": [
     {
-      "track": "학생부교과(일반전형·목사추천전형·기회균형전형)",
-      "kind": "교과",
-      "units": "신학과, 선교학부(상담영어·사회복지·글로벌비즈니스·글로벌한국어), 문화예술학부(뷰티케어·스포츠건강복지), DSU자율전공학부",
-      "stage": "단계 없음. 2028 시행계획: 선교학부 학생부 70% + 면접·구술 30%(150점), 신학과 70%+30%, 문화예술학부·DSU자율전공학부 학생부 60%(300점) + 면접·구술 40%(200점)",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": 3,
-      "eval": [
-        {
-          "name": "인성과 성품",
-          "weight": "",
-          "desc": ""
-        },
-        {
-          "name": "지원동기",
-          "weight": "",
-          "desc": ""
-        },
-        {
-          "name": "교양 및 상식",
-          "weight": "",
-          "desc": ""
-        },
-        {
-          "name": "전공에 대한 학습능력",
-          "weight": "",
-          "desc": ""
-        }
-      ],
-      "notes": "면접관 2~3명에 수험생 1명씩 개별 면접. 학과장·면접위원이 사전 면접질문지에 근거해 심층 면접. 고교 교육과정 지식 질의는 포함하지 않음. 신학과는 기독교 세례 받은 자만 지원 가능하고 목사추천 서류 필요(신학과 지원자). 면접 성적 30% 미만은 불합격 처리(외국인전형 규정). 2027학년도 수시 면접일 2026.10.19.",
-      "source": "https://www.daeshin.ac.kr/html/02_admission/03.php?AT=V&b_id=0000042699999999",
-      "basis_year": 2028
-    }
-  ],
-  "questions": [],
-  "tips": [],
-  "changes_2028": "2028학년도 시행계획상 수시 학생부교과 일반전형 면접 비율은 학부에 따라 30%(선교학부·신학과) 또는 40%(문화예술학부·DSU자율전공학부)로 안내됨. 구체적 면접 변경 내용은 확인 못 함.",
-  "sources": [
-    {
-      "title": "2026학년도 대신대학교 선행학습 영향평가 결과 보고서(2026.3.31)",
-      "url": "https://www.daeshin.ac.kr/html/02_admission/03.php?AT=V&b_id=0000042699999999",
-      "year": 2026
+     "name": "인성과 성품",
+     "weight": "",
+     "desc": ""
     },
     {
-      "title": "2028학년도 대학입학전형 시행계획(입학사이트 팝업)",
-      "url": "http://www.daeshin.ac.kr/admission/pages/main/popup_entr_2028plan.php",
-      "year": 2028
+     "name": "지원동기",
+     "weight": "",
+     "desc": ""
+    },
+    {
+     "name": "교양 및 상식",
+     "weight": "",
+     "desc": ""
+    },
+    {
+     "name": "전공에 대한 학습능력",
+     "weight": "",
+     "desc": ""
     }
-  ],
-  "checked": "2026-12-01",
-  "gaps": "면접 기출·예시 문항을 공식적으로 공개한 자료를 찾지 못함(선행학습 영향평가 보고서에 문항 없음, 별도 면접 질문지 공지 확인 못 함). 인재상·서류평가 요소는 확인하지 못함(학종 없음). 1인 면접 시간 미확인. 신학과·선교학부 등 면접 평가기준의 세부 배점은 2027 모집요강 원문(진학어플라이 연결 PDF)에서만 확인 가능."
+   ],
+   "notes": "면접관 2~3명에 수험생 1명씩 개별 면접. 학과장·면접위원이 사전 면접질문지에 근거해 심층 면접. 고교 교육과정 지식 질의는 포함하지 않음. 신학과는 기독교 세례 받은 자만 지원 가능하고 목사추천 서류 필요(신학과 지원자). 면접 성적 30% 미만은 불합격 처리(외국인전형 규정). 2027학년도 수시 면접일 2026.10.19.",
+   "source": "https://www.daeshin.ac.kr/html/02_admission/03.php?AT=V&b_id=0000042699999999",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2021,
+   "track": "학생부교과(일반·목사추천 등) 면접",
+   "unit": "공통(신학 등)",
+   "type": "인성",
+   "q": "인격적인 그리스도인이 되기 위해 갖추어야 할 품성은?",
+   "context": "면접 문항표(항목별 평가 기준 겸 질문). 면접관 2~3명에 수험생 1~2명, 100점 만점 환산. 신학 정체성(지원 동기·기독교적 소명, 인성과 성품, 신앙경력·성경 이해, 교회관, 교양·상식, 전공 이해) 질문식 면접. 항목: 인성과 성품(지성, 감성, 영성의 중요성 이해). 2019학년도 보고서 스캔본에도 같은 문항.",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103768&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2022",
+   "src_title": "2021학년도 대신대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2021,
+   "track": "학생부교과(일반·목사추천 등) 면접",
+   "unit": "공통(신학 등)",
+   "type": "인성",
+   "q": "영적 지도자로서 어떤 성품의 소유자가 되어야 하겠는가?",
+   "context": "면접 문항표(항목별 평가 기준 겸 질문). 면접관 2~3명에 수험생 1~2명, 100점 만점 환산. 신학 정체성(지원 동기·기독교적 소명, 인성과 성품, 신앙경력·성경 이해, 교회관, 교양·상식, 전공 이해) 질문식 면접. 항목: 인성과 성품",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103768&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2022",
+   "src_title": "2021학년도 대신대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2021,
+   "track": "학생부교과(일반·목사추천 등) 면접",
+   "unit": "공통(신학 등)",
+   "type": "인성",
+   "q": "사회 전 분야에 대한 관심도와 이해력은 어느 정도 가지고 있는가?",
+   "context": "면접 문항표(항목별 평가 기준 겸 질문). 면접관 2~3명에 수험생 1~2명, 100점 만점 환산. 신학 정체성(지원 동기·기독교적 소명, 인성과 성품, 신앙경력·성경 이해, 교회관, 교양·상식, 전공 이해) 질문식 면접. 항목: 교양 및 상식(질서의식, 예의, 사회 정의감, 배려)",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103768&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2022",
+   "src_title": "2021학년도 대신대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2021,
+   "track": "학생부교과(일반·목사추천 등) 면접",
+   "unit": "공통(신학 등)",
+   "type": "인성",
+   "q": "언제 그리스도를 구주로 영접했으며, 신앙의 가정에서 성장했으며 구원 받은 확신을 가지고 있는가?",
+   "context": "면접 문항표(항목별 평가 기준 겸 질문). 면접관 2~3명에 수험생 1~2명, 100점 만점 환산. 신학 정체성(지원 동기·기독교적 소명, 인성과 성품, 신앙경력·성경 이해, 교회관, 교양·상식, 전공 이해) 질문식 면접. 항목: 신앙경력 및 성경이해",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103768&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2022",
+   "src_title": "2021학년도 대신대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "학생부교과(일반·목사추천 등) 면접",
+   "unit": "공통(신학 등)",
+   "type": "인성",
+   "q": "예수님을 그리스도로 믿는가, 언제 신앙생활을 시작했는가?",
+   "context": "면접 문항표(항목별 평가 기준 겸 질문). 면접관 2~3명에 수험생 1~2명, 100점 만점 환산. 신학 정체성(지원 동기·기독교적 소명, 인성과 성품, 신앙경력·성경 이해, 교회관, 교양·상식, 전공 이해) 질문식 면접. 항목: 신앙경력 및 성경이해(2023 보고서에서 바뀐 문항)",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000128465&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2023",
+   "src_title": "2023 대신대학교 입학전형 공정·선행학습 영향평가 보고서(2023.3.30, 어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2021,
+   "track": "학생부교과(일반·목사추천 등) 면접",
+   "unit": "공통(신학 등)",
+   "type": "전공",
+   "q": "성경은 어떤 책이며, 얼마나 읽고 이해하고 있으며, 말씀에 순종하며 살려고 하는가?",
+   "context": "면접 문항표(항목별 평가 기준 겸 질문). 면접관 2~3명에 수험생 1~2명, 100점 만점 환산. 신학 정체성(지원 동기·기독교적 소명, 인성과 성품, 신앙경력·성경 이해, 교회관, 교양·상식, 전공 이해) 질문식 면접. 항목: 신앙경력 및 성경이해",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103768&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2022",
+   "src_title": "2021학년도 대신대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2021,
+   "track": "학생부교과(일반·목사추천 등) 면접",
+   "unit": "공통(신학 등)",
+   "type": "전공",
+   "q": "주님의 사역자로서, 어떤 교회관을 가져야 하는가?",
+   "context": "면접 문항표(항목별 평가 기준 겸 질문). 면접관 2~3명에 수험생 1~2명, 100점 만점 환산. 신학 정체성(지원 동기·기독교적 소명, 인성과 성품, 신앙경력·성경 이해, 교회관, 교양·상식, 전공 이해) 질문식 면접. 항목: 교회관 및 장로교회에 대한 이해",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103768&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2022",
+   "src_title": "2021학년도 대신대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "예시"
+  },
+  {
+   "year": 2021,
+   "track": "학생부교과(일반·목사추천 등) 면접",
+   "unit": "공통(신학 등)",
+   "type": "전공",
+   "q": "장로교회 제도에 대한 관심과 이해는 어느 정도 있는가?",
+   "context": "면접 문항표(항목별 평가 기준 겸 질문). 면접관 2~3명에 수험생 1~2명, 100점 만점 환산. 신학 정체성(지원 동기·기독교적 소명, 인성과 성품, 신앙경력·성경 이해, 교회관, 교양·상식, 전공 이해) 질문식 면접. 항목: 교회관 및 장로교회에 대한 이해",
+   "follow": [],
+   "intent": "",
+   "source": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103768&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2022",
+   "src_title": "2021학년도 대신대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "kind": "예시"
+  }
+ ],
+ "tips": [],
+ "changes_2028": "2028학년도 시행계획상 수시 학생부교과 일반전형 면접 비율은 학부에 따라 30%(선교학부·신학과) 또는 40%(문화예술학부·DSU자율전공학부)로 안내됨. 구체적 면접 변경 내용은 확인 못 함.",
+ "sources": [
+  {
+   "title": "2026학년도 대신대학교 선행학습 영향평가 결과 보고서(2026.3.31)",
+   "url": "https://www.daeshin.ac.kr/html/02_admission/03.php?AT=V&b_id=0000042699999999",
+   "year": 2026
+  },
+  {
+   "title": "2028학년도 대학입학전형 시행계획(입학사이트 팝업)",
+   "url": "http://www.daeshin.ac.kr/admission/pages/main/popup_entr_2028plan.php",
+   "year": 2028
+  },
+  {
+   "title": "대신대학교 입학전형과 선행학습 영향평가 보고서(2019.3.25, 스캔본, 어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000073374&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2020",
+   "year": 2019
+  },
+  {
+   "title": "2021학년도 대신대학교 선행학습 영향평가 보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103768&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2022",
+   "year": 2021
+  },
+  {
+   "title": "2023 대신대학교 입학전형 공정·선행학습 영향평가 보고서(2023.3.30, 어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000128465&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000093&searchSyr=2023",
+   "year": 2023
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "면접 기출·예시 문항을 공식적으로 공개한 자료를 찾지 못함(선행학습 영향평가 보고서에 문항 없음, 별도 면접 질문지 공지 확인 못 함). 인재상·서류평가 요소는 확인하지 못함(학종 없음). 1인 면접 시간 미확인. 신학과·선교학부 등 면접 평가기준의 세부 배점은 2027 모집요강 원문(진학어플라이 연결 PDF)에서만 확인 가능. / [2026-12-05 추가 조사] 문장형 문항은 평가 기준표에 섞인 8개뿐이고 실제 출제 문항(기출)은 공개되지 않음. 2017~2018 보고서는 스캔본, 2020학년도는 JPG라 글자 추출이 안 돼 2019학년도 스캔본만 눈으로 대조함. 2024~2026 보고서에는 문항표가 없음."
 }

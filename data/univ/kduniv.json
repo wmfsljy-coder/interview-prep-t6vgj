@@ -1,57 +1,106 @@
 {
-  "id": "kduniv",
-  "name": "경동대학교",
-  "short": "경동대",
-  "campus": "본교 글로벌캠퍼스(강원 고성) · 메트로폴캠퍼스(경기 양주) · 메디컬캠퍼스(강원 원주 문막). 면접 실시 학과: 항공서비스학과(메트로폴, 양주), 간호학과(메디컬, 원주 문막)",
-  "region": "강원",
-  "city": "강원 고성군",
-  "address": "강원특별자치도 고성군 토성면 봉포4길 46",
-  "lat": 38.2700,
-  "lng": 128.5490,
-  "type": "사립",
-  "admission_url": "https://www.kduniv.ac.kr/iphak/",
-  "talent": {"summary": "", "keywords": [], "source": ""},
-  "doc_eval": {
-    "elements": [],
-    "note": "경동대는 학생부종합전형을 운영하지 않고 전 전형을 학생부교과(교과 80%+출결 20%) 중심으로 선발. 서류평가 요소 해당 없음.",
-    "source": "https://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN076",
-    "basis_year": 2028
-  },
-  "interviews": [
+ "id": "kduniv",
+ "name": "경동대학교",
+ "short": "경동대",
+ "campus": "본교 글로벌캠퍼스(강원 고성) · 메트로폴캠퍼스(경기 양주) · 메디컬캠퍼스(강원 원주 문막). 면접 실시 학과: 항공서비스학과(메트로폴, 양주), 간호학과(메디컬, 원주 문막)",
+ "region": "강원",
+ "city": "강원 고성군",
+ "address": "강원특별자치도 고성군 토성면 봉포4길 46",
+ "lat": 38.27,
+ "lng": 128.549,
+ "type": "사립",
+ "admission_url": "https://www.kduniv.ac.kr/iphak/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "경동대는 학생부종합전형을 운영하지 않고 전 전형을 학생부교과(교과 80%+출결 20%) 중심으로 선발. 서류평가 요소 해당 없음.",
+  "source": "https://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN076",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "학생부교과 자기추천제전형(대학별독자적기준)",
+   "kind": "교과",
+   "units": "항공서비스학과(메트로폴캠퍼스, 2027 기준 7명), 간호학과(메디컬캠퍼스, 2027 기준 50명)",
+   "stage": "일괄합산: 학생부 70%(700점) + 면접(구술) 30%(300점). 수능최저 없음",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": 3,
+   "eval": [
     {
-      "track": "학생부교과 자기추천제전형(대학별독자적기준)",
-      "kind": "교과",
-      "units": "항공서비스학과(메트로폴캠퍼스, 2027 기준 7명), 간호학과(메디컬캠퍼스, 2027 기준 50명)",
-      "stage": "일괄합산: 학생부 70%(700점) + 면접(구술) 30%(300점). 수능최저 없음",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": 3,
-      "eval": [
-        {"name": "인성 및 가치관", "weight": "200점 만점 중 50점", "desc": "영역 1"},
-        {"name": "창의력·논리력·표현력", "weight": "200점 만점 중 50점", "desc": "영역 2"},
-        {"name": "전공학문에 대한 관심 및 적성", "weight": "200점 만점 중 50점", "desc": "영역 3"},
-        {"name": "학업수행능력 및 포부", "weight": "200점 만점 중 50점", "desc": "영역 4(2028 계획에는 '수업수행능력 및 포부'로 표기)"}
-      ],
-      "notes": "구술면접. 면접위원 3인의 평균점수를 9개 등급(대학 자체 득점 270~300점)으로 환산해 반영. 2인 이상의 면접위원이 1개 이상 영역에서 F를 주면 불합격. 결시자는 불합격. 영역별 점수는 A~F 6단계(50~0점). 면접 문항은 교과 지식과 무관한 비교과 문항으로 출제. 일정·장소는 원서접수 전에 입학 홈페이지에 공고.",
-      "source": "https://www.kduniv.ac.kr/iphak/ajx_json/UploadMgr/downloadRun.do?qcode=VXBsb2FkTWdyLDc3MTI1LFk=",
-      "basis_year": 2028
+     "name": "인성 및 가치관",
+     "weight": "200점 만점 중 50점",
+     "desc": "영역 1"
+    },
+    {
+     "name": "창의력·논리력·표현력",
+     "weight": "200점 만점 중 50점",
+     "desc": "영역 2"
+    },
+    {
+     "name": "전공학문에 대한 관심 및 적성",
+     "weight": "200점 만점 중 50점",
+     "desc": "영역 3"
+    },
+    {
+     "name": "학업수행능력 및 포부",
+     "weight": "200점 만점 중 50점",
+     "desc": "영역 4(2028 계획에는 '수업수행능력 및 포부'로 표기)"
     }
-  ],
-  "questions": [],
-  "tips": [
-    {"text": "자기추천제 면접은 교과 지식이 아니라 인성·가치관, 창의력·논리력·표현력, 전공학문에 대한 관심과 적성, 학업수행능력과 포부를 묻는 구술 문항으로 출제된다고 대학이 밝혔다.", "source": "https://www.kduniv.ac.kr/iphak/ajx_json/UploadMgr/downloadRun.do?qcode=VXBsb2FkTWdyLDc3MTI1LFk="},
-    {"text": "2026학년도 보고서에 따르면 응시자마다 면접 시간과 질문 개수를 동일하게 부여했고 차년도에는 타이머를 이용한 면접 시간 관리를 검토한다. 4개 영역 중 한 영역이라도 F 평가가 나오면 불합격 처리될 수 있어 전 영역을 고르게 준비해야 한다.", "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%8F%99%EB%8C%80%ED%95%99%EA%B5%90(%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4)/%EA%B2%BD%EB%8F%99%EB%8C%80%ED%95%99%EA%B5%90(%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"},
-    {"text": "일반학생전형 등 다른 학생부교과 전형은 면접 없이 교과 80%+출결 20%로 선발하며 모든 전형에서 수능최저가 없다. 체육학과는 면접이 아닌 실기고사를 본다.", "source": "https://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN076"}
-  ],
-  "changes_2028": "2028 대학입학전형계획에서도 면접은 간호학과·항공서비스학과 자기추천제전형(학생부 70%+면접 30%)에만 유지되고 구술 4개 영역·3인 평균 9등급 환산 방식도 2027과 같게 기재됨. 별도의 면접 방식 변경은 확인되지 않음.",
-  "sources": [
-    {"title": "경동대학교 2028학년도 대학입학전형계획", "url": "https://www.kduniv.ac.kr/iphak/ajx_json/UploadMgr/downloadRun.do?qcode=VXBsb2FkTWdyLDc3MTI1LFk=", "year": 2028},
-    {"title": "경동대학교 2027학년도 신입생 모집안내(수시모집요강)", "url": "https://www.kduniv.ac.kr/iphak/ajx_json/UploadMgr/downloadRun.do?qcode=VXBsb2FkTWdyLDgwMjA3LFk=", "year": 2027},
-    {"title": "2026학년도 경동대학교 대학별고사 선행학습 영향평가 자체평가보고서(어디가 서버 사본)", "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%8F%99%EB%8C%80%ED%95%99%EA%B5%90(%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4)/%EA%B2%BD%EB%8F%99%EB%8C%80%ED%95%99%EA%B5%90(%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf", "year": 2026},
-    {"title": "경동대학교 입학안내 - 대입전형 기본계획(2028학년도)", "url": "https://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN076", "year": 2028},
-    {"title": "경동대학교 입학안내 - 글로벌캠퍼스(고성) 찾아오시는길", "url": "https://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN067", "year": 2026}
-  ],
-  "checked": "2026-12-01",
-  "gaps": "면접 기출·예시 문항은 공식 자료에서 찾지 못함: 선행학습 영향평가 보고서는 문항 원문 없이 출제 방향(인성·가치관 등 4개 영역)만 서술. 학생부종합전형이 없어 인재상·서류평가 요소는 해당 없음(공식 인재상 문구 미확인). 면접 1인 시간·질문 개수·면접 방식 세부는 요강에 없음(입학 홈페이지 사전 공지). 면접은 양주(항공서비스학과)와 원주 문막(간호학과) 캠퍼스에서 시행하나 본교 요청에 따라 region은 본교(고성) 기준으로 표기. 고성 캠퍼스 좌표는 대략값."
+   ],
+   "notes": "구술면접. 면접위원 3인의 평균점수를 9개 등급(대학 자체 득점 270~300점)으로 환산해 반영. 2인 이상의 면접위원이 1개 이상 영역에서 F를 주면 불합격. 결시자는 불합격. 영역별 점수는 A~F 6단계(50~0점). 면접 문항은 교과 지식과 무관한 비교과 문항으로 출제. 일정·장소는 원서접수 전에 입학 홈페이지에 공고.",
+   "source": "https://www.kduniv.ac.kr/iphak/ajx_json/UploadMgr/downloadRun.do?qcode=VXBsb2FkTWdyLDc3MTI1LFk=",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [],
+ "tips": [
+  {
+   "text": "자기추천제 면접은 교과 지식이 아니라 인성·가치관, 창의력·논리력·표현력, 전공학문에 대한 관심과 적성, 학업수행능력과 포부를 묻는 구술 문항으로 출제된다고 대학이 밝혔다.",
+   "source": "https://www.kduniv.ac.kr/iphak/ajx_json/UploadMgr/downloadRun.do?qcode=VXBsb2FkTWdyLDc3MTI1LFk="
+  },
+  {
+   "text": "2026학년도 보고서에 따르면 응시자마다 면접 시간과 질문 개수를 동일하게 부여했고 차년도에는 타이머를 이용한 면접 시간 관리를 검토한다. 4개 영역 중 한 영역이라도 F 평가가 나오면 불합격 처리될 수 있어 전 영역을 고르게 준비해야 한다.",
+   "source": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%8F%99%EB%8C%80%ED%95%99%EA%B5%90(%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4)/%EA%B2%BD%EB%8F%99%EB%8C%80%ED%95%99%EA%B5%90(%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf"
+  },
+  {
+   "text": "일반학생전형 등 다른 학생부교과 전형은 면접 없이 교과 80%+출결 20%로 선발하며 모든 전형에서 수능최저가 없다. 체육학과는 면접이 아닌 실기고사를 본다.",
+   "source": "https://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN076"
+  }
+ ],
+ "changes_2028": "2028 대학입학전형계획에서도 면접은 간호학과·항공서비스학과 자기추천제전형(학생부 70%+면접 30%)에만 유지되고 구술 4개 영역·3인 평균 9등급 환산 방식도 2027과 같게 기재됨. 별도의 면접 방식 변경은 확인되지 않음.",
+ "sources": [
+  {
+   "title": "경동대학교 2028학년도 대학입학전형계획",
+   "url": "https://www.kduniv.ac.kr/iphak/ajx_json/UploadMgr/downloadRun.do?qcode=VXBsb2FkTWdyLDc3MTI1LFk=",
+   "year": 2028
+  },
+  {
+   "title": "경동대학교 2027학년도 신입생 모집안내(수시모집요강)",
+   "url": "https://www.kduniv.ac.kr/iphak/ajx_json/UploadMgr/downloadRun.do?qcode=VXBsb2FkTWdyLDgwMjA3LFk=",
+   "year": 2027
+  },
+  {
+   "title": "2026학년도 경동대학교 대학별고사 선행학습 영향평가 자체평가보고서(어디가 서버 사본)",
+   "url": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EA%B2%BD%EB%8F%99%EB%8C%80%ED%95%99%EA%B5%90(%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4)/%EA%B2%BD%EB%8F%99%EB%8C%80%ED%95%99%EA%B5%90(%EB%A9%94%ED%8A%B8%EB%A1%9C%ED%8F%B4)_2026%ED%95%99%EB%85%84%EB%8F%84_%EC%84%A0%ED%96%89%ED%95%99%EC%8A%B5%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80.pdf",
+   "year": 2026
+  },
+  {
+   "title": "경동대학교 입학안내 - 대입전형 기본계획(2028학년도)",
+   "url": "https://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN076",
+   "year": 2028
+  },
+  {
+   "title": "경동대학교 입학안내 - 글로벌캠퍼스(고성) 찾아오시는길",
+   "url": "https://www.kduniv.ac.kr/iphak/CMS/Contents/Contents.do?mCode=MN067",
+   "year": 2026
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "면접 기출·예시 문항은 공식 자료에서 찾지 못함: 선행학습 영향평가 보고서는 문항 원문 없이 출제 방향(인성·가치관 등 4개 영역)만 서술. 학생부종합전형이 없어 인재상·서류평가 요소는 해당 없음(공식 인재상 문구 미확인). 면접 1인 시간·질문 개수·면접 방식 세부는 요강에 없음(입학 홈페이지 사전 공지). 면접은 양주(항공서비스학과)와 원주 문막(간호학과) 캠퍼스에서 시행하나 본교 요청에 따라 region은 본교(고성) 기준으로 표기. 고성 캠퍼스 좌표는 대략값. / [2026-12-05 추가 조사] 2023학년도 경동대 보고서(63쪽, 교육청 묶음 zip)는 체육학과 실기 위주로 면접 문항 없음. 공식 기출·예시 문항 미발견."
 }

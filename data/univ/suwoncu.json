@@ -1,208 +1,531 @@
 {
-  "id": "suwoncu",
-  "name": "수원가톨릭대학교",
-  "short": "수원가톨릭대",
-  "campus": "본교(경기 화성시 봉담읍)",
-  "region": "경기",
-  "city": "경기 화성시",
-  "address": "경기도 화성시 효행구 봉담읍 왕림1길 67",
-  "lat": 37.217,
-  "lng": 126.951,
-  "type": "사립",
-  "admission_url": "https://www.suwoncatholic.ac.kr/page/05_enter/enter_01.php",
-  "talent": {
-    "summary": "",
-    "keywords": [],
-    "source": ""
-  },
-  "doc_eval": {
-    "elements": [],
-    "note": "학생부종합전형 없음. 학생부(교과 80%, 출결 10%, 봉사 10%)와 면접으로 선발.",
-    "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
-    "basis_year": 2028
-  },
-  "interviews": [
+ "id": "suwoncu",
+ "name": "수원가톨릭대학교",
+ "short": "수원가톨릭대",
+ "campus": "본교(경기 화성시 봉담읍)",
+ "region": "경기",
+ "city": "경기 화성시",
+ "address": "경기도 화성시 효행구 봉담읍 왕림1길 67",
+ "lat": 37.217,
+ "lng": 126.951,
+ "type": "사립",
+ "admission_url": "https://www.suwoncatholic.ac.kr/page/05_enter/enter_01.php",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "학생부종합전형 없음. 학생부(교과 80%, 출결 10%, 봉사 10%)와 면접으로 선발.",
+  "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+  "basis_year": 2028
+ },
+ "interviews": [
+  {
+   "track": "수시 일반학생(1단계 학생부 → 2단계 학생부+면접)",
+   "kind": "교과",
+   "units": "신학과 등 전 모집단위(일반학생)",
+   "stage": "1단계 학생부 100%(1,000점, 2배수) → 2단계 학생부 60%(600점) + 면접 40%(400점). 수능최저: 국·수·영·탐·한국사 5개 영역 모두 2등급 이내(2027 기준, 2028 시행계획에도 '5개 영역 모두 2등급 이내' 표기)",
+   "format": "기타",
+   "time_min": 50,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
     {
-      "track": "수시 일반학생(1단계 학생부 → 2단계 학생부+면접)",
-      "kind": "교과",
-      "units": "신학과 등 전 모집단위(일반학생)",
-      "stage": "1단계 학생부 100%(1,000점, 2배수) → 2단계 학생부 60%(600점) + 면접 40%(400점). 수능최저: 국·수·영·탐·한국사 5개 영역 모두 2등급 이내(2027 기준, 2028 시행계획에도 '5개 영역 모두 2등급 이내' 표기)",
-      "format": "기타",
-      "time_min": 50,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "인성·용모·태도",
-          "weight": "",
-          "desc": "인성적인 면 및 용모 및 태도"
-        },
-        {
-          "name": "성소에 대한 의지",
-          "weight": "",
-          "desc": "사제 성소에 대한 의지"
-        },
-        {
-          "name": "본당 활동 및 신앙생활",
-          "weight": "",
-          "desc": ""
-        },
-        {
-          "name": "가톨릭 교리",
-          "weight": "",
-          "desc": "가톨릭 교리 등"
-        },
-        {
-          "name": "발전 가능성",
-          "weight": "",
-          "desc": ""
-        }
-      ],
-      "notes": "면접은 1차와 2차로 진행하며 50분 내외(2027학년도 수시 모집요강). 면접 불응자는 불합격. 사제 양성 대학이라 신앙·성소 중심 평가.",
-      "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
-      "basis_year": 2028
+     "name": "인성·용모·태도",
+     "weight": "",
+     "desc": "인성적인 면 및 용모 및 태도"
     },
     {
-      "track": "수시 하상바오로·수도자·성직지망 고교졸업(예정)자(교구장·수도회 추천 포함)·만학도",
-      "kind": "교과",
-      "units": "신학과(성직지망 등)",
-      "stage": "일괄합산 학생부 60%(600점) + 면접 40%(400점)",
-      "format": "기타",
-      "time_min": 50,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "인성·용모·태도",
-          "weight": "",
-          "desc": "인성적인 면 및 용모 및 태도"
-        },
-        {
-          "name": "성소에 대한 의지",
-          "weight": "",
-          "desc": "사제 성소에 대한 의지"
-        },
-        {
-          "name": "본당 활동 및 신앙생활",
-          "weight": "",
-          "desc": ""
-        },
-        {
-          "name": "가톨릭 교리",
-          "weight": "",
-          "desc": "가톨릭 교리 등"
-        },
-        {
-          "name": "발전 가능성",
-          "weight": "",
-          "desc": ""
-        }
-      ],
-      "notes": "2028학년도 시행계획 표상 학생부 60 + 면접 40 일괄합산. 면접 내용은 위와 동일(2027 모집요강 기준).",
-      "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
-      "basis_year": 2028
+     "name": "성소에 대한 의지",
+     "weight": "",
+     "desc": "사제 성소에 대한 의지"
     },
     {
-      "track": "정시(가군) 일반학생·성직지망자·성직지망 교구장추천",
-      "kind": "교과",
-      "units": "신학과",
-      "stage": "학생부 10% + 수능 50% + 면접 40% 일괄합산",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "인성·용모·태도",
-          "weight": "",
-          "desc": "인성적인 면 및 용모 및 태도"
-        },
-        {
-          "name": "성소에 대한 의지",
-          "weight": "",
-          "desc": "사제 성소에 대한 의지"
-        },
-        {
-          "name": "본당 활동 및 신앙생활",
-          "weight": "",
-          "desc": ""
-        },
-        {
-          "name": "가톨릭 교리",
-          "weight": "",
-          "desc": "가톨릭 교리 등"
-        },
-        {
-          "name": "발전 가능성",
-          "weight": "",
-          "desc": ""
-        }
-      ],
-      "notes": "2028학년도 시행계획 기준.",
-      "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
-      "basis_year": 2028
+     "name": "본당 활동 및 신앙생활",
+     "weight": "",
+     "desc": ""
     },
     {
-      "track": "재외국민과 외국인 (수시, 신학과)",
-      "kind": "기타",
-      "units": "신학과",
-      "stage": "필기(영어·수학) 50% + 면접(구술) 50%",
-      "format": "기타",
-      "time_min": 50,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "인성·용모·태도",
-          "weight": "",
-          "desc": "인성적인 면 및 용모 및 태도"
-        },
-        {
-          "name": "성소에 대한 의지",
-          "weight": "",
-          "desc": "사제 성소에 대한 의지"
-        },
-        {
-          "name": "본당 활동 및 신앙생활",
-          "weight": "",
-          "desc": ""
-        },
-        {
-          "name": "가톨릭 교리",
-          "weight": "",
-          "desc": "가톨릭 교리 등"
-        },
-        {
-          "name": "발전 가능성",
-          "weight": "",
-          "desc": ""
-        }
-      ],
-      "notes": "2027 모집요강 기준, 2028 시행계획에서도 필기 50 + 면접 50.",
-      "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=11",
-      "basis_year": 2028
+     "name": "가톨릭 교리",
+     "weight": "",
+     "desc": "가톨릭 교리 등"
+    },
+    {
+     "name": "발전 가능성",
+     "weight": "",
+     "desc": ""
     }
-  ],
-  "questions": [],
-  "tips": [],
-  "changes_2028": "2028학년도 기본계획에서 수시 일반학생 1단계 2배수, 2단계 학생부 60 + 면접 40, 정시(가군) 일반학생은 학생부 10 + 수능 50 + 면접 40으로 표기. 2027과 구조는 거의 동일.",
-  "sources": [
+   ],
+   "notes": "면접은 1차와 2차로 진행하며 50분 내외(2027학년도 수시 모집요강). 면접 불응자는 불합격. 사제 양성 대학이라 신앙·성소 중심 평가.",
+   "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+   "basis_year": 2028
+  },
+  {
+   "track": "수시 하상바오로·수도자·성직지망 고교졸업(예정)자(교구장·수도회 추천 포함)·만학도",
+   "kind": "교과",
+   "units": "신학과(성직지망 등)",
+   "stage": "일괄합산 학생부 60%(600점) + 면접 40%(400점)",
+   "format": "기타",
+   "time_min": 50,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
     {
-      "title": "2028학년도 대학입학전형 기본계획(등급·환산점수 수정판)",
-      "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
-      "year": 2028
+     "name": "인성·용모·태도",
+     "weight": "",
+     "desc": "인성적인 면 및 용모 및 태도"
     },
     {
-      "title": "2028학년도 입시계획(시행계획 1차수)",
-      "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=8",
-      "year": 2028
+     "name": "성소에 대한 의지",
+     "weight": "",
+     "desc": "사제 성소에 대한 의지"
     },
     {
-      "title": "2027학년도 수시(재외국민 및 외국인 포함) 입학 모집요강",
-      "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=11",
-      "year": 2027
+     "name": "본당 활동 및 신앙생활",
+     "weight": "",
+     "desc": ""
+    },
+    {
+     "name": "가톨릭 교리",
+     "weight": "",
+     "desc": "가톨릭 교리 등"
+    },
+    {
+     "name": "발전 가능성",
+     "weight": "",
+     "desc": ""
     }
-  ],
-  "checked": "2026-12-01",
-  "gaps": "공개된 면접 기출 문항·선행학습 영향평가 보고서를 입학자료실에서 찾지 못함(questions 비어 있음). 면접은 신학과(사제 성소 지원) 중심이며 면접 평가 항목은 모집요강의 문구뿐이고 구체 질문은 비공개. 공식 인재상 미확인. 1인 면접 시간 50분은 2027학년도 수시 요강 기준이며 2028 요강 미발표."
+   ],
+   "notes": "2028학년도 시행계획 표상 학생부 60 + 면접 40 일괄합산. 면접 내용은 위와 동일(2027 모집요강 기준).",
+   "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+   "basis_year": 2028
+  },
+  {
+   "track": "정시(가군) 일반학생·성직지망자·성직지망 교구장추천",
+   "kind": "교과",
+   "units": "신학과",
+   "stage": "학생부 10% + 수능 50% + 면접 40% 일괄합산",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
+    {
+     "name": "인성·용모·태도",
+     "weight": "",
+     "desc": "인성적인 면 및 용모 및 태도"
+    },
+    {
+     "name": "성소에 대한 의지",
+     "weight": "",
+     "desc": "사제 성소에 대한 의지"
+    },
+    {
+     "name": "본당 활동 및 신앙생활",
+     "weight": "",
+     "desc": ""
+    },
+    {
+     "name": "가톨릭 교리",
+     "weight": "",
+     "desc": "가톨릭 교리 등"
+    },
+    {
+     "name": "발전 가능성",
+     "weight": "",
+     "desc": ""
+    }
+   ],
+   "notes": "2028학년도 시행계획 기준.",
+   "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+   "basis_year": 2028
+  },
+  {
+   "track": "재외국민과 외국인 (수시, 신학과)",
+   "kind": "기타",
+   "units": "신학과",
+   "stage": "필기(영어·수학) 50% + 면접(구술) 50%",
+   "format": "기타",
+   "time_min": 50,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
+    {
+     "name": "인성·용모·태도",
+     "weight": "",
+     "desc": "인성적인 면 및 용모 및 태도"
+    },
+    {
+     "name": "성소에 대한 의지",
+     "weight": "",
+     "desc": "사제 성소에 대한 의지"
+    },
+    {
+     "name": "본당 활동 및 신앙생활",
+     "weight": "",
+     "desc": ""
+    },
+    {
+     "name": "가톨릭 교리",
+     "weight": "",
+     "desc": "가톨릭 교리 등"
+    },
+    {
+     "name": "발전 가능성",
+     "weight": "",
+     "desc": ""
+    }
+   ],
+   "notes": "2027 모집요강 기준, 2028 시행계획에서도 필기 50 + 면접 50.",
+   "source": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=11",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [
+  {
+   "year": 2025,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "인간이 인간으로 살기 위해 중요한 요소는 무엇이라고 생각하십니까?",
+   "context": "",
+   "follow": [],
+   "intent": "2025학년도 면접 출제 문항카드 '문항 및 일부 제시문(질문 내용)'. 면접 1차·2차(5개 영역), 1인당 45~50분.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=024d9c0c-2294-4edd-a4c1-01845e46539f",
+   "src_title": "2025학년도 수원가톨릭대학교 선행학습 영향평가 보고서 [붙임1] 면접 출제 문항카드(울산진로진학지원센터 게시 사본)",
+   "kind": "기출"
+  },
+  {
+   "year": 2025,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "공동체와 개인은 서로 어떻게 교류를 해야 건강한 관계라고 할까요?",
+   "context": "",
+   "follow": [],
+   "intent": "2025학년도 면접 출제 문항카드 '문항 및 일부 제시문(질문 내용)'. 면접 1차·2차(5개 영역), 1인당 45~50분.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=024d9c0c-2294-4edd-a4c1-01845e46539f",
+   "src_title": "2025학년도 수원가톨릭대학교 선행학습 영향평가 보고서 [붙임1] 면접 출제 문항카드(울산진로진학지원센터 게시 사본)",
+   "kind": "기출"
+  },
+  {
+   "year": 2025,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "전공",
+   "q": "하느님의 부르심이란 무엇이고 어떠한 방식으로 알아챈다고 생각하시나요?",
+   "context": "",
+   "follow": [],
+   "intent": "2025학년도 면접 출제 문항카드 '문항 및 일부 제시문(질문 내용)'. 면접 1차·2차(5개 영역), 1인당 45~50분.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=024d9c0c-2294-4edd-a4c1-01845e46539f",
+   "src_title": "2025학년도 수원가톨릭대학교 선행학습 영향평가 보고서 [붙임1] 면접 출제 문항카드(울산진로진학지원센터 게시 사본)",
+   "kind": "기출"
+  },
+  {
+   "year": 2025,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "전공",
+   "q": "부르심에 대한 응답에 있어서 나에게 필요한 식별은 무엇이라고 보시나요?",
+   "context": "",
+   "follow": [],
+   "intent": "2025학년도 면접 출제 문항카드 '문항 및 일부 제시문(질문 내용)'. 면접 1차·2차(5개 영역), 1인당 45~50분.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=024d9c0c-2294-4edd-a4c1-01845e46539f",
+   "src_title": "2025학년도 수원가톨릭대학교 선행학습 영향평가 보고서 [붙임1] 면접 출제 문항카드(울산진로진학지원센터 게시 사본)",
+   "kind": "기출"
+  },
+  {
+   "year": 2025,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "지원자 본인의 부르심, 사제성소에 있어서 가장 깊은 동기, 원천은 무엇이었나요?",
+   "context": "",
+   "follow": [],
+   "intent": "2025학년도 면접 출제 문항카드 '문항 및 일부 제시문(질문 내용)'. 면접 1차·2차(5개 영역), 1인당 45~50분.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=024d9c0c-2294-4edd-a4c1-01845e46539f",
+   "src_title": "2025학년도 수원가톨릭대학교 선행학습 영향평가 보고서 [붙임1] 면접 출제 문항카드(울산진로진학지원센터 게시 사본)",
+   "kind": "기출"
+  },
+  {
+   "year": 2025,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "전공",
+   "q": "교회는 본인에게 무엇인가요? 교회가 바라는 사제상은 무엇이라고 보나요?",
+   "context": "",
+   "follow": [],
+   "intent": "2025학년도 면접 출제 문항카드 '문항 및 일부 제시문(질문 내용)'. 면접 1차·2차(5개 영역), 1인당 45~50분.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=024d9c0c-2294-4edd-a4c1-01845e46539f",
+   "src_title": "2025학년도 수원가톨릭대학교 선행학습 영향평가 보고서 [붙임1] 면접 출제 문항카드(울산진로진학지원센터 게시 사본)",
+   "kind": "기출"
+  },
+  {
+   "year": 2025,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "전공",
+   "q": "그리스도교의 사랑 계명은 좋은 말을 해주고 깨닫는 것이 전부입니까?",
+   "context": "",
+   "follow": [],
+   "intent": "2025학년도 면접 출제 문항카드 '문항 및 일부 제시문(질문 내용)'. 면접 1차·2차(5개 영역), 1인당 45~50분.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=024d9c0c-2294-4edd-a4c1-01845e46539f",
+   "src_title": "2025학년도 수원가톨릭대학교 선행학습 영향평가 보고서 [붙임1] 면접 출제 문항카드(울산진로진학지원센터 게시 사본)",
+   "kind": "기출"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "무엇 때문에 사제가 되려고 하는가?",
+   "context": "",
+   "follow": [],
+   "intent": "2023학년도 문항카드 '문항 및 제시문(질문 내용)'. 1인당 5~10분 인성면접.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "기출"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "사제가 돼서 제일 하고 싶은 일은 무엇이며 그 이유는 무엇인가?",
+   "context": "",
+   "follow": [],
+   "intent": "2023학년도 문항카드 '문항 및 제시문(질문 내용)'. 1인당 5~10분 인성면접.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "기출"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "사제의 독신 생활에 대하여 얼마나 이해하고 있고 잘해 나갈 수 있는 각오는 얼마나 확고한가?",
+   "context": "",
+   "follow": [],
+   "intent": "2023학년도 문항카드 '문항 및 제시문(질문 내용)'. 1인당 5~10분 인성면접.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "기출"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "그동안의 성사 생활은 어떠하였나?",
+   "context": "",
+   "follow": [],
+   "intent": "2023학년도 문항카드 '문항 및 제시문(질문 내용)'. 1인당 5~10분 인성면접.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "기출"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "영적 성장을 위하여 얼마나 어떻게 노력하였는가?",
+   "context": "",
+   "follow": [],
+   "intent": "2023학년도 문항카드 '문항 및 제시문(질문 내용)'. 1인당 5~10분 인성면접.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "기출"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "부모님들에 대한 생각은 어떠한가?",
+   "context": "",
+   "follow": [],
+   "intent": "2023학년도 문항카드 '문항 및 제시문(질문 내용)'. 1인당 5~10분 인성면접.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "기출"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "친구들과의 관계는 어떠한가?",
+   "context": "",
+   "follow": [],
+   "intent": "2023학년도 문항카드 '문항 및 제시문(질문 내용)'. 1인당 5~10분 인성면접.",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "기출"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "언제부터 성소에 뜻을 두었는가?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(성소에 대한 의지).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "본당에서 어떤 활동을 해왔는가?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(본당활동 및 신앙생활).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "본당 활동 중 좋았던 점, 나빴던 점?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(본당활동 및 신앙생활).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "본당 활동을 통하여 느낀점?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(본당활동 및 신앙생활).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "기도는 얼마나 자주, 열성적으로 하는가?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(본당활동 및 신앙생활).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "성체조배, 묵상을 통해 하느님과의 친밀한 만남에 대한 경험 유무",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(본당활동 및 신앙생활).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "가족 사항은?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(인성적인 면).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "가정환경은 어떤가?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(인성적인 면).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "형제들과의 관계는?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(인성적인 면).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  },
+  {
+   "year": 2023,
+   "track": "수시·정시 신학과 인성면접(성직지망자·교구장추천자·일반학생 등)",
+   "unit": "신학과",
+   "type": "인성",
+   "q": "학교생활은 어떠한가?",
+   "context": "",
+   "follow": [],
+   "intent": "평가 항목별 '주요 질문(평가)내용'(인성적인 면).",
+   "source": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "src_title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 수도권 '[수원가톨릭대]' 파일)",
+   "kind": "예시"
+  }
+ ],
+ "tips": [],
+ "changes_2028": "2028학년도 기본계획에서 수시 일반학생 1단계 2배수, 2단계 학생부 60 + 면접 40, 정시(가군) 일반학생은 학생부 10 + 수능 50 + 면접 40으로 표기. 2027과 구조는 거의 동일.",
+ "sources": [
+  {
+   "title": "2028학년도 대학입학전형 기본계획(등급·환산점수 수정판)",
+   "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=10",
+   "year": 2028
+  },
+  {
+   "title": "2028학년도 입시계획(시행계획 1차수)",
+   "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=8",
+   "year": 2028
+  },
+  {
+   "title": "2027학년도 수시(재외국민 및 외국인 포함) 입학 모집요강",
+   "url": "https://www.suwoncatholic.ac.kr/bbs/board.php?bo_table=enter_data&wr_id=11",
+   "year": 2027
+  },
+  {
+   "title": "2025학년도 수원가톨릭대학교 선행학습 영향평가 보고서(울산진로진학지원센터 게시 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=821849&q_fileId=024d9c0c-2294-4edd-a4c1-01845e46539f",
+   "year": 2025
+  },
+  {
+   "title": "2023학년도 수원가톨릭대학교 선행학습 영향평가 결과보고서(울산진로진학지원센터 2023 묶음 zip, 교육청 게시 사본)",
+   "url": "https://use.go.kr/component/file/ND_fileDownload.do?q_fileSn=265086&q_fileId=f08ad338-7b2b-11ee-a1ae-00215e26e7d0",
+   "year": 2023
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "공개된 면접 기출 문항·선행학습 영향평가 보고서를 입학자료실에서 찾지 못함(questions 비어 있음). 면접은 신학과(사제 성소 지원) 중심이며 면접 평가 항목은 모집요강의 문구뿐이고 구체 질문은 비공개. 공식 인재상 미확인. 1인 면접 시간 50분은 2027학년도 수시 요강 기준이며 2028 요강 미발표. / [2026-12-05 추가 조사] 2024·2026학년도 문항카드와 2차 면접(교리·발전가능성) 영역의 구체 문항은 확인하지 못함. 교리시험 문항은 면접이 아니라 넣지 않음."
 }

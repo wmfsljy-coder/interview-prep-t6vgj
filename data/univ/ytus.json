@@ -1,93 +1,108 @@
 {
-  "id": "ytus",
-  "name": "영남신학대학교",
-  "short": "영남신대",
-  "campus": "본교(경산시 진량읍, 단일)",
-  "region": "경북",
-  "city": "경북 경산시",
-  "address": "경상북도 경산시 진량읍 봉회1길 26",
-  "lat": 35.86,
-  "lng": 128.825,
-  "type": "사립",
-  "admission_url": "https://entra.ytus.ac.kr/",
-  "talent": {
-    "summary": "",
-    "keywords": [],
-    "source": ""
-  },
-  "doc_eval": {
-    "elements": [],
-    "note": "학생부종합전형 없음(학생부교과 + 면접).",
-    "source": "https://entra.ytus.ac.kr/board/view/early_admissions/281",
-    "basis_year": 2027
-  },
-  "interviews": [
+ "id": "ytus",
+ "name": "영남신학대학교",
+ "short": "영남신대",
+ "campus": "본교(경산시 진량읍, 단일)",
+ "region": "경북",
+ "city": "경북 경산시",
+ "address": "경상북도 경산시 진량읍 봉회1길 26",
+ "lat": 35.86,
+ "lng": 128.825,
+ "type": "사립",
+ "admission_url": "https://entra.ytus.ac.kr/",
+ "talent": {
+  "summary": "",
+  "keywords": [],
+  "source": ""
+ },
+ "doc_eval": {
+  "elements": [],
+  "note": "학생부종합전형 없음(학생부교과 + 면접).",
+  "source": "https://entra.ytus.ac.kr/board/view/early_admissions/281",
+  "basis_year": 2027
+ },
+ "interviews": [
+  {
+   "track": "수시 대학독자적특별전형(담임목사추천자) 등 학생부교과 + 면접",
+   "kind": "교과",
+   "units": "신학부, 기독교융합학부, 자율전공학부(2027). 2028 계획: 신학과, 기독교교육학과, 사회복지학과, 상담심리학과, 국제언어다문화학과",
+   "stage": "단계 없음. 교과 48%(480점) + 출석 12%(120점) + 면접 40%(400점) = 1,000점",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
     {
-      "track": "수시 대학독자적특별전형(담임목사추천자) 등 학생부교과 + 면접",
-      "kind": "교과",
-      "units": "신학부, 기독교융합학부, 자율전공학부(2027). 2028 계획: 신학과, 기독교교육학과, 사회복지학과, 상담심리학과, 국제언어다문화학과",
-      "stage": "단계 없음. 교과 48%(480점) + 출석 12%(120점) + 면접 40%(400점) = 1,000점",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "신학부·자율전공학부 면접 기준",
-          "weight": "400점",
-          "desc": "인성과 성품, 교양 및 상식, 신앙경력 및 성경 이해, 지원동기 및 소명감 등"
-        },
-        {
-          "name": "기독교융합학부 면접 기준",
-          "weight": "400점",
-          "desc": "인성(성품·태도), 교양(상식) 및 대인관계 역량, 전공 적합성 및 학업 역량, 의사소통 능력, 지원동기 및 소명감"
-        }
-      ],
-      "notes": "면접 미응시·부적격(면접 0점)은 불합격. 동점자는 면접성적 우선. 면접 중 휴대폰 소지 불가. 신학 계열은 세례(입교) 받은 자와 담임목사 소견서 필요. 2027학년도 면접일 2026.10.14(수) 11:35.",
-      "source": "https://entra.ytus.ac.kr/board/view/early_admissions/281",
-      "basis_year": 2027
+     "name": "신학부·자율전공학부 면접 기준",
+     "weight": "400점",
+     "desc": "인성과 성품, 교양 및 상식, 신앙경력 및 성경 이해, 지원동기 및 소명감 등"
     },
     {
-      "track": "2028학년도 수시·정시(가)·전형기간자율 학생부 + 면접",
-      "kind": "교과",
-      "units": "신학과·기독교교육학과(인성과 성품, 교양 및 상식, 신앙경력 및 성경이해, 지원동기 및 소명감), 사회복지학과(인성 및 대인관계 역량, 교양 및 상식, 전공적합성 및 학업역량, 지원동기 및 소명감), 상담심리학과, 국제언어다문화학과",
-      "stage": "교과 48% + 출석 12% + 면접 40%(400점)",
-      "format": "기타",
-      "time_min": null,
-      "prep_min": null,
-      "interviewers": null,
-      "eval": [
-        {
-          "name": "면접 기준",
-          "weight": "400점",
-          "desc": "학과별 기준은 units 참조"
-        }
-      ],
-      "notes": "2028학년도 대학입학전형 시행계획 기준.",
-      "source": "https://entra.ytus.ac.kr/board/view/admissions_notice/278",
-      "basis_year": 2028
+     "name": "기독교융합학부 면접 기준",
+     "weight": "400점",
+     "desc": "인성(성품·태도), 교양(상식) 및 대인관계 역량, 전공 적합성 및 학업 역량, 의사소통 능력, 지원동기 및 소명감"
     }
-  ],
-  "questions": [],
-  "tips": [],
-  "changes_2028": "2028학년도 시행계획에서 모집단위가 신학과·기독교교육학과·사회복지학과·상담심리학과·국제언어다문화학과로 표기되고, 학과별 면접 기준(400점)이 안내됨. 학생부 48% + 출석 12% + 면접 40% 비율은 유지.",
-  "sources": [
+   ],
+   "notes": "면접 미응시·부적격(면접 0점)은 불합격. 동점자는 면접성적 우선. 면접 중 휴대폰 소지 불가. 신학 계열은 세례(입교) 받은 자와 담임목사 소견서 필요. 2027학년도 면접일 2026.10.14(수) 11:35.",
+   "source": "https://entra.ytus.ac.kr/board/view/early_admissions/281",
+   "basis_year": 2027
+  },
+  {
+   "track": "2028학년도 수시·정시(가)·전형기간자율 학생부 + 면접",
+   "kind": "교과",
+   "units": "신학과·기독교교육학과(인성과 성품, 교양 및 상식, 신앙경력 및 성경이해, 지원동기 및 소명감), 사회복지학과(인성 및 대인관계 역량, 교양 및 상식, 전공적합성 및 학업역량, 지원동기 및 소명감), 상담심리학과, 국제언어다문화학과",
+   "stage": "교과 48% + 출석 12% + 면접 40%(400점)",
+   "format": "기타",
+   "time_min": null,
+   "prep_min": null,
+   "interviewers": null,
+   "eval": [
     {
-      "title": "2027학년도 대학 수시모집요강",
-      "url": "https://entra.ytus.ac.kr/board/view/early_admissions/281",
-      "year": 2027
-    },
-    {
-      "title": "2028학년도 대학입학전형 시행계획",
-      "url": "https://entra.ytus.ac.kr/board/view/admissions_notice/278",
-      "year": 2028
-    },
-    {
-      "title": "2026학년도 대학별고사 선행학습 영향평가 결과 공지",
-      "url": "https://entra.ytus.ac.kr/board/view/admissions_notice/29",
-      "year": 2026
+     "name": "면접 기준",
+     "weight": "400점",
+     "desc": "학과별 기준은 units 참조"
     }
-  ],
-  "checked": "2026-12-01",
-  "gaps": "면접 기출·예시 문항을 공개한 공식 자료를 찾지 못함(2026학년도 선행학습 영향평가 보고서 PDF는 서버에서 파일을 내려받지 못해 내용 미확인). 인재상·1인 면접 시간·면접위원 수는 확인 못 함. 면접은 신앙·소명 관련 질문이 포함되는 것으로 평가 기준에만 나와 있음."
+   ],
+   "notes": "2028학년도 대학입학전형 시행계획 기준.",
+   "source": "https://entra.ytus.ac.kr/board/view/admissions_notice/278",
+   "basis_year": 2028
+  }
+ ],
+ "questions": [],
+ "tips": [],
+ "changes_2028": "2028학년도 시행계획에서 모집단위가 신학과·기독교교육학과·사회복지학과·상담심리학과·국제언어다문화학과로 표기되고, 학과별 면접 기준(400점)이 안내됨. 학생부 48% + 출석 12% + 면접 40% 비율은 유지.",
+ "sources": [
+  {
+   "title": "2027학년도 대학 수시모집요강",
+   "url": "https://entra.ytus.ac.kr/board/view/early_admissions/281",
+   "year": 2027
+  },
+  {
+   "title": "2028학년도 대학입학전형 시행계획",
+   "url": "https://entra.ytus.ac.kr/board/view/admissions_notice/278",
+   "year": 2028
+  },
+  {
+   "title": "2026학년도 대학별고사 선행학습 영향평가 결과 공지",
+   "url": "https://entra.ytus.ac.kr/board/view/admissions_notice/29",
+   "year": 2026
+  },
+  {
+   "title": "영남신학대학교 입학전형과 선행학습 영향평가 결과 보고서(2021.4.1, 스캔본, 어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000103684&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000153&searchSyr=2022",
+   "year": 2021
+  },
+  {
+   "title": "영남신학대학교 2025학년도 선행학습 영향평가 결과 보고서(어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000234052&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000153&searchSyr=2026",
+   "year": 2025
+  },
+  {
+   "title": "2026학년도 대학입학전형 선행학습 영향평가 결과 보고서(영남신학대학교, 어디가 제공)",
+   "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000249099&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000153&searchSyr=2027",
+   "year": 2026
+  }
+ ],
+ "checked": "2026-12-05",
+ "gaps": "면접 기출·예시 문항을 공개한 공식 자료를 찾지 못함(2026학년도 선행학습 영향평가 보고서 PDF는 서버에서 파일을 내려받지 못해 내용 미확인). 인재상·1인 면접 시간·면접위원 수는 확인 못 함. 면접은 신앙·소명 관련 질문이 포함되는 것으로 평가 기준에만 나와 있음. / [2026-12-05 추가 조사] 2017~2026학년도 보고서 10개를 모두 열었으나 면접 문항은 싣지 않고 항목별 평가 기준(인성과 성품, 교양 및 상식, 신앙경력 및 성경이해, 지원동기 및 소명감, 기타)만 있음. 2017~2024 보고서는 1쪽 스캔본. 공식 기출·예시 문항은 없음."
 }
