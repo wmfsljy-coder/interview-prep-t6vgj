@@ -302,7 +302,7 @@ function findResultHTML(u) {
       <button class="btn sm" id="practice">연습하기(타이머)</button>
       <button class="btn pri sm" id="printFind">선택한 문항 인쇄 / PDF</button>
     </div>
-    <p class="hint" style="margin:6px 0 0">문항 앞 상자를 끄면 인쇄·연습에서 빠집니다. <b>공식 기출</b>은 실제 면접에 나온 문항, <b>대학 공개 예시</b>는 대학이 연습용으로 공개한 문항입니다. 생기부에 맞춘 질문은 <a href="#" id="toSgb">② 생기부로 질문 만들기</a>에서 만드세요.</p>
+    <p class="hint" style="margin:6px 0 0">문항 앞 상자를 끄면 인쇄·연습에서 빠집니다. <b>대학 공개 실제 기출</b>은 대학이 그 학년도 면접에 냈다고 밝힌 문항, <b>대학 공개 예시</b>는 대학이 예시·예상으로 공개한 문항, <b>대학 공개 문항</b>은 대학 보고서 등에 실렸지만 실제 출제 여부가 표시되지 않은 문항입니다. 생기부에 맞춘 질문은 <a href="#" id="toSgb">② 생기부로 질문 만들기</a>에서 만드세요.</p>
   </div>
   ${SEL.unit ? sec(`${esc(SEL.unit)} 질문`, "학과 이름이 같은 문항", g.unit) : sec("이 학교 질문", "학과 구분 있는 문항", g.unit)}
   ${sec("비슷한 학과·같은 계열 질문", `${esc(famOf(SEL.unit) || "계열")} 문항`, g.fam)}
