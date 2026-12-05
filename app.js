@@ -82,7 +82,7 @@ function saveAI() {
 let SG = null;
 let SG_GEN = 0; // 학생을 바꾸거나 지우면 올라감: 늦게 도착한 PDF·AI 결과를 버리는 데 씀
 let AI_CTRL = null; // 진행 중인 AI 요청(학생을 바꾸거나 지우면 취소)
-function stopSgWork() { SG_GEN++; if (typeof PDF_JOB !== "undefined") PDF_JOB++; if (AI_CTRL) { try { AI_CTRL.abort(); } catch (e) {} AI_CTRL = null; } }
+function stopSgWork() { if (document.getElementById("payload")) closeModal(); SG_GEN++; if (typeof PDF_JOB !== "undefined") PDF_JOB++; if (AI_CTRL) { try { AI_CTRL.abort(); } catch (e) {} AI_CTRL = null; } }
 function blankSG() { stopSgWork(); return { sections: Object.fromEntries(SEC_KEYS.map((k) => [k, ""])), memo: "", maskName: "", maskOthers: "", schools: [], hope: "", file: "", result: null }; }
 window.addEventListener("beforeunload", (e) => { if (SG && (SG.result || SEC_KEYS.some((k) => SG.sections[k]))) { e.preventDefault(); e.returnValue = ""; } });
 
@@ -210,11 +210,16 @@ const KIND_LABEL = { 기출: "대학 공개 실제 기출", 예시: "대학 공�
 // 일반 전형을 고르면 자격 제한 전형 문항을 숨기고, 자격 제한 전형을 고르면 공통 문항과 그 전형 문항만 보여 줌.
 // 일반 학생 면접이 아예 없는 학교(iv 없음)는 걸러 내지 않고 전형 이름을 붙여 다 보여 줌.
 const SPECIAL_G = new RegExp(SPECIAL.source, "g");
-function trackOk(q, iv) {
+const TRK_STOP = /^(학생부|학생부종합|학생부교과|종합|교과|수시|정시|정원외|정원내|실기|실적|실기실적|위주|기반|서류|일반|면접|전형|모집|학과|계열|공통)$/;
+function trkTokens(t) { return String(t || "").replace(/[()（）·\/,\[\]~:]/g, " ").split(/\s+/).map((w) => w.replace(/(전형|면접형|면접)$/, "")).filter((w) => w.length >= 2 && !TRK_STOP.test(w)); }
+const TRK_COMMON = /공통|전\s*전형|모든\s*전형|전형\s*공통/;
+function trackGeneric(q) { const qt = String(q.track || ""); return !qt.trim() || TRK_COMMON.test(qt) || !trkTokens(qt).length; }
+function trackMatch(q, iv) { if (trackGeneric(q)) return true; const tk = trkTokens(iv.track); return !tk.length || tk.some((w) => String(q.track).includes(w)); }
+function trackOk(q, iv, explicit) {
   const qs = isSpecial({ track: q.track });
   if (!iv) return true;
-  if (!isSpecial(iv)) return !qs;
-  if (!qs) return true;
+  if (!isSpecial(iv)) return !qs && (!explicit || trackMatch(q, iv));
+  if (!qs) return trackGeneric(q);
   const kw = String(iv.track || "").match(SPECIAL_G) || [];
   return kw.some((k) => String(q.track || "").includes(k));
 }
@@ -222,8 +227,8 @@ const SRC_ORDER = { official: 0, edu: 1, custom: 2 };
 function collectQs(u) {
   const a = selApp(); const iv = appInterview(a);
   const mine = ((S.custom || {})[u.id] || []).map((c) => ({ year: c.year, unit: c.unit || "공통", type: "선배 후기", q: c.q, src: "custom" }));
-  const off = (u.questions || []).filter((q) => (SEL.old || !isOldBasis(q)) && trackOk(q, iv)).map((q) => Object.assign({}, q, { src: "official", kind: qKind(q) }));
-  const edu = SEL.rev ? (u.edu || []).filter((q) => trackOk(q, iv)).map((r) => Object.assign({}, r, { type: "수험생 후기", src: "edu" })) : [];
+  const off = (u.questions || []).filter((q) => (SEL.old || !isOldBasis(q)) && trackOk(q, iv, a.trackIdx >= 0)).map((q) => Object.assign({}, q, { src: "official", kind: qKind(q) }));
+  const edu = SEL.rev ? (u.edu || []).filter((q) => trackOk(q, iv, a.trackIdx >= 0)).map((r) => Object.assign({}, r, { type: "수험생 후기", src: "edu" })) : [];
   const all = [...mine, ...off, ...edu].map((q) => Object.assign(q, { lv: unitLevel(q.unit, a.unit) }));
   const pick = (lv) => all.filter((q) => q.lv === lv).sort((x, y) => (SRC_ORDER[x.src] ?? 3) - (SRC_ORDER[y.src] ?? 3) || (x.kind === "기출" ? 0 : 1) - (y.kind === "기출" ? 0 : 1) || (y.year || 0) - (x.year || 0));
   return { unit: pick(3), fam: a.unit ? pick(2) : [], common: pick(1) };
@@ -268,7 +273,7 @@ function ivSummaryHTML(u) {
 }
 // 전형의 기준 학년도 표시: 2028이 아니면 '2028 계획 미확인'으로 알림
 function yearPill(y, iv) {
-  const mix = iv && num(y, 0) >= 2028 && /2027/.test(String(iv.notes || "") + String(iv.stage || "") + String(iv.track || ""));
+  const mix = iv && num(y, 0) >= 2028 && /2027/.test(String(iv.notes || "") + String(iv.stage || "") + String(iv.track || "") + JSON.stringify(iv.eval || []));
   if (mix) return `<span class="pill warn">2028 계획 + 일부 2027 자료 · 출처 확인</span>`;
   y = num(y, 0); if (!y) return `<span class="pill warn">기준 학년도 미확인</span>`;
   return y >= 2028 ? `<span class="pill ok">${y}학년도 자료 기준</span>` : `<span class="pill warn">${y}학년도 자료 · 2028 미확인</span>`;
@@ -428,6 +433,7 @@ window.addEventListener("drop", (e) => {
   e.preventDefault(); dragDepth = 0; const z = $("#dropZone"); if (z) z.classList.remove("over");
   const f = [...(e.dataTransfer.files || [])].find(isPdf);
   if (!f) return toast("PDF 파일만 넣을 수 있습니다.");
+  if (!$("#modal").hidden) closeModal();
   if (!$("#dropZone")) { go("sgb"); }
   importSgPdf(f);
 });
@@ -445,14 +451,18 @@ function keyWizard(after) {
       <label class="hint" style="display:block;margin-top:8px"><input type="checkbox" id="kwRem" ${AI.remember ? "checked" : ""}> 이 PC에 키 기억하기 (같은 주소의 다른 앱도 읽을 수 있는 곳에 저장됩니다 · 공용 PC에서는 끄세요)</label>
       <div class="row" style="margin-top:12px"><button class="btn pri" id="kwGo">연결 시험하고 저장</button><button class="btn" id="kwNo">취소</button><span id="kwMsg" class="hint"></span></div>`);
     $$("[data-kp]").forEach((b) => (b.onclick = () => { p = b.dataset.kp; draw(); }));
+    const kk = $("#kwKey"); if (kk) kk.addEventListener("input", () => { const c = $("#kwPaid"); if (c) c.checked = false; });
     $("#kwNo").onclick = closeModal;
     $("#kwGo").onclick = async () => {
       const key = $("#kwKey").value.trim(); if (!key) return ($("#kwMsg").textContent = "키를 붙여 넣으세요.");
+      const paidNow = !!($("#kwPaid") && $("#kwPaid").checked), remNow = $("#kwRem").checked, provNow = p;
       $("#kwMsg").innerHTML = '<span class="spin"></span> 확인 중...';
       const cfg = { provider: p, key, model: (AI.models[p] || PROV[p].model).trim() };
       try { parseJSON(await callAI("JSON으로만 답하세요.", '{"ok":true} 를 그대로 출력하세요.', cfg)); }
       catch (e) { $("#kwMsg").textContent = "연결 실패: " + String(e.message || e).slice(0, 160); return; }
-      AI.provider = p; AI.keys[p] = key; AI.remember = $("#kwRem").checked; if (p === "gemini") setGeminiPaid(key, !!($("#kwPaid") && $("#kwPaid").checked)); saveAI();
+      const kk2 = $("#kwKey"); if (!kk2 || kk2.value.trim() !== key || p !== provNow) return; // 시험 중에 창을 닫거나 키·회사를 바꿈
+      if ($("#kwPaid") && $("#kwPaid").checked !== paidNow) return ($("#kwMsg").textContent = "시험 중에 표시가 바뀌었습니다. 다시 누르세요.");
+      AI.provider = p; AI.keys[p] = key; AI.remember = remNow; if (p === "gemini") setGeminiPaid(key, paidNow); saveAI();
       closeModal(); toast("연결됐습니다."); if (after) after();
     };
   };
@@ -681,15 +691,17 @@ function maskText(t, s) {
     if (/^[가-힣]{3}$/.test(core)) x = x.replace(new RegExp("(^|[^가-힣])" + core.slice(1) + "(?=[이가은는을를의와과도에야아께,.\\s)]|$)", "g"), "$1○○");
   }
   x = x.replace(/\d{6}\s*-?\s*[1-8]\d{6}/g, "[주민번호]")
-    .replace(/\+?82[-\s.]*\(?0?1[016789]\)?[-\s.]*\d{3,4}[-\s.]*\d{4}/g, "[전화]")
+    .replace(/\+?\s*82[-\s.]*\(?\s*0?1[016789]\s*\)?[-\s.]*\d{3,4}[-\s.]*\d{4}/g, "[전화]")
     .replace(/0\d{1,2}[-\s.)]*\d{3,4}[-\s.]*\d{4}/g, "[전화]")
     .replace(/(19|20)\d{2}\s*[.\-/년]\s*\d{1,2}\s*[.\-/월]\s*\d{1,2}\s*일?\.?/g, "[날짜]")
-    .replace(/(^|[^\d.])\d{2}\s*\.\s*\d{1,2}\s*\.\s*\d{1,2}\s*\.(?!\d)/g, "$1[날짜]")
+    .replace(/(^|[^\d.])\d{2}\s*[.\-/]\s*\d{1,2}\s*[.\-/]\s*\d{1,2}\.?(?![\d.])/g, "$1[날짜]")
+    .replace(/(^|[^\d])\d{2}\s*년\s*\d{1,2}\s*월\s*\d{1,2}\s*일/g, "$1[날짜]")
     .replace(/[가-힣]{1,12}\s*(여자\s*)?고등\s*학교/g, "○○고등학교")
     .replace(/[가-힣]{1,12}\s*(여자\s*)?중\s*학교/g, "○○중학교")
     .replace(/[가-힣]{1,12}(여고|여중|고교)(?=[\s,.)]|$)/g, "○○$1")
     .replace(/[가-힣]{2,8}(고|중)(?=\s*\d\s*학년|\s*(졸업|입학|재학|출신|에서|에\s))/g, "○○$1")
-    .replace(/\d\s*학년[\s/·,]*\d{1,2}\s*반([\s/·,]*\d{1,2}\s*번)?/g, "[학년·반]")
+    .replace(/\d\s*학년[\s/·,\-]*\d{1,2}\s*반([\s/·,\-]*\d{1,2}\s*번)?/g, "[학년·반]")
+    .replace(/\d{1,2}\s*반[\s/·,\-]*\d{1,2}\s*번/g, "[반·번호]")
     .replace(/학\s*번\s*[:：]?\s*\d{3,}/g, "학번 [가림]")
     .replace(/[가-힣A-Za-z0-9]+\s*(아파트|빌라|맨션|타운|하이츠)\s*\d+\s*(동|-)\s*\d+\s*호?/g, "[주소]")
     .replace(/[가-힣A-Za-z0-9]+\s*(아파트|빌라|맨션|타운|하이츠)\s*\d+\s*동/g, "[주소]")
@@ -700,7 +712,7 @@ function maskText(t, s) {
     .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, "[이메일]")
     .replace(/(^|[^\[가-힣])(성\s*명|주\s*소|보호자|생년월일)\s*[:：]?\s*(?!\[)[^\s\[\]]+/g, "$1$2 [가림]");
   // 복성(남궁·황보·제갈·선우·독고·사공·서문) 이름
-  x = x.replace(/(남궁|황보|제갈|선우|독고|사공|서문)[가-힣]{1,2}(?=\s*(선생님|교사|교수|친구|학생)|[과와이가은는을를의에도](?=[^가-힣]|$))/g, "○○○");
+  x = x.replace(/(남궁|황보|제갈|선우|독고|사공|서문)[가-힣]{1,2}(?=\s*(선생님|교사|교수|친구|학생)|(과|와|이|가|은|는|을|를|의|에게|도)(?=함께|[^가-힣]|$)|[^가-힣]|$)/g, "○○○");
   // '○○○ 선생님' 앞의 다른 사람 이름(성씨로 시작하는 2~4글자)
   x = x.replace(/(^|[^가-힣])([김이박최정강조윤장임한오서신권황안송류전홍고문양손배백허유남심노하곽성차주우구민진나지엄채원천방공현함변염여추도소석선설마길연위표명기반왕금옥육인맹제모탁국어은편용예봉경][가-힣]{1,2})(?=\s*(선생님|교사|교수님|교수|친구|학생)(?:[이가은는을를의와과께도에,.\s]|$))/g, (m0, p, nm2) => (NOT_NAME.test(nm2) ? m0 : p + "○○○"));
   // '친구 박서연과'처럼 사람을 가리키는 말 뒤에 오는 세 글자 이름
@@ -813,7 +825,7 @@ function pastFor(u, a) {
   const unit = (a && a.unit) || "";
   const mine = ((S.custom || {})[u.id] || []).map((c) => ({ year: c.year, unit: c.unit || "공통", type: "선배 후기", q: c.q, src_title: "우리 학교 선배 후기", follow: [] }));
   const iv = a ? appInterview(a) : null;
-  const qs = mine.concat((u.questions || []).filter((q) => !isOldBasis(q) && trackOk(q, iv)));
+  const qs = mine.concat((u.questions || []).filter((q) => !isOldBasis(q) && trackOk(q, iv, !!(a && a.trackIdx >= 0))));
   const score = (q) => ((lv) => (lv === 3 ? 5 : lv === 2 ? 2 : 0))(unitLevel(q.unit, unit)) + (q.unit === "공통" ? 2 : 0) + (q.year || 0) / 10000 + (q.type === "생기부기반" ? 1 : 0) + (q.type === "선배 후기" ? 3 : 0);
   return qs.slice().sort((x, y) => score(y) - score(x));
 }
@@ -916,6 +928,12 @@ function residualPII(t, s) {
   if (/(19|20)\d{2}\s*[.\-/년]\s*\d{1,2}\s*[.\-/월]\s*\d{1,2}/.test(t)) hits.push("날짜(생년월일일 수 있음)");
   if (/\d\s*학년\s*\d{1,2}\s*반/.test(t)) hits.push("학년·반·번호");
   if (maskText(t, s) !== t) hits.push("자동으로 가릴 수 있는 내용(이름·학교·날짜·번호·주소 등)");
+  if (/(^|[^\d])\d{2,4}\s*[.\-/년]\s*\d{1,2}\s*[.\-/월]\s*\d{1,2}(?!\d)/.test(t)) hits.push("날짜 모양의 숫자");
+  if (/\+\s*82|(^|[^\d])01[016789][^\d가-힣]{0,3}\d{3,4}/.test(t)) hits.push("전화번호 모양의 숫자");
+  if (/\d{1,2}\s*반[^가-힣\d]{0,3}\d{1,2}\s*번/.test(t)) hits.push("반·번호");
+  if (/(생년월일|생일|연락처|전화|휴대폰|핸드폰|주소|주민)[^\n\[]{0,12}\d/.test(t)) hits.push("인적사항 낱말 뒤의 숫자");
+  if (/(남궁|황보|제갈|선우|독고|사공|서문)[가-힣]{1,2}/.test(t)) hits.push("사람 이름(복성)");
+  if (/(친구|짝꿍|후배|선배|부원|조원|팀원)\s+[가-힣]{3}(과|와|에게|의|이|가)/.test(t.replace(/○○○/g, ""))) hits.push("친구·선후배 이름");
   if (/[가-힣]{1,12}(고등\s*학교|중\s*학교)/.test(t.replace(/○○(고등학교|중학교)/g, ""))) hits.push("학교 이름");
   if (/(성\s*명|주\s*소|주민등록|생년월일|보호자|학\s*번)\s*[:：]\s*(?!\[)\S/.test(t)) hits.push("인적사항 항목");
   return [...new Set(hits)];
@@ -1070,7 +1088,8 @@ function viewSettings() {
     <p class="hint">서버 없이 이 브라우저에서만 돌아가는 교사용 웹앱입니다. 생기부는 이 PC에 저장하지 않습니다. 'AI로 만들기'를 누르면 교사가 고르고 확인한 가린 글만 그 AI 회사로 전송되고, 그 회사 정책에 따라 일정 기간 보관될 수 있습니다. 이 PC에 남는 것은 고른 지역·학교·학과, 우리 학교 선배 후기 문항, (기억하기를 켰다면) AI 키뿐입니다. 대학 자료는 각 대학 공식 자료를 정리했고, 수험생 후기는 질문을 옮기지 않고 원글 주소만 연결합니다. 입시 요강은 바뀔 수 있으니 지원 전 반드시 대학 모집요강을 확인하세요. 대학 자료 확인일: ${esc(window.UNIV_DATA_DATE || "")}</p>
     <div class="row"><button class="btn danger sm" id="wipeAll">이 PC에 남은 이 앱 자료 모두 지우기</button></div></div>`;
   $$("[data-prov]").forEach((b) => (b.onclick = () => { AI.provider = b.dataset.prov; saveAI(); viewSettings(); }));
-  $("#aiSave").onclick = () => { AI.keys[p] = $("#aiKey").value.trim(); AI.models[p] = $("#aiModel").value.trim(); AI.remember = $("#aiRemember").checked; if (p === "gemini") setGeminiPaid(AI.keys.gemini, !!($("#aiPaid") && $("#aiPaid").checked)); saveAI(); toast("저장했습니다."); };
+  const ak = $("#aiKey"); if (ak) ak.addEventListener("input", () => { const c = $("#aiPaid"); if (c) c.checked = false; });
+  $("#aiSave").onclick = () => { AI.keys[p] = $("#aiKey").value.trim(); AI.models[p] = $("#aiModel").value.trim(); AI.remember = $("#aiRemember").checked; if (p === "gemini") setGeminiPaid(AI.keys.gemini, !!($("#aiPaid") && $("#aiPaid").checked)); else if (AI.provider !== "gemini") setGeminiPaid(AI.keys.gemini, geminiPaidOk(AI.keys.gemini)); saveAI(); toast("저장했습니다."); };
   $("#aiTest").onclick = async () => {
     const cfg = { provider: p, key: $("#aiKey").value.trim(), model: $("#aiModel").value.trim() || PROV[p].model };
     $("#aiTestOut").innerHTML = `<span class="spin"></span> 시험 중...`;
