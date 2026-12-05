@@ -35,7 +35,7 @@ const REGIONS = ALL_REGIONS.filter((r) => UNIVS.some((u) => u.region === r));
 const P28 = "https://jhlmathchan.github.io/plan2028/";
 const SPECIAL = /만학도|재외국민|외국인|특성화고|재직자|특기자|특수교육|북한이탈|탈북|농어촌|기회균형|고른기회|성인학습자|군사학|사회배려|기초생활|차상위|서해5도|장애인|국가보훈|평생학습|조기취업|계약학과/;
 // 전형 이름만 본다(모집단위 설명에 군사학과·농어촌 등이 섞여 있어도 일반 전형일 수 있음). 일반·전 전형을 함께 적은 묶음 전형은 일반으로
-const isSpecial = (iv) => { const t = String(iv.track || ""); return SPECIAL.test(t) && !/일반|전 전형|교직|면접형|지역인재|동일 방식|인재전형/.test(t); };
+const isSpecial = (iv) => { const t = String(iv.track || ""); return SPECIAL.test(t) && !/일반(?!\s*면접)|전 전형|교직|면접형|지역인재|동일 방식|인재전형/.test(t); };
 // 마산제일여고 자료는 복제·2차 가공 금지라 첫 화면 링크만 연결 (대학별 바로가기 키를 쓰지 않음)
 function p28link() { return P28; }
 function kakaoMap(u) { return "https://map.kakao.com/?q=" + encodeURIComponent(u.name); }
@@ -58,12 +58,12 @@ function saveSel() { try { localStorage.setItem(LS_SEL, JSON.stringify(SEL)); } 
 const S = { custom: jget(LS_CUSTOM, {}) };
 function save() { try { localStorage.setItem(LS_CUSTOM, JSON.stringify(S.custom || {})); } catch (e) {} }
 let AI = loadAI();
-// AI 키: 기본은 이 화면(메모리)에만 두고, '기억하기'를 켠 경우에만 localStorage에 둠
+// AI 키: 이 화면(메모리)에만 둠. 같은 github.io 주소의 다른 앱과 저장 공간을 나눠 쓰므로 저장하지 않음
 function loadAI() {
   const o = Object.assign({ provider: "claude", models: {}, remember: false, count: 10, geminiPaidFor: "" }, jget(LS_AI, {}));
   let k = null; try { k = JSON.parse(localStorage.getItem(LS_AIKEY) || "null"); sessionStorage.removeItem(LS_AIKEY); } catch (e) {}
-  o.keys = (o.remember && k) || {};
-  if (!o.remember) { try { localStorage.removeItem(LS_AIKEY); } catch (e) {} }
+  void k; o.keys = {}; o.remember = false; o.geminiPaidFor = "";
+  try { localStorage.removeItem(LS_AIKEY); } catch (e) {}
   return o;
 }
 // Gemini 결제 연결 표시는 표시할 때의 키에만 붙음(키를 바꾸면 다시 표시해야 함). 교사 본인 확인이며 앱이 검증하지는 못함
@@ -448,14 +448,14 @@ function keyWizard(after) {
         : `<div class="note blue">${esc(PROV[p].label)} API는 유료입니다. <a href="${PROV[p].link}" target="_blank" rel="noopener noreferrer">키 받는 곳 ↗</a></div>`}
       <label class="f">API 키</label><input type="password" id="kwKey" value="${esc(AI.keys[p] || "")}" placeholder="여기에 붙여 넣기" autocomplete="off">
       ${p === "gemini" ? `<label class="hint" style="display:block;margin-top:8px"><input type="checkbox" id="kwPaid" ${geminiPaidOk(AI.keys.gemini) ? "checked" : ""}> (교사 본인 확인) 이 키의 구글 프로젝트에 <b>결제(유료 등급)가 연결돼 있습니다</b> · 키를 바꾸면 다시 표시해야 합니다</label>` : ""}
-      <label class="hint" style="display:block;margin-top:8px"><input type="checkbox" id="kwRem" ${AI.remember ? "checked" : ""}> 이 PC에 키 기억하기 (같은 주소의 다른 앱도 읽을 수 있는 곳에 저장됩니다 · 공용 PC에서는 끄세요)</label>
+      <p class="hint" style="margin-top:8px">키는 이 화면에만 두고 저장하지 않습니다. 새로고침하거나 창을 닫으면 다시 넣어야 합니다.</p>
       <div class="row" style="margin-top:12px"><button class="btn pri" id="kwGo">연결 시험하고 저장</button><button class="btn" id="kwNo">취소</button><span id="kwMsg" class="hint"></span></div>`);
     $$("[data-kp]").forEach((b) => (b.onclick = () => { p = b.dataset.kp; draw(); }));
     const kk = $("#kwKey"); if (kk) kk.addEventListener("input", () => { const c = $("#kwPaid"); if (c) c.checked = false; });
     $("#kwNo").onclick = closeModal;
     $("#kwGo").onclick = async () => {
       const key = $("#kwKey").value.trim(); if (!key) return ($("#kwMsg").textContent = "키를 붙여 넣으세요.");
-      const paidNow = !!($("#kwPaid") && $("#kwPaid").checked), remNow = $("#kwRem").checked, provNow = p;
+      const paidNow = !!($("#kwPaid") && $("#kwPaid").checked), remNow = false, provNow = p;
       $("#kwMsg").innerHTML = '<span class="spin"></span> 확인 중...';
       const cfg = { provider: p, key, model: (AI.models[p] || PROV[p].model).trim() };
       try { parseJSON(await callAI("JSON으로만 답하세요.", '{"ok":true} 를 그대로 출력하세요.', cfg)); }
@@ -716,7 +716,7 @@ function maskText(t, s) {
   // '○○○ 선생님' 앞의 다른 사람 이름(성씨로 시작하는 2~4글자)
   x = x.replace(/(^|[^가-힣])([김이박최정강조윤장임한오서신권황안송류전홍고문양손배백허유남심노하곽성차주우구민진나지엄채원천방공현함변염여추도소석선설마길연위표명기반왕금옥육인맹제모탁국어은편용예봉경][가-힣]{1,2})(?=\s*(선생님|교사|교수님|교수|친구|학생)(?:[이가은는을를의와과께도에,.\s]|$))/g, (m0, p, nm2) => (NOT_NAME.test(nm2) ? m0 : p + "○○○"));
   // '친구 박서연과'처럼 사람을 가리키는 말 뒤에 오는 세 글자 이름
-  x = x.replace(/(친구|짝꿍|짝|후배|선배|동생|언니|오빠|누나|형|부원|조원|팀원)\s+([김이박최정강조윤장임한오서신권황안송류전홍고문양손배백허유남심노하곽성차주우구민진나지엄채원천방공현함변염여추도소석선설마길연위표명기반왕금옥육인맹제모탁국어은편용예봉경][가-힣]{2})(?=(과|와|이|가|은|는|을|를|의|에게|도)(?=함께|[^가-힣]|$))/g, (m0, rel, nm3) => (/^(이야기|이야|이름)/.test(nm3) ? m0 : rel + " ○○○"));
+  x = x.replace(/(친구|짝꿍|짝|후배|선배|동생|언니|오빠|누나|형|부원|조원|팀원)\s+([김이박최정강조윤장임한오서신권황안송류전홍고문양손배백허유남심노하곽성차주우구민진나지엄채원천방공현함변염여추도소석선설마길연위표명기반왕금옥육인맹제모탁국어은편용예봉경]\s?[가-힣]\s?[가-힣])(?=(과|와|이|가|은|는|을|를|의|에게|도)(?=함께|[^가-힣]|$))/g, (m0, rel, nm3) => (/^(이야기|이야|이름|들과|들이|에게)/.test(nm3.replace(/\s/g, "")) ? m0 : rel + " ○○○"));
   return x;
 }
 function studentTextForAI(s, keys, useMemo) {
@@ -933,7 +933,7 @@ function residualPII(t, s) {
   if (/\d{1,2}\s*반[^가-힣\d]{0,3}\d{1,2}\s*번/.test(t)) hits.push("반·번호");
   if (/(생년월일|생일|연락처|전화|휴대폰|핸드폰|주소|주민)[^\n\[]{0,12}\d/.test(t)) hits.push("인적사항 낱말 뒤의 숫자");
   if (/(남궁|황보|제갈|선우|독고|사공|서문)[가-힣]{1,2}/.test(t)) hits.push("사람 이름(복성)");
-  if (/(친구|짝꿍|후배|선배|부원|조원|팀원)\s+[가-힣]{3}(과|와|에게|의|이|가)/.test(t.replace(/○○○/g, ""))) hits.push("친구·선후배 이름");
+  { const m = t.replace(/○○○/g, "").match(/(친구|짝꿍|후배|선배|부원|조원|팀원)\s+([가-힣]\s?[가-힣]\s?[가-힣])(과|와|에게|의|이|가)/); if (m && !/^(이야기|이름|들과)/.test(m[2].replace(/\s/g, ""))) hits.push("친구·선후배 이름"); }
   if (/[가-힣]{1,12}(고등\s*학교|중\s*학교)/.test(t.replace(/○○(고등학교|중학교)/g, ""))) hits.push("학교 이름");
   if (/(성\s*명|주\s*소|주민등록|생년월일|보호자|학\s*번)\s*[:：]\s*(?!\[)\S/.test(t)) hits.push("인적사항 항목");
   return [...new Set(hits)];
@@ -1081,15 +1081,15 @@ function viewSettings() {
     <label class="f">API 키</label><input type="password" id="aiKey" value="${esc(AI.keys[p] || "")}" placeholder="키를 붙여 넣으세요" autocomplete="off">
     <div class="hint"><a href="${PROV[p].link}" target="_blank" rel="noopener noreferrer">키 받는 곳 ↗</a></div>
     <label class="f">모델</label><div class="row"><input type="text" id="aiModel" list="mlist" value="${esc(curModel())}" class="grow" style="width:auto"><button class="btn sm" id="aiList">내 키로 쓸 수 있는 모델 불러오기</button></div><datalist id="mlist">${PROV[p].models.map((m) => `<option value="${m}">`).join("")}</datalist>
-    <div class="row" style="margin-top:10px"><label class="hint"><input type="checkbox" id="aiRemember" ${AI.remember ? "checked" : ""}> 이 PC에 키 기억하기 (끄면 새로고침할 때 잊음 · 켜면 같은 주소 wmfsljy-coder.github.io 의 다른 앱도 읽을 수 있는 곳에 저장됨 · 공용 PC에서는 끄세요)</label></div>
+    <p class="hint" style="margin-top:10px">키는 이 화면에만 두고 저장하지 않습니다(새로고침하면 다시 넣어야 함). 이 앱 전용 키를 만들고 사용 한도를 걸어 두세요.</p>
     <div class="row" style="margin-top:10px"><button class="btn pri" id="aiSave">저장</button><button class="btn" id="aiTest">연결 시험</button><span id="aiTestOut" class="hint"></span></div>
   </div>
   <div class="card"><h3>이 앱에 대해</h3>
-    <p class="hint">서버 없이 이 브라우저에서만 돌아가는 교사용 웹앱입니다. 생기부는 이 PC에 저장하지 않습니다. 'AI로 만들기'를 누르면 교사가 고르고 확인한 가린 글만 그 AI 회사로 전송되고, 그 회사 정책에 따라 일정 기간 보관될 수 있습니다. 이 PC에 남는 것은 고른 지역·학교·학과, 우리 학교 선배 후기 문항, (기억하기를 켰다면) AI 키뿐입니다. 대학 자료는 각 대학 공식 자료를 정리했고, 수험생 후기는 질문을 옮기지 않고 원글 주소만 연결합니다. 입시 요강은 바뀔 수 있으니 지원 전 반드시 대학 모집요강을 확인하세요. 대학 자료 확인일: ${esc(window.UNIV_DATA_DATE || "")}</p>
+    <p class="hint">서버 없이 이 브라우저에서만 돌아가는 교사용 웹앱입니다. 생기부는 이 PC에 저장하지 않습니다. 'AI로 만들기'를 누르면 교사가 고르고 확인한 가린 글만 그 AI 회사로 전송되고, 그 회사 정책에 따라 일정 기간 보관될 수 있습니다. 이 PC에 남는 것은 고른 지역·학교·학과, 우리 학교 선배 후기 문항뿐입니다(AI 키는 저장하지 않음). 대학 자료는 각 대학 공식 자료를 정리했고, 수험생 후기는 질문을 옮기지 않고 원글 주소만 연결합니다. 입시 요강은 바뀔 수 있으니 지원 전 반드시 대학 모집요강을 확인하세요. 대학 자료 확인일: ${esc(window.UNIV_DATA_DATE || "")}</p>
     <div class="row"><button class="btn danger sm" id="wipeAll">이 PC에 남은 이 앱 자료 모두 지우기</button></div></div>`;
   $$("[data-prov]").forEach((b) => (b.onclick = () => { AI.provider = b.dataset.prov; saveAI(); viewSettings(); }));
   const ak = $("#aiKey"); if (ak) ak.addEventListener("input", () => { const c = $("#aiPaid"); if (c) c.checked = false; });
-  $("#aiSave").onclick = () => { AI.keys[p] = $("#aiKey").value.trim(); AI.models[p] = $("#aiModel").value.trim(); AI.remember = $("#aiRemember").checked; if (p === "gemini") setGeminiPaid(AI.keys.gemini, !!($("#aiPaid") && $("#aiPaid").checked)); else if (AI.provider !== "gemini") setGeminiPaid(AI.keys.gemini, geminiPaidOk(AI.keys.gemini)); saveAI(); toast("저장했습니다."); };
+  $("#aiSave").onclick = () => { AI.keys[p] = $("#aiKey").value.trim(); AI.models[p] = $("#aiModel").value.trim(); AI.remember = false; if (p === "gemini") setGeminiPaid(AI.keys.gemini, !!($("#aiPaid") && $("#aiPaid").checked)); else if (AI.provider !== "gemini") setGeminiPaid(AI.keys.gemini, geminiPaidOk(AI.keys.gemini)); saveAI(); toast("저장했습니다."); };
   $("#aiTest").onclick = async () => {
     const cfg = { provider: p, key: $("#aiKey").value.trim(), model: $("#aiModel").value.trim() || PROV[p].model };
     $("#aiTestOut").innerHTML = `<span class="spin"></span> 시험 중...`;
